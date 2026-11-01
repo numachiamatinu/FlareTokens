@@ -59,6 +59,12 @@ public final class Compat {
             m.invoke(Bukkit.getServer());
         } catch (Throwable ignored) {
         }
+        // 1.13+: online players get the new command list now (tab completion), not at their next join
+        try {
+            Method update = Player.class.getMethod("updateCommands");
+            for (Player p : Bukkit.getOnlinePlayers()) update.invoke(p);
+        } catch (Throwable ignored) {
+        }
     }
 
     @SuppressWarnings("unchecked")

@@ -49,6 +49,8 @@ public final class EditorSession implements InventoryHolder {
     private final Map<Integer, Set<Integer>> hiddenDeco = new java.util.HashMap<>();
     /** Slots of items hidden by another item with a lower priority (kept while an item stays on them). */
     private final Map<String, Set<Integer>> shadowed = new java.util.HashMap<>();
+    /** Slot of the menu the item on the cursor was taken from (-1 = none). */
+    private int pickedFrom = -1;
 
     public EditorSession(FlareTokens plugin, Player viewer, MenuDef def) {
         this.plugin = plugin;
@@ -183,6 +185,45 @@ public final class EditorSession implements InventoryHolder {
         return c;
     }
 
+    private static boolean isEmpty(ItemStack it) {
+        return it == null || it.getType().name().endsWith("AIR");
+    }
+
+    /**
+     * "⚙ ft:i:key" written as color codes only (its bytes in hex, each digit after a §): the line is there but shows
+     * nothing, and every plugin that removes colors sees an empty line (1.8 - 1.13; newer versions use item data).
+     */
+    static String hide(String text) {
+        StringBuilder b = new StringBuilder();
+        for (byte x : text.getBytes(java.nio.charset.StandardCharsets.UTF_8)) {
+            String hex = String.format("%02x", x & 0xff);
+            b.append(ChatColor.COLOR_CHAR).append(hex.charAt(0)).append(ChatColor.COLOR_CHAR).append(hex.charAt(1));
+        }
+        return b.toString();
+    }
+
+    /** The text of a line written by {@link #hide}, null if it is not one. */
+    static String unhide(String line) {
+        if (line == null || line.isEmpty() || line.length() % 4 != 0) return null;
+        byte[] out = new byte[line.length() / 4];
+        for (int i = 0; i < line.length(); i += 4) {
+            if (line.charAt(i) != ChatColor.COLOR_CHAR || line.charAt(i + 2) != ChatColor.COLOR_CHAR) return null;
+            int hi = Character.digit(line.charAt(i + 1), 16);
+            int lo = Character.digit(line.charAt(i + 3), 16);
+            if (hi < 0 || lo < 0) return null;
+            out[i / 4] = (byte) (hi * 16 + lo);
+        }
+        return new String(out, java.nio.charset.StandardCharsets.UTF_8);
+    }
+
+    /** The editor id in a lore line (hidden or, from older versions, visible), null if none. */
+    private static String markOf(String line) {
+        String plain = unhide(line);
+        if (plain == null || !plain.startsWith(MARK)) plain = ChatColor.stripColor(line);
+        if (plain == null || !plain.startsWith(MARK)) return null;
+        return plain.substring(MARK.length()).trim();
+    }
+
     static ItemStack tag(ItemStack it, String id) {
         ItemStack c = it.clone();
         ItemMeta m = c.getItemMeta();
@@ -193,7 +234,7 @@ public final class EditorSession implements InventoryHolder {
             return c;
         }
         List<String> lore = m.hasLore() && m.getLore() != null ? new ArrayList<>(m.getLore()) : new ArrayList<String>();
-        lore.add(ChatColor.DARK_GRAY + MARK + id);
+        lore.add(hide(MARK + id));
         m.setLore(lore);
         c.setItemMeta(m);
         return c;
@@ -207,10 +248,8 @@ public final class EditorSession implements InventoryHolder {
         if (data != null && (data.startsWith("i:") || data.startsWith("d:") || data.startsWith("l:"))) return data;
         if (!m.hasLore() || m.getLore() == null) return null;
         for (String line : m.getLore()) {
-            String plain = ChatColor.stripColor(line);
-            if (plain == null || !plain.startsWith(MARK)) continue;
-            String id = plain.substring(MARK.length()).trim();
-            if (id.startsWith("i:") || id.startsWith("d:") || id.startsWith("l:")) return id;
+            String id = markOf(line);
+            if (id != null && (id.startsWith("i:") || id.startsWith("d:") || id.startsWith("l:"))) return id;
         }
         return null;
     }
@@ -229,6 +268,10 @@ public final class EditorSession implements InventoryHolder {
         }
         int raw = e.getRawSlot();
         int size = inventory.getSize();
+        if (raw >= 0 && raw < size && !e.isShiftClick()) {
+            ItemStack here = e.getCurrentItem();
+            if (here != null && !here.getType().name().endsWith("AIR")) pickedFrom = raw;
+        }
         if (raw < 0 || raw >= size || !e.isShiftClick()) return; // free drag and drop
         ItemStack current = e.getCurrentItem();
         boolean empty = current == null || current.getType().name().endsWith("AIR");
@@ -290,6 +333,16 @@ public final class EditorSession implements InventoryHolder {
     }
 
     public void handleClose(InventoryCloseEvent e) {
+        // closed with a menu item still on the cursor: it goes back to its slot (or a free one), it is not deleted
+        ItemStack cursor = viewer.getItemOnCursor();
+        if (isEditorItem(cursor) && inventory != null) {
+            int slot = pickedFrom >= 0 && pickedFrom < inventory.getSize() && isEmpty(inventory.getItem(pickedFrom))
+                    ? pickedFrom : inventory.firstEmpty();
+            if (slot >= 0) {
+                inventory.setItem(slot, cursor);
+                viewer.setItemOnCursor(null);
+            }
+        }
         save();
         // menu copies must not stay in the admin's inventory
         Inventory inv = viewer.getInventory();
@@ -436,8 +489,7 @@ public final class EditorSession implements InventoryHolder {
         if (m == null || !m.hasLore() || m.getLore() == null) return c;
         List<String> lore = new ArrayList<>();
         for (String l : m.getLore()) {
-            String p = ChatColor.stripColor(l);
-            if (p != null && p.startsWith(MARK)) continue;
+            if (markOf(l) != null) continue;
             lore.add(l);
         }
         // lore written again only when a line was removed: the item stays exactly as it was

@@ -1,5 +1,15 @@
 # Changelog — FlareTokens
 
+## 4.0.4
+
+### Fixed
+- Closing `/tokens editor` with a menu item still on the cursor removed that item from the menu. It now goes back to
+  the slot it was taken from (or the first free one) and is saved.
+- On 1.8 - 1.13 the editor showed admins an internal line in the lore of every item (`⚙ ft:i:...`). It is now
+  invisible.
+- After removing an `open-commands` entry and `/tokens reload`, online players kept seeing the old command in the tab
+  completion until they joined again (1.13+): the command list is now sent again to everyone online.
+
 ## 4.0.3
 
 ### Fixed
