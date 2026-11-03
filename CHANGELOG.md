@@ -1,5 +1,15 @@
 # Changelog — FlareTokens
 
+## 4.0.5
+
+### Added
+- Tax on payments: `pay.tax-percent` in config.yml (default 0 = off). The sender pays the full amount, the receiver
+  gets it minus the tax, and the sender sees how much was taken. Decimals work (`2.5`). Players with
+  `flaretokens.bypass.tax` pay no tax.
+- `/tokens paytoggle` (also `/tokens togglepay`): players can refuse incoming payments. Off by default, the server
+  turns it on with `pay.allow-toggle: true`. Saved with the balances, so with MySQL it is the same on every server.
+  Permission `flaretokens.command.paytoggle` (everyone).
+
 ## 4.0.4
 
 ### Fixed

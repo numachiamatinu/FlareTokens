@@ -14,12 +14,13 @@ commands:
 
 permissions:
   flaretokens.player:
-    description: Every player command (balance, pay, withdraw, menu, shop, top, history, redeem cheques)
+    description: Every player command (balance, pay, paytoggle, withdraw, menu, shop, top, history, redeem cheques)
     default: true
     children:
       flaretokens.command.help: true
       flaretokens.command.balance: true
       flaretokens.command.pay: true
+      flaretokens.command.paytoggle: true
       flaretokens.command.withdraw: true
       flaretokens.command.menu: true
       flaretokens.command.shop: true
@@ -52,6 +53,9 @@ permissions:
     default: true
   flaretokens.command.pay:
     description: "/tokens pay: send tokens to another player"
+    default: true
+  flaretokens.command.paytoggle:
+    description: "/tokens paytoggle: accept or refuse payments (when pay.allow-toggle is on)"
     default: true
   flaretokens.command.withdraw:
     description: "/tokens withdraw: turn tokens into a cheque"
@@ -113,3 +117,6 @@ permissions:
   flaretokens.bypass.cooldown:
     description: No wait between two clicks in the shops
     default: op
+  flaretokens.bypass.tax:
+    description: No tax on /tokens pay
+    default: false

@@ -99,6 +99,11 @@ pay:
   min-amount: 1
   # Seconds between two payments of the same player. 0 = off
   cooldown-seconds: 0
+  # Part of every payment that is taken away, in percent (e.g. 5 or 2.5). 0 = off
+  # The receiver gets the amount minus the tax. flaretokens.bypass.tax = no tax
+  tax-percent: 0
+  # true = players can refuse payments with /tokens paytoggle
+  allow-toggle: false
 
 # /tokens withdraw <amount> turns tokens into an item; right click it to get them back.
 # Sneak + right click redeems the whole stack.

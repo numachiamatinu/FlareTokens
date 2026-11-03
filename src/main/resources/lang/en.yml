@@ -37,6 +37,7 @@ help:
   lines:
     balance: " <click:suggest_command:'/{label} balance '><hover:show_text:'&7Click to write it'>&#b57bff/{label} balance &7[player]</hover></click> &7- see a balance"
     pay: " <click:suggest_command:'/{label} pay '><hover:show_text:'&7Click to write it'>&#b57bff/{label} pay &7<player> <amount></hover></click> &7- send tokens"
+    paytoggle: " <click:run_command:'/{label} paytoggle'><hover:show_text:'&7Click to switch'>&#b57bff/{label} paytoggle</hover></click> &7- accept or refuse payments"
     withdraw: " <click:suggest_command:'/{label} withdraw '><hover:show_text:'&7Click to write it'>&#b57bff/{label} withdraw &7<amount></hover></click> &7- tokens into a cheque"
     menu: " <click:run_command:'/{label} menu'><hover:show_text:'&7Click to open'>&#b57bff/{label} menu</hover></click> &7- your tokens menu"
     shop: " <click:run_command:'/{label} shop'><hover:show_text:'&7Click to open'>&#b57bff/{label} shop &7[shop]</hover></click> &7- open the shop"
@@ -91,6 +92,16 @@ pay:
   min: "{prefix}&7You can send at least &#b57bff{min} &7tokens."
   offline: "{prefix}&f{target} &7is not online."
   cooldown: "{prefix}&7Wait &f{seconds}s &7before paying again."
+  # Shown to the sender when pay.tax-percent is above 0
+  tax: "{prefix}&7Tax: &#b57bff{tax_commas} &7tokens &8({percent}%)&7, &f{target} &7got &#b57bff{received_commas}&7."
+  blocked: "{prefix}&f{target} &7does not accept payments right now."
+
+# /tokens paytoggle (only when pay.allow-toggle is true in config.yml)
+paytoggle:
+  refused: "{prefix}&7You no longer accept payments. &8(/{label} paytoggle to turn them back on)"
+  accepted: "{prefix}&7You accept payments again."
+  disabled: "{prefix}&7This option is turned off on this server."
+  error: "{prefix}&7Could not change it now, try again in a moment."
 
 withdraw:
   disabled: "{prefix}&7Cheques are turned off."

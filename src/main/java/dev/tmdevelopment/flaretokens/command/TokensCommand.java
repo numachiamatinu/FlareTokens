@@ -28,7 +28,7 @@ import java.util.UUID;
  */
 public final class TokensCommand implements CommandExecutor, TabCompleter, org.bukkit.event.Listener {
 
-    private static final List<String> SUBS = Arrays.asList("help", "balance", "pay", "withdraw", "menu", "shop", "top", "history",
+    private static final List<String> SUBS = Arrays.asList("help", "balance", "pay", "paytoggle", "withdraw", "menu", "shop", "top", "history",
             "give", "remove", "set", "sale", "settings", "editor", "layout", "reload", "migrate", "about", "version");
 
     private final FlareTokens plugin;
@@ -107,6 +107,10 @@ public final class TokensCommand implements CommandExecutor, TabCompleter, org.b
             case "withdraw":
             case "cheque":
                 withdraw(sender, l, args);
+                return true;
+            case "paytoggle":
+            case "togglepay":
+                payToggle(sender, l);
                 return true;
             case "shop":
             case "shops":
@@ -201,7 +205,7 @@ public final class TokensCommand implements CommandExecutor, TabCompleter, org.b
         }
         lang().send(sender, "help.header", "{label}", label);
         String[][] lines = {
-                {"balance", "balance"}, {"pay", "pay"}, {"withdraw", "withdraw"}, {"shop", "shop"}, {"top", "top"},
+                {"balance", "balance"}, {"pay", "pay"}, {"paytoggle", "paytoggle"}, {"withdraw", "withdraw"}, {"shop", "shop"}, {"top", "top"},
                 {"menu", "menu"}, {"history", "history"},
                 {"give", "give"}, {"remove", "remove"}, {"set", "set"}, {"sale", "sale"}, {"settings", "settings"}, {"editor", "editor"},
                 {"reload", "reload"}, {"migrate", "migrate"}, {"version", "version"}};
@@ -209,6 +213,7 @@ public final class TokensCommand implements CommandExecutor, TabCompleter, org.b
         for (String[] line : lines) {
             if (!perm(sender, line[1])) continue;
             if (isPlayerFeature(line[1]) && !plugin.menus().canOpen(sender, line[1])) continue;
+            if (line[1].equals("paytoggle") && !plugin.getConfig().getBoolean("pay.allow-toggle", false)) continue;
             if (line[1].equals("give") || line[1].equals("remove") || line[1].equals("set")) admin = true;
             lang().send(sender, "help.lines." + line[0], "{label}", label);
         }
@@ -312,25 +317,88 @@ public final class TokensCommand implements CommandExecutor, TabCompleter, org.b
                 lang().send(p, "pay.offline", "{target}", targetDisplay);
                 return;
             }
-            if (!plugin.tokens().spend(p, amount, "pay to " + targetDisplay)) {
-                lang().send(p, "pay.not-enough", "{amount}", String.valueOf(amount), "{amount_commas}", Num.commas(amount));
-                Actions.sound(p, "sounds.error");
+            if (!plugin.getConfig().getBoolean("pay.allow-toggle", false)) {
+                send(p, acc.uuid, targetDisplay, amount);
                 return;
             }
-            payCooldown.put(p.getUniqueId(), System.currentTimeMillis());
-            long given = plugin.tokens().give(acc.uuid, targetDisplay, amount, "pay from " + p.getName()).getNow(0L);
-            if (given == dev.tmdevelopment.flaretokens.data.TokenManager.CANCELLED) {
-                // another plugin blocked the payment: money back
-                plugin.tokens().give(p.getUniqueId(), p.getName(), amount, "pay refund");
-                lang().send(p, "general.cancelled");
+            plugin.tokens().meta(PAY_OFF + acc.uuid).whenComplete((off, error) -> {
+                if (!p.isOnline()) return;
+                if ("1".equals(off)) {
+                    lang().send(p, "pay.blocked", "{target}", targetDisplay);
+                    Actions.sound(p, "sounds.error");
+                    return;
+                }
+                send(p, acc.uuid, targetDisplay, amount);
+            });
+        });
+    }
+
+    /** Percent of every payment that is taken away (pay.tax-percent), 0 when the player does not pay it. */
+    private double taxPercent(Player p) {
+        double t = plugin.getConfig().getDouble("pay.tax-percent", 0);
+        if (t <= 0 || p.hasPermission("flaretokens.bypass.tax")) return 0;
+        return Math.min(t, 99);
+    }
+
+    private void send(Player p, UUID target, String targetDisplay, long amount) {
+        Player online = Bukkit.getPlayer(target);
+        double percent = taxPercent(p);
+        long tax = percent <= 0 ? 0 : (long) Math.floor(amount * percent / 100.0);
+        long net = amount - tax;
+        if (!plugin.tokens().spend(p, amount, tax > 0 ? "pay to " + targetDisplay + " (tax " + tax + ")" : "pay to " + targetDisplay)) {
+            lang().send(p, "pay.not-enough", "{amount}", String.valueOf(amount), "{amount_commas}", Num.commas(amount));
+            Actions.sound(p, "sounds.error");
+            return;
+        }
+        payCooldown.put(p.getUniqueId(), System.currentTimeMillis());
+        long given = plugin.tokens().give(target, targetDisplay, net, "pay from " + p.getName()).getNow(0L);
+        if (given == dev.tmdevelopment.flaretokens.data.TokenManager.CANCELLED) {
+            // another plugin blocked the payment: money back
+            plugin.tokens().give(p.getUniqueId(), p.getName(), amount, "pay refund");
+            lang().send(p, "general.cancelled");
+            return;
+        }
+        lang().send(p, "pay.sent", "{target}", targetDisplay, "{amount}", String.valueOf(amount), "{amount_commas}", Num.commas(amount));
+        if (tax > 0) {
+            lang().send(p, "pay.tax", "{target}", targetDisplay, "{tax}", String.valueOf(tax), "{tax_commas}", Num.commas(tax),
+                    "{percent}", percent == Math.floor(percent) ? String.valueOf((long) percent) : String.valueOf(percent), "{received}", String.valueOf(net), "{received_commas}", Num.commas(net));
+        }
+        Actions.sound(p, "sounds.pay");
+        if (online != null) {
+            lang().send(online, "pay.received", "{player}", p.getName(), "{amount}", String.valueOf(net), "{amount_commas}", Num.commas(net));
+            Actions.sound(online, "sounds.receive");
+        }
+    }
+
+    // ------------------------------------------------------------------ paytoggle
+
+    private static final String PAY_OFF = "payoff-";
+
+    private void payToggle(CommandSender sender, String label) {
+        if (!perm(sender, "paytoggle")) {
+            lang().send(sender, "general.no-permission");
+            return;
+        }
+        if (!(sender instanceof Player)) {
+            lang().send(sender, "general.players-only");
+            return;
+        }
+        Player p = (Player) sender;
+        if (!plugin.getConfig().getBoolean("pay.allow-toggle", false)) {
+            lang().send(p, "paytoggle.disabled");
+            return;
+        }
+        if (throttled(p)) return;
+        String key = PAY_OFF + p.getUniqueId();
+        plugin.tokens().meta(key).whenComplete((off, error) -> {
+            if (!p.isOnline()) return;
+            if (error != null) {
+                lang().send(p, "paytoggle.error");
                 return;
             }
-            lang().send(p, "pay.sent", "{target}", targetDisplay, "{amount}", String.valueOf(amount), "{amount_commas}", Num.commas(amount));
-            Actions.sound(p, "sounds.pay");
-            if (online != null) {
-                lang().send(online, "pay.received", "{player}", p.getName(), "{amount}", String.valueOf(amount), "{amount_commas}", Num.commas(amount));
-                Actions.sound(online, "sounds.receive");
-            }
+            boolean nowOff = !"1".equals(off);
+            plugin.tokens().meta(key, nowOff ? "1" : null);
+            lang().send(p, nowOff ? "paytoggle.refused" : "paytoggle.accepted", "{label}", label);
         });
     }
 
@@ -785,6 +853,7 @@ public final class TokensCommand implements CommandExecutor, TabCompleter, org.b
             List<String> out = new ArrayList<>();
             for (String s : SUBS) {
                 String need = s.equals("layout") ? "editor" : s.equals("about") ? "version" : s;
+                if (s.equals("paytoggle") && !plugin.getConfig().getBoolean("pay.allow-toggle", false)) continue;
                 if ((s.equals("help") || perm(sender, need)) && s.startsWith(args[0].toLowerCase(Locale.ROOT))) out.add(s);
             }
             return out;
@@ -812,6 +881,7 @@ public final class TokensCommand implements CommandExecutor, TabCompleter, org.b
                 case "withdraw":
                     return Arrays.asList("100", "1000", "all");
                 case "top":
+                case "paytoggle":
                 case "reload":
                 case "help":
                 case "menu":
