@@ -4,6 +4,9 @@ import dev.tmdevelopment.flaretokens.FlareTokens;
 import dev.tmdevelopment.flaretokens.action.Actions;
 import dev.tmdevelopment.flaretokens.config.Lang;
 import dev.tmdevelopment.flaretokens.data.Storage;
+import dev.tmdevelopment.flaretokens.feature.Boosters;
+import dev.tmdevelopment.flaretokens.feature.Sales;
+import dev.tmdevelopment.flaretokens.hook.VaultHook;
 import dev.tmdevelopment.flaretokens.util.Num;
 import org.bukkit.Bukkit;
 import org.bukkit.OfflinePlayer;
@@ -28,12 +31,13 @@ import java.util.UUID;
  */
 public final class TokensCommand implements CommandExecutor, TabCompleter, org.bukkit.event.Listener {
 
-    private static final List<String> SUBS = Arrays.asList("help", "balance", "pay", "paytoggle", "withdraw", "menu", "shop", "top", "history",
+    private static final List<String> SUBS = Arrays.asList("help", "balance", "daily", "pay", "paytoggle", "withdraw", "exchange", "booster", "menu", "shop", "top", "history",
             "give", "remove", "set", "sale", "settings", "editor", "layout", "reload", "migrate", "about", "version");
 
     private final FlareTokens plugin;
     private final Map<UUID, Long> payCooldown = new HashMap<>();
     private final Map<UUID, Long> lastLookup = new HashMap<>();
+    private boolean warnedPrices;
 
     public TokensCommand(FlareTokens plugin) {
         this.plugin = plugin;
@@ -70,6 +74,22 @@ public final class TokensCommand implements CommandExecutor, TabCompleter, org.b
     /** Commands that player-access in config.yml can turn off for normal players. */
     private static boolean isPlayerFeature(String sub) {
         return sub.equals("menu") || sub.equals("shop") || sub.equals("top") || sub.equals("history") || sub.equals("pay") || sub.equals("withdraw");
+    }
+
+    /** Commands of options that are turned off in config.yml: not in the help and the tab completion. */
+    private boolean hidden(String sub) {
+        switch (sub) {
+            case "paytoggle":
+                return !plugin.getConfig().getBoolean("pay.allow-toggle", false);
+            case "daily":
+                return !plugin.daily().enabled();
+            case "exchange":
+                return !plugin.getConfig().getBoolean("exchange.enabled", false);
+            case "booster":
+                return !plugin.getConfig().getBoolean("booster.enabled", true);
+            default:
+                return false;
+        }
     }
 
     private static boolean perm(CommandSender s, String sub) {
@@ -111,6 +131,19 @@ public final class TokensCommand implements CommandExecutor, TabCompleter, org.b
             case "paytoggle":
             case "togglepay":
                 payToggle(sender, l);
+                return true;
+            case "daily":
+            case "reward":
+                daily(sender, l);
+                return true;
+            case "exchange":
+            case "convert":
+                exchange(sender, l, args);
+                return true;
+            case "booster":
+            case "boosters":
+            case "boost":
+                booster(sender, l, args);
                 return true;
             case "shop":
             case "shops":
@@ -205,15 +238,20 @@ public final class TokensCommand implements CommandExecutor, TabCompleter, org.b
         }
         lang().send(sender, "help.header", "{label}", label);
         String[][] lines = {
-                {"balance", "balance"}, {"pay", "pay"}, {"paytoggle", "paytoggle"}, {"withdraw", "withdraw"}, {"shop", "shop"}, {"top", "top"},
+                {"balance", "balance"}, {"daily", "daily"}, {"pay", "pay"}, {"paytoggle", "paytoggle"}, {"withdraw", "withdraw"},
+                {"exchange", "exchange"}, {"booster", "booster"}, {"shop", "shop"}, {"top", "top"},
                 {"menu", "menu"}, {"history", "history"},
                 {"give", "give"}, {"remove", "remove"}, {"set", "set"}, {"sale", "sale"}, {"settings", "settings"}, {"editor", "editor"},
                 {"reload", "reload"}, {"migrate", "migrate"}, {"version", "version"}};
         boolean admin = false;
         for (String[] line : lines) {
+            if (hidden(line[1])) continue;
+            if (line[1].equals("booster") && !perm(sender, "booster")) {
+                if (perm(sender, "balance")) lang().send(sender, "help.lines.booster-status", "{label}", label);
+                continue;
+            }
             if (!perm(sender, line[1])) continue;
             if (isPlayerFeature(line[1]) && !plugin.menus().canOpen(sender, line[1])) continue;
-            if (line[1].equals("paytoggle") && !plugin.getConfig().getBoolean("pay.allow-toggle", false)) continue;
             if (line[1].equals("give") || line[1].equals("remove") || line[1].equals("set")) admin = true;
             lang().send(sender, "help.lines." + line[0], "{label}", label);
         }
@@ -368,6 +406,175 @@ public final class TokensCommand implements CommandExecutor, TabCompleter, org.b
             lang().send(online, "pay.received", "{player}", p.getName(), "{amount}", String.valueOf(net), "{amount_commas}", Num.commas(net));
             Actions.sound(online, "sounds.receive");
         }
+    }
+
+    // ------------------------------------------------------------------ daily
+
+    private void daily(CommandSender sender, String label) {
+        if (!perm(sender, "daily")) {
+            lang().send(sender, "general.no-permission");
+            return;
+        }
+        if (!(sender instanceof Player)) {
+            lang().send(sender, "general.players-only");
+            return;
+        }
+        plugin.daily().claim((Player) sender, label);
+    }
+
+    // ------------------------------------------------------------------ exchange
+
+    private void exchange(CommandSender sender, String label, String[] args) {
+        if (!perm(sender, "exchange")) {
+            lang().send(sender, "general.no-permission");
+            return;
+        }
+        if (!(sender instanceof Player)) {
+            lang().send(sender, "general.players-only");
+            return;
+        }
+        Player p = (Player) sender;
+        if (!plugin.getConfig().getBoolean("exchange.enabled", false)) {
+            lang().send(p, "exchange.disabled");
+            return;
+        }
+        if (!VaultHook.available()) {
+            lang().send(p, "exchange.no-economy");
+            return;
+        }
+        double buy = Math.max(0, plugin.getConfig().getDouble("exchange.buy-price", 0));
+        double sell = Math.max(0, plugin.getConfig().getDouble("exchange.sell-price", 0));
+        if (buy > 0 && sell >= buy) {
+            // selling for more than buying = endless money
+            if (!warnedPrices) plugin.getLogger().warning("exchange.sell-price must be lower than exchange.buy-price: selling tokens is off until you fix it.");
+            warnedPrices = true;
+            sell = 0;
+        }
+        if (args.length < 3) {
+            if (buy > 0) lang().send(p, "exchange.info-buy", "{label}", label, "{price}", VaultHook.format(buy));
+            if (sell > 0) lang().send(p, "exchange.info-sell", "{label}", label, "{price}", VaultHook.format(sell));
+            if (buy <= 0 && sell <= 0) lang().send(p, "exchange.disabled");
+            return;
+        }
+        String way = args[1].toLowerCase(Locale.ROOT);
+        long amount = args[2].equalsIgnoreCase("all") && way.equals("sell") ? plugin.tokens().balance(p.getUniqueId()) : Num.parse(args[2]);
+        if (amount <= 0) {
+            lang().send(p, "general.invalid-amount", "{input}", args[2]);
+            return;
+        }
+        long min = Math.max(1, plugin.getConfig().getLong("exchange.min-amount", 1));
+        if (amount < min) {
+            lang().send(p, "exchange.min", "{min}", Num.commas(min));
+            return;
+        }
+        String ac = Num.commas(amount);
+        if (way.equals("buy")) {
+            if (buy <= 0) {
+                lang().send(p, "exchange.buy-off");
+                return;
+            }
+            double cost = amount * buy;
+            if (!VaultHook.take(p, cost)) {
+                lang().send(p, "exchange.not-enough-money", "{money}", VaultHook.format(cost), "{amount_commas}", ac);
+                Actions.sound(p, "sounds.error");
+                return;
+            }
+            long given = plugin.tokens().give(p.getUniqueId(), p.getName(), amount, "exchange: bought for " + VaultHook.format(cost)).getNow(0L);
+            if (given == dev.tmdevelopment.flaretokens.data.TokenManager.CANCELLED) {
+                // another plugin blocked it: money back
+                VaultHook.deposit(p, cost);
+                lang().send(p, "general.cancelled");
+                return;
+            }
+            lang().send(p, "exchange.bought", "{amount}", String.valueOf(amount), "{amount_commas}", ac, "{money}", VaultHook.format(cost));
+            Actions.sound(p, "sounds.buy");
+        } else if (way.equals("sell")) {
+            if (sell <= 0) {
+                lang().send(p, "exchange.sell-off");
+                return;
+            }
+            double money = amount * sell;
+            if (!plugin.tokens().spend(p, amount, "exchange: sold for " + VaultHook.format(money))) {
+                lang().send(p, "pay.not-enough", "{amount}", String.valueOf(amount), "{amount_commas}", ac);
+                Actions.sound(p, "sounds.error");
+                return;
+            }
+            if (!VaultHook.deposit(p, money)) {
+                // the economy plugin refused the money: tokens back
+                plugin.tokens().give(p.getUniqueId(), p.getName(), amount, "exchange refund");
+                lang().send(p, "exchange.failed");
+                return;
+            }
+            lang().send(p, "exchange.sold", "{amount}", String.valueOf(amount), "{amount_commas}", ac, "{money}", VaultHook.format(money));
+            Actions.sound(p, "sounds.buy");
+        } else {
+            lang().send(p, "exchange.usage", "{label}", label);
+        }
+    }
+
+    // ------------------------------------------------------------------ booster
+
+    private void booster(CommandSender sender, String label, String[] args) {
+        Boosters b = plugin.boosters();
+        boolean admin = perm(sender, "booster");
+        if (!plugin.getConfig().getBoolean("booster.enabled", true)) {
+            lang().send(sender, "booster.disabled");
+            return;
+        }
+        if (args.length < 2 || !admin) {
+            // status
+            Boosters.Entry g = b.global();
+            long now = System.currentTimeMillis();
+            if (g != null) lang().send(sender, "booster.status-global", "{multiplier}", Boosters.format(g.multiplier), "{time}", Sales.format(g.until - now));
+            Boosters.Entry own = sender instanceof Player ? b.personal(((Player) sender).getUniqueId()) : null;
+            if (own != null) lang().send(sender, "booster.status-personal", "{multiplier}", Boosters.format(own.multiplier), "{time}", Sales.format(own.until - now));
+            if (g == null && own == null) lang().send(sender, "booster.none");
+            if (admin) lang().send(sender, "booster.usage", "{label}", label,
+                    "{max}", Boosters.format(Math.max(1.01, plugin.getConfig().getDouble("booster.max-multiplier", 10))));
+            return;
+        }
+        if (args[1].equalsIgnoreCase("stop") || args[1].equalsIgnoreCase("end")) {
+            String who = args.length >= 3 ? args[2] : "*";
+            if (who.equals("*") || who.equalsIgnoreCase("@a")) {
+                if (!b.endGlobal()) lang().send(sender, "booster.none");
+                return;
+            }
+            plugin.tokens().find(who).thenAccept(acc -> {
+                if (acc == null) {
+                    lang().send(sender, "general.player-not-found", "{target}", who);
+                    return;
+                }
+                b.clearPersonal(acc.uuid);
+                lang().send(sender, "booster.cleared", "{target}", nameOf(acc, who));
+                Player online = Bukkit.getPlayer(acc.uuid);
+                if (online != null) lang().send(online, "booster.personal-ended");
+            });
+            return;
+        }
+        double max = Math.max(1.01, plugin.getConfig().getDouble("booster.max-multiplier", 10));
+        double mult = Boosters.parseMultiplier(args[1], max);
+        long ms = args.length >= 3 ? Sales.duration(args[2]) : -1;
+        if (mult <= 0 || ms <= 0) {
+            lang().send(sender, "booster.usage", "{label}", label, "{max}", Boosters.format(max));
+            return;
+        }
+        String who = args.length >= 4 ? args[3] : "*";
+        if (who.equals("*") || who.equalsIgnoreCase("@a")) {
+            if (!b.beginGlobal(mult, ms)) {
+                Boosters.Entry g = b.global();
+                lang().send(sender, "booster.stronger-active", "{label}", label, "{multiplier}", Boosters.format(g == null ? 1 : g.multiplier),
+                        "{time}", g == null ? "-" : Sales.format(g.until - System.currentTimeMillis()));
+            }
+            return;
+        }
+        plugin.tokens().find(who).thenAccept(acc -> {
+            if (acc == null) {
+                lang().send(sender, "general.player-not-found", "{target}", who);
+                return;
+            }
+            b.givePersonal(acc.uuid, mult, ms);
+            lang().send(sender, "booster.given", "{target}", nameOf(acc, who), "{multiplier}", Boosters.format(mult), "{time}", Sales.format(ms));
+        });
     }
 
     // ------------------------------------------------------------------ paytoggle
@@ -852,8 +1059,8 @@ public final class TokensCommand implements CommandExecutor, TabCompleter, org.b
         if (args.length == 1) {
             List<String> out = new ArrayList<>();
             for (String s : SUBS) {
-                String need = s.equals("layout") ? "editor" : s.equals("about") ? "version" : s;
-                if (s.equals("paytoggle") && !plugin.getConfig().getBoolean("pay.allow-toggle", false)) continue;
+                String need = s.equals("layout") ? "editor" : s.equals("about") ? "version" : s.equals("booster") ? "balance" : s;
+                if (hidden(s)) continue;
                 if ((s.equals("help") || perm(sender, need)) && s.startsWith(args[0].toLowerCase(Locale.ROOT))) out.add(s);
             }
             return out;
@@ -880,6 +1087,15 @@ public final class TokensCommand implements CommandExecutor, TabCompleter, org.b
                     return filter(Arrays.asList("yaml", "sqlite", "mysql"), args[1]);
                 case "withdraw":
                     return Arrays.asList("100", "1000", "all");
+                case "exchange":
+                case "convert":
+                    return filter(Arrays.asList("buy", "sell"), args[1]);
+                case "booster":
+                case "boosters":
+                case "boost":
+                    return perm(sender, "booster") ? filter(Arrays.asList("2", "1.5", "3", "stop"), args[1]) : Collections.<String>emptyList();
+                case "daily":
+                case "reward":
                 case "top":
                 case "paytoggle":
                 case "reload":
@@ -910,9 +1126,28 @@ public final class TokensCommand implements CommandExecutor, TabCompleter, org.b
                     return players(args[2]);
                 case "sale":
                     return filter(Arrays.asList("30m", "1h", "2h", "1d", "7d"), args[2]);
+                case "exchange":
+                case "convert":
+                    return args[1].equalsIgnoreCase("sell") ? Arrays.asList("10", "100", "1000", "all") : Arrays.asList("10", "100", "1000");
+                case "booster":
+                case "boosters":
+                case "boost":
+                    if (!perm(sender, "booster")) return Collections.emptyList();
+                    if (args[1].equalsIgnoreCase("stop")) {
+                        List<String> names = players(args[2]);
+                        names.add(0, "*");
+                        return names;
+                    }
+                    return filter(Arrays.asList("30m", "1h", "2h", "1d"), args[2]);
                 default:
                     return Collections.emptyList();
             }
+        }
+        if (args.length == 4 && (sub.equals("booster") || sub.equals("boosters") || sub.equals("boost")) && perm(sender, "booster")
+                && !args[1].equalsIgnoreCase("stop")) {
+            List<String> names = players(args[3]);
+            names.add(0, "*");
+            return names;
         }
         if (args.length == 4 && sub.equals("sale")) return filter(new ArrayList<>(plugin.menus().names()), args[3]);
         if (args.length == 4 && (sub.equals("give") || sub.equals("remove") || sub.equals("set") || sub.equals("add") || sub.equals("take"))) {

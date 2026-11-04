@@ -179,7 +179,7 @@ public final class Sales {
      * Time left as text: 45s, 1m, 1m 30s, 2h, 1h 30m, 2d 3h. Up to 2 seconds missing count as a full
      * minute, so a sale seen a moment later by another server still reads "2m", not "1m 59s".
      */
-    static String format(long ms) {
+    public static String format(long ms) {
         long s = Math.max(1, (Math.max(0, ms) + 999) / 1000);
         if (s < 58) return s + "s";
         if (s < 600) {

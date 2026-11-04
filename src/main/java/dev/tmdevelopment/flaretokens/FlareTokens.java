@@ -48,6 +48,9 @@ public final class FlareTokens extends JavaPlugin {
     private TMDStats stats;
     private UpdateChecker updates;
     private dev.tmdevelopment.flaretokens.feature.Sales sales;
+    private dev.tmdevelopment.flaretokens.feature.Boosters boosters;
+    private dev.tmdevelopment.flaretokens.feature.Daily daily;
+    private dev.tmdevelopment.flaretokens.feature.Playtime playtime;
     private dev.tmdevelopment.flaretokens.menu.ChatInput chatInput;
     private final List<BukkitTask> tasks = new ArrayList<>();
 
@@ -91,6 +94,9 @@ public final class FlareTokens extends JavaPlugin {
         VaultHook.setup();
         dev.tmdevelopment.flaretokens.hook.LuckPermsHook.reset();
         sales = new dev.tmdevelopment.flaretokens.feature.Sales(this);
+        boosters = new dev.tmdevelopment.flaretokens.feature.Boosters(this);
+        daily = new dev.tmdevelopment.flaretokens.feature.Daily(this);
+        playtime = new dev.tmdevelopment.flaretokens.feature.Playtime(this);
         chatInput = new dev.tmdevelopment.flaretokens.menu.ChatInput(this);
         menus = new MenuManager(this);
         menus.load();
@@ -128,6 +134,9 @@ public final class FlareTokens extends JavaPlugin {
 
         startTasks();
         sales.start();
+        boosters.start();
+        daily.reload();
+        loadOnline();
         startMetrics();
         banner(papi, System.currentTimeMillis() - start);
         updates.checkAtStartup();
@@ -139,6 +148,7 @@ public final class FlareTokens extends JavaPlugin {
         tasks.clear();
         if (stats != null) stats.shutdown();
         if (sales != null) sales.stop();
+        if (boosters != null) boosters.stop();
         if (menus != null) menus.shutdown();
         if (tokens != null) tokens.shutdown();
         instance = null;
@@ -160,6 +170,15 @@ public final class FlareTokens extends JavaPlugin {
         long top = Math.max(10, getConfig().getLong("top.refresh-seconds", 60));
         tasks.add(Bukkit.getScheduler().runTaskTimer(this, () -> tokens.refreshTop(), top * 20L, top * 20L));
         if (type.equals("yaml")) tasks.add(Bukkit.getScheduler().runTaskTimer(this, () -> tokens.flushAsync(), 200L, 200L));
+        tasks.add(Bukkit.getScheduler().runTaskTimer(this, () -> playtime.tick(), 1200L, 1200L));
+    }
+
+    /** Daily state and boosters of the players already online (plugin loaded later, /reload, daily turned on). */
+    private void loadOnline() {
+        for (Player p : Bukkit.getOnlinePlayers()) {
+            daily.load(p, false);
+            boosters.load(p);
+        }
     }
 
     private void registerPapi() {
@@ -203,6 +222,7 @@ public final class FlareTokens extends JavaPlugin {
             if (defaults.isConfigurationSection(key)) continue;
             if (key.startsWith("auto-install.plugins.") && cfg.isSet("auto-install.plugins")) continue;
             if (key.startsWith("cheque.item.") && cfg.isSet("cheque.item")) continue;
+            if (key.startsWith("playtime.ranks.") && cfg.isSet("playtime.ranks")) continue;
             if (!cfg.isSet(key)) missing.add(key);
         }
         if (missing.isEmpty()) return;
@@ -224,6 +244,7 @@ public final class FlareTokens extends JavaPlugin {
         tokens.reloadSettings();
         VaultHook.setup();
         dev.tmdevelopment.flaretokens.hook.LuckPermsHook.reset();
+        daily.reload();
         startTasks();
     }
 
@@ -240,6 +261,9 @@ public final class FlareTokens extends JavaPlugin {
         dev.tmdevelopment.flaretokens.hook.LuckPermsHook.reset();
         startTasks();
         sales.start();
+        boosters.start();
+        daily.reload();
+        loadOnline();
         tokens.refreshTop();
     }
 
@@ -254,6 +278,9 @@ public final class FlareTokens extends JavaPlugin {
             stats.addValue("storage", () -> tokens.storage().type());
             stats.addValue("shops", () -> menus.size());
             stats.addValue("drops", () -> drops.enabled() ? "On" : "Off");
+            stats.addValue("daily", () -> daily.enabled() ? "On" : "Off");
+            stats.addValue("playtime", () -> playtime.enabled() ? "On" : "Off");
+            stats.addValue("exchange", () -> getConfig().getBoolean("exchange.enabled", false) ? "On" : "Off");
         } catch (Throwable t) {
             getLogger().fine("TMDStats not started: " + t.getMessage());
         }
@@ -306,6 +333,18 @@ public final class FlareTokens extends JavaPlugin {
 
     public dev.tmdevelopment.flaretokens.feature.Sales sales() {
         return sales;
+    }
+
+    public dev.tmdevelopment.flaretokens.feature.Boosters boosters() {
+        return boosters;
+    }
+
+    public dev.tmdevelopment.flaretokens.feature.Daily daily() {
+        return daily;
+    }
+
+    public dev.tmdevelopment.flaretokens.feature.Playtime playtime() {
+        return playtime;
     }
 
     public dev.tmdevelopment.flaretokens.menu.ChatInput chatInput() {

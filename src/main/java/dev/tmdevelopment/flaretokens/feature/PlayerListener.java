@@ -19,10 +19,17 @@ public final class PlayerListener implements Listener {
     @EventHandler(priority = EventPriority.LOWEST)
     public void onJoin(PlayerJoinEvent e) {
         plugin.tokens().load(e.getPlayer());
+        plugin.playtime().join(e.getPlayer());
+        plugin.boosters().load(e.getPlayer());
+        plugin.daily().load(e.getPlayer());
     }
 
     @EventHandler(priority = EventPriority.MONITOR)
     public void onQuit(PlayerQuitEvent e) {
-        plugin.tokens().unload(e.getPlayer().getUniqueId());
+        java.util.UUID id = e.getPlayer().getUniqueId();
+        plugin.tokens().unload(id);
+        plugin.playtime().quit(id);
+        plugin.boosters().unload(id);
+        plugin.daily().unload(id);
     }
 }

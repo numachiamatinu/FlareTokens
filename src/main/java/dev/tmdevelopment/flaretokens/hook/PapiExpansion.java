@@ -83,6 +83,14 @@ public final class PapiExpansion extends PlaceholderExpansion {
         if (p.equals("accounts")) return String.valueOf(plugin.tokens().accounts());
         if (p.equals("sale") || p.equals("sale_percent")) return String.valueOf(plugin.sales().percentNow());
         if (p.equals("sale_time")) return plugin.sales().timeLeft();
+        if (p.equals("booster_global")) {
+            dev.tmdevelopment.flaretokens.feature.Boosters.Entry g = plugin.boosters().global();
+            return g == null ? "1" : dev.tmdevelopment.flaretokens.feature.Boosters.format(g.multiplier);
+        }
+        if (p.equals("booster_global_time")) {
+            dev.tmdevelopment.flaretokens.feature.Boosters.Entry g = plugin.boosters().global();
+            return g == null ? "-" : dev.tmdevelopment.flaretokens.feature.Sales.format(g.until - System.currentTimeMillis());
+        }
         if (player == null) return "";
         long t = plugin.tokens().balanceForDisplay(player.getUniqueId());
         switch (p) {
@@ -98,6 +106,22 @@ public final class PapiExpansion extends PlaceholderExpansion {
             case "get_commas_tokens":
             case "commas":
                 return Num.commas(t);
+            case "booster": {
+                dev.tmdevelopment.flaretokens.feature.Boosters.Entry e = plugin.boosters().active(player.getUniqueId());
+                return e == null ? "1" : dev.tmdevelopment.flaretokens.feature.Boosters.format(e.multiplier);
+            }
+            case "booster_time": {
+                dev.tmdevelopment.flaretokens.feature.Boosters.Entry e = plugin.boosters().active(player.getUniqueId());
+                return e == null ? "-" : dev.tmdevelopment.flaretokens.feature.Sales.format(e.until - System.currentTimeMillis());
+            }
+            case "daily_streak":
+                return String.valueOf(plugin.daily().streak(player.getUniqueId()));
+            case "daily_ready":
+                return plugin.lang().raw(plugin.daily().ready(player.getUniqueId()) ? "daily.placeholder-ready" : "daily.placeholder-claimed");
+            case "daily_time":
+                return plugin.daily().timeLeft(player.getUniqueId());
+            case "playtime_next":
+                return String.valueOf(plugin.playtime().minutesLeft(player.getUniqueId()));
             case "position": {
                 List<Storage.Account> top = plugin.tokens().top();
                 for (int i = 0; i < top.size(); i++) if (top.get(i).uuid.equals(player.getUniqueId())) return String.valueOf(i + 1);

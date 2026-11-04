@@ -37,6 +37,10 @@ help:
   lines:
     balance: " <click:suggest_command:'/{label} balance '><hover:show_text:'&7Click to write it'>&#b57bff/{label} balance &7[player]</hover></click> &7- see a balance"
     pay: " <click:suggest_command:'/{label} pay '><hover:show_text:'&7Click to write it'>&#b57bff/{label} pay &7<player> <amount></hover></click> &7- send tokens"
+    daily: " <click:run_command:'/{label} daily'><hover:show_text:'&7Click to claim'>&#b57bff/{label} daily</hover></click> &7- daily reward"
+    exchange: " <click:run_command:'/{label} exchange'><hover:show_text:'&7Click to see the prices'>&#b57bff/{label} exchange &7<buy|sell> <amount></hover></click> &7- money <-> tokens"
+    booster-status: " <click:run_command:'/{label} booster'><hover:show_text:'&7Click to see them'>&#b57bff/{label} booster</hover></click> &7- active token boosters"
+    booster: " <click:suggest_command:'/{label} booster '><hover:show_text:'&7Click to write it'>&#b57bff/{label} booster &7<multiplier> <time> [player|*] | stop</hover></click> &7- token boosters"
     paytoggle: " <click:run_command:'/{label} paytoggle'><hover:show_text:'&7Click to switch'>&#b57bff/{label} paytoggle</hover></click> &7- accept or refuse payments"
     withdraw: " <click:suggest_command:'/{label} withdraw '><hover:show_text:'&7Click to write it'>&#b57bff/{label} withdraw &7<amount></hover></click> &7- tokens into a cheque"
     menu: " <click:run_command:'/{label} menu'><hover:show_text:'&7Click to open'>&#b57bff/{label} menu</hover></click> &7- your tokens menu"
@@ -95,6 +99,52 @@ pay:
   # Shown to the sender when pay.tax-percent is above 0
   tax: "{prefix}&7Tax: &#b57bff{tax_commas} &7tokens &8({percent}%)&7, &f{target} &7got &#b57bff{received_commas}&7."
   blocked: "{prefix}&f{target} &7does not accept payments right now."
+
+# /tokens daily
+daily:
+  claimed: "{prefix}&7Daily reward: &#b57bff+{amount_commas} tokens &8(&7day &f{streak}&8)&7. Tomorrow: &#b57bff{next}&7."
+  boosted: "{prefix}&7Booster &f{multiplier}x &7applied &8(&7{base} without it&8)&7."
+  already: "{prefix}&7You already claimed it today. Next reward in &f{time}&7."
+  reminder: "{prefix}&7Your daily reward is ready &8(&7day &f{day}&8)&7: <click:run_command:'/{label} daily'><hover:show_text:'&7Click to claim'>&#b57bff/{label} daily</hover></click>"
+  disabled: "{prefix}&7Daily rewards are turned off on this server."
+  error: "{prefix}&7Could not read your reward now, try again in a moment."
+  # %flaretokens_daily_ready%
+  placeholder-ready: "Ready"
+  placeholder-claimed: "Claimed"
+
+# Tokens for time played ({prefix} is left out in the action bar)
+playtime:
+  reward: "{prefix}&#b57bff+{amount_commas} tokens &7for {minutes} minutes of play"
+
+# /tokens exchange
+exchange:
+  info-buy: "{prefix}&7Buy tokens: &f{price} &7each. <click:suggest_command:'/{label} exchange buy '><hover:show_text:'&7Click to write it'>&#b57bff/{label} exchange buy <amount></hover></click>"
+  info-sell: "{prefix}&7Sell tokens: &f{price} &7each. <click:suggest_command:'/{label} exchange sell '><hover:show_text:'&7Click to write it'>&#b57bff/{label} exchange sell <amount|all></hover></click>"
+  bought: "{prefix}&7You bought &#b57bff{amount_commas} tokens &7for &f{money}&7."
+  sold: "{prefix}&7You sold &#b57bff{amount_commas} tokens &7for &f{money}&7."
+  not-enough-money: "{prefix}&7You need &f{money} &7for &#b57bff{amount_commas} tokens&7."
+  min: "{prefix}&7You can exchange at least &#b57bff{min} &7tokens."
+  buy-off: "{prefix}&7Buying tokens is turned off."
+  sell-off: "{prefix}&7Selling tokens is turned off."
+  usage: "{prefix}&7Use &#b57bff/{label} exchange <buy|sell> <amount>"
+  disabled: "{prefix}&7The exchange is turned off on this server."
+  no-economy: "{prefix}&7The exchange needs Vault and an economy plugin."
+  failed: "{prefix}&7The economy plugin did not accept the payment, your tokens were given back."
+
+# Token boosters
+booster:
+  started: "{prefix}&a&lBOOSTER! &f{multiplier}x tokens &7for everyone for &f{time}&7!"
+  ended: "{prefix}&7The token booster is over."
+  personal: "{prefix}&7You got a &f{multiplier}x &7token booster for &f{time}&7!"
+  personal-ended: "{prefix}&7Your token booster is over."
+  status-global: "{prefix}&7Booster for everyone: &f{multiplier}x&7, ends in &f{time}&7."
+  status-personal: "{prefix}&7Your booster: &f{multiplier}x&7, ends in &f{time}&7."
+  none: "{prefix}&7There is no booster right now."
+  given: "{prefix}&7Gave a &f{multiplier}x &7booster for &f{time} &7to &f{target}&7."
+  cleared: "{prefix}&7Removed the boosters of &f{target}&7."
+  usage: "{prefix}&7Use &#b57bff/{label} booster <multiplier> <time> [player|*] &7(max {max}x, time: 30m, 1h, 1d) or &#b57bff/{label} booster stop [player|*]"
+  disabled: "{prefix}&7Boosters are turned off on this server."
+  stronger-active: "{prefix}&7A stronger booster is already active (&f{multiplier}x&7, ends in &f{time}&7). Stop it first: &#b57bff/{label} booster stop"
 
 # /tokens paytoggle (only when pay.allow-toggle is true in config.yml)
 paytoggle:

@@ -14,13 +14,15 @@ commands:
 
 permissions:
   flaretokens.player:
-    description: Every player command (balance, pay, paytoggle, withdraw, menu, shop, top, history, redeem cheques)
+    description: Every player command (balance, daily, pay, paytoggle, withdraw, exchange, menu, shop, top, history, redeem cheques)
     default: true
     children:
       flaretokens.command.help: true
       flaretokens.command.balance: true
       flaretokens.command.pay: true
       flaretokens.command.paytoggle: true
+      flaretokens.command.daily: true
+      flaretokens.command.exchange: true
       flaretokens.command.withdraw: true
       flaretokens.command.menu: true
       flaretokens.command.shop: true
@@ -28,7 +30,7 @@ permissions:
       flaretokens.command.history: true
       flaretokens.redeem: true
   flaretokens.admin:
-    description: Every command (give, remove, set, sale, settings, editor, reload, migrate, version, history and balance of others) and update notices
+    description: Every command (give, remove, set, sale, booster, settings, editor, reload, migrate, version, history and balance of others) and update notices
     default: op
     children:
       flaretokens.player: true
@@ -44,6 +46,7 @@ permissions:
       flaretokens.command.sale: true
       flaretokens.command.settings: true
       flaretokens.command.editor: true
+      flaretokens.command.booster: true
       flaretokens.bypass.cooldown: true
   flaretokens.command.help:
     description: /tokens help
@@ -57,6 +60,15 @@ permissions:
   flaretokens.command.paytoggle:
     description: "/tokens paytoggle: accept or refuse payments (when pay.allow-toggle is on)"
     default: true
+  flaretokens.command.daily:
+    description: "/tokens daily: daily reward (when daily.enabled is on)"
+    default: true
+  flaretokens.command.exchange:
+    description: "/tokens exchange: money <-> tokens (when exchange.enabled is on)"
+    default: true
+  flaretokens.command.booster:
+    description: "/tokens booster: start and stop token boosters (everyone can see the active ones)"
+    default: op
   flaretokens.command.withdraw:
     description: "/tokens withdraw: turn tokens into a cheque"
     default: true

@@ -362,6 +362,21 @@ public final class Actions {
             return State.NEXT;
         }
 
+        // [booster] 2 30m   (personal token booster for the player)
+        if (lower.equals("booster")) {
+            String[] f = resolve(p, arg, ctx).trim().split("\\s+");
+            if (!plugin.getConfig().getBoolean("booster.enabled", true)) {
+                warnOnce("booster-off", "[booster] is used in a shop but booster.enabled is false in config.yml.");
+                return State.STOP;
+            }
+            double max = Math.max(1.01, plugin.getConfig().getDouble("booster.max-multiplier", 10));
+            double mult = f.length > 0 ? dev.tmdevelopment.flaretokens.feature.Boosters.parseMultiplier(f[0], max) : -1;
+            long ms = f.length > 1 ? dev.tmdevelopment.flaretokens.feature.Sales.duration(f[1]) : -1;
+            if (mult <= 0 || ms <= 0) return bad(raw);
+            plugin.boosters().givePersonal(p.getUniqueId(), mult, ms);
+            return State.NEXT;
+        }
+
         // [money_give] 10 ...
         if (lower.startsWith("money_")) {
             if (!VaultHook.available()) {

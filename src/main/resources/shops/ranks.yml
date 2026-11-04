@@ -12,6 +12,7 @@
 #  name, lore, amount, glow, custom-model-data, admin-only (players don't see it), update (redraw every second)
 #  actions          on click: [open] <menu> [back] [close] [player] cmd [console] cmd [message] text [sound] key
 #                   [LEFT] / [RIGHT] before an action = only for that click
+#                   [booster] 2 1h = a 2x token booster for 1 hour to the player
 #  show-if/hide-if  checks: [has_tokens] 100  [has_permission] node  [!has_permission] node  [expression] a >= b
 #  priority         more items in one slot: the first one that can be seen (lowest priority) is shown
 #

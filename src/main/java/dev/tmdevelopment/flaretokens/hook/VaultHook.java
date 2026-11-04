@@ -45,11 +45,43 @@ public final class VaultHook {
         }
     }
 
-    public static void deposit(Player p, double amount) {
-        if (!available()) return;
+    /** Takes money and says if it really happened. */
+    public static boolean take(Player p, double amount) {
+        if (!available()) return false;
         try {
-            Inner.deposit(economy, p, amount);
-        } catch (Throwable ignored) {
+            return Inner.take(economy, p, amount);
+        } catch (Throwable t) {
+            return false;
+        }
+    }
+
+    public static double balance(Player p) {
+        if (!available()) return 0;
+        try {
+            return Inner.balance(economy, p);
+        } catch (Throwable t) {
+            return 0;
+        }
+    }
+
+    /** Money as the economy plugin writes it ("$1,000.00"). */
+    public static String format(double amount) {
+        if (available()) {
+            try {
+                return Inner.format(economy, amount);
+            } catch (Throwable ignored) {
+            }
+        }
+        return amount == Math.floor(amount) ? dev.tmdevelopment.flaretokens.util.Num.commas((long) amount) : String.format(java.util.Locale.ROOT, "%,.2f", amount);
+    }
+
+    /** Gives money and says if it really happened. */
+    public static boolean deposit(Player p, double amount) {
+        if (!available()) return false;
+        try {
+            return Inner.deposit(economy, p, amount);
+        } catch (Throwable t) {
+            return false;
         }
     }
 
@@ -79,8 +111,18 @@ public final class VaultHook {
             ((net.milkbowl.vault.economy.Economy) eco).withdrawPlayer(p, amount);
         }
 
-        static void deposit(Object eco, Player p, double amount) {
-            ((net.milkbowl.vault.economy.Economy) eco).depositPlayer(p, amount);
+        static boolean take(Object eco, Player p, double amount) {
+            net.milkbowl.vault.economy.Economy e = (net.milkbowl.vault.economy.Economy) eco;
+            if (!e.has(p, amount)) return false;
+            return e.withdrawPlayer(p, amount).transactionSuccess();
+        }
+
+        static String format(Object eco, double amount) {
+            return ((net.milkbowl.vault.economy.Economy) eco).format(amount);
+        }
+
+        static boolean deposit(Object eco, Player p, double amount) {
+            return ((net.milkbowl.vault.economy.Economy) eco).depositPlayer(p, amount).transactionSuccess();
         }
 
         static double balance(Object eco, Player p) {

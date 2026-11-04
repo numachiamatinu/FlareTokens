@@ -109,7 +109,7 @@ public final class Drops implements Listener {
             // only when the permission is really given: Bukkit gives every undeclared permission to OPs
             if (m.getValue() > best && killer.isPermissionSet(m.getKey()) && killer.hasPermission(m.getKey())) best = m.getValue();
         }
-        amount = Math.round(amount * best);
+        amount = plugin.boosters().apply(killer, "drops", Math.round(amount * best));
         if (amount <= 0) return;
         String a = String.valueOf(amount);
         if (d.give) plugin.tokens().give(killer.getUniqueId(), killer.getName(), amount, "drop " + entity.getType().name());

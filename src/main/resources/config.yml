@@ -105,6 +105,53 @@ pay:
   # true = players can refuse payments with /tokens paytoggle
   allow-toggle: false
 
+# /tokens daily: tokens once per day, more for every day in a row. Missing a day starts again from day 1.
+# A new day starts at midnight (server time zone). Ranges work: "10-20".
+daily:
+  enabled: false
+  # Day 1, day 2, day 3 ...
+  rewards: ["10", "15", "20", "25", "30", "40", "75"]
+  # After the last day: true = keep giving the last reward, false = start again from day 1
+  repeat-last: false
+  # Tell players on join that the reward is ready
+  remind-on-join: true
+  # Time zone of the new day, e.g. "Europe/Rome" (use the same on every server of a network). "" = the server one
+  timezone: ""
+
+# Tokens for time played. Players who do not move or look around for afk-minutes are AFK and get nothing.
+playtime:
+  enabled: false
+  # A reward every ... minutes online
+  every-minutes: 30
+  # Tokens of each reward. Ranges work: "5-15"
+  amount: "10"
+  # More tokens with the permission flaretokens.playtime.<name> (the highest one counts).
+  # Do not use yes, no, on or off as names: YAML reads them as true / false
+  ranks:
+    vip: "15"
+    mvp: "25"
+  # Moving or looking around counts as active (AFK pools and minecarts are not caught). 0 = AFK players get it too
+  afk-minutes: 5
+  # Where the reward message is shown: actionbar, chat or none
+  message: "actionbar"
+
+# /tokens exchange buy <tokens> (money -> tokens) and /tokens exchange sell <tokens> (tokens -> money). Needs Vault.
+exchange:
+  enabled: false
+  # Money paid for 1 token. 0 = buying is off
+  buy-price: 100
+  # Money received for 1 token, lower than buy-price. 0 = selling is off
+  sell-price: 0
+  min-amount: 1
+
+# Token boosters: /tokens booster <multiplier> <time> [player|*], or [booster] 2 1h in a shop.
+# Without a player (or with *) it is for everyone, on every server with MySQL. The highest active booster counts.
+booster:
+  enabled: true
+  # What a booster multiplies: drops, daily, playtime
+  applies-to: ["drops", "daily", "playtime"]
+  max-multiplier: 10
+
 # /tokens withdraw <amount> turns tokens into an item; right click it to get them back.
 # Sneak + right click redeems the whole stack.
 # Placeholders: {amount} {amount_formatted} {amount_commas} {player}
