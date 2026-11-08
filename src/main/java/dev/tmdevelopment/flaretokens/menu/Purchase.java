@@ -187,6 +187,7 @@ final class Purchase {
         if (!actions.isEmpty()) Actions.run(p, actions, new Actions.Context("shop " + s.def.id, s, pairs));
         plugin.lang().send(p, "shop.bought", "{product}", name(s, item), "{price}", Num.commas(price));
         Actions.sound(p, "sounds.buy");
+        plugin.discord().purchase(p.getName(), name(s, item), price);
     }
 
     private static void fail(MenuSession s, String message, MenuItem item) {

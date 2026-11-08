@@ -44,6 +44,18 @@ public final class Placeholders {
     }
 
     /** Full resolution: given pairs, then the internal placeholders of the player, then PlaceholderAPI. */
+    /** {daily_streak} {daily_status} {daily_time} {booster} {booster_time}: same as the %flaretokens_...% ones. */
+    private static String extras(FlareTokens plugin, OfflinePlayer p, String s) {
+        java.util.UUID id = p.getUniqueId();
+        dev.tmdevelopment.flaretokens.feature.Boosters.Entry b = plugin.boosters() == null ? null : plugin.boosters().active(id);
+        return pairs(s,
+                "{daily_streak}", plugin.daily() == null ? "0" : String.valueOf(plugin.daily().streak(id)),
+                "{daily_status}", plugin.daily() == null ? "" : plugin.lang().raw(plugin.daily().ready(id) ? "daily.placeholder-ready" : "daily.placeholder-claimed"),
+                "{daily_time}", plugin.daily() == null ? "-" : plugin.daily().timeLeft(id),
+                "{booster_time}", b == null ? "-" : dev.tmdevelopment.flaretokens.feature.Sales.format(b.until - System.currentTimeMillis()),
+                "{booster}", b == null ? "1" : dev.tmdevelopment.flaretokens.feature.Boosters.format(b.multiplier));
+    }
+
     public static String apply(String s, OfflinePlayer p, String... pairs) {
         if (s == null || s.isEmpty()) return s == null ? "" : s;
         s = pairs(s, pairs);
@@ -58,6 +70,7 @@ public final class Placeholders {
                         "{tokens_commas}", Num.commas(t),
                         "{tokens}", String.valueOf(t),
                         "{world}", p instanceof Player ? ((Player) p).getWorld().getName() : "");
+                if (s.contains("{daily_") || s.contains("{booster")) s = extras(plugin, p, s);
                 if (s.contains("{missing:")) {
                     java.util.regex.Matcher m = MISSING.matcher(s);
                     StringBuffer sb = new StringBuffer();

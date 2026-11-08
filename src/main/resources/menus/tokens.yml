@@ -58,6 +58,24 @@ elements:
       - "&7Every token you got and spent"
       - ""
       - "&#b57bffClick to open"
+  daily:
+    slots: "4"
+    admin-only: false
+    # only when daily rewards are on (config.yml daily.enabled)
+    show-if:
+      - "[enabled] daily"
+    material: "CLOCK"
+    name: "&#b57bffDaily reward"
+    lore:
+      - "&7Days in a row: &f{daily_streak}"
+      - "&7{daily_status}"
+      - ""
+      - "&#b57bffClick to claim"
+    update: true
+    actions:
+      - "[player] tokens daily"
+      - "[delay] 10"
+      - "[refresh]"
   close:
     slots: "22"
     admin-only: false

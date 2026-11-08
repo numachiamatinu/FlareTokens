@@ -188,7 +188,7 @@ public final class Actions {
         String t = m.group(1).trim().toLowerCase(Locale.ROOT);
         if (t.startsWith("!")) t = t.substring(1);
         return t.equals("has_tokens") || t.equals("has_money") || t.equals("has_permission") || t.equals("permission")
-                || t.equals("expression") || t.equals("check");
+                || t.equals("expression") || t.equals("check") || t.equals("enabled");
     }
 
     public static boolean condition(Player p, String raw, Context ctx) {
@@ -231,6 +231,9 @@ public final class Actions {
             case "permission":
                 result = p.hasPermission(arg);
                 break;
+            case "enabled":
+                result = enabled(arg);
+                break;
             case "expression":
             case "check": {
                 String[] parts = arg.split("\\s+");
@@ -241,6 +244,28 @@ public final class Actions {
                 return true;
         }
         return not != result;
+    }
+
+    /** [enabled] daily: an option of config.yml is on (daily, playtime, exchange, booster, paytoggle, drops). */
+    private static boolean enabled(String what) {
+        FlareTokens plugin = FlareTokens.get();
+        switch (what.trim().toLowerCase(Locale.ROOT)) {
+            case "daily":
+                return plugin.daily().enabled();
+            case "playtime":
+                return plugin.playtime().enabled();
+            case "exchange":
+                return plugin.getConfig().getBoolean("exchange.enabled", false);
+            case "booster":
+            case "boosters":
+                return plugin.getConfig().getBoolean("booster.enabled", true);
+            case "paytoggle":
+                return plugin.getConfig().getBoolean("pay.allow-toggle", false);
+            case "drops":
+                return plugin.drops().enabled();
+            default:
+                return false;
+        }
     }
 
     private static String join(String[] parts, int from) {

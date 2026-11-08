@@ -51,6 +51,7 @@ public final class FlareTokens extends JavaPlugin {
     private dev.tmdevelopment.flaretokens.feature.Boosters boosters;
     private dev.tmdevelopment.flaretokens.feature.Daily daily;
     private dev.tmdevelopment.flaretokens.feature.Playtime playtime;
+    private dev.tmdevelopment.flaretokens.feature.DiscordWebhook discord;
     private dev.tmdevelopment.flaretokens.menu.ChatInput chatInput;
     private final List<BukkitTask> tasks = new ArrayList<>();
 
@@ -97,6 +98,7 @@ public final class FlareTokens extends JavaPlugin {
         boosters = new dev.tmdevelopment.flaretokens.feature.Boosters(this);
         daily = new dev.tmdevelopment.flaretokens.feature.Daily(this);
         playtime = new dev.tmdevelopment.flaretokens.feature.Playtime(this);
+        discord = new dev.tmdevelopment.flaretokens.feature.DiscordWebhook(this);
         chatInput = new dev.tmdevelopment.flaretokens.menu.ChatInput(this);
         menus = new MenuManager(this);
         menus.load();
@@ -149,6 +151,7 @@ public final class FlareTokens extends JavaPlugin {
         if (stats != null) stats.shutdown();
         if (sales != null) sales.stop();
         if (boosters != null) boosters.stop();
+        if (discord != null) discord.shutdown();
         if (menus != null) menus.shutdown();
         if (tokens != null) tokens.shutdown();
         instance = null;
@@ -341,6 +344,10 @@ public final class FlareTokens extends JavaPlugin {
 
     public dev.tmdevelopment.flaretokens.feature.Daily daily() {
         return daily;
+    }
+
+    public dev.tmdevelopment.flaretokens.feature.DiscordWebhook discord() {
+        return discord;
     }
 
     public dev.tmdevelopment.flaretokens.feature.Playtime playtime() {

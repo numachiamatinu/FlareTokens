@@ -144,7 +144,17 @@ booster:
   cleared: "{prefix}&7Removed the boosters of &f{target}&7."
   usage: "{prefix}&7Use &#b57bff/{label} booster <multiplier> <time> [player|*] &7(max {max}x, time: 30m, 1h, 1d) or &#b57bff/{label} booster stop [player|*]"
   disabled: "{prefix}&7Boosters are turned off on this server."
+  # Boss bar while a booster is active (config.yml booster.bossbar)
+  bossbar-global: "&#b57bff&l{multiplier}x TOKENS &7for everyone &8· &f{time}"
+  bossbar-personal: "&#b57bff&l{multiplier}x TOKENS &8· &f{time}"
   stronger-active: "{prefix}&7A stronger booster is already active (&f{multiplier}x&7, ends in &f{time}&7). Stop it first: &#b57bff/{label} booster stop"
+
+# Discord messages (config.yml discord). **bold** works, colors are removed.
+discord:
+  sale: "**{percent}% off** every price in the token shop for **{time}**!"
+  sale-shop: "**{percent}% off** in the **{shop}** shop for **{time}**!"
+  booster: "**{multiplier}x tokens** for everyone for **{time}**!"
+  purchase: "**{player}** bought **{product}** for **{price} tokens**."
 
 # /tokens paytoggle (only when pay.allow-toggle is true in config.yml)
 paytoggle:

@@ -151,6 +151,29 @@ booster:
   # What a booster multiplies: drops, daily, playtime
   applies-to: ["drops", "daily", "playtime"]
   max-multiplier: 10
+  # Boss bar with the active booster and the time left (1.9+). Texts: booster.bossbar-* in lang/en.yml
+  bossbar:
+    enabled: true
+    # PINK, BLUE, RED, GREEN, YELLOW, PURPLE, WHITE
+    color: "PURPLE"
+    # SOLID, SEGMENTED_6, SEGMENTED_10, SEGMENTED_12, SEGMENTED_20
+    style: "SOLID"
+
+# Messages in a Discord channel. Channel settings > Integrations > Webhooks > New Webhook > Copy Webhook URL.
+# Keep the address private: whoever has it can write in that channel. Texts: discord.* in lang/en.yml
+discord:
+  enabled: false
+  webhook-url: ""
+  # Name of the sender in Discord
+  username: "FlareTokens"
+  # Color of the side line of the message
+  color: "#B57BFF"
+  # A timed sale starts
+  sale: true
+  # A booster for everyone starts
+  booster: true
+  # A shop purchase of at least ... tokens. 0 = off
+  purchase-min: 1000
 
 # /tokens withdraw <amount> turns tokens into an item; right click it to get them back.
 # Sneak + right click redeems the whole stack.

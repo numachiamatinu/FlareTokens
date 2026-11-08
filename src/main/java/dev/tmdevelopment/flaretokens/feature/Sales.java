@@ -100,6 +100,7 @@ public final class Sales {
         scope = shop == null || shop.isEmpty() ? "*" : shop.toLowerCase(Locale.ROOT);
         plugin.tokens().meta("sale", id + "|" + percent + "|" + until + "|" + scope);
         announce("sale.started");
+        plugin.discord().sale(percent, format(length), scope);
         plugin.menus().renderAll();
     }
 

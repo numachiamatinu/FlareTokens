@@ -35,10 +35,23 @@ public final class Boosters {
     public static final class Entry {
         public final double multiplier;
         public final long until;
+        /** When it started (for the boss bar), 0 = not known. */
+        public final long start;
 
         Entry(double multiplier, long until) {
+            this(multiplier, until, 0);
+        }
+
+        Entry(double multiplier, long until, long start) {
             this.multiplier = multiplier;
             this.until = until;
+            this.start = start;
+        }
+
+        /** Part of the time left, 1 = just started. */
+        public double progress(long now) {
+            if (start <= 0 || until <= start) return 1;
+            return Math.max(0, Math.min(1, (until - now) / (double) (until - start)));
         }
 
         boolean active(long now) {
@@ -74,12 +87,30 @@ public final class Boosters {
                 }
             }
             if (plugin.tokens().storage().shared() && ++polls % 2 == 0) read(true);
+            if (BAR_SUPPORT) BoosterBars.update(plugin, this);
         }, 40L, 40L);
     }
 
     public void stop() {
         if (task != null) task.cancel();
         task = null;
+        if (BAR_SUPPORT) BoosterBars.clear();
+    }
+
+    /** Boss bars exist from 1.9 on. */
+    private static final boolean BAR_SUPPORT = classExists("org.bukkit.boss.BossBar");
+
+    private static boolean classExists(String name) {
+        try {
+            Class.forName(name);
+            return true;
+        } catch (Throwable t) {
+            return false;
+        }
+    }
+
+    public void unloadBar(UUID id) {
+        if (BAR_SUPPORT) BoosterBars.remove(id);
     }
 
     // ------------------------------------------------------------------ global
@@ -102,7 +133,9 @@ public final class Boosters {
         String[] f = v.split("\\|");
         if (f.length < 3) return;
         try {
-            Entry e = new Entry(Double.parseDouble(f[1]), Long.parseLong(f[2]));
+            long until = Long.parseLong(f[2]);
+            long length = Sales.lengthOf(f[0]);
+            Entry e = new Entry(Double.parseDouble(f[1]), until, length > 0 ? until - length : 0);
             if (!e.active(System.currentTimeMillis()) || e.multiplier <= 0) return;
             global = e;
             globalId = f[0];
@@ -115,10 +148,11 @@ public final class Boosters {
         Entry now = global();
         if (now != null && now.multiplier > multiplier) return false;
         long until = System.currentTimeMillis() + millis;
-        global = new Entry(multiplier, until);
+        global = new Entry(multiplier, until, until - millis);
         globalId = UUID.randomUUID().toString().substring(0, 8) + "." + millis;
         plugin.tokens().meta(GLOBAL, globalId + "|" + multiplier + "|" + until);
         announce(global, millis);
+        plugin.discord().booster(format(multiplier), Sales.format(millis));
         return true;
     }
 
@@ -172,6 +206,7 @@ public final class Boosters {
 
     public void unload(UUID id) {
         personal.remove(id);
+        unloadBar(id);
     }
 
     static List<Entry> parse(String v) {
@@ -182,7 +217,7 @@ public final class Boosters {
             if (f.length < 2) continue;
             try {
                 double m = Double.parseDouble(f[0]);
-                if (m > 0) out.add(new Entry(m, Long.parseLong(f[1])));
+                if (m > 0) out.add(new Entry(m, Long.parseLong(f[1]), f.length > 2 ? Long.parseLong(f[2]) : 0));
             } catch (NumberFormatException ignored) {
             }
         }
@@ -194,6 +229,7 @@ public final class Boosters {
         for (Entry e : list) {
             if (sb.length() > 0) sb.append(';');
             sb.append(e.multiplier).append('|').append(e.until);
+            if (e.start > 0) sb.append('|').append(e.start);
         }
         return sb.toString();
     }
@@ -214,13 +250,13 @@ public final class Boosters {
         for (Entry e : list) {
             if (!e.active(now)) continue;
             if (!merged && e.multiplier == multiplier) {
-                out.add(new Entry(multiplier, e.until + millis));
+                out.add(new Entry(multiplier, e.until + millis, e.start));
                 merged = true;
             } else {
                 out.add(e);
             }
         }
-        if (!merged) out.add(new Entry(multiplier, now + millis));
+        if (!merged) out.add(new Entry(multiplier, now + millis, now));
         return out;
     }
 

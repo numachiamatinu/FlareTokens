@@ -1,5 +1,23 @@
 # Changelog — FlareTokens
 
+## 4.1.1
+
+### Added
+- **Discord messages**: a message in a Discord channel through a webhook when a timed sale or a booster for everyone
+  starts, and when a player buys something for at least `discord.purchase-min` tokens. Set `discord.enabled: true`
+  and `discord.webhook-url` in config.yml; each message can be turned off, texts are in `lang/en.yml` → `discord`.
+  Mentions in product names are blocked and the address is never written in the console.
+- **Booster boss bar** (1.9+): while a booster is active players see it with the time left ("2x TOKENS · 45m"),
+  for everyone or only for themselves. `booster.bossbar` in config.yml (on by default, color and style),
+  texts `booster.bossbar-global` / `bossbar-personal`.
+- **Daily button** in `/tokens menu` (new installs): shows the days in a row and if the reward is ready, click to
+  claim. It is shown only when daily rewards are on. On existing servers copy the `daily` element from the default
+  `menus/tokens.yml` (see the wiki).
+- New check `[enabled] <option>` for `show-if` / `hide-if` and actions: `daily`, `playtime`, `exchange`, `booster`,
+  `paytoggle`, `drops`.
+- Menu texts: `{daily_streak}`, `{daily_status}`, `{daily_time}`, `{booster}`, `{booster_time}` (no PlaceholderAPI
+  needed).
+
 ## 4.1.0
 
 Four new features. All of them are off by default (boosters work only when you start one), so nothing changes
