@@ -1,0 +1,3570 @@
+#  Flare Tokens · lang/gui/ko.yml · texts of the admin menus (/tokens settings, language, editor)
+#  They are bundled per language (lang/gui/<code>.yml) and follow "language" in config.yml.
+#  Placeholders {value} {menu} ... are filled by the plugin, keep them.
+#  <sc>text</sc> = small capitals (only a-z), &#rrggbb = colour, &l = bold.
+
+common:
+  "on": "&#3DDC97켜짐"
+  "off": "&#FF6B8B꺼짐"
+  back:
+    name: "&#FF6B8B&l← 뒤로"
+    lore: []
+  close:
+    name: "&#FF6B8B&l닫기"
+    lore: []
+  previous:
+    name: "{color}← 이전 페이지"
+    lore: []
+  next:
+    name: "{color}다음 페이지 →"
+    lore: []
+settings:
+  players-manage:
+    name: "{color}플레이어 관리"
+    lore:
+    - "&#CFCADF한 플레이어의 잔액, 기록, 부스터,"
+    - "&#CFCADF현상금, 일일 연속, 제한, 미션."
+    - ""
+    - "&#9A95B0<sc>접속 중</sc> &#F4F1FF{online}"
+    - "&#7D7893[<sc>클릭 – 열기</sc>]"
+  title: "<sc>설정</sc> &#8C8C8C({page}/{pages})"
+  titles:
+    name: "{color}타이틀"
+    lore:
+    - "&#CFCADF플레이어가 토큰을 받을 때"
+    - "&#CFCADF화면 가운데에 뜨는 제목이에요"
+    - "&#CFCADF(미션, 일일 보상, 투표, 시즌 상품)."
+    - "&#CFCADF표시 항목: config.yml의 titles.show."
+    - ""
+    - "&#9A95B0<sc>상태</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>클릭 – 전환</sc>]"
+  seasons:
+    name: "{color}시즌"
+    lore:
+    - "&#CFCADF시즌마다 순위가 초기화되고"
+    - "&#CFCADF상위 플레이어가 상품을 받아요."
+    - "&#CFCADF기간과 상품: config.yml의 seasons."
+    - ""
+    - "&#9A95B0<sc>상태</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>클릭 – 전환</sc>]"
+  quests:
+    name: "{color}미션"
+    lore:
+    - "&#CFCADF토큰을 주는 일일, 주간, 시즌"
+    - "&#CFCADF미션이에요 (/tokens quests)."
+    - "&#CFCADFquests.yml에서 수정하세요."
+    - ""
+    - "&#9A95B0<sc>미션</sc> &#F4F1FF{count}"
+    - "&#9A95B0<sc>상태</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>클릭 – 전환</sc>]"
+  sound:
+    name: "{color}{sound}"
+    lore:
+    - "&#CFCADF{info}"
+    - ""
+    - "&#9A95B0<sc>소리</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>클릭 – 변경</sc>]"
+    - "&#7D7893[<sc>우클릭 – 듣기</sc>]"
+  sound-names:
+    receive: "토큰 받음"
+    pay: "결제 보냄"
+    redeem: "수표 사용"
+    open-shop: "상점 열기"
+    buy: "구매"
+    click: "메뉴 클릭"
+    error: "오류"
+  sound-info:
+    receive: "토큰을 받은 플레이어가 듣습니다."
+    pay: "결제를 보낸 플레이어가 듣습니다."
+    redeem: "수표를 사용할 때 재생됩니다."
+    open-shop: "상점 메뉴가 열릴 때 재생됩니다."
+    buy: "상점에서 구매한 후 재생됩니다."
+    click: "메뉴를 클릭할 때마다 재생됩니다."
+    error: "실패했을 때 재생됩니다 (예: 토큰 부족)."
+  language:
+    name: "{color}언어"
+    lore:
+    - "&#CFCADF채팅 메시지의 언어예요."
+    - "&#CFCADF메뉴 텍스트는 menus/에서 편집해요."
+    - ""
+    - "&#9A95B0<sc>현재</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>클릭 – 선택</sc>]"
+  info-hook-on: "&#5EE08E✔ &#F4F1FF{hook}"
+  info-hook-off: "&#5F5A70✘ {hook}"
+  info-network: "&#7D7893(네트워크)"
+  info-update-latest: "&#5EE08E최신 버전"
+  info-update-new: "&#FFC83D{latest} 사용 가능"
+  info-update-off: "&#7D7893확인 꺼짐"
+  info-update-unknown: "&#7D7893아직 확인 안 함"
+  info:
+    name: "<gradient:#B388FF:#E07BFF><bold>FlareTokens</bold></gradient> &#9A95B0v{version}"
+    lore:
+    - "&#9A95B0Minecraft &#F4F1FF{minecraft} &#7D7893({software})"
+    - "&#9A95B0Java &#F4F1FF{java}"
+    - ""
+    - "&#9A95B0저장소 &#F4F1FF{storage}"
+    - "&#9A95B0계정 &#F4F1FF{accounts}"
+    - "&#9A95B0상점 &#F4F1FF{shops}"
+    - "&#9A95B0언어 &#F4F1FF{language}"
+    - "&#9A95B0이 서버 &#F4F1FF{server}"
+    - ""
+    - "&#9A95B0플러그인 {hooks}"
+    - "&#9A95B0업데이트 {update}"
+    - ""
+    - "&#7D7893[클릭 – 위키 열기]"
+  pay:
+    name: "{color}송금"
+    lore:
+    - "&#CFCADF플레이어끼리 토큰을 보낼 수"
+    - "&#CFCADF있어요 (/tokens pay)."
+    - "&#CFCADF꺼짐: 명령어가 막혀요."
+    - ""
+    - "&#9A95B0<sc>상태</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>클릭 – 전환</sc>]"
+  pay-offline:
+    name: "{color}오프라인 플레이어에게 송금"
+    lore:
+    - "&#CFCADF/tokens pay를 접속하지 않은"
+    - "&#CFCADF플레이어에게도 쓸 수 있어요."
+    - "&#CFCADF꺼짐: 둘 다 접속 중이어야 해요."
+    - ""
+    - "&#9A95B0<sc>상태</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>클릭 – 전환</sc>]"
+  cheques:
+    name: "{color}수표"
+    lore:
+    - "&#CFCADF플레이어가 /tokens withdraw로 토큰을"
+    - "&#CFCADF수표 아이템으로 바꿔 건넬 수 있고,"
+    - "&#CFCADF수표를 쓴 사람이 토큰을 받아요."
+    - ""
+    - "&#9A95B0<sc>상태</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>클릭 – 전환</sc>]"
+  shop:
+    name: "{color}상점"
+    lore:
+    - "&#CFCADF플레이어가 shops/ 폴더의 상점을"
+    - "&#CFCADF열 수 있게 해요. 관리자는 항상 열 수 있어요."
+    - "&#CFCADF꺼짐: 플레이어는 상점을 열 수 없어요."
+    - ""
+    - "&#9A95B0<sc>상태</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>클릭 – 전환</sc>]"
+  drops:
+    name: "{color}몹 드롭"
+    lore:
+    - "&#CFCADF몹을 처치하면 토큰을 얻어요."
+    - "&#CFCADF몹과 수량은 drops.yml에서 정해요."
+    - ""
+    - "&#9A95B0<sc>상태</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>클릭 – 전환</sc>]"
+  sounds:
+    name: "{color}소리"
+    lore:
+    - "&#CFCADF메뉴 클릭, 송금, 구매 시"
+    - "&#CFCADF소리를 재생해요."
+    - ""
+    - "&#9A95B0<sc>상태</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>클릭 – 전환</sc>]"
+  update-check:
+    name: "{color}업데이트 확인"
+    lore:
+    - "&#CFCADF관리자가 접속할 때"
+    - "&#CFCADF새 버전이 나왔다고 알려 줘요."
+    - ""
+    - "&#9A95B0<sc>상태</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>클릭 – 전환</sc>]"
+  first-join:
+    name: "{color}첫 접속 토큰"
+    lore:
+    - "&#CFCADF새 플레이어가 처음 접속할 때"
+    - "&#CFCADF받는 토큰이에요. 0 = 없음."
+    - ""
+    - "&#9A95B0<sc>현재</sc> &#F4F1FF{value}토큰"
+    - "&#7D7893[<sc>클릭 – 변경</sc>]"
+  look-aliases:
+    name: "{color}명령어 이름"
+    lore:
+    - "&#CFCADF명령어의 추가 이름이에요,"
+    - "&#CFCADF예: coins 또는 gems."
+    - "&#CFCADF기본 /tokens도 계속 쓸 수 있어요."
+    - ""
+    - "&#9A95B0<sc>현재</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>클릭 – 변경</sc>]"
+    - "&#7D7893[<sc>우클릭 – 모두 삭제</sc>]"
+  look-currency:
+    name: "{color}화폐 이름"
+    lore:
+    - "&#CFCADF모든 메시지와 메뉴에서 화폐를"
+    - "&#CFCADF나타내는 단어예요, 예:"
+    - "&#CFCADFCoins. 비움 = 기본 단어."
+    - ""
+    - "&#9A95B0<sc>현재</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>클릭 – 변경</sc>]"
+    - "&#7D7893[<sc>우클릭 – 기본값</sc>]"
+  look-currency-one:
+    name: "{color}단수형 이름"
+    lore:
+    - "&#CFCADF한 개를 나타내는 단어예요,"
+    - "&#CFCADF예: Coin. 비움 = 이름에서"
+    - "&#CFCADF마지막 s를 뺀 단어."
+    - ""
+    - "&#9A95B0<sc>현재</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>클릭 – 변경</sc>]"
+    - "&#7D7893[<sc>우클릭 – 자동</sc>]"
+  look-prefix:
+    name: "{color}채팅 접두사"
+    lore:
+    - "&#CFCADF모든 채팅 메시지의 앞부분이에요."
+    - "&#CFCADF& 및 &#hex 색상 코드를 쓸 수 있어요."
+    - ""
+    - "&#9A95B0<sc>현재</sc> {value}"
+    - "&#7D7893[<sc>클릭 – 변경</sc>]"
+  look-title:
+    name: "{color}플러그인 제목"
+    lore:
+    - "&#CFCADF도움말과 정보 페이지에서"
+    - "&#CFCADF플러그인 이름을 대신해요."
+    - "&#CFCADF비움 = 그대로 두기."
+    - ""
+    - "&#9A95B0<sc>현재</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>클릭 – 변경</sc>]"
+    - "&#7D7893[<sc>우클릭 – 기본값</sc>]"
+  look-import:
+    name: "&#5BC8FF잔액 가져오기"
+    lore:
+    - "&#CFCADF다른 플러그인이나 파일의 잔액을"
+    - "&#CFCADF이 플러그인으로 복사해요."
+    - "&#CFCADFTokenManager, PlayerPoints, CoinsEngine,"
+    - "&#CFCADFBeastTokens, TokenEnchant, Vault..."
+    - ""
+    - "&#7D7893[<sc>클릭 – 시작</sc>]"
+  look-migrate:
+    name: "&#5BC8FF저장소 옮기기"
+    lore:
+    - "&#CFCADF모든 잔액을 다른 저장 방식으로"
+    - "&#CFCADF복사해요: yaml, sqlite, mysql."
+    - "&#CFCADF이후 config.yml에서 새 유형을 설정하세요."
+    - ""
+    - "&#9A95B0<sc>현재</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>클릭 – 시작</sc>]"
+  look-reset:
+    name: "&#FF6B8B메뉴 초기화"
+    lore:
+    - "&#CFCADF기본 메뉴와 상점을 이 버전의"
+    - "&#CFCADF것으로 교체해요."
+    - "&#CFCADF기존 파일은 먼저 백업"
+    - "&#CFCADF폴더에 저장돼요."
+    - ""
+    - "&#7D7893[<sc>클릭 – 확인 요청</sc>]"
+  look-info:
+    name: "{color}외형과 도구"
+    lore:
+    - "&#CFCADF플러그인의 이름, 접두사, 제목과"
+    - "&#CFCADF가끔만 쓰는 도구들을"
+    - "&#CFCADF모아 놓았어요."
+  requests:
+    name: "{color}송금 요청"
+    lore:
+    - "&#CFCADF플레이어끼리 /tokens request로"
+    - "&#CFCADF토큰을 요청하고, 받은 사람은"
+    - "&#CFCADF한 번 클릭으로 보내요."
+    - ""
+    - "&#9A95B0<sc>상태</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>클릭 – 전환</sc>]"
+  max-balance:
+    name: "{color}최대 잔액"
+    lore:
+    - "&#CFCADF플레이어가 가질 수 있는 최대 토큰 수."
+    - "&#CFCADF이를 넘는 송금과 수표는"
+    - "&#CFCADF받아들이지 않아요."
+    - ""
+    - "&#9A95B0<sc>현재</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>클릭 – 변경, 0 = 끔</sc>]"
+  earn-limit:
+    name: "{color}하루 수익 한도"
+    lore:
+    - "&#CFCADF드롭, 플레이 시간, 미션, 투표로"
+    - "&#CFCADF하루에 벌 수 있는 토큰 수."
+    - "&#CFCADF구매와 송금은 세지 않아요."
+    - ""
+    - "&#9A95B0<sc>현재</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>클릭 – 변경, 0 = 끔</sc>]"
+  pay-limit:
+    name: "{color}하루 송금 한도"
+    lore:
+    - "&#CFCADF/tokens pay로 하루에 보낼 수 있는"
+    - "&#CFCADF토큰 수."
+    - ""
+    - "&#9A95B0<sc>현재</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>클릭 – 변경, 0 = 끔</sc>]"
+  bounty:
+    name: "{color}현상금"
+    lore:
+    - "&#CFCADF/tokens bounty로 플레이어에게 거는"
+    - "&#CFCADF토큰. 처치한 사람이"
+    - "&#CFCADF가져가요."
+    - ""
+    - "&#9A95B0<sc>상태</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>클릭 – 전환</sc>]"
+  economy-today:
+    name: "{color}오늘의 경제"
+    lore:
+    - "&#CFCADF오늘 토큰을 가장 많이 번 사람과"
+    - "&#CFCADF이상한 점을 봐요."
+    - ""
+    - "&#7D7893[<sc>클릭 – 열기</sc>]"
+  interest:
+    name: "{color}이자"
+    lore:
+    - "&#CFCADF하루에 한 번 잔액의 {percent}를 선물로 줘요"
+    - "&#CFCADF(최대 {max} 토큰)."
+    - ""
+    - "&#9A95B0<sc>상태</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>좌클릭 – 전환</sc>]"
+    - "&#7D7893[<sc>우클릭 – 퍼센트</sc>]"
+  wealth-tax:
+    name: "{color}부유세"
+    lore:
+    - "&#CFCADF하루에 한 번 잔액 중 {above}을 넘는"
+    - "&#CFCADF부분의 {percent}를 걷어요."
+    - ""
+    - "&#9A95B0<sc>상태</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>좌클릭 – 전환</sc>]"
+    - "&#7D7893[<sc>우클릭 – 퍼센트</sc>]"
+    - "&#7D7893[<sc>shift + 우클릭 – 기준선</sc>]"
+  lottery:
+    name: "{color}복권"
+    lore:
+    - "&#CFCADF플레이어는 한 장에 {price} 토큰으로 복권을 사요."
+    - "&#CFCADF추첨마다 한 장이 상금을 받아요."
+    - ""
+    - "&#9A95B0<sc>상태</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>좌클릭 – 전환</sc>]"
+    - "&#7D7893[<sc>우클릭 – 복권 가격</sc>]"
+  pay-min:
+    name: "{color}최소 송금 금액"
+    lore:
+    - "&#CFCADF/tokens pay로 보낼 수 있는"
+    - "&#CFCADF가장 적은 금액이에요."
+    - ""
+    - "&#9A95B0<sc>현재</sc> &#F4F1FF{value}토큰"
+    - "&#7D7893[<sc>클릭 – 변경</sc>]"
+  pay-cooldown:
+    name: "{color}송금 대기 시간"
+    lore:
+    - "&#CFCADF두 번의 송금 사이에 기다려야"
+    - "&#CFCADF하는 시간(초)이에요. 0 = 대기 없음."
+    - ""
+    - "&#9A95B0<sc>현재</sc> &#F4F1FF{value}초"
+    - "&#7D7893[<sc>클릭 – 변경</sc>]"
+  confirm-above:
+    name: "{color}확인 기준 금액"
+    lore:
+    - "&#CFCADF이 금액 이상의 구매는 먼저"
+    - "&#CFCADF확인 메뉴가 열려요."
+    - "&#CFCADF0 = confirm이 켜진 상품만."
+    - ""
+    - "&#9A95B0<sc>현재</sc> &#F4F1FF{value}토큰"
+    - "&#7D7893[<sc>클릭 – 변경</sc>]"
+  history:
+    name: "{color}기록"
+    lore:
+    - "&#CFCADF잔액 변동을 모두 저장해요."
+    - "&#CFCADF/tokens history로 볼 수 있어요."
+    - "&#CFCADF우클릭으로 보관 기간을 정해요."
+    - ""
+    - "&#9A95B0<sc>상태</sc> &#F4F1FF{value}"
+    - "&#9A95B0<sc>보관</sc> &#F4F1FF{days}일"
+    - "&#7D7893[<sc>좌클릭 – 전환</sc>]"
+    - "&#7D7893[<sc>우클릭 – 보관 일수</sc>]"
+  sale:
+    name: "{color}기간 한정 세일"
+    lore:
+    - "&#CFCADF일정 시간 동안 상점 가격을"
+    - "&#CFCADF낮춰요. 예: 2시간 동안 20%."
+    - "&#CFCADF클릭 후 입력: 20 2h (퍼센트, 시간)."
+    - ""
+    - "&#9A95B0<sc>현재</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>좌클릭 – 시작</sc>]"
+    - "&#7D7893[<sc>우클릭 – 지금 종료</sc>]"
+  main-shop:
+    name: "{color}메인 상점"
+    lore:
+    - "&#CFCADF/tokens shop으로 여는 상점이에요."
+    - "&#CFCADF.yml 없이 파일 이름을 입력해요."
+    - ""
+    - "&#9A95B0<sc>현재</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>클릭 – 변경</sc>]"
+  menus:
+    name: "{color}메뉴와 상점"
+    lore:
+    - "&#CFCADF모든 메뉴를 끌어서 편집해요:"
+    - "&#CFCADF아이콘, 칸, 가격, 텍스트."
+    - "&#CFCADF상점 {shops}개 + 플러그인 메뉴."
+    - ""
+    - "&#7D7893[<sc>클릭 – 열기</sc>]"
+  access:
+    name: "{color}플레이어 권한"
+    lore:
+    - "&#CFCADF일반 플레이어가 쓸 수 있는"
+    - "&#CFCADF명령어를 골라요: menu, shop, top,"
+    - "&#CFCADFhistory, pay, withdraw."
+    - ""
+    - "&#7D7893[<sc>클릭 – 열기</sc>]"
+  top:
+    name: "{color}순위"
+    lore:
+    - "&#CFCADF플레이어가 보는 것과 똑같은"
+    - "&#CFCADF순위를 열어요."
+    - ""
+    - "&#7D7893[<sc>클릭 – 열기</sc>]"
+  extras:
+    name: "{color}보상과 추가 기능"
+    lore:
+    - "&#CFCADF일일 보상, 플레이 시간 토큰,"
+    - "&#CFCADF교환, 부스터, Discord."
+    - ""
+    - "&#7D7893[<sc>클릭 – 열기</sc>]"
+  menu-skins:
+    name: "{color}메뉴 스킨"
+    lore:
+    - "&#CFCADFeditor.tmstudio.dev에서 만든 그림 메뉴:"
+    - "&#CFCADF메뉴 배경에 그림을 넣고,"
+    - "&#CFCADF리소스팩으로 전달해요."
+    - "&#CFCADF팩이 없는 플레이어는 기본 메뉴를 봐요."
+    - ""
+    - "&#9A95B0<sc>상태</sc> &#F4F1FF{value}"
+    - "&#9A95B0<sc>flarecore</sc> {core}"
+    - "&#9A95B0<sc>팩</sc> {pack}"
+    - "&#9A95B0<sc>내 화면</sc> {you}"
+    - "&#9A95B0<sc>스킨 메뉴</sc> &#F4F1FF{count}"
+    - ""
+    - "&#7D7893[<sc>클릭 – 켜기/끄기</sc>] [<sc>우클릭 – 부족한 것</sc>]"
+    core-ready: "&#3DDC97설치됨 &#7D7893{version}"
+    core-missing: "&#FF6B8B설치 안 됨 &#7D7893(FlareCore.jar)"
+    core-disabled: "&#FF6B8B설치됐지만 꺼짐"
+    core-too-old: "&#FFB86B업데이트 필요 &#7D7893{version}"
+    core-error: "&#FF6B8B작동 안 함 &#7D7893(콘솔 확인)"
+    pack-external: "&#F4F1FF서버가 보냄"
+    pack-managed: "&#F4F1FFFlareCore가 보냄"
+    pack-problem: "&#FFB86B설정 필요 &#7D7893(우클릭)"
+    pack-none: "&#7D7893-"
+    you-drawn: "&#3DDC97그림 메뉴"
+    you-plain: "&#F4F1FF기본 메뉴 &#7D7893(팩: {state})"
+    pack-state:
+      unknown: "클라이언트 응답 없음"
+      accepted: "수락됨, 다운로드 중"
+      downloaded: "다운로드됨"
+      successfully_loaded: "불러옴"
+      declined: "거절됨"
+      failed_download: "다운로드 실패"
+      failed_reload: "불러오기 실패"
+      invalid_url: "잘못된 링크"
+      discarded: "제거됨"
+    core-update: "&#FFB86B업데이트 있음 &#7D7893{version}"
+    core-restart: "&#FFB86B{version} 다운로드됨 &#7D7893(서버를 재시작하세요)"
+    install-hint:
+    - "&#7D7893[<sc>시프트+클릭 – FlareCore 설치</sc>]"
+    update-hint:
+    - "&#7D7893[<sc>시프트+클릭 – FlareCore 업데이트</sc>]"
+  reload:
+    name: "{color!}파일 다시 불러오기"
+    lore:
+    - "&#CFCADFconfig, lang, 메뉴, 상점 등"
+    - "&#CFCADF모든 파일을 다시 읽어요."
+    - "&#CFCADF파일을 직접 수정한 뒤에 사용해요."
+    - ""
+    - "&#7D7893[<sc>클릭 – 다시 불러오기</sc>]"
+  # one word per page, shown in the title after the page number (keep it short: it must fit the menu)
+  sections:
+    visuals:
+      name: "{color!}비주얼"
+      lore:
+      - "&#CFCADF토스트, 툴팁 스타일, 대화 창,"
+      - "&#CFCADF순위판과 시상대."
+      - ""
+      - "&#7D7893[<sc>클릭 – 열기</sc>]"
+    events:
+      name: "{color!}이벤트"
+      lore:
+      - "&#CFCADF시즌, 현상금, 복권,"
+      - "&#CFCADF교환 코드."
+      - ""
+      - "&#7D7893[<sc>클릭 – 열기</sc>]"
+    payments:
+      name: "{color!}송금"
+      lore:
+      - "&#CFCADF플레이어 간 송금, 수표,"
+      - "&#CFCADF요청, 환전, 상점 표지판."
+      - ""
+      - "&#7D7893[<sc>클릭 – 열기</sc>]"
+    economy:
+      name: "{color!}경제"
+      lore:
+      - "&#CFCADF플레이어 간 결제, 수표,"
+      - "&#CFCADF첫 접속 토큰."
+      - ""
+      - "&#7D7893[<sc>클릭 – 열기</sc>]"
+    shops:
+      name: "{color!}상점과 메뉴"
+      lore:
+      - "&#CFCADF상점, 메인 상점, 할인 행사,"
+      - "&#CFCADF메뉴와 웹 편집기."
+      - ""
+      - "&#7D7893[<sc>클릭 – 열기</sc>]"
+    pack:
+      name: "{color!}리소스팩"
+      lore:
+      - "&#CFCADF리소스팩으로 오는 그림 메뉴와"
+      - "&#CFCADF팩을 보내는 FlareCore."
+      - ""
+      - "&#7D7893[<sc>클릭 – 열기</sc>]"
+    rewards:
+      name: "{color!}보상"
+      lore:
+      - "&#CFCADF미션, 시즌, 칭호, 몹 드롭,"
+      - "&#CFCADF일일 보상, 플레이 시간, 부스터."
+      - ""
+      - "&#7D7893[<sc>클릭 – 열기</sc>]"
+    players:
+      name: "{color!}플레이어"
+      lore:
+      - "&#CFCADF플레이어가 쓸 수 있는 기능,"
+      - "&#CFCADF순위와 기록."
+      - ""
+      - "&#7D7893[<sc>클릭 – 열기</sc>]"
+    look:
+      name: "{color!}모양과 텍스트"
+      lore:
+      - "&#CFCADF명령어 이름, 화폐, 채팅 접두사,"
+      - "&#CFCADF플러그인 제목과 언어."
+      - ""
+      - "&#7D7893[<sc>클릭 – 열기</sc>]"
+    sounds:
+      name: "{color!}소리"
+      lore:
+      - "&#CFCADF모든 이벤트의 소리:"
+      - "&#CFCADF결제, 구매, 클릭..."
+      - ""
+      - "&#7D7893[<sc>클릭 – 열기</sc>]"
+    system:
+      name: "{color!}시스템"
+      lore:
+      - "&#CFCADF업데이트 확인, 잔액 가져오기,"
+      - "&#CFCADF저장소 이동, 메뉴 초기화."
+      - ""
+      - "&#7D7893[<sc>클릭 – 열기</sc>]"
+    adminlog:
+      name: "{color!}관리자 기록"
+      lore:
+      - "&#CFCADF토큰을 주거나, 빼거나, 설정하고"
+      - "&#CFCADF코드를 만들거나 설정을 바꾼 사람."
+      - ""
+      - "&#7D7893[<sc>클릭 – 열기</sc>]"
+  pack:
+    auto:
+      name: "{color}자동으로 설정"
+      lore:
+        - "&#CFCADFFlareCore가 팩이 플레이어에게"
+        - "&#CFCADF가는 방법을 스스로 찾고 보내요."
+        - ""
+        - "&#9A95B0<sc>현재</sc> &#F4F1FF{pack}"
+        - "&#7D7893[<sc>클릭 – 설정</sc>]"
+        - "&#7D7893[<sc>우클릭 – 도움말</sc>]"
+    mode-itemsadder: "ItemsAdder 팩 안"
+    mode-nexo: "Nexo 팩 안"
+    mode-shared: "tmstudio.dev의 준비된 복사본"
+    mode-self: "이 서버가 제공"
+    mode-upload: "tmstudio.dev에 업로드됨"
+    mode-none: "플레이어에게 전달 안 됨"
+    mode-empty: "아직 보낼 것이 없음"
+    mode-managed: "내 링크"
+    mode-external: "서버의 팩"
+    toggle:
+      name: "{color}메뉴 스킨"
+      lore:
+      - "&#CFCADFeditor.tmstudio.dev에서 만든 그림 메뉴:"
+      - "&#CFCADF메뉴 배경에 그림을 넣고,"
+      - "&#CFCADF리소스팩으로 전달해요."
+      - "&#CFCADF팩이 없는 플레이어는 기본 메뉴를 봐요."
+      - ""
+      - "&#9A95B0<sc>상태</sc> &#F4F1FF{value}"
+      - "&#7D7893[<sc>클릭 – 전환</sc>]"
+    core:
+      name: "{color}FlareCore"
+      lore:
+      - "&#CFCADF팩을 보내고 메뉴에 그림을"
+      - "&#CFCADF넣는 무료 플러그인."
+      - ""
+      - "&#9A95B0<sc>flarecore</sc> {core}"
+    help-hint:
+    - "&#7D7893[<sc>클릭 – 부족한 것</sc>]"
+    state:
+      name: "{color}리소스팩"
+      lore:
+      - "&#CFCADF팩이 플레이어에게 가는 방식."
+      - ""
+      - "&#9A95B0<sc>팩</sc> {pack}"
+      - "&#7D7893[<sc>클릭 – 부족한 것</sc>]"
+    you:
+      name: "{color}내가 보는 메뉴"
+      lore:
+      - "&#CFCADF지금 내 메뉴: 그림 메뉴와"
+      - "&#CFCADF일반 메뉴를 비교해 보세요."
+      - ""
+      - "&#9A95B0<sc>내 화면</sc> {you}"
+      - "&#7D7893[<sc>클릭 – 그림 / 일반</sc>]"
+    menus:
+      name: "{color}스킨 메뉴"
+      lore:
+      - "&#CFCADF그림이 배경인 메뉴."
+      - "&#CFCADF하나를 열어 스킨을 바꾸세요."
+      - ""
+      - "&#9A95B0<sc>스킨 메뉴</sc> &#F4F1FF{count}"
+      - "&#7D7893[<sc>클릭 – 열기</sc>]"
+    guide:
+      name: "{color}가이드와 편집기"
+      lore:
+      - "&#CFCADF메뉴를 그리고 팩을 보내는"
+      - "&#CFCADF방법을 단계별로."
+      - ""
+      - "&#7D7893[<sc>클릭 – 채팅에 링크</sc>]"
+  web:
+    name: "{color}웹 편집기"
+    lore:
+    - "&#CFCADF브라우저에서 메뉴와 상점 편집:"
+    - "&#CFCADFeditor.tmstudio.dev."
+    - ""
+    - "&#7D7893[<sc>클릭 – 링크 받기</sc>]"
+  page-names:
+    p1: "기능"
+    p2: "값"
+    p3: "모양"
+    p4: "소리"
+extras:
+  title: "<sc>보상과 추가 기능</sc>"
+  webhook-set: "&#3DDC97설정됨"
+  webhook-missing: "&#FF6B8B없음 (config.yml discord.webhook-url)"
+  daily:
+    name: "{color}일일 보상"
+    lore:
+    - "&#CFCADF/tokens daily, 연속으로"
+    - "&#CFCADF받을수록 더 많이 받아요(&#F4F1FF{days}&#CFCADF일)."
+    - ""
+    - "&#9A95B0<sc>상태</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>클릭 – 전환</sc>]"
+  playtime:
+    name: "{color}플레이 시간 토큰"
+    lore:
+    - "&#CFCADF&#F4F1FF{minutes}&#CFCADF분마다 토큰 &#F4F1FF{amount}&#CFCADF개,"
+    - "&#CFCADF접속 시간 기준이에요 (잠수 플레이어 제외)."
+    - ""
+    - "&#9A95B0<sc>상태</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>좌클릭 – 전환</sc>]"
+    - "&#7D7893[<sc>우클릭 – 분</sc>]"
+  exchange:
+    name: "{color}교환"
+    lore:
+    - "&#CFCADF/tokens exchange: 돈 <-> 토큰."
+    - "&#9A95B0<sc>구매</sc> &#F4F1FF{buy} &#CFCADF· 판매: &#F4F1FF{sell}"
+    - ""
+    - "&#9A95B0<sc>상태</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>좌클릭 – 전환</sc>]"
+    - "&#7D7893[<sc>우클릭 – 구매 가격</sc>]"
+  paytoggle:
+    name: "{color}송금 받기 거부"
+    lore:
+    - "&#CFCADF플레이어가 /tokens paytoggle로"
+    - "&#CFCADF송금 받기를 끌 수 있어요."
+    - ""
+    - "&#9A95B0<sc>상태</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>클릭 – 전환</sc>]"
+  boosters:
+    name: "{color}부스터"
+    lore:
+    - "&#CFCADF일정 시간 동안 드롭, 일일 보상,"
+    - "&#CFCADF플레이 시간 토큰을 배로 늘려요."
+    - "&#9A95B0<sc>현재 전체 적용</sc> &#F4F1FF{active}"
+    - ""
+    - "&#9A95B0<sc>상태</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>좌클릭 – 전환</sc>]"
+    - "&#7D7893[<sc>우클릭 – 시작 / 중지</sc>]"
+  bossbar:
+    name: "{color}부스터 보스바"
+    lore:
+    - "&#CFCADF진행 중인 부스터와 남은 시간을"
+    - "&#CFCADF보여 줘요 (1.9+). 색상: &#F4F1FF{color}"
+    - ""
+    - "&#9A95B0<sc>상태</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>클릭 – 전환</sc>]"
+  discord:
+    name: "{color}Discord 메시지"
+    lore:
+    - "&#CFCADF세일, 부스터, 구매 알림을 Discord로"
+    - "&#CFCADF보내요 (토큰 &#F4F1FF{min}&#CFCADF개 이상)."
+    - "&#9A95B0<sc>웹훅</sc> &#F4F1FF{webhook}"
+    - ""
+    - "&#9A95B0<sc>상태</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>좌클릭 – 전환</sc>]"
+    - "&#7D7893[<sc>우클릭 – 구매 한도</sc>]"
+
+access:
+  title: "<sc>플레이어 권한</sc>"
+  menu:
+    name: "{color}/tokens menu"
+    lore:
+    - "&#CFCADF토큰 메뉴예요."
+    - ""
+    - "&#9A95B0<sc>상태</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>클릭 – 전환</sc>]"
+  shop:
+    name: "{color}상점"
+    lore:
+    - "&#CFCADF/tokens shop, /tokenshop 및"
+    - "&#CFCADF상점 명령어예요."
+    - ""
+    - "&#9A95B0<sc>상태</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>클릭 – 전환</sc>]"
+  top:
+    name: "{color}순위"
+    lore:
+    - "&#CFCADF/tokens top과 순위 메뉴예요."
+    - ""
+    - "&#9A95B0<sc>상태</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>클릭 – 전환</sc>]"
+  history:
+    name: "{color}내 기록"
+    lore:
+    - "&#CFCADF/tokens history."
+    - ""
+    - "&#9A95B0<sc>상태</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>클릭 – 전환</sc>]"
+  pay:
+    name: "{color}송금"
+    lore:
+    - "&#CFCADF/tokens pay."
+    - ""
+    - "&#9A95B0<sc>상태</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>클릭 – 전환</sc>]"
+  withdraw:
+    name: "{color}수표"
+    lore:
+    - "&#CFCADF/tokens withdraw."
+    - ""
+    - "&#9A95B0<sc>상태</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>클릭 – 전환</sc>]"
+language:
+  title: "<sc>언어</sc>"
+  help:
+    name: "{color}채팅 언어"
+    lore:
+    - "&#CFCADF플러그인의 채팅 메시지를 바꿔요."
+    - "&#CFCADF메뉴 텍스트는 menus/와 shops/에서 편집해요."
+    - ""
+    - "&#9A95B0<sc>현재</sc> &#F4F1FF{value}"
+  entry:
+    name: "{color}{name}"
+    lore:
+    - "&#9A95B0<sc>파일</sc> &#F4F1FFlang/{code}.yml"
+    - ""
+    - "&#7D7893[<sc>클릭 – 사용</sc>]"
+    current:
+    - "&#9A95B0<sc>파일</sc> &#F4F1FFlang/{code}.yml"
+    - ""
+    - "&#3DDC97✔ &#3DDC97<sc>사용 중</sc>"
+menus:
+  title: "<sc>메뉴와 상점</sc>"
+  help:
+    name: "{color}사용 방법"
+    lore:
+    - "&#9A95B0<sc>위</sc> &#F4F1FF플러그인 메뉴."
+    - "&#9A95B0<sc>아래</sc> &#F4F1FF내 상점 (shops/*.yml)."
+    - ""
+    - "&#7D7893[<sc>좌클릭 – 끌어서 편집</sc>]"
+    - "&#7D7893[<sc>우클릭 – 플레이어처럼 열기</sc>]"
+  builtin:
+    name: "{color}{menu}"
+    lore:
+    - "&#CFCADF{description}"
+    - "&#9A95B0<sc>상태</sc> &#F4F1FF{state}"
+    - ""
+    - "&#7D7893[<sc>좌클릭 – 편집</sc>]"
+    - "&#7D7893[<sc>우클릭 – 열기</sc>]"
+  shop:
+    name: "{color}{menu}"
+    lore:
+    - "&#9A95B0<sc>아이템</sc> &#F4F1FF{items} &#7D7893· &#9A95B0<sc>상품</sc> &#F4F1FF{products}"
+    - "&#9A95B0<sc>명령어</sc> &#F4F1FF{commands}"
+    - "&#9A95B0<sc>상태</sc> &#F4F1FF{state}"
+    - ""
+    - "&#7D7893[<sc>좌클릭 – 편집</sc>]"
+    - "&#7D7893[<sc>우클릭 – 열기</sc>]"
+  new:
+    name: "{color}+ 새 메뉴"
+    lore:
+    - "&#CFCADF비어 있는 새 상점 또는 카테고리예요."
+    - ""
+    - "&#7D7893[<sc>클릭 후 이름 입력</sc>]"
+  descriptions:
+    tokens: "/tokens menu: 잔액, 상점, 순위, 기록"
+    top: "토큰이 가장 많은 플레이어"
+    history: "받은 토큰과 사용한 토큰"
+    confirm: "구매 전에 열려요"
+    quests: "토큰을 주는 미션"
+editor:
+  title: "<sc>편집</sc> &#8C8C8C({menu})"
+  page: "&#8C8C8C· <sc>페이지</sc> {page}/{pages}"
+  example:
+  - "&#7D7893예시 값이에요. 실제 값은"
+  - "&#7D7893플레이어가 열 때 채워져요."
+  admin-only-tag:
+  - "&#FF6B8B● 관리자 전용"
+  actions-tag:
+  - "&#7D7893» {actions}"
+  more-tag:
+  - "&#7D7893이 칸에 아이템이 {count}개 더 있어요"
+  product-tag:
+  - "&#7D7893» 가격 {price}"
+  list-slot:
+    name: "{color}목록 칸 #{number}"
+    lore:
+    - "&#CFCADF목록의 항목이 여기에 들어가요."
+    - "&#CFCADF옮기거나 빼내면 칸이 삭제돼요."
+  product-slot:
+    name: "{color}구매 중인 상품"
+    lore:
+    - "&#CFCADF구매하는 상품이"
+    - "&#CFCADF여기에 표시돼요."
+  # the tools that sit in your inventory while you edit a menu in game (/tokens editor)
+  tools:
+    selected: "&#B388FF도구: &#F4F1FF{tool} &#7D7893· 메뉴의 슬롯을 클릭"
+    click-an-item: "&#FF6B8B메뉴의 아이템을 클릭하세요."
+    not-here: "&#FF6B8B이 도구는 이 아이템에 쓸 수 없습니다."
+    copied: "&#3DDC97복사했습니다. &#CFCADF놓을 슬롯을 클릭하세요 (우클릭 = 다른 것 복사)."
+    nothing-to-undo: "&#CFCADF되돌릴 것이 없습니다."
+    undone: "&#3DDC97되돌렸습니다. &#7D7893({count}개 남음)"
+    rows-now: "&#3DDC97이제 메뉴는 {rows}줄입니다."
+    rows-max: "&#CFCADF메뉴는 최대 6줄입니다."
+    rows-min: "&#CFCADF메뉴는 최소 1줄입니다."
+    amount-now: "&#3DDC97개수: {amount}"
+    glow-on: "&#3DDC97이제 빛납니다."
+    glow-off: "&#CFCADF더 이상 빛나지 않습니다."
+    admin-only-on: "&#3DDC97이제 관리자만 봅니다."
+    admin-only-off: "&#CFCADF이제 모두가 봅니다."
+    move:
+      name: "{color}이동"
+      lore:
+      - "&#CFCADF메뉴의 아이템을 집어"
+      - "&#CFCADF원하는 곳에 놓습니다."
+      - ""
+      - "&#7D7893[<sc>클릭 – 사용</sc>]"
+    copy:
+      name: "{color}복사"
+      lore:
+      - "&#CFCADF클릭한 다음 복사본이"
+      - "&#CFCADF갈 칸을 클릭."
+      - ""
+      - "&#7D7893[<sc>클릭 – 복사</sc>]"
+    delete:
+      name: "&#FF6B8B삭제"
+      lore:
+      - "&#CFCADF메뉴에서 뺍니다."
+      - "&#CFCADF실행 취소로 되돌릴 수 있어요."
+      - ""
+      - "&#7D7893[<sc>클릭 – 삭제</sc>]"
+    undo:
+      name: "{color}되돌리기"
+      lore:
+      - "&#CFCADF변경 하나를 되돌립니다."
+      - "&#7D7893되돌릴 수 있는 변경: {count}"
+      - ""
+      - "&#7D7893[<sc>클릭 – 되돌리기</sc>]"
+    preview:
+      name: "{color}미리보기"
+      lore:
+      - "&#CFCADF플레이어가 보는 대로 메뉴를 엽니다."
+      - "&#CFCADF닫으면 여기로 돌아옵니다."
+      - ""
+      - "&#7D7893[<sc>클릭 – 미리보기</sc>]"
+    rows:
+      name: "{color}줄: {rows}"
+      lore:
+      - "&#CFCADF메뉴의 높이."
+      - ""
+      - "&#7D7893[<sc>좌클릭 – 한 줄 추가</sc>]"
+      - "&#7D7893[<sc>우클릭 – 한 줄 빼기</sc>]"
+    page:
+      name: "{color}페이지 {page}/{pages}"
+      lore:
+      - ""
+      - "&#7D7893[<sc>좌클릭 – 다음 페이지</sc>]"
+      - "&#7D7893[<sc>우클릭 – 이전 페이지</sc>]"
+    help:
+      name: "{color}사용 방법"
+      lore:
+      - "&#CFCADF왼쪽 클릭: 아이템을 집어서 옮기기."
+      - "&#CFCADF아이템 오른쪽 클릭: 아래에서 바꾸기."
+      - "&#CFCADF빈 칸 오른쪽 클릭: 무언가 추가."
+      - ""
+      - "&#CFCADF내 아이템은 안전하게 보관되고"
+      - "&#CFCADF에디터를 닫으면 돌아옵니다."
+    exit:
+      name: "&#3DDC97&l저장하고 닫기"
+      lore:
+      - "&#CFCADF&#F4F1FF{menu}&#CFCADF 에디터를 닫습니다."
+      - "&#CFCADF내 아이템이 돌아옵니다."
+      - ""
+      - "&#7D7893[<sc>클릭 – 닫기</sc>]"
+    tab-add:
+      name: "{color}추가"
+      lore:
+      - "&#CFCADF버튼: 닫기, 뒤로, 페이지,"
+      - "&#CFCADF다른 메뉴, 명령어, 텍스트."
+      - ""
+      - "&#7D7893[<sc>클릭 – 보기</sc>]"
+    tab-edit:
+      name: "{color}편집"
+      lore:
+      - "&#CFCADF이름, 설명, 재료,"
+      - "&#CFCADF개수, 빛, 동작, 가격."
+      - ""
+      - "&#7D7893[<sc>클릭 – 보기</sc>]"
+    tab-fill:
+      name: "{color}색"
+      lore:
+      - "&#CFCADF유리판으로 빈 슬롯이나"
+      - "&#CFCADF테두리만 채웁니다."
+      - ""
+      - "&#7D7893[<sc>클릭 – 보기</sc>]"
+    tab-items:
+      name: "{color}내 아이템"
+      lore:
+      - "&#CFCADF내 아이템: 메뉴에 사본을 놓거나"
+      - "&#CFCADF상점에서 판매합니다."
+      - ""
+      - "&#7D7893[<sc>클릭 – 보기</sc>]"
+    items-previous:
+      name: "{color}← 내 아이템 {page}/{pages}"
+      lore: []
+    items-next:
+      name: "{color}내 아이템 {page}/{pages} →"
+      lore: []
+    items-empty:
+      name: "&#CFCADF인벤토리가 비어 있습니다"
+      lore:
+      - "&#7D7893에디터를 닫고 쓰고 싶은 아이템을"
+      - "&#7D7893가진 다음 다시 여세요."
+    item:
+      lore:
+      - ""
+      - "&#7D7893[<sc>클릭 – 복사본을 여기에</sc>]"
+      - "&#7D7893[<sc>shift + 클릭 – 여기서 팔기</sc>]"
+      lore-menu:
+      - ""
+      - "&#7D7893[<sc>클릭 – 복사본을 여기에</sc>]"
+    add-close:
+      name: "{color}닫기 버튼"
+      lore:
+      - "&#CFCADF메뉴를 닫습니다."
+      - ""
+      - "&#7D7893[<sc>클릭 – 여기에 넣기</sc>]"
+    add-back:
+      name: "{color}뒤로 버튼"
+      lore:
+      - "&#CFCADF전에 열었던 메뉴로 갑니다."
+      - ""
+      - "&#7D7893[<sc>클릭 – 여기에 넣기</sc>]"
+    add-previous:
+      name: "{color}이전 페이지 버튼"
+      item: "&#F4F1FF&l← 이전 페이지"
+      lore:
+      - ""
+      - "&#7D7893[<sc>클릭 – 여기에 넣기</sc>]"
+    add-next:
+      name: "{color}다음 페이지 버튼"
+      item: "&#F4F1FF&l다음 페이지 →"
+      lore:
+      - ""
+      - "&#7D7893[<sc>클릭 – 여기에 넣기</sc>]"
+    add-link:
+      name: "{color}다른 메뉴로 가는 버튼"
+      lore:
+      - "&#CFCADF상점이나 메뉴를 엽니다."
+      - ""
+      - "&#7D7893[<sc>클릭 – 여기에 넣기</sc>]"
+    add-command:
+      name: "{color}명령어 버튼"
+      item-lore:
+      - "&#7D7893[<sc>클릭</sc>]"
+      lore:
+      - "&#CFCADF플레이어가 명령어를 실행합니다"
+      - "&#CFCADF(채팅으로 입력합니다)."
+      - ""
+      - "&#7D7893[<sc>클릭 – 여기에 넣기</sc>]"
+    add-message:
+      name: "{color}메시지 버튼"
+      item: "&#F4F1FF&l정보"
+      lore:
+      - "&#CFCADF채팅에 메시지를 보냅니다"
+      - "&#CFCADF(채팅으로 입력합니다)."
+      - ""
+      - "&#7D7893[<sc>클릭 – 여기에 넣기</sc>]"
+    add-head:
+      name: "{color}잔액이 있는 플레이어 머리"
+      lore:
+      - "&#CFCADF메뉴를 연 사람의 머리."
+      - ""
+      - "&#7D7893[<sc>클릭 – 여기에 넣기</sc>]"
+    add-text:
+      name: "{color}텍스트"
+      lore:
+      - "&#CFCADF글이 적힌 표지판, 클릭해도"
+      - "&#CFCADF아무 일도 없습니다 (채팅으로 입력)."
+      - ""
+      - "&#7D7893[<sc>클릭 – 여기에 넣기</sc>]"
+    add-element:
+      name: "{color}{element}"
+      lore:
+      - "&#CFCADF이 메뉴의 한 부분."
+      - ""
+      - "&#7D7893[<sc>클릭 – 여기에 넣기</sc>]"
+    edit-name:
+      name: "{color}이름"
+      lore:
+      - "&#CFCADF새 이름을 채팅에 쓰세요."
+      - ""
+      - "&#7D7893[<sc>클릭 – 변경</sc>]"
+    edit-lore:
+      name: "{color}설명"
+      lore:
+      - "&#CFCADF각 줄을 채팅에 쓰세요."
+      - ""
+      - "&#7D7893[<sc>클릭 – 변경</sc>]"
+    edit-material:
+      name: "{color}재료"
+      lore:
+      - "&#CFCADF재료를 채팅에 쓰세요"
+      - "&#CFCADF(DIAMOND, head:Notch...)."
+      - ""
+      - "&#7D7893[<sc>클릭 – 변경</sc>]"
+    edit-amount:
+      name: "{color}개수"
+      lore:
+      - "&#7D7893[<sc>좌클릭 – 한 줄 추가</sc>]"
+      - "&#7D7893[<sc>우클릭 – 한 줄 빼기</sc>]"
+      - "&#7D7893[<sc>shift – 10개씩</sc>]"
+    edit-glow:
+      name: "{color}빛"
+      lore:
+      - "&#CFCADF빛을 켜거나 끕니다."
+      - ""
+      - "&#7D7893[<sc>클릭 – 전환</sc>]"
+    edit-admin:
+      name: "{color}관리자 전용"
+      lore:
+      - "&#CFCADF관리자만 아이템을 봅니다."
+      - ""
+      - "&#7D7893[<sc>클릭 – 전환</sc>]"
+    edit-actions:
+      name: "{color}동작"
+      lore:
+      - "&#CFCADF클릭할 때 일어날 일을 추가합니다."
+      - "&#CFCADF예: [console] say hi"
+      - ""
+      - "&#7D7893[<sc>클릭 – 변경</sc>]"
+    edit-sell:
+      name: "&#3DDC97가격"
+      lore:
+      - "&#CFCADF아이템을 상품으로 만들거나"
+      - "&#CFCADF상품 설정을 엽니다."
+      - ""
+      - "&#7D7893[<sc>클릭 – 변경</sc>]"
+    fill-color:
+      name: "{color}유리판"
+      lore:
+      - "&#7D7893[<sc>클릭 – 이 색 고르기</sc>]"
+    fill-empty:
+      name: "{color}빈 슬롯 채우기"
+      lore:
+      - "&#CFCADF마지막으로 고른 색으로."
+      - ""
+      - "&#7D7893[<sc>클릭 – 채우기</sc>]"
+    fill-border:
+      name: "{color}테두리"
+      lore:
+      - "&#CFCADF테두리의 빈 슬롯을 마지막으로"
+      - "&#CFCADF고른 색으로 채웁니다."
+      - ""
+      - "&#7D7893[<sc>클릭 – 채우기</sc>]"
+    fill-clear:
+      name: "&#FF6B8B유리 빼기"
+      lore:
+      - "&#CFCADF이름 없는 유리판을"
+      - "&#CFCADF모두 뺍니다."
+      - ""
+      - "&#7D7893[<sc>클릭 – 빼기</sc>]"
+    start:
+      name: "{color}메뉴의 칸을 오른쪽 클릭"
+      lore:
+      - "&#CFCADF아이템: 바꾸기, 복사, 삭제."
+      - "&#CFCADF빈 칸: 버튼, 텍스트, 유리"
+      - "&#CFCADF또는 내 아이템 추가."
+      - ""
+      - "&#CFCADF아래: 메뉴 전체에 유리."
+    slot-header:
+      name: "{color}빈 칸 {slot}"
+      lore:
+      - "&#CFCADF여기에 넣을 것을 아래에서 고르세요."
+      - ""
+      - "&#7D7893[<sc>클릭 – 선택 해제</sc>]"
+    item-header:
+      lore:
+      - "&#3DDC97선택됨 · 칸 {slot}"
+      - "&#7D7893[<sc>클릭 – 선택 해제</sc>]"
+      - ""
+    part-info:
+      name: "{color}이 메뉴의 부분"
+      lore:
+      - "&#CFCADF옮기거나 복사하거나 삭제할 수 있어요."
+      - "&#CFCADF텍스트는 메뉴 파일에 있어요."
+    view-items:
+      name: "{color}내 아이템"
+      lore:
+      - "&#CFCADF내 아이템의 복사본."
+      - ""
+      - "&#7D7893[<sc>클릭 – 보기</sc>]"
+    view-parts:
+      name: "{color}이 메뉴의 부분 ({count})"
+      lore:
+      - "&#CFCADF뺀 부분을 다시 넣기."
+      - ""
+      - "&#7D7893[<sc>클릭 – 보기</sc>]"
+    view-back:
+      name: "&#FF6B8B← 뒤로"
+      lore: []
+    add-glass:
+      name: "{color}유리판"
+      lore:
+      - "&#CFCADF마지막에 고른 색."
+      - ""
+      - "&#7D7893[<sc>클릭 – 여기에 넣기</sc>]"
+      - "&#7D7893[<sc>오른쪽 클릭 – 다음 색</sc>]"
+    unselected: "&#CFCADF선택된 것이 없어요."
+    picked-slot: "&#F4F1FF칸 {slot} 선택됨 &#7D7893· 넣을 것을 아래에서 고르세요"
+    picked-item: "&#F4F1FF{name} 선택됨 &#7D7893· 바꿀 것을 아래에서 고르세요"
+    copy-where: "&#CFCADF복사본이 갈 칸을 클릭하세요."
+    deleted: "&#CFCADF삭제됨. 실행 취소로 되돌릴 수 있어요."
+palette:
+  title: "<sc>{slot}번 칸에 추가</sc>"
+  page-previous:
+    name: "{color}← 이전 페이지"
+    lore:
+    - "&#CFCADF&#F4F1FF{page}&#CFCADF/&#F4F1FF{pages}&#CFCADF 페이지를 편집 중이에요."
+    - ""
+    - "&#7D7893[<sc>클릭 – 이전 페이지로</sc>]"
+  page-next:
+    name: "{color}다음 페이지 →"
+    lore:
+    - "&#CFCADF&#F4F1FF{page}&#CFCADF/&#F4F1FF{pages}&#CFCADF 페이지를 편집 중이에요."
+    - ""
+    - "&#7D7893[<sc>클릭 – 다음 페이지로</sc>]"
+  help:
+    name: "{color}팔레트"
+    lore:
+    - "&#CFCADF칸에 놓을 것을 골라요."
+    - "&#CFCADF인벤토리의 아이템을 편집기로"
+    - "&#CFCADF직접 끌어 놓아도 돼요."
+  element:
+    lore:
+    - "&#CFCADF&#F4F1FF{amount}&#CFCADF개 칸에 있음"
+    - ""
+    - "&#7D7893[<sc>클릭 – 여기에 놓기</sc>]"
+  glass:
+    name: "{color}유리판"
+    lore:
+    - "&#7D7893[<sc>클릭 – 여기에 놓기</sc>]"
+  link:
+    name: "{color}다른 메뉴로 가는 버튼"
+    lore:
+    - "&#CFCADF상점이나 메뉴를 열어요"
+    - "&#CFCADF(거기서 [뒤로]를 누르면 여기로 돌아와요)."
+    - ""
+    - "&#7D7893[<sc>클릭 – 열기</sc>]"
+  back-button:
+    name: "{color}뒤로 버튼"
+    lore:
+    - "&#CFCADF이전 메뉴로 이동해요."
+    item: "&#F4F1FF&l← 뒤로"
+  close-button:
+    name: "{color}닫기 버튼"
+    lore:
+    - "&#CFCADF메뉴를 닫아요."
+    item: "&#FF6B8B&l닫기"
+  balance:
+    name: "{color}잔액 머리"
+    lore:
+    - "&#CFCADF플레이어의 머리와"
+    - "&#CFCADF토큰 수를 보여 줘요."
+    item: "&#F4F1FF&l{player}"
+    item-lore:
+    - "&#9A95B0<sc>잔액</sc> &#B388FF{tokens_commas}토큰"
+  sell-hand:
+    name: "{color}+ 손에 든 아이템 판매"
+    lore:
+    - "&#CFCADF그 아이템 그대로 (마법 부여,"
+    - "&#CFCADF이름 등 전부)."
+    - ""
+    - "&#7D7893[<sc>클릭 후 가격 입력</sc>]"
+picker:
+  title: "<sc>어느 메뉴로 연결할까요?</sc>"
+  entry:
+    lore:
+    - "&#CFCADF{title}"
+    - ""
+    - "&#7D7893[<sc>클릭 – 선택</sc>]"
+  button-lore:
+  - ""
+  - "&#7D7893[<sc>클릭 – 열기</sc>]"
+product:
+  title: "<sc>편집 » {item}</sc>"
+  for-sale: "&#3DDC97판매 중"
+  not-for-sale: "&#9A95B0판매 안 함 (버튼만)"
+  info:
+    name: "{color}{item}"
+    lore:
+    - "&#CFCADF{state}"
+    - "&#9A95B0<sc>이름</sc> &#F4F1FF{name}"
+  price:
+    name: "{color}가격"
+    lore:
+    - "&#CFCADF필요한 토큰이에요."
+    - ""
+    - "&#9A95B0<sc>현재</sc> &#B388FF{value}"
+    - "&#7D7893[<sc>좌클릭 – 변경</sc>]"
+    - "&#7D7893[<sc>우클릭 – 판매 안 함</sc>]"
+  confirm:
+    name: "{color}확인 메뉴"
+    lore:
+    - "&#CFCADF먼저 확인 메뉴가 열려요."
+    - ""
+    - "&#9A95B0<sc>상태</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>클릭 – 전환</sc>]"
+  limit:
+    name: "{color}플레이어별 한도"
+    lore:
+    - "&#CFCADF플레이어당 구매 가능 횟수예요."
+    - ""
+    - "&#9A95B0<sc>현재</sc> &#F4F1FF{value} &#7D7893· &#9A95B0<sc>초기화</sc> &#F4F1FF{reset}"
+    - "&#7D7893[<sc>좌클릭 – 변경</sc>]"
+    - "&#7D7893[<sc>우클릭 – 초기화 주기</sc>]"
+  stock:
+    name: "{color}재고"
+    lore:
+    - "&#CFCADF서버 전체 수량이에요"
+    - "&#CFCADF(MySQL 사용 시 모든 서버)."
+    - ""
+    - "&#9A95B0<sc>현재</sc> &#F4F1FF{value} &#7D7893· &#9A95B0<sc>초기화</sc> &#F4F1FF{reset}"
+    - "&#7D7893[<sc>좌클릭 – 변경</sc>]"
+    - "&#7D7893[<sc>우클릭 – 초기화 주기</sc>]"
+  permission:
+    name: "{color}구매 권한"
+    lore:
+    - ""
+    - "&#9A95B0<sc>현재</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>좌클릭 – 변경</sc>]"
+    - "&#7D7893[<sc>우클릭 – 삭제</sc>]"
+  dynamic:
+    name: "{color}변동 가격"
+    lore:
+    - "&#CFCADF가격이 저절로 바뀌어요:"
+    - "&#CFCADF수요 = 사면 오르고 천천히 원래대로"
+    - "&#CFCADF무작위 = 매시간 새 가격"
+    - "&#CFCADF일정 = 파일에 적은 요일과 시간."
+    - ""
+    - "&#9A95B0<sc>모드</sc> &#F4F1FF{value}"
+    - "&#9A95B0<sc>범위</sc> &#F4F1FF{min}% &#7D7893– &#F4F1FF{max}%"
+    - "&#7D7893[<sc>좌클릭 – 다음 모드</sc>]"
+    - "&#7D7893[<sc>우클릭 – 최저가와 최고가</sc>]"
+    - "&#7D7893[<sc>쉬프트 클릭 – 속도</sc>]"
+  sale:
+    name: "{color}기간 한정 세일 포함"
+    lore:
+    - "&#CFCADF/tokens sale로 가격이 내려가요."
+    - ""
+    - "&#9A95B0<sc>상태</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>클릭 – 전환</sc>]"
+  admin-only:
+    name: "{color}관리자 전용"
+    lore:
+    - "&#CFCADF일반 플레이어에게는 보이지 않아요."
+    - ""
+    - "&#9A95B0<sc>상태</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>클릭 – 전환</sc>]"
+  name:
+    name: "{color}이름"
+    lore:
+    - "&#CFCADF색상과 그라데이션을 쓸 수 있어요."
+    - ""
+    - "&#9A95B0<sc>현재</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>클릭 – 변경</sc>]"
+  commands:
+    name: "{color}명령어"
+    lore:
+    - "&#CFCADF구매할 때 콘솔 명령어가 실행돼요."
+    - ""
+    - "&#9A95B0<sc>명령어</sc> &#F4F1FF{value}"
+    - "&#9A95B0<sc>마지막</sc> &#F4F1FF{last}"
+    - "&#7D7893[<sc>좌클릭 – 추가</sc>]"
+    - "&#7D7893[<sc>우클릭 – 마지막 항목 삭제</sc>]"
+  give:
+    name: "{color}지급 아이템"
+    lore:
+    - ""
+    - "&#9A95B0<sc>아이템</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>좌클릭 – 손에 든 아이템 추가</sc>]"
+    - "&#7D7893[<sc>우클릭 – 마지막 항목 삭제</sc>]"
+  delete:
+    name: "&#FF6B8B삭제"
+    lore:
+    - "&#CFCADF메뉴에서 아이템을 삭제해요."
+    - ""
+    - "&#7D7893[<sc>Shift + 클릭 – 삭제</sc>]"
+  resets:
+    never: "안 함"
+    daily: "매일"
+    weekly: "매주"
+    monthly: "매월"
+sound-menu:
+  # settings, page 4: pick the sound of an event by ear ({event} and {where} can be used in the title too)
+  title: "<sc>소리</sc> &#8C8C8C({page}/{pages})"
+  help:
+    name: "{color}{event}"
+    lore:
+    - "&#CFCADF이 이벤트의 소리를 골라요."
+    - ""
+    - "&#9A95B0<sc>현재</sc> &#F4F1FF{value}"
+    - ""
+    - "&#7D7893[<sc>좌클릭 – 듣기</sc>]"
+    - "&#7D7893[<sc>우클릭 – 사용</sc>]"
+  category:
+    name: "{color}{name}"
+    lore:
+    - "&#9A95B0<sc>소리 수</sc> &#F4F1FF{count}"
+    - ""
+    - "&#7D7893[<sc>클릭 – 열기</sc>]"
+  categories:
+    suggested: "추천"
+    entity: "몹과 플레이어"
+    block: "블록"
+    item: "아이템"
+    ui: "화면"
+    ambient: "환경"
+    music: "음악"
+    other: "기타"
+  sound:
+    name: "&#B388FF{name}"
+    lore:
+    - "&#7D7893{key}"
+    used:
+    - "&#3DDC97✔ <sc>사용 중</sc>"
+    - ""
+  none:
+    name: "&#FF6B8B소리 없음"
+    lore:
+    - "&#CFCADF이 이벤트는 소리가 나지 않아요."
+    - ""
+    - "&#7D7893[<sc>클릭 – 사용</sc>]"
+  type:
+    name: "{color}이름 입력"
+    lore:
+    - "&#CFCADF채팅에 소리 이름을 입력해요."
+    - ""
+    - "&#7D7893[<sc>클릭 – 입력</sc>]"
+
+import:
+  title: "<sc>잔액 가져오기</sc>"
+  running: "플러그인 발견"
+  files: "데이터 있음, 플러그인 꺼짐"
+  missing: "이 서버에 없어요"
+  missing-message: "{plugin}이(가) 이 서버에 없어요: 가져올 게 없어요."
+  info:
+    name: "{color}가져오기 방법"
+    lore:
+    - "&#CFCADF다른 플러그인의 잔액이 모든 플레이어의"
+    - "&#CFCADF여기 잔액을 대신해요."
+    - "&#CFCADF다른 플러그인에는 아무것도 쓰지 않아요."
+  file:
+    name: "{color}파일에서"
+    lore:
+    - "&#CFCADFplugins/ 안에 플레이어와 금액이 있는"
+    - "&#CFCADF아무 .yml 파일."
+    - ""
+    - "&#7D7893[<sc>클릭 – 파일 이름 입력</sc>]"
+  tokenmanager:
+    name: "{color}{plugin}"
+    lore:
+    - "&#CFCADFTokenManager의 토큰 (파일 또는"
+    - "&#CFCADFMySQL에서)."
+    - ""
+    - "&#9A95B0<sc>상태</sc> {value}"
+    - "&#7D7893[<sc>{hint}</sc>]"
+  playerpoints:
+    name: "{color}{plugin}"
+    lore:
+    - "&#CFCADFPlayerPoints의 포인트."
+    - ""
+    - "&#9A95B0<sc>상태</sc> {value}"
+    - "&#7D7893[<sc>{hint}</sc>]"
+  coinsengine:
+    name: "{color}{plugin}"
+    lore:
+    - "&#CFCADFCoinsEngine의 토큰, 코인, 젬"
+    - "&#CFCADF화폐."
+    - ""
+    - "&#9A95B0<sc>상태</sc> {value}"
+    - "&#7D7893[<sc>{hint}</sc>]"
+  beasttokens:
+    name: "{color}{plugin}"
+    lore:
+    - "&#CFCADFBeastTokens의 토큰 (데이터베이스"
+    - "&#CFCADF또는 파일에서)."
+    - ""
+    - "&#9A95B0<sc>상태</sc> {value}"
+    - "&#7D7893[<sc>{hint}</sc>]"
+  tokenenchant:
+    name: "{color}{plugin}"
+    lore:
+    - "&#CFCADFTokenEnchant의 토큰."
+    - ""
+    - "&#9A95B0<sc>상태</sc> {value}"
+    - "&#7D7893[<sc>{hint}</sc>]"
+  gemseconomy:
+    name: "{color}{plugin}"
+    lore:
+    - "&#CFCADFGemsEconomy의 젬."
+    - ""
+    - "&#9A95B0<sc>상태</sc> {value}"
+    - "&#7D7893[<sc>{hint}</sc>]"
+  hint-ok: "클릭 – 읽어 오고 확인"
+  hint-no: "이 서버에 없어요"
+
+economy:
+  title: "<sc>오늘의 경제</sc>"
+  today: "오늘"
+  week: "이번 주"
+  info:
+    name: "{color!}{period} 수익"
+    lore:
+    - "&#CFCADF서버가 플레이어에게 만들어 준 토큰:"
+    - "&#CFCADF드롭, 플레이 시간, 미션, 투표 등."
+    - "&#CFCADF구매, 송금, 관리자 명령어는"
+    - "&#CFCADF수익에 들어가지 않아요."
+    - ""
+    - "&#9A95B0<sc>수익</sc> &#F4F1FF{total} 토큰"
+    - "&#9A95B0<sc>플레이어</sc> &#F4F1FF{players}"
+    - "&#9A95B0<sc>이상</sc> &#F4F1FF{strange}"
+  player:
+    name: "{color}#{place} {player}"
+    lore:
+    - ""
+    - "&#9A95B0<sc>수익</sc> &#F4F1FF{amount} 토큰"
+    - "&#7D7893[<sc>클릭 – 기록</sc>]"
+  player-odd:
+    name: "&#FF6B6B#{place} {player} ⚠"
+    lore:
+    - ""
+    - "&#CFCADF다른 사람보다 훨씬 많아요."
+    - "&#CFCADF기록을 확인해 보세요."
+    - ""
+    - "&#9A95B0<sc>수익</sc> &#FF6B6B{amount} 토큰"
+    - "&#7D7893[<sc>클릭 – 기록</sc>]"
+  empty:
+    name: "{color}아직 번 토큰이 없어요"
+    lore: []
+  show-week:
+    name: "{color}이번 주"
+    lore:
+    - "&#7D7893[<sc>클릭 – 변경</sc>]"
+  show-today:
+    name: "{color}오늘"
+    lore:
+    - "&#7D7893[<sc>클릭 – 변경</sc>]"
+need:
+  pack-lang: "&#FFB86B⚠ &#CFCADF리소스팩 (언어 파일)이 필요해요"
+  version: "&#FF6B6B✖ &#CFCADF마인크래프트 &f{version}+ 필요 &#9A95B0(이 서버: {server})"
+  paper: "&#FF6B6B✖ &#CFCADFPaper &f{version}+ 필요 &#9A95B0(이 서버: {software} {server})"
+  pack: "&#FFB86B⚠ &#CFCADF리소스팩에 그림이 필요해요"
+  fallback-toast:
+  - "&#9A95B0그때까지: 액션바에 글자로 보여요."
+  fallback-display:
+  - "&#9A95B0그때까지: 테두리 없이 떠 있는 글자로 보여요."
+  fallback-tooltip:
+  - "&#9A95B0그때까지: 기본 툴팁이에요."
+  fallback-mannequin:
+  - "&#9A95B0그때까지: 머리가 달린 갑옷 거치대예요."
+  fallback-dialog:
+  - "&#9A95B0그때까지: 상자 메뉴와 채팅 명령어예요."
+undo-confirm:
+  title: "<sc>이 줄을 취소할까요?</sc>"
+  item:
+    name: "&f{line}"
+    lore:
+    - "&#9A95B0<sc>플레이어</sc> &#F4F1FF{target}"
+    - "&#9A95B0<sc>날짜</sc> &#F4F1FF{date}"
+    - ""
+    - "&#CFCADF송금은 두 플레이어 모두 취소돼요."
+    - "&#FF6B6B한 줄은 한 번만 취소할 수 있어요."
+  confirm:
+    name: "<gradient:#FF6B6B:#FF8A65><bold>취소</bold></gradient>"
+    lore:
+    - "&#CFCADF이 토큰을 돌려주거나 되찾아요."
+    - ""
+    - "&#7D7893[<sc>클릭 – 취소</sc>]"
+  cancel:
+    name: "<gradient:#3DDC97:#7EE787><bold>그대로 두기</bold></gradient>"
+    lore:
+    - "&#CFCADF아무것도 바뀌지 않아요. 기록으로 돌아가요."
+    - ""
+    - "&#7D7893[<sc>클릭 – 뒤로</sc>]"
+
+# ---- generated: settings options
+opt-common:
+  all: "전부"
+  status: "상태"
+  current: "현재"
+  hidden: "숨김"
+  lines: "{n}줄"
+  restart: "&#FFB86B⟳ &#CFCADF다시 시작하면 적용돼요"
+  click-toggle: "클릭 – 전환"
+  click-change: "클릭 – 변경"
+  right-reset: "우클릭 – 기본값"
+  click-next: "클릭 – 다음"
+  right-previous: "우클릭 – 이전"
+  click-open: "클릭 – 열기"
+  click-do: "클릭 – 실행"
+  hint-number: "{min}부터 {max}까지의 정수"
+  hint-percent: "0부터 100까지의 퍼센트 (예: 1.5)"
+  hint-decimal: "소수점은 점으로 쓴 숫자 (예: 1.5)"
+  hint-list: "띄어쓰기로 나눈 단어, 없으면 -"
+  hint-lines: "|로 나눈 줄, 없으면 -"
+  hint-text: "새 텍스트, 비우려면 -"
+  line: "{n}줄"
+  day: "{n}일째"
+  toasts-off: "&#FFB86B⚠ &#CFCADF토스트가 꺼져 있어요: 토스트에서 켜 주세요"
+  hint-color: "#FFC83D 같은 색"
+  hint-color-list: "띄어쓰기로 나눈 색: #FFC83D #E4E4EE"
+  hint-item: "DIAMOND 같은 아이템"
+  hint-item-list: "띄어쓰기로 나눈 아이템: DIAMOND GOLD_INGOT"
+  hint-date: "2026-12-31 같은 날짜"
+  hint-duration: "30d, 2w, 12h 같은 시간"
+  hint-or-none: ", 없으면 -"
+  gone:
+    name: "{color}찾을 수 없어요"
+    lore:
+    - "&#CFCADF이 메뉴는 더 이상 없어요."
+  unit:
+    quests: "{n}개"
+    tokens: "{n} 토큰"
+    seconds: "{n}초"
+    minutes: "{n}분"
+    days: "{n}일"
+    ticks: "{n} 틱"
+    ms: "{n} ms"
+    pixels: "{n} px"
+    percent: "{n}%"
+    places: "{n}자리"
+    times: "{n}x"
+    blocks: "{n}블록"
+    xp: "{n} xp"
+    money: "{n} 돈"
+    votes: "{n}표"
+    tickets: "{n}장"
+    players: "{n}명"
+    players-one: "{n}명"
+    seasons: "{n}시즌"
+    tokens-one: "{n} 토큰"
+  choice:
+    "auto": "자동"
+    "none": "없음"
+    "space": "공백"
+    "before": "앞"
+    "after": "뒤"
+    "true": "항상"
+    "false": "안 함"
+    "strict": "엄격"
+    "simple": "단순"
+    "actionbar": "액션바"
+    "chat": "채팅"
+    "length": "일정 시간 후"
+    "weekly": "이번 주"
+    "monthly": "이번 달"
+    "date": "정해진 날"
+    "earned": "수익"
+    "balance": "잔액"
+    "balances": "처음으로"
+    "percent": "일부 유지"
+    "task": "작업"
+    "goal": "목표"
+    "challenge": "도전"
+    "columns": "열"
+    "lines": "줄"
+    "fixed": "고정"
+    "vertical": "세로"
+    "center": "항상 바라봄"
+    "full": "전체"
+    "short": "짧게"
+    "slider": "슬라이더"
+    "box": "입력칸"
+    "hide": "숨김"
+    "steve": "기본 스킨"
+    "armor-stand": "갑옷 거치대"
+    "daily": "오늘"
+    "season": "시즌"
+    "yesterday": "어제"
+    "last-week": "지난주"
+    "last-month": "지난달"
+    "yearly": "올해"
+    "last-year": "작년"
+    "alltime": "전체 기간"
+    "always": "항상"
+opt:
+  "quests":
+    name: "미션"
+    info:
+    - "토큰을 주는 일일, 주간, 시즌"
+    - "미션 (/tokens quests)."
+  "q-rotation-daily":
+    name: "동시 일일 미션 수"
+    info:
+    - "매일 켜지는 일일 미션 수,"
+    - "무작위로 골라집니다."
+  "q-rotation-weekly":
+    name: "동시 주간 미션 수"
+    info:
+    - "매주 켜지는 주간 미션 수,"
+    - "무작위로 골라집니다."
+  "q-rotation-monthly":
+    name: "동시 월간 미션 수"
+    info:
+    - "매달 켜지는 월간 미션 수,"
+    - "무작위로 골라집니다."
+  "quest-list":
+    name: "모든 미션"
+    info:
+    - "미션을 열어 바꾸거나"
+    - "새로 만드세요."
+  "q-new":
+    name: "새 미션"
+    info:
+    - "짧은 id(영문, 숫자, - 와 _)를"
+    - "물어보고 미션을 만듭니다."
+  "q-one":
+    name: "미션"
+    info:
+    - "플레이어가 할 일, 횟수,"
+    - "받는 보상."
+  "q-name":
+    name: "이름"
+    info:
+    - "메뉴와 채팅에 표시됩니다."
+  "q-description":
+    name: "설명"
+    info:
+    - "이름 아래의 줄."
+  "q-icon":
+    name: "아이콘"
+    info:
+    - "아이템 (DIAMOND_SWORD), head:이름"
+    - "또는 texture:<값>."
+  "q-type":
+    name: "할 일"
+    info:
+    - "처치, 파괴, 설치, 낚시,"
+    - "제작, 플레이, 투표, 획득..."
+    choice:
+      kill: "몹 처치"
+      break: "블록 파괴"
+      place: "블록 설치"
+      fish: "낚시"
+      craft: "아이템 제작"
+      play: "플레이 (분)"
+      vote: "투표"
+      earn: "토큰 획득"
+      spend: "토큰 사용"
+      buy: "상점에서 구매"
+      login: "서버 접속"
+      chat: "채팅 쓰기"
+      command: "명령어 사용"
+  "q-targets":
+    name: "대상"
+    info:
+    - "세는 몹, 블록, 아이템"
+    - "(ZOMBIE STONE). - = 아무거나."
+  "q-amount":
+    name: "횟수"
+    info:
+    - "해야 하는 횟수."
+  "q-cycle":
+    name: "반복"
+    info:
+    - "언제 다시 시작하는지."
+    choice:
+      daily: "매일"
+      weekly: "매주"
+      monthly: "매달"
+      season: "매 시즌"
+      once: "한 번만"
+  "q-tokens":
+    name: "토큰"
+    info:
+    - "주는 토큰."
+  "q-commands":
+    name: "명령어"
+    info:
+    - "완료 시 콘솔 명령어."
+    - "{player} {quest} {tokens}"
+  "q-message":
+    name: "메시지"
+    info:
+    - "완료 시 채팅 메시지."
+    - "비우면 기본 메시지."
+  "q-claim":
+    name: "보상"
+    info:
+    - "즉시 지급, 또는 메뉴에서"
+    - "클릭해 받기."
+    choice:
+      auto: "즉시 지급"
+      click: "클릭해서 받기"
+  "q-worlds":
+    name: "월드"
+    info:
+    - "이 월드에서만."
+    - "- = 어디서나."
+  "q-permission":
+    name: "권한"
+    info:
+    - "이 권한이 있는 플레이어만 봅니다."
+    - "비우면 모두."
+  "q-delete":
+    name: "미션 삭제"
+    info:
+    - "플레이어의 진행도가 사라집니다."
+  "drops":
+    name: "몹 토큰"
+    info:
+    - "몹 처치, 채굴, 농사, 낚시로"
+    - "받는 토큰 (drops.yml)."
+  "drop-mobs":
+    name: "몹"
+    info:
+    - "토큰을 주는 몹, 확률과"
+    - "개수."
+  "drop-blocks":
+    name: "블록"
+    info:
+    - "광석 등 블록을 캐면"
+    - "받는 토큰."
+  "drop-farming":
+    name: "작물"
+    info:
+    - "다 자란 작물을 수확하면"
+    - "받는 토큰."
+  "drop-fishing":
+    name: "낚시"
+    info:
+    - "무언가를 낚으면 받는 토큰."
+  "drop-one":
+    name: "드롭"
+    info:
+    - "확률과 토큰 개수."
+  "drop-chance":
+    name: "확률"
+    info:
+    - "토큰을 주는 비율"
+    - "(100 = 항상)."
+  "drop-amount":
+    name: "토큰"
+    info:
+    - "개수 (5, 또는 무작위 2-8)."
+  "drop-actions":
+    name: "동작"
+    info:
+    - "토큰을 줄 때 실행"
+    - "([ACTIONBAR] +{amount} 토큰)."
+  "drop-delete":
+    name: "삭제"
+    info:
+    - "더 이상 토큰을 주지 않습니다."
+  "drop-multipliers":
+    name: "권한별 배율"
+    info:
+    - "권한으로 토큰 증가"
+    - "(vip 1.5 = flaretokens.multiplier.vip)."
+    hint: "이름과 숫자, 쌍 사이는 쉼표: vip 1.5, mvp 2"
+  "drop-worlds":
+    name: "드롭 없는 월드"
+    info:
+    - "이 월드에서는 토큰이 없습니다."
+  "drop-spawners":
+    name: "스포너 몹 무시"
+    info:
+    - "스포너와 알에서 나온 몹은"
+    - "아무것도 주지 않습니다."
+  "drop-reasons":
+    name: "무시할 스폰 이유"
+    info:
+    - "이렇게 나온 몹은 아무것도 주지"
+    - "않습니다 (SPAWNER SPAWNER_EGG...)."
+  "drop-silk":
+    name: "섬세한 손길 무시"
+    info:
+    - "섬세한 손길로 캔 블록은"
+    - "아무것도 주지 않습니다."
+  "de-new":
+    name: "몹 추가"
+    info:
+    - "몹을 물어봅니다 (ZOMBIE, BLAZE...)."
+    hint: "ZOMBIE 같은 몹"
+  "db-new":
+    name: "블록 추가"
+    info:
+    - "블록을 물어봅니다 (COAL_ORE...)."
+  "df-new":
+    name: "작물 추가"
+    info:
+    - "작물을 물어봅니다 (WHEAT, CARROTS...)."
+  "sr-new":
+    name: "순위 추가"
+    info:
+    - "순위(4, 5...)를 물어보고"
+    - "전용 보상을 줍니다."
+  "sr-place":
+    name: "시즌 보상"
+    info:
+    - "이 순위가 시즌이 끝날 때"
+    - "받는 것."
+    place: "{n}위"
+    default: "나머지 모두"
+  "sr-tokens":
+    name: "토큰"
+    info:
+    - "이 순위의 토큰."
+  "sr-commands":
+    name: "명령어"
+    info:
+    - "우승자에게 실행할 콘솔 명령어"
+    - "(랭크, 상자...). {player} {place}"
+  "sr-message":
+    name: "메시지"
+    info:
+    - "우승자에게 보낼 채팅 메시지."
+    - "{season} {place} {reward}"
+  "sr-delete":
+    name: "순위 삭제"
+    info:
+    - "이 순위는 나머지 모두와"
+    - "같은 보상을 받습니다."
+  "cheque-material":
+    name: "수표 아이템"
+    info:
+    - "아이템 (PAPER), head:이름 또는"
+    - "[head] <텍스처 값>."
+    head: "사용자 머리"
+  "cheque-lore":
+    name: "수표 설명"
+    info:
+    - "이름 아래의 줄."
+    - "{amount_commas} {player}"
+  "playtime-ranks":
+    name: "랭크별 토큰"
+    info:
+    - "flaretokens.playtime.<랭크> 권한으로"
+    - "토큰이 늘어납니다."
+    hint: "랭크와 토큰, 쌍 사이는 쉼표: vip 15, mvp 25"
+  "admin-log":
+    name: "관리자 기록"
+    info:
+    - "관리자가 한 일을 기록합니다."
+  "interest":
+    name: "이자"
+    info:
+    - "하루에 한 번 플레이어가 잔액의 일부를"
+    - "선물로 받아요."
+  "wealth-tax":
+    name: "부유세"
+    info:
+    - "하루에 한 번 기준선을 넘는"
+    - "잔액의 일부를 걷어요."
+  "format":
+    name: "숫자 형식"
+    info:
+    - "금액을 쓰는 방법:"
+    - "1,000 · 1.000 · 1k · 100 ⛃"
+  "pay":
+    name: "송금"
+    info:
+    - "/tokens pay로 플레이어끼리"
+    - "토큰을 보내요."
+  "cheques":
+    name: "수표"
+    info:
+    - "토큰을 아이템으로 바꿔서"
+    - "주거나 거래할 수 있어요."
+  "requests":
+    name: "송금 요청"
+    info:
+    - "플레이어가 다른 사람에게 토큰을 요청하고,"
+    - "상대는 클릭해서 보내요."
+  "exchange":
+    name: "환전"
+    info:
+    - "토큰을 돈(Vault)이나 경험치로"
+    - "사고팔아요."
+  "signs":
+    name: "상점 표지판"
+    info:
+    - "첫 줄에 제목을 쓴 표지판으로"
+    - "상점을 열어요."
+  "shop-more":
+    name: "상점 추가 설정"
+    info:
+    - "명령어, 메뉴 속도,"
+    - "에디터."
+  "daily":
+    name: "일일 보상"
+    info:
+    - "하루에 한 번 토큰을 받고,"
+    - "연속으로 올수록 더 받아요."
+  "playtime":
+    name: "플레이 시간"
+    info:
+    - "플레이한 시간만큼 토큰을 받아요."
+    - "잠수(AFK)는 안 돼요."
+  "votes":
+    name: "투표"
+    info:
+    - "서버 목록(Votifier)에서 투표할 때마다"
+    - "토큰을 받아요."
+  "boosters":
+    name: "부스터"
+    info:
+    - "잠시 동안 보상이 몇 배가 돼요."
+    - "보스바로 보여 줘요."
+  "titles":
+    name: "타이틀"
+    info:
+    - "보상을 받은 뒤 화면 가운데에"
+    - "큰 글자를 보여 줘요."
+  "seasons":
+    name: "시즌"
+    info:
+    - "일정 기간마다 다시 시작하는 순위."
+    - "상위권에게 보상을 줘요."
+  "season-rewards":
+    name: "시즌 보상"
+    info:
+    - "상위 순위와 참가한 모든 사람을"
+    - "위한 토큰."
+  "bounty":
+    name: "현상금"
+    info:
+    - "플레이어에게 거는 토큰:"
+    - "처치한 사람이 가져가요."
+  "lottery":
+    name: "복권"
+    info:
+    - "플레이어가 복권을 사고,"
+    - "추첨마다 한 장이 상금을 받아요."
+  "codes":
+    name: "교환 코드"
+    info:
+    - "플레이어가 /tokens redeem으로 입력하는"
+    - "코드. 코드를 클릭하면 지워요."
+  "top":
+    name: "순위"
+    info:
+    - "가장 부자인 플레이어 메뉴와"
+    - "집계 주기."
+  "history":
+    name: "기록"
+    info:
+    - "잔액이 바뀐 모든 기록을"
+    - "/tokens history로 봐요."
+  "toasts":
+    name: "토스트"
+    info:
+    - "오른쪽 위에 뜨는 작은 창:"
+    - "달성과 이벤트 알림."
+  "tooltips":
+    name: "툴팁 스타일"
+    info:
+    - "수표 같은 아이템의 이름과"
+    - "설명을 감싸는 상자."
+  "tip-style":
+    name: "툴팁 스타일"
+    info:
+    - "상자의 색. 그림이"
+    - "이 색으로 만들어져요."
+  "dialogs":
+    name: "대화 창"
+    info:
+    - "채팅이나 상자 대신 입력칸, 슬라이더,"
+    - "버튼이 있는 창."
+  "dialog-pay":
+    name: "송금 창"
+    info:
+    - "금액 없이 /tokens pay를 쓰면"
+    - "열려요."
+  "dialog-buy":
+    name: "구매 창"
+    info:
+    - "상점에서 구매를"
+    - "확인해요."
+  "leaderboards":
+    name: "순위판"
+    info:
+    - "가장 부자인 플레이어 순위판이"
+    - "월드에 떠 있어요."
+  "podiums":
+    name: "시상대"
+    info:
+    - "상위 플레이어의 동상"
+    - "(스킨 포함)."
+  "lb-board":
+    name: "순위판"
+    info:
+    - "순위판 하나: 위치, 집계 내용,"
+    - "표시할 순위 수."
+  "pd-board":
+    name: "시상대"
+    info:
+    - "시상대 하나: 순위, 제목,"
+    - "집계 내용."
+  "lbs-look":
+    name: "순위판 외형"
+    info:
+    - "상자, 테두리, 크기, 순위판이"
+    - "도는 방식."
+  "lbs-text":
+    name: "순위판 텍스트"
+    info:
+    - "머리글, 바닥글, 각 순위를"
+    - "쓰는 방식."
+  "lbs-color":
+    name: "색과 간격"
+    info:
+    - "순위와 이름의 색,"
+    - "열 사이 간격."
+  "pds-look":
+    name: "시상대 외형"
+    info:
+    - "동상, 제목, 라벨과"
+    - "그 크기."
+  "pds-text":
+    name: "시상대 텍스트"
+    info:
+    - "동상 위의 라벨과"
+    - "그 색."
+  "auto-install":
+    name: "플러그인 설치"
+    info:
+    - "시작할 때 없는 플러그인을"
+    - "내려받아요."
+  "storage":
+    name: "저장소 설정"
+    info:
+    - "테이블과 MySQL. 데이터를 옮기려면"
+    - "저장소 옮기기를 써요."
+  "network":
+    name: "네트워크"
+    info:
+    - "같은 MySQL을 쓰는 여러 서버:"
+    - "이름과 동기화."
+  "discord":
+    name: "Discord"
+    info:
+    - "Discord 채널 메시지:"
+    - "세일, 부스터, 구매."
+  "on":
+    name: "상태"
+    info:
+    - "켜짐: 작동해요. 꺼짐:"
+    - "모두에게 꺼져요."
+  "alert-earned":
+    name: "스태프 알림"
+    info:
+    - "플레이어가 하루에 너무 많이 벌면"
+    - "스태프에게 알려요."
+  "interest-percent":
+    name: "퍼센트"
+    info:
+    - "매일 주는 잔액의"
+    - "비율."
+  "interest-max":
+    name: "하루 최대"
+    info:
+    - "하루 이자는 이 값을"
+    - "넘지 않아요. 0 = 제한 없음."
+  "interest-min":
+    name: "최소 잔액"
+    info:
+    - "이 잔액보다 적으면"
+    - "이자가 없어요."
+  "wealth-above":
+    name: "기준선"
+    info:
+    - "잔액 중 이 금액을 넘는 부분에만"
+    - "세금을 걷어요."
+  "wealth-percent":
+    name: "퍼센트"
+    info:
+    - "매일 걷는 비율."
+  "format-thousands":
+    name: "천 단위"
+    info:
+    - "천 단위 사이의 기호."
+    - "auto: 언어에 따라요."
+  "format-symbol":
+    name: "기호"
+    info:
+    - "금액 옆에 단어 대신 쓰는"
+    - "기호 (⛃). 비우면 단어."
+  "format-position":
+    name: "기호 위치"
+    info:
+    - "숫자 앞 (⛃ 100) 또는 뒤"
+    - "(100 ⛃)."
+  "format-suffixes":
+    name: "짧은 금액"
+    info:
+    - "1k, 1M, 1B... 의 글자."
+  "format-small-caps":
+    name: "작은 대문자"
+    info:
+    - "<sc>text</sc>로 쓴 글자를"
+    - "ꜱᴍᴀʟʟ ᴄᴀᴘɪᴛᴀʟꜱ로 보여 줘요."
+  "pay-offline":
+    name: "오프라인 플레이어"
+    info:
+    - "접속하지 않은 플레이어에게도"
+    - "토큰을 보낼 수 있어요."
+  "pay-min":
+    name: "최소 송금 금액"
+    info:
+    - "한 번에 보낼 수 있는"
+    - "최소 금액."
+  "pay-cooldown":
+    name: "송금 대기 시간"
+    info:
+    - "한 플레이어의 송금 사이 시간"
+    - "(초). 0 = 없음."
+  "pay-tax":
+    name: "수수료"
+    info:
+    - "송금할 때마다 떼는"
+    - "비율."
+  "pay-toggle":
+    name: "송금 거부"
+    info:
+    - "플레이어가 받는 송금을"
+    - "끌 수 있어요."
+  "cheque-min":
+    name: "최소 수표 금액"
+    info:
+    - "수표의"
+    - "최소 금액."
+  "cheque-name":
+    name: "수표 이름"
+    info:
+    - "아이템의 이름."
+  "cheque-glow":
+    name: "반짝임"
+    info:
+    - "수표가 마법 부여된 아이템처럼"
+    - "반짝여요."
+  "cheque-style":
+    name: "툴팁 스타일"
+    info:
+    - "수표의 상자: 툴팁 스타일에 있는"
+    - "스타일. 비우면 기본."
+  "request-expire":
+    name: "만료 시간"
+    info:
+    - "요청이 사라질 때까지의"
+    - "시간 (초)."
+  "exchange-buy":
+    name: "구매 가격"
+    info:
+    - "토큰 하나당 돈."
+  "exchange-sell":
+    name: "판매 가격"
+    info:
+    - "토큰 하나를 팔 때 받는 돈."
+    - "0 = 토큰을 팔 수 없어요."
+  "exchange-min":
+    name: "최소 환전 금액"
+    info:
+    - "한 번에 환전할 수 있는"
+    - "최소 금액."
+  "xp-to-tokens":
+    name: "토큰 하나의 경험치"
+    info:
+    - "토큰 하나에 필요한"
+    - "경험치. 0 = 끔."
+  "tokens-to-xp":
+    name: "토큰의 경험치"
+    info:
+    - "토큰 하나로 받는"
+    - "경험치. 0 = 끔."
+  "sign-header":
+    name: "머리글"
+    info:
+    - "상점 표지판의 첫 줄."
+  "shop-commands":
+    name: "상점 명령어"
+    info:
+    - "메인 상점을 여는"
+    - "명령어 (tokenshop)."
+  "shop-update":
+    name: "메뉴 새로고침"
+    info:
+    - "열린 메뉴를 새로고침하는 간격"
+    - "(틱, 20 = 1초)."
+  "shop-click":
+    name: "클릭 대기 시간"
+    info:
+    - "상점에서 두 번 클릭 사이의"
+    - "시간 (밀리초)."
+  "editor-toolbar":
+    name: "에디터 도구"
+    info:
+    - "게임에서 메뉴를 고칠 때"
+    - "인벤토리에 나오는 도구."
+  "web-editor":
+    name: "웹 에디터"
+    info:
+    - "/tokens web은 브라우저에서 메뉴를"
+    - "고칠 수 있는 링크를 줘요."
+  "web-minutes":
+    name: "링크 유지 시간"
+    info:
+    - "웹 에디터 링크가 작동하는"
+    - "시간 (분)."
+  "daily-rewards":
+    name: "보상"
+    info:
+    - "날마다 받는 토큰을 순서대로"
+    - "(10 15 20 또는 10-20은 무작위)."
+  "daily-repeat":
+    name: "마지막 보상 반복"
+    info:
+    - "마지막 날이 지나면 처음으로 가지 않고"
+    - "마지막 보상이 계속돼요."
+  "daily-remind":
+    name: "접속 시 알림"
+    info:
+    - "플레이어가 접속했을 때 보상을"
+    - "받을 수 있으면 알려 줘요."
+  "daily-timezone":
+    name: "시간대"
+    info:
+    - "새로운 날이 시작되는 기준 (Europe/Rome)."
+    - "비우면 서버 기준."
+  "playtime-every":
+    name: "주기"
+    info:
+    - "보상 한 번에 필요한 플레이 시간 (분)."
+  "playtime-amount":
+    name: "토큰"
+    info:
+    - "보상 한 번의 토큰 (10, 또는"
+    - "5-15는 무작위)."
+  "playtime-afk":
+    name: "잠수 판정 시간"
+    info:
+    - "움직이지 않은 시간 (분). 이 시간이 지나면"
+    - "AFK로 봐요. 0 = 끔."
+  "playtime-afk-check":
+    name: "AFK 확인 방식"
+    info:
+    - "strict: 물이나 광산 수레에서 걷는 건"
+    - "세지 않아요. simple: 세요."
+  "playtime-message":
+    name: "메시지"
+    info:
+    - "보상을 보여 주는 곳."
+  "votes-tokens":
+    name: "투표당 토큰"
+    info:
+    - "투표 한 번당 토큰 (5, 또는"
+    - "3-8은 무작위)."
+  "votes-bonus-votes":
+    name: "보너스에 필요한 투표"
+    info:
+    - "보너스를 받는 하루 투표 수."
+    - "0 = 보너스 없음."
+  "votes-bonus-tokens":
+    name: "보너스"
+    info:
+    - "일일 보너스 토큰."
+  "votes-broadcast":
+    name: "모두에게 알리기"
+    info:
+    - "누군가 투표하면"
+    - "모두에게 알려요."
+  "votes-links":
+    name: "투표 링크"
+    info:
+    - "/tokens vote로 보여 주는 링크."
+  "booster-applies":
+    name: "적용 대상"
+    info:
+    - "부스터가 늘려 주는 것:"
+    - "드롭, 일일 보상, 플레이 시간."
+  "booster-max":
+    name: "최대 배율"
+    info:
+    - "부스터가 가질 수 있는"
+    - "가장 큰 배율."
+  "booster-bar":
+    name: "보스바"
+    info:
+    - "부스터가 켜져 있는 동안"
+    - "화면 위에 나오는 바."
+  "booster-color":
+    name: "바 색"
+    info:
+    - "보스바의 색."
+  "booster-style":
+    name: "바 모양"
+    info:
+    - "하나로 이어지거나 조각으로."
+  "title-quest":
+    name: "미션 후"
+    info:
+    - "미션을 끝냈을 때의 타이틀."
+  "title-daily":
+    name: "일일 보상 후"
+    info:
+    - "일일 보상을 받았을 때의"
+    - "타이틀."
+  "title-vote":
+    name: "투표 후"
+    info:
+    - "투표한 뒤의 타이틀."
+  "title-season":
+    name: "시즌 후"
+    info:
+    - "시즌 보상의 타이틀."
+  "title-playtime":
+    name: "플레이 시간 후"
+    info:
+    - "플레이 시간 보상마다의 타이틀."
+  "title-fade-in":
+    name: "나타나기"
+    info:
+    - "나타나는 데 걸리는 틱 (20 = 1초)."
+  "title-stay":
+    name: "유지"
+    info:
+    - "화면에 머무는 틱."
+  "title-fade-out":
+    name: "사라지기"
+    info:
+    - "사라지는 데 걸리는 틱."
+  "season-name":
+    name: "이름"
+    info:
+    - "시즌의 이름 ({number})."
+  "season-mode":
+    name: "끝나는 방식"
+    info:
+    - "length: 일정 시간 후 · weekly ·"
+    - "monthly · date: 정해진 날."
+  "season-length":
+    name: "기간"
+    info:
+    - "시즌이 이어지는 시간"
+    - "(30d, 2w, 12h)."
+  "season-start":
+    name: "첫 시작일"
+    info:
+    - "첫 시즌이 시작되는 날"
+    - "(2026-12-01). 비우면 지금."
+  "season-end":
+    name: "마지막 날"
+    info:
+    - "date 모드일 때: 끝나는 날"
+    - "(2026-12-31)."
+  "season-ranking":
+    name: "순위"
+    info:
+    - "earned: 시즌 동안 번 토큰"
+    - "· balance: 마지막에 가장 부자."
+  "season-top":
+    name: "보관할 순위"
+    info:
+    - "기록에 남기는 순위 수."
+  "season-announce":
+    name: "모두에게 알리기"
+    info:
+    - "끝날 때 모두에게 알려요."
+  "season-history":
+    name: "보관할 시즌"
+    info:
+    - "기록에 남기는"
+    - "시즌 수."
+  "season-reset":
+    name: "끝날 때"
+    info:
+    - "none: 잔액 그대로 · balances:"
+    - "처음으로 · percent: 일부 유지."
+  "season-keep":
+    name: "유지할 비율"
+    info:
+    - "percent일 때: 각 잔액에서"
+    - "남기는 비율."
+  "reward-1":
+    name: "1등"
+    info:
+    - "1등의 토큰."
+  "reward-2":
+    name: "2등"
+    info:
+    - "2등의 토큰."
+  "reward-3":
+    name: "3등"
+    info:
+    - "3등의 토큰."
+  "reward-default":
+    name: "나머지 순위"
+    info:
+    - "보관할 순위까지 나머지"
+    - "순위의 토큰."
+  "participation-min":
+    name: "참가 조건"
+    info:
+    - "참가 보상을 받으려면"
+    - "시즌에 벌어야 하는 토큰."
+  "participation-tokens":
+    name: "참가 보상"
+    info:
+    - "참가한 모두에게 주는 토큰."
+    - "0 = 없음."
+  "bounty-min":
+    name: "최소 현상금"
+    info:
+    - "현상금의 최소 금액."
+  "bounty-ip":
+    name: "같은 주소"
+    info:
+    - "처치한 사람이 같은 주소(계정 두 개)면"
+    - "보상이 없어요."
+  "bounty-max":
+    name: "최대 현상금"
+    info:
+    - "현상금 한 번의 최대 금액."
+    - "0 = 제한 없음."
+  "bounty-max-total":
+    name: "한 명에게 최대"
+    info:
+    - "한 플레이어에게 걸린 전체"
+    - "토큰. 0 = 제한 없음."
+  "bounty-max-active":
+    name: "플레이어당 현상금"
+    info:
+    - "동시에 현상금을 걸 수 있는"
+    - "인원. 0 = 제한 없음."
+  "bounty-cooldown":
+    name: "현상금 사이 대기"
+    info:
+    - "같은 플레이어가 다음 현상금을"
+    - "걸 때까지의 시간."
+  "bounty-expire":
+    name: "현상금 만료"
+    info:
+    - "이 일수가 지나면 토큰이 건"
+    - "사람에게 돌아가요. 0 = 없음."
+  "bounty-tax":
+    name: "서버 몫"
+    info:
+    - "현상금마다 서버가 가져가는"
+    - "비율. 0 = 없음."
+  "bounty-online":
+    name: "온라인 플레이어만"
+    info:
+    - "서버에 있는 플레이어에게만"
+    - "걸 수 있어요."
+  "bounty-announce":
+    name: "모두에게 알림"
+    info:
+    - "새 현상금마다 서버 전체에"
+    - "채팅으로 알려요."
+  "bounty-tag":
+    name: "이름 옆 텍스트"
+    info:
+    - "%flaretokens_bounty_tag% 텍스트"
+    - "(TAB용): {amount} = 1.2k"
+  "lottery-price":
+    name: "복권 가격"
+    info:
+    - "복권 한 장의 토큰."
+  "lottery-max":
+    name: "1인당 복권 수"
+    info:
+    - "한 번의 추첨에서 한 사람이"
+    - "살 수 있는 최대 장수."
+  "lottery-times":
+    name: "추첨 시간"
+    info:
+    - "추첨하는 시간 (20:00 08:00)."
+  "lottery-players":
+    name: "최소 인원"
+    info:
+    - "추첨에 필요한 복권을 가진"
+    - "플레이어 수."
+  "lottery-pot":
+    name: "시작 상금"
+    info:
+    - "처음에 상금에 들어 있는 토큰."
+  "lottery-cut":
+    name: "운영 몫"
+    info:
+    - "우승자에게 주지 않는"
+    - "상금의 비율."
+  "lottery-draw":
+    name: "지금 추첨"
+    info:
+    - "복권을 바로 추첨해요."
+  "top-open":
+    name: "순위 열기"
+    info:
+    - "가장 부자인 플레이어 메뉴."
+  "top-size":
+    name: "순위 수"
+    info:
+    - "순위에 표시할 자리 수."
+  "top-refresh":
+    name: "집계 주기"
+    info:
+    - "순위를 집계하는"
+    - "주기 (초)."
+  "history-days":
+    name: "보관 기간"
+    info:
+    - "기록 한 줄을 보관하는 일수."
+  "history-logs":
+    name: "로그 파일"
+    info:
+    - "모든 변경이 logs/에도"
+    - "기록돼요 (하루에 파일 하나)."
+  "toast-milestones":
+    name: "달성 알림"
+    info:
+    - "잔액이 어떤 금액을 넘으면"
+    - "토스트를 보여 줘요."
+  "toast-amounts":
+    name: "금액"
+    info:
+    - "달성 알림 금액"
+    - "(1000 10000 100000)."
+  "toast-icon":
+    name: "아이콘"
+    info:
+    - "토스트에 보이는 아이템."
+  "toast-frame":
+    name: "테두리"
+    info:
+    - "task, goal: 노란 선 ·"
+    - "challenge: 보라 선."
+  "toast-text":
+    name: "텍스트"
+    info:
+    - "달성 알림 글"
+    - "({milestone} {balance})."
+  "toast-header":
+    name: "위쪽 선"
+    info:
+    - "팩 안에서 글자 위에 있는 선. 같은 테두리의"
+    - "모든 토스트가 바뀌어요."
+  "toast-header-frame":
+    name: "선을 바꿀 테두리"
+    info:
+    - "선이 바뀌는 테두리"
+    - "(기본 토스트도 포함)."
+  "toast-test":
+    name: "시험해 보기"
+    info:
+    - "달성 알림 토스트를 보여 줘요."
+  "tip-new":
+    name: "새 스타일"
+    info:
+    - "cheque를 복사해 새 이름으로 만들어요."
+  "tip-bg-top":
+    name: "배경, 위"
+    info:
+    - "위쪽 배경 색."
+  "tip-bg-bottom":
+    name: "배경, 아래"
+    info:
+    - "아래쪽 배경 색."
+  "tip-opacity":
+    name: "배경 투명도"
+    info:
+    - "100 = 불투명, 0 = 투명."
+  "tip-border-top":
+    name: "테두리, 위"
+    info:
+    - "위쪽 테두리 색."
+  "tip-border-bottom":
+    name: "테두리, 아래"
+    info:
+    - "아래쪽 테두리 색."
+  "tip-border-width":
+    name: "테두리 두께"
+    info:
+    - "1~3 픽셀."
+  "tip-inner":
+    name: "안쪽 선"
+    info:
+    - "테두리 안쪽의 가는 선."
+    - "비우면 없음."
+  "tip-inner-opacity":
+    name: "안쪽 선 투명도"
+    info:
+    - "100 = 불투명, 0 = 투명."
+  "tip-corners":
+    name: "모서리"
+    info:
+    - "각 모서리의 점."
+    - "비우면 없음."
+  "tip-delete":
+    name: "스타일 삭제"
+    info:
+    - "이 스타일을 쓰는 아이템은"
+    - "기본 상자로 돌아가요."
+  "pack-files":
+    name: "리소스팩 파일"
+    info:
+    - "그림과 zip을 다시 만들고"
+    - "위치를 알려 줘요."
+  "dialog-try":
+    name: "시험해 보기"
+    info:
+    - "송금 창을 열어 줘요."
+  "d-title":
+    name: "제목"
+    info:
+    - "창 위쪽의 제목."
+  "d-show-item":
+    name: "아이템 표시"
+    info:
+    - "툴팁이 있는 아이템을"
+    - "창에 보여 줘요."
+  "d-item-text":
+    name: "아이템 글"
+    info:
+    - "아이템 옆에 있는 줄."
+  "d-body":
+    name: "텍스트"
+    info:
+    - "창의 글 줄."
+  "d-width":
+    name: "너비"
+    info:
+    - "글과 입력칸의 너비 (픽셀)."
+  "d-player-label":
+    name: "플레이어 입력칸"
+    info:
+    - "플레이어 입력칸의 이름표."
+  "d-amount-label":
+    name: "금액"
+    info:
+    - "금액의 이름표."
+  "d-amount-input":
+    name: "금액 고르는 방식"
+    info:
+    - "slider · box: 직접 입력 · auto:"
+    - "한도까지는 슬라이더, 그 위는 입력칸."
+  "d-slider-max":
+    name: "슬라이더 최대"
+    info:
+    - "balance: 플레이어의 모든 토큰,"
+    - "또는 숫자."
+  "d-slider-step":
+    name: "슬라이더 간격"
+    info:
+    - "슬라이더 한 칸이 움직이는"
+    - "양."
+  "d-start":
+    name: "슬라이더 시작값"
+    info:
+    - "숫자, 또는 최댓값에 대한"
+    - "퍼센트 (10%)."
+  "d-yes":
+    name: "예 버튼"
+    info:
+    - "확인하는 버튼의"
+    - "글."
+  "d-yes-tooltip":
+    name: "예 버튼 설명"
+    info:
+    - "마우스를 올리면 보이는 글."
+    - "비우면 없음."
+  "d-no":
+    name: "아니요 버튼"
+    info:
+    - "뒤로 가는 버튼의"
+    - "글."
+  "d-no-tooltip":
+    name: "아니요 버튼 설명"
+    info:
+    - "마우스를 올리면 보이는 글."
+    - "비우면 없음."
+  "d-button-width":
+    name: "버튼 너비"
+    info:
+    - "버튼의 너비 (픽셀)."
+  "d-escape":
+    name: "Esc로 닫기"
+    info:
+    - "Esc 키로 창을"
+    - "닫을 수 있어요."
+  "lb-refresh":
+    name: "새로 읽는 주기"
+    info:
+    - "순위판이 순위를 읽는"
+    - "주기 (초)."
+  "lb-new":
+    name: "여기에 새 순위판"
+    info:
+    - "서 있는 곳에 바라보는 방향으로"
+    - "만들어요."
+  "board-ranking":
+    name: "순위"
+    info:
+    - "집계 내용: 잔액, 오늘,"
+    - "이번 주, 이번 달, 시즌."
+  "board-size":
+    name: "순위 수"
+    info:
+    - "보여 줄 자리 수."
+  "board-style":
+    name: "스타일"
+    info:
+    - "쓰는 스타일."
+  "board-move":
+    name: "여기로 옮기기"
+    info:
+    - "서 있는 곳으로 옮겨요."
+  "board-tp":
+    name: "그곳으로 가기"
+    info:
+    - "그곳으로 이동해요."
+  "board-delete":
+    name: "삭제"
+    info:
+    - "완전히 지워요."
+  "lb-layout":
+    name: "배치"
+    info:
+    - "columns: 반듯한 열 ·"
+    - "lines: 순위마다 가운데 한 줄."
+  "lb-scale":
+    name: "크기"
+    info:
+    - "글자 크기."
+  "lb-billboard":
+    name: "회전"
+    info:
+    - "fixed: 표지판처럼 평평하게 · vertical:"
+    - "좌우 · center: 항상."
+  "lb-background":
+    name: "배경 색"
+    info:
+    - "배경의 색."
+  "lb-opacity":
+    name: "배경 투명도"
+    info:
+    - "100 = 불투명, 0 = 투명."
+  "lb-border":
+    name: "테두리 색"
+    info:
+    - "테두리의 색."
+    - "비우면 테두리 없음."
+  "lb-border-size":
+    name: "테두리 크기"
+    info:
+    - "테두리의 픽셀 수."
+  "lb-separator":
+    name: "구분선"
+    info:
+    - "머리글 아래와 바닥글 위의 선."
+    - "비우면 없음."
+  "lb-shadow":
+    name: "글자 그림자"
+    info:
+    - "글자 아래 그림자."
+  "lb-through":
+    name: "블록 너머로 보이기"
+    info:
+    - "벽 너머로도 순위판이"
+    - "보여요."
+  "lb-range":
+    name: "보이는 거리"
+    info:
+    - "1.0 ≈ 64블록."
+  "lb-padding":
+    name: "안쪽 여백"
+    info:
+    - "글과 상자 가장자리 사이의"
+    - "픽셀."
+  "lb-header":
+    name: "머리글"
+    info:
+    - "위쪽 줄 ({ranking}"
+    - "{size} {refresh})."
+  "lb-footer":
+    name: "바닥글"
+    info:
+    - "아래쪽 줄."
+  "lb-rank":
+    name: "순위"
+    info:
+    - "순위를 쓰는 방식 (#{rank})."
+  "lb-name":
+    name: "이름"
+    info:
+    - "이름을 쓰는 방식 ({name})."
+  "lb-amount":
+    name: "금액"
+    info:
+    - "금액을 쓰는 방식"
+    - "({amount} {currency})."
+  "lb-amount-format":
+    name: "금액 형식"
+    info:
+    - "full: 12,500 · short: 12.5k"
+  "lb-empty":
+    name: "빈 자리"
+    info:
+    - "플레이어가 없는 자리에"
+    - "보여 주는 내용."
+  "lb-line":
+    name: "줄"
+    info:
+    - "배치가 lines일 때: 순위를"
+    - "쓰는 방식."
+  "lb-bold":
+    name: "순위 굵게"
+    info:
+    - "상위 순위를 굵게 써요."
+  "lb-rank-colors":
+    name: "순위 색"
+    info:
+    - "1등, 2등, 3등... 의 색."
+  "lb-other-rank":
+    name: "나머지 순위 색"
+    info:
+    - "그다음 순위의 색."
+  "lb-name-colors":
+    name: "이름 색"
+    info:
+    - "1등, 2등, 3등... 의"
+    - "이름 색."
+  "lb-other-name":
+    name: "나머지 이름 색"
+    info:
+    - "그다음 이름의 색."
+  "lb-gap-name":
+    name: "이름 앞 간격"
+    info:
+    - "순위와 이름 사이의 픽셀."
+  "lb-gap-amount":
+    name: "금액 앞 간격"
+    info:
+    - "이름과 금액 사이의 픽셀."
+  "pd-new":
+    name: "여기에 새 시상대"
+    info:
+    - "1등 자리는 서 있는 곳,"
+    - "바라보는 방향을 향해요."
+  "pd-place":
+    name: "여기에 순위 놓기"
+    info:
+    - "순위 번호를 물어보고"
+    - "서 있는 곳에 놓아요."
+  "pd-title-here":
+    name: "여기에 제목"
+    info:
+    - "서 있는 곳에 제목이 떠 있어요."
+  "pd-title-auto":
+    name: "1등 위에 제목"
+    info:
+    - "제목을 다시 1등"
+    - "위로 옮겨요."
+  "pd-statue":
+    name: "동상"
+    info:
+    - "auto: 1.21.9+에서는 마네킹 ·"
+    - "armor-stand: 항상 갑옷 거치대."
+  "pd-title":
+    name: "제목"
+    info:
+    - "시상대 위의 글."
+    - "비우면 제목 없음."
+  "pd-title-height":
+    name: "제목 높이"
+    info:
+    - "1등 자리 위의 블록 수."
+  "pd-title-scale":
+    name: "제목 크기"
+    info:
+    - "제목의 크기."
+  "pd-label-height":
+    name: "라벨 높이"
+    info:
+    - "동상 발 위의"
+    - "블록 수."
+  "pd-label-scale":
+    name: "라벨 크기"
+    info:
+    - "라벨의 크기."
+  "pd-label-background":
+    name: "라벨 배경"
+    info:
+    - "라벨 배경의"
+    - "색."
+  "pd-label-opacity":
+    name: "라벨 배경 투명도"
+    info:
+    - "100 = 불투명, 0 = 투명."
+  "pd-label-shadow":
+    name: "라벨 그림자"
+    info:
+    - "글자 아래 그림자."
+  "pd-empty":
+    name: "빈 자리"
+    info:
+    - "hide: 동상 없음 · steve:"
+    - "기본 스킨의 동상."
+  "pd-armor":
+    name: "갑옷 색"
+    info:
+    - "1등, 2등, 3등 갑옷 거치대의"
+    - "가죽 갑옷 색."
+  "pd-hands":
+    name: "손에 든 아이템"
+    info:
+    - "1등, 2등, 3등이 손에 드는"
+    - "아이템 (GOLDEN_SWORD)."
+  "pd-label-lines":
+    name: "라벨"
+    info:
+    - "각 동상 위의 줄"
+    - "({rank} {name} {amount})."
+  "pd-empty-label":
+    name: "빈 자리 라벨"
+    info:
+    - "플레이어가 없는 자리 위의"
+    - "줄."
+  "pd-rank-colors":
+    name: "순위 색"
+    info:
+    - "1등, 2등, 3등... 의 색."
+  "pd-other-rank":
+    name: "나머지 순위 색"
+    info:
+    - "그다음 순위의 색."
+  "install-papi":
+    name: "PlaceholderAPI"
+    info:
+    - "PlaceholderAPI가 없으면"
+    - "내려받아요."
+  "install-vault":
+    name: "Vault"
+    info:
+    - "Vault가 없으면 내려받아요"
+    - "(환전과 돈 가격용)."
+  "storage-table":
+    name: "테이블 이름"
+    info:
+    - "잔액 테이블의"
+    - "이름."
+  "storage-refresh":
+    name: "다시 읽는 주기"
+    info:
+    - "MySQL: 접속 중인 플레이어를 읽는"
+    - "주기 (초). 0 = 끔."
+  "mysql-host":
+    name: "MySQL 주소"
+    info:
+    - "데이터베이스의 주소."
+  "mysql-port":
+    name: "MySQL 포트"
+    info:
+    - "보통 3306."
+  "mysql-database":
+    name: "데이터베이스"
+    info:
+    - "데이터베이스의 이름."
+  "mysql-user":
+    name: "사용자"
+    info:
+    - "데이터베이스의 사용자."
+  "mysql-password":
+    name: "비밀번호"
+    info:
+    - "절대 보이지 않아요. 채팅에 쓴 내용은"
+    - "다른 사람에게 보이지 않아요."
+  "mysql-flags":
+    name: "연결 옵션"
+    info:
+    - "연결에 덧붙이는 옵션."
+  "server-name":
+    name: "서버 이름"
+    info:
+    - "네트워크에서 이 서버의"
+    - "이름. 비우면 자동."
+  "network-sync":
+    name: "동기화 주기"
+    info:
+    - "다른 서버의 변경을"
+    - "확인하는 주기 (초)."
+  "network-notify":
+    name: "플레이어에게 알리기"
+    info:
+    - "다른 서버에서 잔액이 바뀌면"
+    - "메시지를 보내요."
+  "discord-webhook":
+    name: "Webhook"
+    info:
+    - "Discord Webhook 링크."
+    - "절대 보이지 않아요."
+  "discord-name":
+    name: "보내는 사람 이름"
+    info:
+    - "Discord에서 보내는 사람의 이름."
+  "discord-color":
+    name: "색"
+    info:
+    - "메시지 옆 선의"
+    - "색."
+  "discord-sale":
+    name: "세일"
+    info:
+    - "세일이 시작될 때 보내는 메시지."
+  "discord-booster":
+    name: "부스터"
+    info:
+    - "부스터가 시작될 때 보내는 메시지."
+  "discord-min":
+    name: "구매 기준 금액"
+    info:
+    - "이 금액 이상의 구매를 보내요."
+    - "0 = 없음."
+  "stats":
+    name: "익명 통계"
+    info:
+    - "플러그인을 개선하려고 익명 숫자(버전,"
+    - "플레이어 수)를 보내요."
+  "daily-milestones":
+    name: "달성 보상"
+    info:
+    - "연속 출석의 특정 날에 받는"
+    - "추가 보상 (7일째, 30일째...)."
+  "toast-daily":
+    name: "일일 달성 알림"
+    info:
+    - "일일 보상의 어느 달성 날에"
+    - "토스트를 보여 줄지."
+  "dm-day":
+    name: "달성 보상"
+    info:
+    - "연속 출석 이 날의"
+    - "보상."
+  "dm-actions":
+    name: "보상"
+    info:
+    - "그날의 동작 ([tokens_give] 500,"
+    - "[booster] 2 1h, [message] ...)."
+  "dm-broadcast":
+    name: "모두에게 알리기"
+    info:
+    - "누군가 이 날에 도달하면"
+    - "모두에게 알려요."
+  "dm-toast":
+    name: "토스트"
+    info:
+    - "이 날에 구석에 뜨는 작은 창."
+    - "켜고 끄는 건 토스트와 같아요."
+  "dm-toast-text":
+    name: "토스트 글"
+    info:
+    - "이 날만의 토스트 글."
+    - "비우면 공통 글."
+  "dm-delete":
+    name: "달성 보상 삭제"
+    info:
+    - "이 날은 더 이상 추가 보상을"
+    - "주지 않아요."
+  "dm-new":
+    name: "새 달성 보상"
+    info:
+    - "연속 출석 날짜를 물어보고"
+    - "만들어요."
+  "toast-daily-icon":
+    name: "아이콘"
+    info:
+    - "일일 달성 알림 토스트의"
+    - "아이템."
+  "toast-daily-frame":
+    name: "테두리"
+    info:
+    - "task, goal: 노란 선 ·"
+    - "challenge: 보라 선."
+  "toast-daily-text":
+    name: "공통 글"
+    info:
+    - "토스트의 글 ({day})."
+    - "날마다 따로 정할 수도 있어요."
+  "board-columns":
+    name: "순위 묶음"
+    info:
+    - "긴 순위판을 옆으로 묶어 보여 줘요."
+    - "auto: 15위까지 1, 40위까지 2, 그 이상은 3."
+  "lb-gap-groups":
+    name: "묶음 사이 간격"
+    info:
+    - "두 순위 묶음 사이의 픽셀."
+  "lbs-new":
+    name: "새 스타일"
+    info:
+    - "default를 복사해 새 이름으로 만들어요."
+  "pds-new":
+    name: "새 스타일"
+    info:
+    - "default를 복사해 새 이름으로 만들어요."
+  "lb-style":
+    name: "스타일"
+    info:
+    - "이 스타일을 쓰는 순위판의 외형,"
+    - "글, 색."
+  "pd-style":
+    name: "스타일"
+    info:
+    - "이 스타일을 쓰는 시상대의"
+    - "외형과 글."
+  "style-copy":
+    name: "복사"
+    info:
+    - "이 스타일에서 시작하는 새 스타일."
+  "style-delete":
+    name: "스타일 삭제"
+    info:
+    - "이 스타일을 쓰는 순위판은 default로 돌아가요."
+  "tip-players":
+    name: "보는 사람"
+    info:
+    - "auto: 서버의 팩을 불러온"
+    - "플레이어 · always: 모두 (프록시)."
+  "pd-tool":
+    name: "시상대 도구"
+    info:
+    - "블록을 우클릭하면 다음 순위가"
+    - "그곳에 나를 바라보고 놓여요."
+  "pd-unplace":
+    name: "순위 빼기"
+    info:
+    - "번호를 물어보고 빼요."
+  "top-hide-zero":
+    name: "0 토큰 숨기기"
+    info:
+    - "0 토큰인 플레이어는 모든"
+    - "순위에서 빠져요."
+  "top-count-commands":
+    name: "/tokens give 포함"
+    info:
+    - "/tokens give로 준 토큰(스태프,"
+    - "상자, 투표 등)도 번 것으로 셉니다."
+  tip-try:
+    name: "시험해 보기"
+    info:
+    - "이 스타일이 적용된 종이를 줘요."
+    sample: "&#FFC83D툴팁 스타일: {style}"
+    sample-lore:
+    - "&7스타일 샘플이에요."
+    - "&7리소스팩 파일이 필요해요."
+codes:
+  code:
+    name: "{color}{code}"
+    lore:
+    - "&#9A95B0<sc>토큰</sc> &#F4F1FF{amount}"
+    - "&#9A95B0<sc>사용 횟수</sc> &#F4F1FF{uses}"
+    - "&#9A95B0<sc>남은 일수</sc> &#F4F1FF{days}"
+    - "&#9A95B0<sc>만든 사람</sc> &#F4F1FF{by}"
+    - "&#7D7893[<sc>클릭 – 삭제</sc>]"
+  new:
+    name: "{color}새 코드"
+    lore:
+    - "&#CFCADF채팅에 입력: CODE amount [uses] [days]"
+    - "&#7D7893[<sc>클릭 – 만들기</sc>]"
+delete-confirm:
+  title: "<sc>{name}을(를) 삭제할까요?</sc>"
+  confirm:
+    name: "<gradient:#FF6B6B:#FF8A65><bold>삭제</bold></gradient>"
+    lore:
+    - "&#CFCADF{name}이(가) 완전히 사라져요."
+    - ""
+    - "&#7D7893[<sc>클릭 – 삭제</sc>]"
+  cancel:
+    name: "<gradient:#3DDC97:#7EE787><bold>그대로 두기</bold></gradient>"
+    lore:
+    - "&#CFCADF아무것도 바뀌지 않아요."
+    - ""
+    - "&#7D7893[<sc>클릭 – 뒤로</sc>]"
+# ---- end of settings options
+
+# Settings → Resource pack → Drawn menus
+drawn:
+  title: "<sc>그린 메뉴</sc>"
+  versions-title: "<sc>버전</sc> &8({menu})"
+  copy-title: "<sc>그림 선택</sc> &8{menu}"
+  help:
+    name: "{color}그린 메뉴"
+    lore:
+      - "&#CFCADF모든 메뉴와 그림 (없어도 돼요)."
+      - ""
+      - "&#CFCADF클릭: 그 메뉴에서 에디터가 열려요."
+      - "&#CFCADF그림을 그리거나 고르고 Save to server,"
+      - "&#CFCADF그다음 채팅에서 [Apply]."
+      - "&#CFCADF우클릭: 이전 버전."
+      - "&#CFCADFShift + 클릭: 다른 메뉴의 그림."
+  menu:
+    name: "{color}{menu}"
+    lore:
+      - "&#9A95B0<sc>그림</sc> {state}"
+      - "&#9A95B0<sc>줄</sc> &#F4F1FF{rows}"
+      - ""
+      - "&#7D7893[<sc>클릭 – 온라인 편집</sc>]"
+      - "&#7D7893[<sc>우클릭 – 버전</sc>]"
+      - "&#7D7893[<sc>shift + 클릭 – 다른 메뉴의 그림</sc>]"
+  source:
+    name: "{color}{menu}"
+    lore:
+      - "&#9A95B0<sc>줄</sc> &#F4F1FF{rows}"
+      - ""
+      - "&#7D7893[<sc>클릭 – 이 그림 사용</sc>]"
+  version:
+    name: "{color}{when}"
+    lore:
+      - "&#9A95B0<sc>그림</sc> {state}"
+      - "&#7D7893{name}"
+      - ""
+      - "&#7D7893[<sc>클릭 – 되돌리기</sc>]"
+  state-drawn: "&#5EE08E그림 있음"
+  state-plain: "&#9A95B0없음"
+  state-newer: "&#FFB86B더 새로운 FlareCore 필요"
+  copy-none:
+    name: "{color}복사할 그림이 없어요"
+    lore:
+      - "&#CFCADF그림이 있는 다른 메뉴가 아직 없어요."
+  versions-none:
+    name: "{color}이전 버전 없음"
+    lore:
+      - "&#CFCADF에디터에서 메뉴가 바뀔 때마다"
+      - "&#CFCADF복사본이 저장돼요."
+
+adminlog:
+  title: "<sc>관리자 기록</sc>"
+  entry:
+    name: "{color}{admin} &#7D7893· &#F4F1FF{action}"
+    lore:
+      - "&#9A95B0<sc>플레이어</sc> &#F4F1FF{target}"
+      - "&#9A95B0<sc>수량</sc> &#F4F1FF{amount}"
+      - "&#9A95B0<sc>상세</sc> &#CFCADF{detail}"
+      - "&#9A95B0<sc>시간</sc> &#F4F1FF{time}"
+      - "&#9A95B0<sc>서버</sc> &#F4F1FF{server}"
+      - ""
+      - "&#7D7893[<sc>클릭 – 이 관리자만</sc>]"
+  empty:
+    name: "{color}아직 없음"
+    lore:
+      - "&#CFCADF관리자의 작업이 여기 표시됩니다:"
+      - "&#CFCADF준 토큰과 뺀 토큰, 코드, 설정."
+  filter:
+    name: "{color}필터"
+    lore:
+      - "&#9A95B0<sc>표시</sc> &#F4F1FF{filter}"
+      - "&#9A95B0<sc>관리자</sc> &#F4F1FF{admin}"
+      - "&#9A95B0<sc>항목</sc> &#F4F1FF{count}"
+      - ""
+      - "&#7D7893[<sc>클릭 – 다음 필터</sc>]"
+      - "&#7D7893[<sc>우클릭 – 모든 관리자</sc>]"
+  filters:
+    all: "전체"
+    tokens: "토큰"
+    settings: "설정과 에디터"
+    codes: "코드"
+  everyone: "모두"
+  act:
+    give: "토큰 지급"
+    remove: "토큰 차감"
+    set: "잔액 설정"
+    give-all: "모두에게 토큰 지급"
+    remove-all: "모두에게서 토큰 차감"
+    undo: "기록 한 줄 되돌림"
+    code-create: "코드 생성"
+    code-delete: "코드 삭제"
+    import: "잔액 가져오기"
+    migrate: "저장소 이동"
+    web-apply: "에디터 변경 적용"
+    web-undo: "에디터 변경 되돌림"
+    setting: "설정 변경"
+
+help:
+  players: "플레이어용"
+  admins: "스태프용"
+  placeholders: "플레이스홀더"
+  click: "클릭 – 채팅에서 복사하기"
+  chat-title: "명령어와 플레이스홀더"
+  hover-write: "클릭해서 입력"
+  hover-copy: "클릭해서 복사"
+  args:
+    player: "플레이어"
+    amount: "금액"
+    tickets: "티켓"
+    levels: "레벨"
+    shop: "상점"
+    multiplier: "배율"
+    time: "시간"
+    name: "이름"
+  d:
+    pay: "플레이어에게 토큰 보내기"
+    paytoggle: "결제 받기 또는 거절"
+    withdraw:
+    - "토큰을 수표로; 우클릭으로"
+    - "현금화"
+    request:
+    - "플레이어에게 토큰 요청,"
+    - "상대는 클릭 한 번으로 지불"
+    exchange-buy: "돈을 토큰으로"
+    exchange-sell: "토큰을 돈으로"
+    exchange-levels: "토큰을 레벨로"
+    sign:
+    - "표지판 1줄에 머리말, 2줄에 상점:"
+    - "우클릭하면 열려요"
+    shop: "상점 열기"
+    daily: "일일 보상 받기"
+    playtime:
+    - "몇 분 플레이할 때마다 토큰,"
+    - "AFK면 없음"
+    vote: "투표 링크, 투표마다 토큰"
+    booster-see: "활성 부스터 보기"
+    booster-give:
+    - "플레이어나 모두(*)에게"
+    - "부스터 시작"
+    season: "지금 시즌과 우승자"
+    bounty-place:
+    - "플레이어 머리에 토큰을 걸기:"
+    - "처치한 사람이 가져가요"
+    bounty-list: "가장 큰 현상금"
+    bounty-show: "한 플레이어의 현상금"
+    lottery-open: "상금과 내 티켓"
+    lottery-buy: "티켓 사기"
+    top: "가장 부유한 플레이어"
+    history: "받은 토큰과 쓴 토큰"
+    lb-create: "여기에 떠 있는 순위표"
+  p:
+    daily_streak: "연속 일수"
+    daily_ready: "받을 수 있음 또는 받음"
+    daily_time: "다음 보상까지 시간"
+    playtime_next: "다음 토큰까지 분"
+    booster: "플레이어 배율"
+    booster_time: "부스터 남은 시간"
+    booster_global: "모두의 배율"
+    booster_global_time: "모두의 남은 시간"
+    bounty_tag:
+    - "TAB이나 이름용: ☠ 1.2k,"
+    - "현상금이 없으면 비어 있음"
+    bounty: "플레이어의 현상금"
+    bounty_formatted: "같은 값, 짧게 (1.2k)"
+    bounties: "현상금이 있는 플레이어 수"
+    bounty_top_1_name: "최대 현상금: 이름 (1, 2, 3...)"
+    bounty_top_1_amount: "최대 현상금: 토큰"
+    position: "순위"
+    top_1_name: "가장 부유한 플레이어 (1, 2, 3...)"
+    top_1_tokens: "그 플레이어의 토큰"
+    top_weekly_1_name:
+    - "이번 주 1위 (daily,"
+    - "monthly도 가능)"
+    tokens: "잔액"
+    tokens_formatted: "짧은 잔액 (1.2k)"
+    tokens_commas: "구분 기호가 있는 잔액"
+
+# Settings > Players > Manage a player
+players:
+  title: "<sc>플레이어</sc> &#8C8C8C{player}"
+  online: "&#5EE08E접속 중 &#7D7893· {server}"
+  offline: "&#9A95B0오프라인"
+  booster-hint: "배율과 시간, 예: 2 1h"
+  head:
+    name: "{color}{player}"
+    lore:
+    - "&#9A95B0<sc>토큰</sc> &#F4F1FF{tokens}"
+    - "&#9A95B0<sc>상태</sc> {state}"
+    - "&#9A95B0<sc>기록</sc> &#F4F1FF{history}"
+    - "&#9A95B0<sc>일일 연속</sc> &#F4F1FF{streak}"
+    - "&#9A95B0<sc>현상금</sc> &#F4F1FF{bounty}"
+    - "&#9A95B0<sc>부스터</sc> &#F4F1FF{booster}"
+  give:
+    name: "{color}토큰 주기"
+    lore:
+    - "&#CFCADF{player}에게 토큰을 추가합니다."
+    - ""
+    - "&#7D7893[<sc>클릭 – 수량 입력</sc>]"
+  take:
+    name: "{color}토큰 빼기"
+    lore:
+    - "&#CFCADF{player}에게서 토큰을 뺍니다."
+    - ""
+    - "&#7D7893[<sc>클릭 – 수량 입력</sc>]"
+  set:
+    name: "{color}잔액 설정"
+    lore:
+    - "&#CFCADF잔액이 입력한 수량과"
+    - "&#CFCADF정확히 같아집니다."
+    - ""
+    - "&#9A95B0<sc>현재</sc> &#F4F1FF{tokens}"
+    - "&#7D7893[<sc>클릭 – 수량 입력</sc>]"
+  history:
+    name: "{color}기록"
+    lore:
+    - "&#CFCADF받고 쓴 모든 토큰."
+    - ""
+    - "&#9A95B0<sc>항목</sc> &#F4F1FF{history}"
+    - "&#7D7893[<sc>클릭 – 열기</sc>]"
+  booster:
+    name: "{color}개인 부스터"
+    lore:
+    - "&#CFCADF{player}만 토큰이 늘어납니다."
+    - ""
+    - "&#9A95B0<sc>현재</sc> &#F4F1FF{booster}"
+    - "&#7D7893[<sc>클릭 – 주기</sc>] [<sc>우클릭 – 멈추기</sc>]"
+  bounty:
+    name: "{color}현상금"
+    lore:
+    - "&#CFCADF{player}의 현상금을 없앱니다:"
+    - "&#CFCADF토큰은 건 사람에게 돌아갑니다."
+    - ""
+    - "&#9A95B0<sc>걸린 금액</sc> &#F4F1FF{bounty}"
+    - "&#7D7893[<sc>클릭 – 없애기</sc>]"
+  daily:
+    name: "{color}일일 연속"
+    lore:
+    - "&#CFCADF연속 기록이 1일차로 돌아가고"
+    - "&#CFCADF오늘 보상을 다시 받을 수 있습니다."
+    - ""
+    - "&#9A95B0<sc>현재</sc> &#F4F1FF{streak}"
+    - "&#7D7893[<sc>클릭 – 초기화</sc>]"
+  limits:
+    name: "{color}구매 제한"
+    lore:
+    - "&#CFCADF{player}가 플레이어별 제한이 있는"
+    - "&#CFCADF상품을 다시 살 수 있습니다."
+    - ""
+    - "&#7D7893[<sc>클릭 – 초기화</sc>]"
+  quests:
+    name: "{color}미션"
+    lore:
+    - "&#CFCADF{player}의 모든 미션이"
+    - "&#CFCADF0부터 다시 시작됩니다."
+    - ""
+    - "&#7D7893[<sc>클릭 – 초기화</sc>]"
+  refresh:
+    name: "{color}새로고침"
+    lore:
+    - "&#CFCADF데이터를 다시 읽습니다."
+    - ""
+    - "&#7D7893[<sc>클릭 – 새로고침</sc>]"
+  bounty-confirm:
+    title: "<sc>확실한가요?</sc>"
+    confirm:
+      name: "<gradient:#FF6B6B:#FF8A65><bold>확인</bold></gradient>"
+      lore:
+      - "&#CFCADF{player}의 현상금이 사라지고"
+      - "&#CFCADF토큰이 돌아갑니다."
+      - ""
+      - "&#7D7893[<sc>클릭 – 확인</sc>]"
+    cancel:
+      name: "<gradient:#3DDC97:#7EE787><bold>취소</bold></gradient>"
+      lore:
+      - "&#CFCADF아무것도 바뀌지 않습니다."
+      - ""
+      - "&#7D7893[<sc>클릭 – 뒤로</sc>]"
+  daily-confirm:
+    title: "<sc>확실한가요?</sc>"
+    confirm:
+      name: "<gradient:#FF6B6B:#FF8A65><bold>확인</bold></gradient>"
+      lore:
+      - "&#CFCADF{player}의 일일 연속이"
+      - "&#CFCADF1일차로 돌아갑니다."
+      - ""
+      - "&#7D7893[<sc>클릭 – 확인</sc>]"
+    cancel:
+      name: "<gradient:#3DDC97:#7EE787><bold>취소</bold></gradient>"
+      lore:
+      - "&#CFCADF아무것도 바뀌지 않습니다."
+      - ""
+      - "&#7D7893[<sc>클릭 – 뒤로</sc>]"
+  limits-confirm:
+    title: "<sc>확실한가요?</sc>"
+    confirm:
+      name: "<gradient:#FF6B6B:#FF8A65><bold>확인</bold></gradient>"
+      lore:
+      - "&#CFCADF{player}의 구매 제한이"
+      - "&#CFCADF다시 시작됩니다."
+      - ""
+      - "&#7D7893[<sc>클릭 – 확인</sc>]"
+    cancel:
+      name: "<gradient:#3DDC97:#7EE787><bold>취소</bold></gradient>"
+      lore:
+      - "&#CFCADF아무것도 바뀌지 않습니다."
+      - ""
+      - "&#7D7893[<sc>클릭 – 뒤로</sc>]"
+  quests-confirm:
+    title: "<sc>확실한가요?</sc>"
+    confirm:
+      name: "<gradient:#FF6B6B:#FF8A65><bold>확인</bold></gradient>"
+      lore:
+      - "&#CFCADF{player}의 미션이"
+      - "&#CFCADF0부터 다시 시작됩니다."
+      - ""
+      - "&#7D7893[<sc>클릭 – 확인</sc>]"
+    cancel:
+      name: "<gradient:#3DDC97:#7EE787><bold>취소</bold></gradient>"
+      lore:
+      - "&#CFCADF아무것도 바뀌지 않습니다."
+      - ""
+      - "&#7D7893[<sc>클릭 – 뒤로</sc>]"
+  pick:
+    name: "플레이어 관리"
+    info:
+    - "접속 중인 플레이어를 클릭하거나,"
+    - "한 번이라도 접속한 사람을 찾으세요."
+    player:
+      name: "{color}{player}"
+      lore:
+      - "&#9A95B0<sc>토큰</sc> &#F4F1FF{tokens}"
+      - ""
+      - "&#7D7893[<sc>클릭 – 열기</sc>]"
+    nobody:
+      name: "{color}접속 중인 사람 없음"
+      lore:
+      - "&#CFCADF이름으로 플레이어를 찾으세요."
+    search:
+      name: "{color}플레이어 찾기"
+      lore:
+      - "&#CFCADF한 번이라도 접속한 모든 플레이어."
+      - ""
+      - "&#7D7893[<sc>클릭 – 이름 입력</sc>]"

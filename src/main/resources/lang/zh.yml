@@ -1,0 +1,790 @@
+#  Flare Tokens · lang/zh.yml · chat messages (menu texts are in menus/ and shops/)
+#  One line or a list of lines   ·   "" or [] = off   ·   {prefix} = the prefix below
+#
+#  ── Format ──────────────────────────────────────────────
+#  Colors    &a &c &e &f &7 ...   &l bold  &o italic  &n underline
+#  Hex       "&#b57bffText"   Gradient "<gradient:#8e2de2:#c471f5>Text</gradient>"
+#  Click     "<click:run_command:'/tokens'>Text</click>"   Hover "<hover:show_text:'Text'>Text</hover>"
+#  Every message also understands PlaceholderAPI placeholders.
+
+prefix: "<gradient:#8e2de2:#c471f5><bold>TOKENS</bold></gradient> &7» &7"
+
+general:
+  player-offline: "{prefix}&f{target} &7不在线。"
+  no-permission: "{prefix}&c你没有权限这样做。"
+  players-only: "{prefix}&c只有玩家可以使用此命令。"
+  player-not-found: "{prefix}&f{target} &7从未进入过服务器。"
+  invalid-amount: "{prefix}&f{input} &7不是有效的数量。"
+  unknown-command: "{prefix}&7未知命令。<click:run_command:'/{label} help'><hover:show_text:'&7点击查看命令'>&#b57bff/{label} help</hover></click>"
+  reloaded: "{prefix}&7文件已重新加载 &8(&7{shops} 个商店&8)&7。"
+  config-broken: "{prefix}&cconfig.yml 有错误 &7(请查看控制台)：未重新加载任何内容。请修复文件后执行 /tokens reload。"
+  menus-reset-warn: "{prefix}&7这会用新样式替换默认菜单 (&ftokens, top, history, confirm&7) 和商店 (&fmain, ranks, items&7)。当前文件会先被保存。输入 &f/tokens menus reset confirm &7继续。"
+  menus-reset-done: "{prefix}&7菜单已重置。旧文件已保存在 &f{folder}&7。"
+  menus-reset-failed: "{prefix}&c无法重置菜单：&7{error}"
+  everyone: "所有人"
+  cancelled: "{prefix}&7其他插件阻止了此更改。"
+  wait: "{prefix}&7请稍等片刻再重试。"
+
+# Shown when a player writes /tokens
+balance:
+  self: "{prefix}&7你有 &#b57bff{tokens_commas} &7个代币。"
+  other: "{prefix}&f{target} &7有 &#b57bff{amount_commas} &7个代币。"
+  hint: "{prefix}<click:run_command:'/{label} help'><hover:show_text:'&7点击查看命令'>&7命令：&#b57bff/{label} help</hover></click>"
+
+first-join: "{prefix}&7欢迎！你获得了 &#b57bff{amount_commas} &7个代币。"
+
+help:
+  # Only the commands the player can use are shown. Lines are clickable.
+  header:
+    - ""
+    - " <gradient:#8e2de2:#c471f5>FLARE TOKENS</gradient> &7v{version}"
+    - ""
+  # only for the staff (who has a staff command): a short note with the link to the wiki
+  admin:
+    - " &7服务器的代币经济：奖励、商店、排行榜等等。"
+    - " &7一切都在 &f/{label} settings&7 中设置，每个选项的说明见 <click:open_url:'https://tmstudio.dev/wiki/flaretokens'><hover:show_text:'&7点击打开 Wiki'>&#b57bff&nWiki</hover></click>&7."
+    - ""
+  sections:
+    mine: " &#B57BFF▍ &#E9DDFF&l你的代币"
+    earn: " &#B57BFF▍ &#E9DDFF&l赚取代币"
+    use: " &#B57BFF▍ &#E9DDFF&l使用代币"
+    balances: " &#FFC83D▍ &#FFE7A8&l余额"
+    events: " &#FFC83D▍ &#FFE7A8&l加成、促销和兑换码"
+    visuals: " &#FFC83D▍ &#FFE7A8&l排行榜和视觉"
+    server: " &#FFC83D▍ &#FFE7A8&l服务器"
+  staff: " &#5F5A70━━━━━━━━ &#FFC83D&l管理 &#5F5A70━━━━━━━━"
+  lines:
+    leaderboard: " <click:suggest_command:'/{label} leaderboard '><hover:show_text:'&7点击输入'>&#b57bff/{label} leaderboard &7<create|move|ranking|size|columns|style|delete|list> <name></hover></click> &7- 悬浮排行榜"
+    podium: " <click:suggest_command:'/{label} podium '><hover:show_text:'&7点击输入'>&#b57bff/{label} podium &7<create|place|unplace|tool|title|delete> <name></hover></click> &7- 带雕像的领奖台"
+    toast: " <click:suggest_command:'/{label} toast '><hover:show_text:'&7点击输入'>&#b57bff/{label} toast &7<player> [ITEM] <text></hover></click> &7- 试一下提示弹窗"
+    pack: " <click:suggest_command:'/{label} pack '><hover:show_text:'&7点击输入'>&#b57bff/{label} pack</hover></click> &7- 资源包文件和 SHA-1"
+    balance: " <click:suggest_command:'/{label} balance '><hover:show_text:'&7点击输入'>&#b57bff/{label} balance &7[player]</hover></click> &7- 查看余额"
+    pay: " <click:suggest_command:'/{label} pay '><hover:show_text:'&7点击输入'>&#b57bff/{label} pay &7<player> <amount></hover></click> &7- 发送代币"
+    daily: " <click:run_command:'/{label} daily'><hover:show_text:'&7点击领取'>&#b57bff/{label} daily</hover></click> &7- 每日奖励"
+    exchange: " <click:run_command:'/{label} exchange'><hover:show_text:'&7点击查看价格'>&#b57bff/{label} exchange &7<buy|sell> <amount></hover></click> &7- 金钱或等级 <-> 代币"
+    booster-status: " <click:run_command:'/{label} booster'><hover:show_text:'&7点击查看'>&#b57bff/{label} booster</hover></click> &7- 生效中的代币加成"
+    booster: " <click:suggest_command:'/{label} booster '><hover:show_text:'&7点击输入'>&#b57bff/{label} booster &7<multiplier> <time> [player|*] | stop</hover></click> &7- 代币加成"
+    paytoggle: " <click:run_command:'/{label} paytoggle'><hover:show_text:'&7点击切换'>&#b57bff/{label} paytoggle</hover></click> &7- 接受或拒绝付款"
+    withdraw: " <click:suggest_command:'/{label} withdraw '><hover:show_text:'&7点击输入'>&#b57bff/{label} withdraw &7<amount></hover></click> &7- 将代币兑换为支票"
+    menu: " <click:run_command:'/{label} menu'><hover:show_text:'&7点击打开'>&#b57bff/{label} menu</hover></click> &7- 你的代币菜单"
+    quests: " <click:run_command:'/{label} quests'><hover:show_text:'&7点击打开'>&#b57bff/{label} quests</hover></click> &7- 可获得代币的任务"
+    season: " <click:run_command:'/{label} season'><hover:show_text:'&7点击查看'>&#b57bff/{label} season</hover></click> &7- 当前赛季和获奖者"
+    shop: " <click:run_command:'/{label} shop'><hover:show_text:'&7点击打开'>&#b57bff/{label} shop &7[shop]</hover></click> &7- 打开商店"
+    top: " <click:run_command:'/{label} top'><hover:show_text:'&7点击打开'>&#b57bff/{label} top &7[ranking]</hover></click> &7- 最富有的玩家"
+    vote: " <click:run_command:'/{label} vote'><hover:show_text:'&7点击查看'>&#b57bff/{label} vote</hover></click> &7- 投票链接"
+    redeem: " <click:suggest_command:'/{label} redeem '><hover:show_text:'&7点击输入'>&#b57bff/{label} redeem &7<code></hover></click> &7- 用兑换码领取代币"
+    request: " <click:suggest_command:'/{label} request '><hover:show_text:'&7点击输入'>&#b57bff/{label} request &7<player> <amount></hover></click> &7- 向玩家索要代币"
+    bounty: " <click:suggest_command:'/{label} bounty '><hover:show_text:'&7点击输入'>&#b57bff/{label} bounty &7[player] [amount]</hover></click> &7- 玩家悬赏"
+    lottery: " <click:run_command:'/{label} lottery'><hover:show_text:'&7点击打开'>&#b57bff/{label} lottery &7[buy <tickets>]</hover></click> &7- 抽奖"
+    code: " <click:suggest_command:'/{label} code '><hover:show_text:'&7点击输入'>&#b57bff/{label} code &7<create|delete|list></hover></click> &7- 兑换码"
+    history: " <click:run_command:'/{label} history'><hover:show_text:'&7点击打开'>&#b57bff/{label} history &7[player]</hover></click> &7- 获得和花费的代币"
+    give: " <click:suggest_command:'/{label} give '><hover:show_text:'&7点击输入'>&#b57bff/{label} give &7<player|*> <amount> [-s]</hover></click> &7- 发放代币"
+    remove: " <click:suggest_command:'/{label} remove '><hover:show_text:'&7点击输入'>&#b57bff/{label} remove &7<player|*> <amount> [-s]</hover></click> &7- 扣除代币"
+    set: " <click:suggest_command:'/{label} set '><hover:show_text:'&7点击输入'>&#b57bff/{label} set &7<player> <amount> [-s]</hover></click> &7- 设置余额"
+    sale: " <click:suggest_command:'/{label} sale '><hover:show_text:'&7点击输入'>&#b57bff/{label} sale &7<percent> <time> [shop] | stop</hover></click> &7- 限时促销"
+    settings: " <click:run_command:'/{label} settings'><hover:show_text:'&7点击打开'>&#b57bff/{label} settings</hover></click> &7- 在一个菜单中管理所有选项"
+    editor: " <click:run_command:'/{label} editor'><hover:show_text:'&7点击打开'>&#b57bff/{label} editor &7[menu]</hover></click> &7- 在游戏内编辑菜单和商店 &8(也可用 /{label} layout)"
+    web: " <click:run_command:'/{label} web'><hover:show_text:'&7点击打开网页编辑器'>&#b57bff/{label} web</hover></click> &7- 在网站上编辑菜单和商店"
+    reload: " <click:run_command:'/{label} reload'><hover:show_text:'&7点击重新加载'>&#b57bff/{label} reload</hover></click> &7- 重新加载文件"
+    import: " <click:suggest_command:'/{label} import '><hover:show_text:'&7点击输入'>&#b57bff/{label} import &7<plugin|file></hover></click> &7- 从其他插件导入余额"
+    migrate: " <click:suggest_command:'/{label} migrate '><hover:show_text:'&7点击输入'>&#b57bff/{label} migrate &7<yaml|sqlite|mysql></hover></click> &7- 复制所有余额"
+    version: " <click:run_command:'/{label} about'><hover:show_text:'&7点击打开'>&#b57bff/{label} about</hover></click> &7- 插件信息和更新"
+  footer:
+    - " &7-s = 静默（玩家不会收到消息）"
+    - ""
+
+usage:
+  import: "{prefix}&7用法：&#b57bff/{label} import <tokenmanager|playerpoints|coinsengine|beasttokens|tokenenchant|gemseconomy|file <file>>"
+  balance: "{prefix}&7用法：&#b57bff/{label} balance [player]"
+  pay: "{prefix}&7用法：&#b57bff/{label} pay <player> <amount>"
+  withdraw: "{prefix}&7用法：&#b57bff/{label} withdraw <amount>"
+  give: "{prefix}&7用法：&#b57bff/{label} give <player|*> <amount> [-s]"
+  remove: "{prefix}&7用法：&#b57bff/{label} remove <player|*> <amount> [-s]"
+  set: "{prefix}&7用法：&#b57bff/{label} set <player> <amount> [-s]"
+  migrate: "{prefix}&7用法：&#b57bff/{label} migrate <yaml|sqlite|mysql>"
+  history: "{prefix}&7用法：&#b57bff/{label} history <player> [page]"
+
+admin:
+  give: "{prefix}&7已给予 &#b57bff{amount_commas} &7个代币给 &f{target}&7。&8({tokens_after})"
+  give-all: "{prefix}&7已给予 &f{count} &7名在线玩家各 &#b57bff{amount_commas} &7个代币。"
+  remove: "{prefix}&7已从 &f{target} &7扣除 &#b57bff{amount_commas} &7个代币。&8({tokens_after})"
+  remove-all: "{prefix}&7已从 &f{count} &7名在线玩家各扣除 &#b57bff{amount_commas} &7个代币。"
+  set: "{prefix}&7将 &f{target} &7的余额设为 &#b57bff{amount_commas}&7。"
+  migrate-start: "{prefix}&7正在将所有余额复制到 &f{target}&7..."
+  migrate-done: "{prefix}&7已将 &#b57bff{count} &7个账户复制到 &f{target}&7。请将 storage.type 设为 &f{target} &7并重启以使用。"
+  migrate-same: "{prefix}&7当前存储已经是 &f{target}&7。"
+  migrate-error: "{prefix}&c无法复制余额：&7{error}"
+
+# Messages to the player whose balance changed
+received:
+  give: "{prefix}&7你获得了 &#b57bff{amount_commas} &7个代币。"
+  remove: "{prefix}&#b57bff{amount_commas} &7个代币已从你的余额中扣除。"
+  set: "{prefix}&7你的余额现在是 &#b57bff{amount_commas} &7个代币。"
+  # At the join: payments and votes that arrived while the player was offline
+  offline: "{prefix}&7你离开期间获得了 &#b57bff{amount_commas} &7个代币 &8(&7共 {count} 次&8)&7。"
+
+pay:
+  disabled: "{prefix}&7付款已关闭。"
+  sent: "{prefix}&7你向 &f{target} &7发送了 &#b57bff{amount_commas} &7个代币。"
+  received: "{prefix}&f{player} &7向你发送了 &#b57bff{amount_commas} &7个代币。"
+  self: "{prefix}&7你不能向自己付款。"
+  not-enough: "{prefix}&7你没有 &#b57bff{amount_commas} &7个代币 &8(&7你有 {tokens_commas}&8)&7。"
+  min: "{prefix}&7最少可发送 &#b57bff{min} &7个代币。"
+  offline: "{prefix}&f{target} &7不在线。"
+  cooldown: "{prefix}&7请等待 &f{seconds}秒 &7后再付款。"
+  # Shown to the sender when pay.tax-percent is above 0
+  tax: "{prefix}&7税款：&#b57bff{tax_commas} &7个代币 &8({percent}%)&7，&f{target} &7收到 &#b57bff{received_commas}&7。"
+  blocked: "{prefix}&f{target} &7目前不接受付款。"
+
+# /tokens daily
+daily:
+  claimed: "{prefix}&7每日奖励：&#b57bff+{amount_commas} 个代币 &8(&7第 &f{streak} 天&8)&7。明天：&#b57bff{next}&7。"
+  boosted: "{prefix}&7已应用 &f{multiplier}x &7加成 &8(&7原本为 {base}&8)&7。"
+  already: "{prefix}&7你今天已经领取过了。下次奖励在 &f{time} &7后。"
+  reminder: "{prefix}&7你的每日奖励已就绪 &8(&7第 &f{day} 天&8)&7：<click:run_command:'/{label} daily'><hover:show_text:'&7点击领取'>&#b57bff/{label} daily</hover></click>"
+  disabled: "{prefix}&7此服务器已关闭每日奖励。"
+  # config.yml daily.milestones.<day>.broadcast
+  milestone-broadcast: "{prefix}&f{player} &7已连续 &#b57bff{day} 天 &7领取每日奖励！"
+  error: "{prefix}&7暂时无法读取你的奖励，请稍后重试。"
+  # %flaretokens_daily_ready%
+  placeholder-ready: "可领取"
+  placeholder-claimed: "已领取"
+
+# Tokens for time played ({prefix} is left out in the action bar)
+playtime:
+  reward: "{prefix}&#b57bff+{amount_commas} 个代币 &7（游玩 {minutes} 分钟）"
+
+# /tokens exchange
+exchange:
+  info-buy: "{prefix}&7购买代币：每个 &f{price}&7。<click:suggest_command:'/{label} exchange buy '><hover:show_text:'&7点击输入'>&#b57bff/{label} exchange buy <amount></hover></click>"
+  info-sell: "{prefix}&7出售代币：每个 &f{price}&7。<click:suggest_command:'/{label} exchange sell '><hover:show_text:'&7点击输入'>&#b57bff/{label} exchange sell <amount|all></hover></click>"
+  bought: "{prefix}&7你花费 &f{money} &7购买了 &#b57bff{amount_commas} 个代币&7。"
+  sold: "{prefix}&7你出售了 &#b57bff{amount_commas} 个代币&7，获得 &f{money}&7。"
+  not-enough-money: "{prefix}&7购买 &#b57bff{amount_commas} 个代币 &7需要 &f{money}&7。"
+  min: "{prefix}&7最少可兑换 &#b57bff{min} &7个代币。"
+  buy-off: "{prefix}&7购买代币已关闭。"
+  sell-off: "{prefix}&7出售代币已关闭。"
+  usage: "{prefix}&7用法：&#b57bff/{label} exchange <buy|sell> <amount> &7或 &#b57bff/{label} exchange <xp|levels> <levels>"
+  disabled: "{prefix}&7此服务器已关闭兑换。"
+  no-economy: "{prefix}&7兑换需要 Vault 和一个经济插件。"
+  failed: "{prefix}&7经济插件未接受付款，你的代币已退回。"
+  info-xp: "{prefix}&7出售等级：每级 &#b57bff{tokens} 个代币&7。<click:suggest_command:'/{label} exchange xp '><hover:show_text:'&7点击输入'>&#b57bff/{label} exchange xp <levels|all></hover></click>"
+  info-levels: "{prefix}&7购买等级：每级 &#b57bff{tokens} 个代币&7。<click:suggest_command:'/{label} exchange levels '><hover:show_text:'&7点击输入'>&#b57bff/{label} exchange levels <levels></hover></click>"
+  sold-xp: "{prefix}&7你出售了 &f{levels} 级&7，获得 &#b57bff{amount_commas} 个代币&7。"
+  bought-xp: "{prefix}&7你购买了 &f{levels} 级&7，花费 &#b57bff{amount_commas} 个代币&7。"
+  not-enough-xp: "{prefix}&7你没有 &f{levels} 级&7。"
+  xp-off: "{prefix}&7出售等级已关闭。"
+  levels-off: "{prefix}&7购买等级已关闭。"
+
+# Token boosters
+booster:
+  started: "{prefix}&a&l加成！&f{multiplier}x 代币 &7全体玩家持续 &f{time}&7！"
+  ended: "{prefix}&7代币加成已结束。"
+  personal: "{prefix}&7你获得了 &f{multiplier}x &7代币加成，持续 &f{time}&7！"
+  personal-ended: "{prefix}&7你的代币加成已结束。"
+  status-global: "{prefix}&7全体加成：&f{multiplier}x&7，&f{time} &7后结束。"
+  status-personal: "{prefix}&7你的加成：&f{multiplier}x&7，&f{time} &7后结束。"
+  none: "{prefix}&7目前没有生效的加成。"
+  given: "{prefix}&7已给予 &f{target} &7一个 &f{multiplier}x &7加成，时长 &f{time}&7。"
+  cleared: "{prefix}&7已移除 &f{target} &7的加成。"
+  usage: "{prefix}&7用法：&#b57bff/{label} booster <multiplier> <time> [player|*] &7(最高 {max}x，时间：30m、1h、1d) 或 &#b57bff/{label} booster stop [player|*]"
+  disabled: "{prefix}&7此服务器已关闭加成。"
+  # Boss bar while a booster is active (config.yml booster.bossbar)
+  bossbar-global: "&#b57bff&l{multiplier}x 代币 &7全体玩家 &8· &f{time}"
+  bossbar-personal: "&#b57bff&l{multiplier}x 代币 &8· &f{time}"
+  ask: "{prefix}&7请输入面向所有人的加成 &f倍数 &7和 &f时间 &7(例如 &f2 1h&7)。"
+  stronger-active: "{prefix}&7已有更强的加成生效中 (&f{multiplier}x&7，还剩 &f{time}&7)。请先停止它：&#b57bff/{label} booster stop"
+
+# Tokens for votes (config.yml votes)
+votes:
+  thanks: "{prefix}&7感谢投票！&#b57bff+{amount_commas} 个代币&7。"
+  bonus: "{prefix}&7今日已投 {votes} 票：额外 &#b57bff+{amount_commas} 个代币&7！"
+  broadcast: "{prefix}&f{player} &7投票并获得了 &#b57bff{amount_commas} &7个代币。&8(/tokens vote)"
+  links-header: "{prefix}&7为服务器投票即可获得代币："
+  no-links: "{prefix}&7还没有投票链接。"
+
+# Shop signs (config.yml signs). {shop} = shop name
+signs:
+  line-1: "&#8E2DE2&l[Tokens]"
+  line-2: "{shop}"
+  line-3: "&7右键点击"
+  line-4: "&7打开"
+  created: "{prefix}&7已创建 &f{shop} &7的商店告示牌。"
+  unknown-shop: "{prefix}&7不存在名为 &f{shop} &7的商店。"
+
+# /tokens import <plugin>|file <file>
+import:
+  reading: "{prefix}&7正在读取余额..."
+  found: "{prefix}&7在 &f{source} &7中找到 &f{count} &7条余额 (&#b57bff{total} 个代币&7)。它们会覆盖这些玩家的 FlareTokens 余额。要执行导入：<click:suggest_command:'{command}'><hover:show_text:'&7点击输入'>&#b57bff{command}</hover></click>"
+  start: "{prefix}&7正在导入 &f{count} &7条余额..."
+  done: "{prefix}&a已从 &f{source}&a 导入 &f{count} &a条余额 (&#b57bff{total} 个代币&a)。"
+  empty: "{prefix}&7在 &f{source} &7中没有找到余额。"
+  unknown-names: "{prefix}&7有 {count} 名玩家只有名字且从未进入过本服务器，已跳过：&f{names}"
+  error: "{prefix}&c无法导入：&f{error}"
+  usage: "{prefix}&7用法：&#b57bff/{label} import <tokenmanager|playerpoints|coinsengine|beasttokens|tokenenchant|gemseconomy> &7或 &#b57bff/{label} import file <OtherPlugin/file.yml>"
+
+# Discord messages (config.yml discord). **bold** works, colors are removed.
+discord:
+  sale: "代币商店所有商品 **{percent}% 折扣**，持续 **{time}**！"
+  sale-shop: "**{shop}** 商店 **{percent}% 折扣**，持续 **{time}**！"
+  booster: "全体玩家 **{multiplier}x 代币**，持续 **{time}**！"
+  purchase: "**{player}** 花费 **{price} 个代币** 购买了 **{product}**。"
+
+# /tokens paytoggle (only when pay.allow-toggle is true in config.yml)
+paytoggle:
+  refused: "{prefix}&7你已不再接受付款。&8(使用 /{label} paytoggle 重新开启)"
+  accepted: "{prefix}&7你已重新接受付款。"
+  disabled: "{prefix}&7此服务器已关闭该选项。"
+  error: "{prefix}&7暂时无法更改，请稍后重试。"
+
+withdraw:
+  disabled: "{prefix}&7支票已关闭。"
+  done: "{prefix}&7你将 &#b57bff{amount_commas} &7个代币兑换为支票。"
+  not-enough: "{prefix}&7你没有 &#b57bff{amount_commas} &7个代币。"
+  min: "{prefix}&7最少可提取 &#b57bff{min} &7个代币。"
+  inventory-full: "{prefix}&7你的背包需要一个空位。"
+  redeemed: "{prefix}&7你兑现了 &#b57bff{amount_commas} &7个代币。"
+  creative: "{prefix}&7创造模式下无法使用支票。"
+  used: "{prefix}&7这张支票已被兑现。"
+  invalid: "{prefix}&7这张支票无效。"
+  error: "{prefix}&7暂时无法验证支票，请稍后重试。"
+
+# /tokens top in chat. PlaceholderAPI placeholders in "line" are of the player of that line,
+# e.g. a rank before the name: " &#b57bff#{position} %luckperms_prefix%&f{name} &7- {amount_commas}"
+# Titles in the middle of the screen (config.yml "titles"). Leave title and subtitle empty ("") to hide one of them.
+titles:
+  quest:
+    title: "&#b57bff+{tokens} 代币"
+    subtitle: "&7任务完成：&f{quest}"
+  daily:
+    title: "&#b57bff+{amount_commas} 代币"
+    subtitle: "&7每日奖励 &8· &7连续 &f{streak}"
+  vote:
+    title: "&#b57bff+{amount_commas} 代币"
+    subtitle: "&7感谢投票！"
+  season:
+    title: "&#b57bff+{reward} 代币"
+    subtitle: "&7名次 &f#{place} &7于 &f{season}"
+  playtime:
+    title: "&#b57bff+{amount_commas} 代币"
+    subtitle: "&7感谢你在服务器的游玩时间"
+quests:
+  not-enabled: "{prefix}&7任务已关闭。管理员可以在 &f/{label} settings&7 > 奖励 > 任务 中开启。"
+  none: "{prefix}&7今天没有任务。稍后再来看看吧！"
+  header:
+    - ""
+    - " <gradient:#8e2de2:#c471f5><bold>任务</bold></gradient>"
+  line: " &7▪ &f{quest} &8- &7{progress}/{amount} &8(&#b57bff+{tokens}&8) &8· &7{time}"
+  line-ready: " <click:run_command:'/{label} quests claim {id}'><hover:show_text:'&7点击领取'>&a✔ &f{quest} &8- &a点击领取 &8(&#b57bff+{tokens}&8)</hover></click>"
+  line-claimed: " &8✔ &7{quest} &8- 已完成"
+  ready: "{prefix}&7任务 &f{quest} &7已完成！使用 &f/tokens quests &7领取奖励。"
+  done: "{prefix}&7任务 &f{quest} &7已完成：&#b57bff+{tokens} &7代币！"
+  cannot-claim: "{prefix}&7你现在无法领取该任务的奖励。"
+seasons:
+  not-enabled: "{prefix}&7赛季已关闭。管理员可在 &f/{label} settings &7中开启。"
+  info:
+    - ""
+    - " <gradient:#8e2de2:#c471f5><bold>{season}</bold></gradient> &7剩余 &f{time}"
+    - " &7你的排名：&f{place} &7，已获得 &f{amount} &7代币"
+    - " <click:run_command:'/{label} season top'><hover:show_text:'&7点击打开'>&#b57bff/{label} season top</hover></click> &7- 排行榜"
+    - " <click:run_command:'/{label} season history'><hover:show_text:'&7点击查看'>&#b57bff/{label} season history</hover></click> &7- 往期获奖者"
+    - ""
+  ended:
+    - ""
+    - " <gradient:#8e2de2:#c471f5><bold>{season}</bold></gradient> &7已结束！&f{next} &7现在开始。"
+  winner: " &#b57bff#{place} &f{player} &7- {amount} 代币"
+  reward: "{prefix}&7你在 &f{season} &7中获得第 &f#{place} &7名：&f{reward} 代币&7。"
+  history-header: "{prefix}&7获奖者 &f{season}"
+  history-line: " &#b57bff#{place} &f{player} &7- {amount}"
+  history-none: "{prefix}&7存档中还没有赛季记录。"
+  ending: "{prefix}&7正在结束赛季..."
+
+top:
+  period-alltime: " &7&f累计&7获得"
+  period-last-year: " &7&f去年&7获得"
+  period-yearly: " &7&f今年&7获得"
+  period-last-month: " &7&f上个月&7获得"
+  period-last-week: " &7&f上周&7获得"
+  period-yesterday: " &7&f昨天&7获得"
+  header:
+    - ""
+    - " <gradient:#8e2de2:#c471f5><bold>代币排行</bold></gradient>"
+    - ""
+  line: " &#b57bff#{position} &f{name} &7- {amount_commas}"
+  empty: " &7还没有人拥有代币。"
+  footer: ""
+  # /tokens top daily | weekly | monthly (tokens earned in that time), shown above the list
+  period-season: " &7获得于 &f{season}"
+  period-daily: " &f今日&7获得"
+  period-weekly: " &f本周&7获得"
+  period-monthly: " &f本月&7获得"
+
+shop:
+  disabled: "{prefix}&7商店已关闭。"
+  not-found: "{prefix}&7不存在名为 &f{shop} &7的商店。"
+  requirements: "{prefix}&7你目前无法打开此商店。"
+  not-enough: "{prefix}&7需要 &#b57bff{price} &7个代币 &8(&7还差 {missing}&8)&7。"
+  not-enough-money: "{prefix}&7购买需要 &#b57bff{price}&7。"
+  opened-for: "{prefix}&7已为 &f{target} &7打开 &f{shop}&7。"
+  bought: "{prefix}&7你花费 &#b57bff{price} &7个代币购买了 {product}&7。"
+  no-permission-item: "{prefix}&7你无法购买 {product}&7。"
+  limit-reached: "{prefix}&7你暂时无法再次购买 {product}&7。"
+  sold-out: "{prefix}{product} &7已售罄。"
+  price-changed: "{prefix}&7{product} &7的价格已变化：请重新确认。"
+  error: "{prefix}&c出了点问题，请稍后重试。"
+
+# /tokens about (also /tokens version): plugin info for admins
+about:
+  header:
+    - ""
+    - " <gradient:#8e2de2:#c471f5>FLARE TOKENS</gradient>"
+  checking: " &7正在检查更新..."
+  # first line, depends on the update check
+  latest: " &7插件版本：&a{version} &8- &a已是最新版本！"
+  outdated: " &7插件版本：&c{version} &8- &c&l已过期！ &7请更新到 &#b57bff{latest} <click:open_url:'{url}'><hover:show_text:'&7点击打开下载页面'>&#b57bff&n[下载]</hover></click>"
+  failed: " &7插件版本：&f{version} &8- &7暂时无法检查更新"
+  check-off: " &7插件版本：&f{version} &8- &7更新检查已关闭"
+  info:
+    - " &7服务器版本：&f{minecraft} &8({server})"
+    - " &7Java：&f{java} &8| &7存储：&f{storage}"
+    - " &7更新提醒：{notifier}"
+    - " &7插件挂钩：{hooks}"
+    - " &7权限：<click:run_command:'/{label} about permissions'><hover:show_text:'&7点击查看所有权限'>&#b57bff&n[显示列表]</hover></click>"
+  notifier-on: "&atrue"
+  notifier-off: "&cfalse"
+  # {hook} = name of the plugin; hooked = installed and in use, missing = not installed
+  hooked: "&a{hook}"
+  missing: "&8{hook}"
+  separator: "&7, "
+  permissions:
+    header:
+      - ""
+      - " <gradient:#8e2de2:#c471f5>FLARE TOKENS</gradient> &7权限"
+    line: " <click:copy_to_clipboard:'{permission}'><hover:show_text:'&7点击复制'>&#b57bff{permission}</hover></click> &8- &7{description} &8({default})"
+    # who has it without a permissions plugin
+    everyone: "everyone"
+    op: "op"
+    not-op: "not op"
+    nobody: "nobody"
+
+# Sent to admins (flaretokens.admin) when they join and a new version is out
+update:
+  available: "{prefix}&7FlareTokens &#b57bff{latest} &7已发布 &8(&7你的版本 {version}&8)&7。<click:open_url:'{url}'><hover:show_text:'&7点击打开下载页面'>&#b57bff&n[下载]</hover></click>"
+
+drops:
+  # Default message of drops.yml (when a mob has no "actions")
+  received: "&#b57bff+{amount} 个代币"
+
+history:
+  header:
+    - ""
+    - " <gradient:#8e2de2:#c471f5><bold>历史记录</bold></gradient> &7- &f{target} &8(&7第 {page} 页&8)"
+  line: " &8{date} &#b57bff{sign}{amount} &7→ &f{balance} &8· &7{cause} &8({server})"
+  empty: " &7这里什么都没有。"
+
+# Timed sales (/tokens sale). {percent} {time} {shop}
+sale:
+  started: "{prefix}&a&l促销！&f-{percent}% &7{shop} &7持续 &f{time}&7！"
+  ended: "{prefix}&7促销已结束。"
+  every-shop: "所有商店"
+  status: "{prefix}&7促销：&f-{percent}% &7{shop}&7，&f{time} &7后结束。"
+  none: "{prefix}&7目前没有促销。"
+  usage: "{prefix}&7用法：&#b57bff/{label} sale <percent> <time> [shop] &7(时间：30m、2h、1d) 或 &#b57bff/{label} sale stop"
+  ask: "{prefix}&7请在聊天中输入 &f<percent> <time> [shop]&7，例如 &f20 2h&7。"
+
+# "Write it in chat" of the admin menus
+input:
+  hint: "{prefix}<click:suggest_command:'{current}'><hover:show_text:'&7点击输入'>&8[&7当前：&f{current}&8]</hover></click> &7输入 <click:run_command:'/flaretokens input cancel'><hover:show_text:'&7点击取消'>&f&ncancel</hover></click> &7返回。"
+  hint-empty: "{prefix}&7输入 <click:run_command:'/flaretokens input cancel'><hover:show_text:'&7点击取消'>&f&ncancel</hover></click> &7返回。"
+  cancelled: "{prefix}&7已取消。"
+
+editor:
+  editing: "{prefix}&7正在编辑 &f{menu}&7：移动物品，&fShift + 右键 &7点击格子打开选择面板，&fShift + 左键 &7点击物品设置商品。关闭菜单即可保存。"
+  saved: "{prefix}&7已保存 &f{menu}&7。"
+  admin-only-on: "{prefix}&7现在只有管理员能看到。"
+  admin-only-off: "{prefix}&7现在所有人都能看到。"
+  ask-price: "{prefix}&7请输入 &f价格 &7(代币数量)。"
+  ask-dynamic-range: "{prefix}&7输入占原价百分比的&f最低价和最高价&7（例如 &f50 200&7）。"
+  ask-dynamic-demand: "{prefix}&7输入&f每次购买涨价 %&7和&f每 10 分钟降价 %&7（例如 &f3 2&7）。"
+  ask-dynamic-swing: "{prefix}&7输入价格上下浮动的百分比（例如 &f20&7）。"
+  ask-limit: "{prefix}&7请输入 &f每位玩家 &7最多可购买的次数 (0 = 不限)。"
+  ask-stock: "{prefix}&7请输入 &f全服 &7的库存数量 (0 = 无库存)。"
+  ask-permission: "{prefix}&7请输入购买所需的 &f权限 &7(none = 所有人)。"
+  ask-name: "{prefix}&7请输入物品的 &f名称 &7(支持颜色和渐变)。"
+  ask-command: "{prefix}&7请输入购买时执行的 &f控制台命令 &7({player} {uuid})。"
+  ask-new-menu: "{prefix}&7请输入新菜单的 &f名称 &7(字母、数字、- 和 _)。"
+  new-menu: "{prefix}&7已创建 &fshops/{menu}.yml&7。用 &#b57bff/tokens shop {menu}&7 打开，或从其他菜单链接到它。"
+  new-menu-taken: "{prefix}&f{menu} &7不是有效名称，或已被使用。"
+  product-created: "{prefix}&7已创建价格为 &#b57bff{price} &7个代币的商品：买家将获得与此完全相同的物品。"
+  empty-hand: "{prefix}&7请先将物品拿在手中。"
+  delete-shift: "{prefix}&7按住 Shift 点击即可删除。"
+  deleted: "{prefix}&7已删除 &f{item}&7。"
+  broken: "{prefix}&cmenus/{menu}.yml 有错误 &7(请查看控制台)：请修复文件并执行 /tokens reload，然后再编辑。"
+  editing-tools: "{prefix}&7正在编辑 &f{menu}&7。你的物品是安全的，关闭编辑器后会归还。&f左键 &7移动物品，&f右键 &7选择物品或空格：可做的操作会出现在你的背包中。"
+  toolbar-failed: "{prefix}&c无法安全保存你的背包，因此编辑器将不带工具打开 &7（请查看控制台）。"
+  inventory-back: "{prefix}&7你打开菜单编辑器之前的物品已回到你的背包。"
+  tools-help: "{prefix}&f左键 &7拿起菜单中的物品并移动。&f右键物品&7：用背包中的工具修改、复制或删除它。&f右键空格&7：添加按钮、文字、玻璃或你的物品。&f撤销 &7撤回一次修改，&f保存并关闭 &7结束。"
+  ask-lore: "{prefix}&7输入&f描述&7：用 &f| &7分隔各行，或输入 &f- &7表示无。"
+  ask-material: "{prefix}&7输入&f材料&7（例如 &fDIAMOND&7 或 &fhead:Notch&7）。"
+  bad-material: "{prefix}&f{input} &7不是这个服务器的材料。"
+  ask-action: "{prefix}&7输入要添加的&f动作&7（例如 &f[console] say hi&7），或输入 &f- &7全部移除。"
+  bad-action: "{prefix}&7动作以方括号中的类型开头，例如 &f[player] spawn&7。"
+  ask-button-command: "{prefix}&7输入玩家执行的&f命令&7（例如 &fspawn&7）。"
+  ask-button-message: "{prefix}&7输入按钮发送的&f消息&7。"
+
+settings:
+  ask-player: "{prefix}&7输入玩家的&f名字&7。"
+  ask-player-give: "{prefix}&7输入要&f给予 &f{player} &7的代币数量。"
+  ask-player-remove: "{prefix}&7输入要从 &f{player} &f扣除&7的代币数量。"
+  ask-player-set: "{prefix}&7输入 &f{player} &7的新&f余额&7。"
+  ask-booster: "{prefix}&7输入 &f{player} &7的加成&f倍率&7和&f时间&7（例如 2 1h）。"
+  ask-quest: "{prefix}&7输入新任务的简短 &fid&7（字母、数字、- 和 _）。"
+  ask-mob: "{prefix}&7输入&f生物&7（例如 ZOMBIE、BLAZE、WARDEN）。"
+  ask-block: "{prefix}&7输入&f方块&7（例如 COAL_ORE、DIAMOND_ORE）。"
+  ask-crop: "{prefix}&7输入&f作物&7（例如 WHEAT、CARROTS、MELON）。"
+  ask-season-place: "{prefix}&7输入获得单独奖励的&f名次&7（4、5…）。"
+  ask-map: "{prefix}&7输入 &f{option}&7：{hint}。无则输入 &f-&7。"
+  pack-setup-step: " &8› &7{step}"
+  pack-setup-start: "{prefix}&7正在设置绘制菜单的资源包..."
+  ask-day: "{prefix}&7请输入连续天数 (7, 14, 30...)。"
+  ask-option: "{prefix}&7请输入 &f{option}&7 的新值 ({hint})。"
+  option-invalid: "{prefix}&c“{input}”在这里无效：&7{hint}。"
+  ask-style-name: "{prefix}&7请输入新样式的名称 (字母、数字、- 和 _)。"
+  ask-board-name: "{prefix}&7请输入新排行榜的名称 (字母、数字、- 和 _)。它会建在你站的位置。"
+  ask-podium-name: "{prefix}&7请输入新领奖台的名称 (字母、数字、- 和 _)。第一名就在你站的位置。"
+  ask-place: "{prefix}&7请输入名次的数字 (1, 2, 3...)。它会放在你站的位置。"
+  ask-code: "{prefix}&7请输入兑换码：&fCODE amount [uses] [days]&7 (例如 SUMMER 500 100 7)。"
+  name-bad: "{prefix}&c“{input}”不是有效的名称：只能用字母、数字、- 和 _。"
+  dialog-off: "{prefix}&7此服务器无法打开对话窗口，或者已关闭。"
+  skins-help:
+    head: "{prefix}&f菜单皮肤 &7- 需要的东西："
+    core-missing: "&8 • &7把 &fFlareCore.jar &7放进 &fplugins &7文件夹并重启。它免费，所有 Flare 插件共用。"
+    core-disabled: "&8 • &fFlareCore &7已安装但已停用：请在控制台查看原因。"
+    core-old: "&8 • &7请更新 &fFlareCore.jar&7：这个版本的 FlareTokens 需要更新的版本。"
+    core-error: "&8 • &fFlareCore &7没有响应：请查看服务器启动时的控制台。"
+    switch-off: "&8 • &7打开 &f菜单皮肤 &7(点击这个按钮)。"
+    pack-problem: "&8 • &7在 &fplugins/FlareCore/config.yml&7 中：{problem}"
+    all-set: "&8 • &a一切就绪。&7玩家的客户端加载资源包后就能看到绘制的菜单。"
+    player: "&8 • &7每位玩家用 &f/flare skin on&7、&foff &7或 &fauto &7选择。&8(\"on\" 是玩家自己的说法：服务器无法检查不是它发送的资源包。)"
+  # settings > Resource pack > Guide and editor
+  pack-guide: "{prefix}&7指南: <click:open_url:'https://tmstudio.dev/wiki/flaretokens/menu-skins'><hover:show_text:'&7点击打开'>&#b57bff&ntmstudio.dev/wiki/flaretokens/menu-skins</hover></click> &8| &7编辑器: <click:run_command:'/tokens web'><hover:show_text:'&7点击获取你的链接'>&#b57bff/tokens web</hover></click>"
+  changed: "{prefix}&f{option} &7现为 {value}&7。"
+  ask-first-join: "{prefix}&7请输入 &f首次进入 &7时给予的代币数量。"
+  ask-sound: "{prefix}&7输入&f音效名称&7（例如 &fENTITY_PLAYER_LEVELUP&7），输入 &f-&7 表示无音效。"
+  ask-aliases: "{prefix}&7输入&f额外的指令名称&7，用空格分隔（例如 &fcoins gems&7）。"
+  ask-currency: "{prefix}&7输入&f货币名称 &7（例如 &fCoins&7）。"
+  ask-currency-one: "{prefix}&7输入&f单数 &7的名称（例如 &fCoin&7）。"
+  ask-prefix: "{prefix}&7输入聊天消息的新&f前缀 &7。支持颜色代码。"
+  ask-title: "{prefix}&7输入帮助中显示的新&f标题 &7。"
+  ask-import: "{prefix}&7输入要导入的内容：&ftokenmanager&7、&fplayerpoints &7或&f文件名&7。"
+  ask-migrate: "{prefix}&7输入要迁移到的存储方式：&fyaml&7、&fsqlite &7或 &fmysql&7。"
+  ask-reset: "{prefix}&7这将替换默认菜单和商店（会先保存你的文件）。输入 &fconfirm &7继续。"
+  aliases-bad: "{prefix}&c指令名称只能包含字母、数字、- 和 _。"
+  ask-pay-min: "{prefix}&7请输入 /tokens pay 的 &f最低 &7金额。"
+  ask-max-balance: "{prefix}&7请输入&f最大余额&7 (0 = 不限制)。"
+  ask-earn-limit: "{prefix}&7请输入玩家每天&f最多可获得&7的代币数 (0 = 不限制)。"
+  ask-pay-limit: "{prefix}&7请输入玩家每天&f最多可发送&7的代币数 (0 = 不限制)。"
+  ask-interest: "{prefix}&7请输入每天的&f利息&7百分比 (例如 1 或 0.5)。"
+  ask-wealth-percent: "{prefix}&7请输入每天的&f财富税&7百分比 (例如 1)。"
+  ask-wealth-above: "{prefix}&7请输入余额&f超过多少&7才收财富税。"
+  ask-ticket-price: "{prefix}&7请输入抽奖券的&f价格&7。"
+  ask-pay-cooldown: "{prefix}&7请输入两次付款之间的 &f秒数&7。"
+  ask-confirm-above: "{prefix}&7价格 &f不低于 &7此数值的商品需要确认 (0 = 仅限 confirm: true)。"
+  ask-history-days: "{prefix}&7请输入历史记录保留的 &f天数 &7(0 = 永久)。"
+  ask-main-shop: "{prefix}&7请输入 /tokens shop 打开的 &f商店&7。"
+  ask-playtime-minutes: "{prefix}&7请输入在线玩家每隔多少 &f分钟 &7获得一次在线时长奖励。"
+  ask-exchange-buy: "{prefix}&7请输入购买 1 个代币所需的 &f金钱 &7(0 = 关闭购买)。"
+  ask-discord-min: "{prefix}&7商店购买达到至少这么多 &f代币 &7时会发送到 Discord (0 = 关闭)。"
+  core-install:
+    # settings > Menu skins, shift click: FlareCore downloaded from tmstudio.dev and started
+    confirm: "{prefix}&7这会从 &ftmstudio.dev &7下载 &fFlareCore &7到 plugins 文件夹并启动它。15 秒内&f再次 Shift+点击&7以继续。"
+    confirm-update: "{prefix}&7这会从 &ftmstudio.dev &7下载新的 &fFlareCore&7。下次重启后生效。15 秒内&f再次 Shift+点击&7以继续。"
+    starting: "{prefix}&7正在下载 FlareCore..."
+    started: "{prefix}&aFlareCore {version} 已安装并运行。&7无需重启。"
+    restart: "{prefix}&aFlareCore {version} 已下载。&7重启服务器后即可使用。"
+    not-available: "{prefix}&7网站目前没有可下载的 FlareCore。请从 &ftmstudio.dev &7获取并放入 plugins 文件夹。"
+    failed: "{prefix}&c无法下载 FlareCore。&7没有任何改动；原因见控制台。"
+    busy: "{prefix}&7FlareCore 已在下载中。"
+
+skin:
+  # /tokens skin: sends the player to /flare skin (FlareCore), where he turns drawn menus on or off for himself
+  no-core: "{prefix}&7这个服务器没有绘制的菜单。"
+
+web:
+  skins-turned-on: "{prefix}&7绘制菜单之前是关闭的，现在已开启。"
+  pictures-no-core: "{prefix}&7菜单已保存，但图片要送到玩家那里，需要 &fFlareCore 1.2 &7或更新版本。"
+  pictures-sent: "{prefix}&7图片已放进资源包：在线玩家现在就会收到。"
+  change-pictures: "&8 + &f{file} &7绘制菜单的图片"
+  change-pictures-too-big: "&8 ! &c{file} &7张图片被略过：太大（每张最多 2 MB，总共 16 MB）"
+  # /tokens web: the menus and shops in Menucraft, the menu editor on editor.tmstudio.dev
+  disabled: "{prefix}&7网页编辑器已关闭 &8(config.yml 中的 web-editor.enabled)&7。"
+  usage: "{prefix}&7用法：&#b57bff/{label} web &8| &#b57bff/{label} web apply <代码> &8| &#b57bff/{label} web close"
+  usage-apply: "{prefix}&7用 &fSave to server &7的代码执行 &#b57bff/{label} web apply <代码>&7。加上 &#b57bff force &7可替换在你的链接之后被服务器修改的文件。"
+  opening: "{prefix}&7正在打开网页编辑器..."
+  link: "{prefix}&7你的编辑器已就绪，有效 &f{time}&7：<click:open_url:'{link}'><hover:show_text:'&7点击打开'>&#b57bff&n{link}</hover></click>"
+  link-console: "{prefix}&7你的编辑器已就绪，有效 &f{time}&7：&f{link}"
+  no-session: "{prefix}&7没有打开的编辑器。请先使用 &#b57bff/{label} web&7。"
+  fetching: "{prefix}&7正在获取你的改动..."
+  bad-code: "{prefix}&7这个代码无效，或来自其他编辑器。请再次使用 &fSave to server&7。"
+  changes-header: "{prefix}&7来自编辑器的改动 &8(&f{count}&8)&7："
+  change-new: "  &a+ &f{file} &8新文件"
+  change-changed: "  &e~ &f{file} &8已修改"
+  change-bad: "  &c✖ &f{file} &8未使用：&7{reason}"
+  change-conflict: "  &6! &f{file} &8在你的链接之后被服务器修改：&7未使用"
+  change-glyph: "  &e~ &f{file} &8它的图片已被其他菜单使用：&7已分配一个空闲的。请重新下载资源包。"
+  conflicts: "{prefix}&6在你创建链接之后，服务器上有 &f{count} &6个文件被修改 &8(游戏内、手动或其他管理员)&7。它们保持原样，没有丢失任何东西。用 &#b57bff/{label} web &7创建新链接，或仍要替换：&#b57bff/{label} web apply {code} force"
+  changes-same: "{prefix}&7与服务器上的文件没有不同。"
+  nothing-good: "{prefix}&7没有可应用的内容。"
+  confirm: "{prefix}&7应用 &f{count} &7个文件？<click:run_command:'/{label} web confirm'><hover:show_text:'&7会先做备份'>&a[应用]</hover></click> <click:run_command:'/{label} web cancel'><hover:show_text:'&7不会有改动'>&c[取消]</hover></click>"
+  nothing-pending: "{prefix}&7没有等待应用的内容。"
+  try-hint: "{prefix}&7想先看看吗？ <click:run_command:'/{label} web try'><hover:show_text:'&7只有你能看到，不会保存任何东西'>&e[试用]</hover></click>"
+  try-player: "{prefix}&7只有游戏中的玩家才能试用。"
+  try-sending: "{prefix}&7正在为你单独制作带新图片的资源包..."
+  try-no-pack: "{prefix}&7无法显示新图片（{reason}）：菜单会用旧图片打开。"
+  trying: "{prefix}&7现在只有你能看到。 <click:run_command:'/{label} web confirm'><hover:show_text:'&7会先做备份'>&a[应用]</hover></click> <click:run_command:'/{label} web cancel'><hover:show_text:'&7不会有改动'>&c[取消]</hover></click>"
+  try-failed: "{prefix}&c这个菜单无法试用打开。应用后即可看到。"
+  cancelled: "{prefix}&7已取消。没有任何改动。"
+  applied: "{prefix}&a已应用 &8(&f{count} &7个文件，备份 &f{backup}&8)&7。撤销：&#b57bff/tokens web undo&7。"
+  failed: "{prefix}&c没有成功：&7{error}"
+  undone: "{prefix}&7上一次应用已撤销。"
+  nothing-undo: "{prefix}&7没有可撤销的内容。"
+  error-network: "{prefix}&c网站没有响应。请稍后再试。"
+  error-busy: "{prefix}&c打开的编辑器太多。请稍后再试。"
+  error-large: "{prefix}&c菜单太大，编辑器无法处理。"
+  error-refused: "{prefix}&c网站没有接受这些文件。"
+  closed: "{prefix}&7编辑器链接已关闭。"
+  nothing-close: "{prefix}&7没有打开的编辑器链接。"
+  cooldown: "{prefix}&7请等待 &f{time} 秒 &7后再打开。"
+
+# Maximum balance, daily limits, interest and wealth tax (config.yml economy)
+economy:
+  alert: "{prefix}&c⚠ &f{player} &7今天获得了 &f{amount} 代币 &7(超过 {line})。请查看其历史记录。"
+  max-reached: "{prefix}&7你已达到最大余额 &f{max} 代币&7。"
+  earn-limit: "{prefix}&7你今天获得的代币已达上限 (&f{limit}&7)。明天再来吧！"
+  pay-limit: "{prefix}&7每天最多可发送 &f{limit} 代币&7。今天还剩：&f{left}&7。"
+  receiver-full: "{prefix}&f{target} &7无法接收这么多：最大余额为 &f{max} 代币&7。"
+  cheque-full: "{prefix}&7这张支票放不下：最大余额为 &f{max} 代币&7。"
+  interest: "{prefix}&a今日利息：&f+{amount} 代币 &a({percent}%)。"
+  wealth-tax: "{prefix}&7今日财富税：&f-{amount} 代币 &7(超过 {above} 部分的 {percent}%)。"
+
+# Undo a history line (admins, history menu)
+undo:
+  hint: "&#7D7893[<sc>shift + 右键 – 撤销</sc>]"
+  confirm: "{prefix}&7撤销 &f{line}&7？请在 10 秒内再次 Shift + 右键点击它。"
+  done: "{prefix}&a已为 &f{target}&a 撤销：&f{line}"
+  already: "{prefix}&7这一行已经撤销过了。"
+  error: "{prefix}&c无法撤销：请再试一次。"
+  other: "{prefix}&7对 &f{target}&7 也一样：&f{amount}"
+  other-missing: "{prefix}&7找不到另一位玩家 (&f{target}&7)：只撤销了这一边。"
+
+codes:
+  exists: "{prefix}&c兑换码 &f{code} &c已存在：&7请先删除它 (&f/{label} code delete {code}&7) 或换一个名称。"
+  redeem-usage: "{prefix}&7用法：&#b57bff/{label} redeem <code>"
+  slow: "{prefix}&7请稍等片刻，再试其他兑换码。"
+  unknown: "{prefix}&7这个兑换码不存在。"
+  expired: "{prefix}&7这个兑换码已过期。"
+  already: "{prefix}&7你已经用过这个兑换码了。"
+  used-up: "{prefix}&7这个兑换码已被太多玩家使用。"
+  redeemed: "{prefix}&a已兑换 &f{code}&a：&f+{amount} 代币&a！"
+  usage: "{prefix}&7用法：&#b57bff/{label} code create <CODE> <amount> [uses] [days]&7、&#b57bff/{label} code delete <CODE> &7或 &#b57bff/{label} code list"
+  created: "{prefix}&a已创建兑换码 &f{code}&a：&f{amount} 代币&a，可用 &f{uses}&a 次，&f{days}&a 天。"
+  deleted: "{prefix}&7已删除兑换码 &f{code}&7。"
+  none: "{prefix}&7没有兑换码。"
+  list-header: " &#b57bff&l兑换码"
+  list-line: " &f{code} &8· &#b57bff{amount} 代币 &8· &7可用 {uses} 次 &8· &7剩余 {days} 天"
+
+
+requests:
+  disabled: "{prefix}&7付款请求已关闭。"
+  usage: "{prefix}&7用法：&#b57bff/{label} request <player> <amount>"
+  self: "{prefix}&7不能向自己索要。"
+  pending: "{prefix}&7你已经向 &f{target} &7发过请求了：请等待回复。"
+  busy: "{prefix}&f{target} &7现在收到的请求太多了。"
+  sent: "{prefix}&7你向 &f{target} &7索要了 &f{amount} 代币&7。"
+  received: "{prefix}&f{player} &7向你索要 &f{amount} 代币&7。<click:run_command:'/{label} request accept {player}'><hover:show_text:'&a支付 {amount} 代币'>&a&l[支付]</hover></click> <click:run_command:'/{label} request deny {player}'><hover:show_text:'&c拒绝'>&c&l[拒绝]</hover></click> &8({seconds}秒)"
+  none: "{prefix}&7没有来自 &f{player}&7 的请求 (或已过期)。"
+  denied: "{prefix}&7你拒绝了 &f{player}&7 的请求。"
+  denied-you: "{prefix}&f{target} &7拒绝了你索要 &f{amount} 代币&7的请求。"
+
+
+bounty:
+  disabled: "{prefix}&7悬赏已关闭。"
+  on-player: "{prefix}&7&f{target}&7 的悬赏：&#b57bff{amount} 代币"
+  min: "{prefix}&7最低悬赏为 &f{min} 代币&7。"
+  self: "{prefix}&7不能悬赏自己。"
+  placed: "{prefix}&f{player} &7悬赏了 &f{target} &#b57bff{amount} 代币&7！总额：&#b57bff{total} 代币"
+  claimed: "{prefix}&f{player} &7击杀了 &f{target}&7，拿走了 &#b57bff{amount} 代币 &7的悬赏！"
+  none: "{prefix}&7没有悬赏。"
+  list-header: " &#b57bff&l悬赏"
+  list-line: " &7#{place} &f{target} &8· &#b57bff{amount} 代币"
+  max: "{prefix}&7最高悬赏为 &f{max} 代币&7。"
+  max-total: "{prefix}&f{target} &7不能再多了：你最多还能加 &f{max} 代币&7。"
+  max-active: "{prefix}&7你同时进行的悬赏已达上限（&f{max}&7）。"
+  cooldown: "{prefix}&7请等待 &f{time} &7再发下一个悬赏。"
+  busy: "{prefix}&7请稍等，你上一个悬赏还在处理。"
+  offline: "{prefix}&f{target} &7不在线：只能悬赏在线玩家。"
+  exempt: "{prefix}&7你不能悬赏 &f{target}&7。"
+  placed-you: "{prefix}&7你在 &f{target} &7身上悬赏了 &#b57bff{amount} 代币&7。总计：&#b57bff{total} 代币"
+  expired: "{prefix}&7你对 &f{target} &7的悬赏已过期：&#b57bff{amount} 代币 &7已退回。"
+
+
+lottery:
+  disabled: "{prefix}&7抽奖已关闭。"
+  info: "{prefix}&7抽奖：奖池 &#b57bff{pot} 代币&7，每张 &f{price} 代币&7，你有 &f{have} &7张，&f{time}&7后开奖。<click:suggest_command:'/{label} lottery buy 1'><hover:show_text:'&7点击输入'>&a&l[购买]</hover></click>"
+  max: "{prefix}&7每次开奖最多 &f{max} &7张 (你有 &f{have}&7 张)。"
+  bought: "{prefix}&a花 &f{cost} 代币&a买了 &f{tickets} &a张。你有 &f{have}&a 张，奖池 &#b57bff{pot} 代币&a，&f{time}&a后开奖。"
+  postponed: "{prefix}&7参与抽奖的玩家不够 (至少 {min} 人)：奖券留到下次开奖。"
+  winner: "{prefix}&f{player} &a赢得了抽奖：&#b57bff{amount} 代币&a！&8({total} 张中的 {tickets} 张)"
+
+
+# visuals.yml: leaderboards, podiums, toasts, resource pack files
+visuals:
+  bad-item: "{prefix}&c“{input}”不是物品：&7请写像 DIAMOND 或 GOLD_INGOT 这样的名称。"
+  bad-columns: "{prefix}&c“{input}”不是分组数：&7请写 auto 或 1 到 4。"
+  bad-ranking: "{prefix}&c“{input}”不是排行类型。&7请选择一个：&f{list}"
+  bad-style: "{prefix}&c“{input}”不是样式。&7样式：&f{list}"
+  bad-size: "{prefix}&c“{input}”不是名次数量：&7请输入 1 到 100。"
+  podium-title-auto: "{prefix}&a&f{id} &a的标题回到第一名上方了。"
+  no-place: "{prefix}&7&f{id} &7没有第 &f{place} &7名。"
+  place-taken: "{prefix}&c第 &f{place} &c名已经在这个方块上了：&7请站到别的方块上。"
+  tool-name: "&#FFC83D领奖台工具 &7({id})"
+  tool-given: "{prefix}&a&f{id}&a 的领奖台工具：右键点击方块，把下一个名次放在上面 (雕像会面向你)。潜行 + 对空气右键可收起。"
+  tool-done: "{prefix}&7已收起 &f{id} &7的领奖台工具。"
+  pay-none: "{prefix}&7你没有可发送的代币 (至少需要 &f{min}&7)。"
+  pay-no-player: "{prefix}&7请在窗口里输入玩家名称。"
+  pay-no-amount: "{prefix}&7请选择要发送的代币数量。"
+  tooltips-off: "{prefix}&7提示框样式已关闭：请在 设置 → 视觉 → 提示框样式 中开启。"
+  tool-lore:
+    - "&7右键点击方块：放下一个名次。"
+    - "&7潜行 + 对空气右键：收起。"
+  toast-off: "{prefix}&7弹窗通知已关闭：请在 设置 → 视觉 → 弹窗通知 中开启。"
+  turned-on: "{prefix}&7{kind} 之前是关闭的：现在已开启 (可在 设置 → 视觉 中关闭)。"
+  ranking:
+    yesterday: "昨日收益榜"
+    last-week: "上周收益榜"
+    last-month: "上月收益榜"
+    yearly: "今年收益榜"
+    last-year: "去年收益榜"
+    alltime: "历史收益榜"
+    balance: "最富有的玩家"
+    daily: "今日收益榜"
+    weekly: "本周收益榜"
+    monthly: "本月收益榜"
+    season: "赛季榜"
+  minutes: "{n} 分钟"
+  seconds: "{n} 秒"
+  board-list: "{prefix}&7{kind}：&f{list}"
+  board-old: "{prefix}&7此服务器版本低于 &f{version}&7：排行榜会显示为没有边框的悬浮文字。"
+  podium-old: "{prefix}&7此服务器版本低于 &f{version}&7：雕像是戴着玩家头颅的盔甲架。"
+  board-usage: "{prefix}&7用法：&#b57bff/{label} leaderboard create|move|delete|ranking|size|columns|style <name>&7 或 &#b57bff/{label} leaderboard list"
+  podium-usage: "{prefix}&7用法：&#b57bff/{label} podium create <name> [ranking]&7、&#b57bff/{label} podium place <name> <place>&7、&#b57bff/{label} podium unplace <name> <place>&7、&#b57bff/{label} podium tool <name>&7、&#b57bff/{label} podium title <name>&7 或 &#b57bff/{label} podium delete <name>"
+  board-exists: "{prefix}&7已经有叫 &f{id} &7的了。"
+  board-missing: "{prefix}&7没有叫 &f{id} &7的。"
+  board-created: "{prefix}&a排行榜 &f{id} &a已建在这里 (&f{ranking}&a)。它朝向你看的方向。"
+  board-moved: "{prefix}&a排行榜 &f{id} &a已移到这里。"
+  board-deleted: "{prefix}&7已删除 &f{id}&7。"
+  board-changed: "{prefix}&a已修改 &f{id}&a。"
+  podium-created: "{prefix}&a领奖台 &f{id} &a已创建：第一名就在这里。现在站到第二名的位置，输入 &f/{label} podium place {id} 2&a。"
+  podium-placed: "{prefix}&a&f{id} &a的第 &f{place} &a名就在这里。"
+  podium-title: "{prefix}&a&f{id} &a的标题悬浮在这里。"
+  toast-usage: "{prefix}&7用法：&#b57bff/{label} toast <player> [ITEM] <text>"
+  toast-sent: "{prefix}&7已向 &f{player} &7显示弹窗通知。"
+  pack-written: "{prefix}&7资源包文件已写入：&f{folder} &7和 &f{zip}&7。server.properties 用的 SHA-1：&f<click:copy_to_clipboard:'{sha1}'><hover:show_text:'&7点击复制'>{sha1}</hover></click>"
+
+drawn:
+  failed: "{prefix}&c没能完成：&7{error}"
+  copied: "{prefix}&7&f{from} &7的绘图现在用在 &f{menu} &7上：编辑器会打开，让你把它调整到按钮上。"
+  restored: "{prefix}&7菜单 &f{menu} &7已恢复原样（之前的版本也保留着）。"
+
+# Reasons shown with an error (an import, a change from the web editor...)
+reasons:
+  import-unknown: "未知来源"
+  import-inside: "文件必须在 plugins 文件夹内"
+  import-not-found: "找不到文件：{0}"
+  import-yml: "只能是 .yml 文件"
+  import-write-file: "请写出文件，例如 OtherPlugin/data.yml"
+  import-tm-table: "TokenManager 配置中的表名不正常"
+  import-pp-table: "PlayerPoints 数据库中没有点数表"
+  import-pp-none: "找不到 PlayerPoints 数据。使用 MySQL 时请先执行 /points export，再重新导入"
+  import-missing: "{0} 不在这个服务器上（没有插件，也没有 plugins/{1} 文件夹）"
+  import-no-data: "无法询问 {0}，且 plugins/{1} 没有数据"
+  import-no-balances: "在 plugins/{0} 中找不到余额（如果它使用 MySQL，请开启该插件以使用其 API）"
+  web-not-text: "不是文本"
+  web-too-large: "太大"
+  web-bad-yaml: "YAML 无效"
+  web-button-missing: "缺少按钮 '{0}'"
+  web-slot-out: "槽位超出菜单"
+  web-negative: "负数"
+  web-rows: "行数必须是 1-6"
+  web-name: "名称不允许"
+  core-too-old: "FlareCore 太旧"
+  core-needed: "需要 FlareCore 1.2 或更新版本"
+  no-skin: "{0} 中没有图片"
+# Texts of visuals.yml that players see: a text still equal to the English one of visuals.yml is shown with these.
+visual-texts:
+  exact:
+    milestone: "&#FFC83D你有 {milestone} 代币"
+    milestone-big: "&#FFC83D&l{milestone} 代币！"
+    daily: "&#FFC83D连续 {day} 天！"
+    pay-title: "&#FFC83D&l支付代币"
+    pay-body1: "&#D9B8FF给其他玩家发送代币"
+    pay-body2: "&7你的余额：&#FFC83D{balance} 代币"
+    pay-player: "&#D9B8FF玩家"
+    pay-amount: "&#FFC83D数量"
+    pay-send: "&a发送"
+    pay-send-tip: "&7发送代币"
+    cancel: "&c取消"
+    buy-title: "&#FFC83D&l确认购买"
+    buy-price: "&7价格：&#FFC83D{price} 代币"
+    buy-body: "&f用 &#FFC83D{price} 代币&f购买 {product}&f？"
+    confirm-yes: "&a是"
+    confirm-no: "&c否"
+  parts:
+    top: "代币排行"
+    updated: "每 {refresh} 更新"
+
+# Settings > Players > Manage a player
+players:
+  no-bounty: "{prefix}&f{target} &7身上没有悬赏。"
+  bounty-removed: "{prefix}&7已撤销 &f{target} &7的悬赏：&#b57bff{amount} 代币&7已退还给发布者。"
+  daily-reset: "{prefix}&f{target} &7的每日连续回到第 1 天。"
+  limits-reset: "{prefix}&7已重置 &f{target} &7的限购（&f{count}&7）。"
+  quests-reset: "{prefix}&f{target} &7的任务从零开始。"
+
+# Showcase mode (TMDevelopment showcase server only)
+showcase:
+  inactive: "{prefix}&7展示模式已关闭。"
+  not-unlocked: "{prefix}&c未解锁。"
+  wait: "{prefix}&7尝试次数过多。请等待 {minutes} 分钟。"
+  checking: "{prefix}&7正在检查..."
+  unlocked: "{prefix}&a本服务器的展示模式已开启。"
+  locked: "{prefix}&7展示模式已关闭，密钥已删除。"
+  no-connection: "{prefix}&c无法连接 tmstudio.dev，请稍后再试。"
+  state-on: "&a开启"
+  state-off: "&c关闭"
+  status:
+    - "{prefix}&7展示模式：{state}"
+    - "&7服务器 ID：&f{server}"
+    - "&7解锁时间：&f{when}"
+    - "&7当前会话：&f{sessions}"
+  usage: "{prefix}&7用法：/{label} showcase <unlock|lock|status|start <玩家>|end <玩家>>"
+  ask-password: "{prefix}&7请在聊天中输入密码（其他人看不到）。输入 &fcancel&7 取消。"
+  no-password-in-command: "{prefix}&c不要把密码写在命令里：服务器会把命令记录到日志。请使用 &f/{label} showcase unlock&c 并在聊天中输入。"
+  console-only: "{prefix}&7只有控制台可以开始或结束会话。"
+  op-only: "{prefix}&7只有控制台或管理员可以这样做。"
+  not-online: "{prefix}&7{player} 不在线。"
+  started: "{prefix}&7{player} 现在处于展示会话中。"
+  ended: "{prefix}&7{player} 的展示会话已结束。"
+  already: "{prefix}&7{player} 已经在会话中。"
+  not-in: "{prefix}&7{player} 不在会话中。"
+  bye: "{prefix}&7展示结束：演示代币已清除，没有保存任何内容。"
+  disabled: "{prefix}&c展示中已禁用。"
+  actions-skipped: "{prefix}&8展示中，奖励和菜单的服务器命令不会执行。"
+  daily-day: "{prefix}&8展示：每次领取都算新的一天，方便你看到连续天数和里程碑。"
+  welcome:
+    - "&8&m                                        "
+    - "&d&lFlareTokens &7展示"
+    - "&7你以管理员身份查看插件，并拥有 &f{balance} &7个演示代币，仅限本次访问。"
+    - "&7试试 &f/{label} shop&7、&f/{label} daily &7和 &f/{label} settings&7。"
+    - "&7你在这里做的一切都不会被保存，其他玩家也看不到。"
+    - "&8&m                                        "

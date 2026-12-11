@@ -1,0 +1,3576 @@
+#  Flare Tokens · lang/gui/ro.yml · texte pentru meniurile de administrare (/tokens settings, language, editor)
+#  Sunt grupate pe limba (lang/gui/<cod>.yml) si urmeaza "language" din config.yml.
+#  Placeholderele {value} {menu} ... sunt completate de plugin, pastreaza-le.
+#  <sc>text</sc> = litere mici majuscule (doar a-z), &#rrggbb = culoare, &l = bold.
+
+common:
+  "on": "&#3DDC97Activat"
+  "off": "&#FF6B8BDezactivat"
+  back:
+    name: "&#FF6B8B&l← Inapoi"
+    lore: []
+  close:
+    name: "&#FF6B8B&lInchide"
+    lore: []
+  previous:
+    name: "{color}← Pagina anterioara"
+    lore: []
+  next:
+    name: "{color}Pagina urmatoare →"
+    lore: []
+settings:
+  players-manage:
+    name: "{color}Gestioneaza un jucator"
+    lore:
+    - "&#CFCADFSold, istoric, booster, recompensa pe cap,"
+    - "&#CFCADFseria zilnica, limite si misiuni"
+    - "&#CFCADFale unui jucator."
+    - ""
+    - "&#9A95B0<sc>online</sc> &#F4F1FF{online}"
+    - "&#7D7893[<sc>click – deschide</sc>]"
+  title: "<sc>Setari</sc> &#8C8C8C({page}/{pages})"
+  language:
+    name: "{color}Limba"
+    lore:
+    - "&#CFCADFLimba mesajelor din chat."
+    - "&#CFCADFTextele meniurilor se editeaza in menus/."
+    - ""
+    - "&#9A95B0<sc>acum</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>click – alege</sc>]"
+  info-hook-on: "&#5EE08E✔ &#F4F1FF{hook}"
+  info-hook-off: "&#5F5A70✘ {hook}"
+  info-network: "&#7D7893(retea)"
+  info-update-latest: "&#5EE08Eultima versiune"
+  info-update-new: "&#FFC83D{latest} disponibila"
+  info-update-off: "&#7D7893verificare oprita"
+  info-update-unknown: "&#7D7893inca neverificat"
+  info:
+    name: "<gradient:#B388FF:#E07BFF><bold>FlareTokens</bold></gradient> &#9A95B0v{version}"
+    lore:
+    - "&#9A95B0<sc>minecraft</sc> &#F4F1FF{minecraft} &#7D7893({software})"
+    - "&#9A95B0<sc>java</sc> &#F4F1FF{java}"
+    - ""
+    - "&#9A95B0<sc>date</sc> &#F4F1FF{storage}"
+    - "&#9A95B0<sc>conturi</sc> &#F4F1FF{accounts}"
+    - "&#9A95B0<sc>shopuri</sc> &#F4F1FF{shops}"
+    - "&#9A95B0<sc>limba</sc> &#F4F1FF{language}"
+    - "&#9A95B0<sc>acest server</sc> &#F4F1FF{server}"
+    - ""
+    - "&#9A95B0<sc>pluginuri</sc> {hooks}"
+    - "&#9A95B0<sc>actualizari</sc> {update}"
+    - ""
+    - "&#7D7893[<sc>click – deschide wiki-ul</sc>]"
+  pay:
+    name: "{color}Plati"
+    lore:
+    - "&#CFCADFJucatorii isi pot trimite tokenuri"
+    - "&#CFCADFcu /tokens pay."
+    - "&#CFCADFOprit: comanda este blocata."
+    - ""
+    - "&#9A95B0<sc>stare</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>click – comuta</sc>]"
+  pay-offline:
+    name: "{color}Plati catre jucatori offline"
+    lore:
+    - "&#CFCADF/tokens pay merge si pentru jucatorii"
+    - "&#CFCADFcare nu sunt online."
+    - "&#CFCADFOprit: ambii trebuie sa fie online."
+    - ""
+    - "&#9A95B0<sc>stare</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>click – comuta</sc>]"
+  cheques:
+    name: "{color}Cecuri"
+    lore:
+    - "&#CFCADFJucatorii transforma tokenurile intr-un cec"
+    - "&#CFCADFcu /tokens withdraw si il pot da altcuiva:"
+    - "&#CFCADFcine il incaseaza primeste tokenurile."
+    - ""
+    - "&#9A95B0<sc>stare</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>click – comuta</sc>]"
+  shop:
+    name: "{color}Magazine"
+    lore:
+    - "&#CFCADFLasa jucatorii sa deschida magazinele din"
+    - "&#CFCADFfolderul shops/. Adminii le pot deschide mereu."
+    - "&#CFCADFOprit: magazinele sunt inchise pentru jucatori."
+    - ""
+    - "&#9A95B0<sc>stare</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>click – comuta</sc>]"
+  drops:
+    name: "{color}Recompense de la mobi"
+    lore:
+    - "&#CFCADFJucatorii primesc tokenuri pentru mobii omorati."
+    - "&#CFCADFCe mobi si cat: drops.yml."
+    - ""
+    - "&#9A95B0<sc>stare</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>click – comuta</sc>]"
+  sounds:
+    name: "{color}Sunete"
+    lore:
+    - "&#CFCADFReda un sunet la click in meniuri,"
+    - "&#CFCADFla plati si la cumparaturi."
+    - ""
+    - "&#9A95B0<sc>stare</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>click – comuta</sc>]"
+  update-check:
+    name: "{color}Cautare actualizari"
+    lore:
+    - "&#CFCADFSpune adminilor la intrare"
+    - "&#CFCADFca a aparut o versiune noua."
+    - ""
+    - "&#9A95B0<sc>stare</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>click – comuta</sc>]"
+  first-join:
+    name: "{color}Tokenuri la prima intrare"
+    lore:
+    - "&#CFCADFTokenurile primite de un jucator nou"
+    - "&#CFCADFla prima intrare. 0 = niciunul."
+    - ""
+    - "&#9A95B0<sc>acum</sc> &#F4F1FF{value} tokenuri"
+    - "&#7D7893[<sc>click – schimba</sc>]"
+  requests:
+    name: "{color}Cereri de plata"
+    lore:
+    - "&#CFCADFJucatorii isi cer tokeni"
+    - "&#CFCADFcu /tokens request; celalalt"
+    - "&#CFCADFplateste dintr-un click."
+    - ""
+    - "&#9A95B0<sc>stare</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>click – porneste/opreste</sc>]"
+  max-balance:
+    name: "{color}Sold maxim"
+    lore:
+    - "&#CFCADFCei mai multi tokeni pe care ii poate"
+    - "&#CFCADFavea un jucator. Platile si cecurile"
+    - "&#CFCADFcare nu incap sunt refuzate."
+    - ""
+    - "&#9A95B0<sc>acum</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>click – schimba, 0 = oprit</sc>]"
+  earn-limit:
+    name: "{color}Limita zilnica de castig"
+    lore:
+    - "&#CFCADFTokens pe care un jucator ii poate"
+    - "&#CFCADFcastiga pe zi din drop-uri, playtime."
+    - "&#CFCADFCumpararile si platile nu conteaza."
+    - ""
+    - "&#9A95B0<sc>acum</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>click – schimba, 0 = oprit</sc>]"
+  pay-limit:
+    name: "{color}Limita zilnica de plata"
+    lore:
+    - "&#CFCADFTokens pe care un jucator ii poate"
+    - "&#CFCADFtrimite pe zi cu /tokens pay."
+    - ""
+    - "&#9A95B0<sc>acum</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>click – schimba, 0 = oprit</sc>]"
+  bounty:
+    name: "{color}Recompense"
+    lore:
+    - "&#CFCADFTokens pe capul unui jucator cu"
+    - "&#CFCADF/tokens bounty: cine il omoara"
+    - "&#CFCADFii ia."
+    - ""
+    - "&#9A95B0<sc>stare</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>click – porneste/opreste</sc>]"
+  economy-today:
+    name: "{color}Economia de azi"
+    lore:
+    - "&#CFCADFCine a castigat cei mai multi tokeni"
+    - "&#CFCADFazi si ce pare ciudat."
+    - ""
+    - "&#7D7893[<sc>click – deschide</sc>]"
+  interest:
+    name: "{color}Dobanda"
+    lore:
+    - "&#CFCADFO data pe zi un cadou de {percent} din"
+    - "&#CFCADFsold, cel mult {max} tokens."
+    - ""
+    - "&#9A95B0<sc>stare</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>click stanga – porneste/opreste</sc>]"
+    - "&#7D7893[<sc>click dreapta – procent</sc>]"
+  wealth-tax:
+    name: "{color}Taxa pe avere"
+    lore:
+    - "&#CFCADFO data pe zi se ia {percent} din"
+    - "&#CFCADFpartea soldului peste {above}."
+    - ""
+    - "&#9A95B0<sc>stare</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>click stanga – porneste/opreste</sc>]"
+    - "&#7D7893[<sc>click dreapta – procent</sc>]"
+    - "&#7D7893[<sc>shift + click dreapta – limita</sc>]"
+  lottery:
+    name: "{color}Loterie"
+    lore:
+    - "&#CFCADFJucatorii cumpara bilete de {price} tokeni;"
+    - "&#CFCADFla fiecare extragere un bilet ia tot."
+    - ""
+    - "&#9A95B0<sc>stare</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>click stanga – porneste/opreste</sc>]"
+    - "&#7D7893[<sc>click dreapta – pretul biletului</sc>]"
+  pay-min:
+    name: "{color}Plata minima"
+    lore:
+    - "&#CFCADFCea mai mica suma pe care un jucator"
+    - "&#CFCADFo poate trimite cu /tokens pay."
+    - ""
+    - "&#9A95B0<sc>acum</sc> &#F4F1FF{value} tokenuri"
+    - "&#7D7893[<sc>click – schimba</sc>]"
+  pay-cooldown:
+    name: "{color}Pauza intre plati"
+    lore:
+    - "&#CFCADFSecundele de asteptare intre"
+    - "&#CFCADFdoua plati. 0 = fara pauza."
+    - ""
+    - "&#9A95B0<sc>acum</sc> &#F4F1FF{value} secunde"
+    - "&#7D7893[<sc>click – schimba</sc>]"
+  confirm-above:
+    name: "{color}Confirmare de la"
+    lore:
+    - "&#CFCADFCumparaturile care costa cel putin atat"
+    - "&#CFCADFdeschid mai intai un meniu de confirmare."
+    - "&#CFCADF0 = doar produsele marcate pentru confirmare."
+    - ""
+    - "&#9A95B0<sc>acum</sc> &#F4F1FF{value} tokenuri"
+    - "&#7D7893[<sc>click – schimba</sc>]"
+  history:
+    name: "{color}Istoric"
+    lore:
+    - "&#CFCADFSalveaza fiecare schimbare de sold,"
+    - "&#CFCADFca jucatorii sa o vada cu /tokens history."
+    - "&#CFCADFClick dreapta seteaza cat timp se pastreaza."
+    - ""
+    - "&#9A95B0<sc>stare</sc> &#F4F1FF{value}"
+    - "&#9A95B0<sc>pastrat</sc> &#F4F1FF{days} zile"
+    - "&#7D7893[<sc>click stanga – comuta</sc>]"
+    - "&#7D7893[<sc>click dreapta – zile</sc>]"
+  sale:
+    name: "{color}Reducere fulger"
+    lore:
+    - "&#CFCADFScade preturile din magazine pentru un"
+    - "&#CFCADFtimp limitat, de ex. 20% timp de 2 ore."
+    - "&#CFCADFDupa click scrie: 20 2h (procent, timp)."
+    - ""
+    - "&#9A95B0<sc>acum</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>click stanga – porneste</sc>]"
+    - "&#7D7893[<sc>click dreapta – opreste acum</sc>]"
+  main-shop:
+    name: "{color}Magazin principal"
+    lore:
+    - "&#CFCADFMagazinul deschis de /tokens shop."
+    - "&#CFCADFScrie numele fisierului, fara .yml."
+    - ""
+    - "&#9A95B0<sc>acum</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>click – schimba</sc>]"
+  menus:
+    name: "{color}Meniuri si magazine"
+    lore:
+    - "&#CFCADFEditeaza fiecare meniu prin tragere:"
+    - "&#CFCADFiconite, sloturi, preturi si texte."
+    - "&#CFCADF{shops} magazine + meniurile pluginului."
+    - ""
+    - "&#7D7893[<sc>click – deschide</sc>]"
+  access:
+    name: "{color}Acces jucatori"
+    lore:
+    - "&#CFCADFAlege ce comenzi pot folosi"
+    - "&#CFCADFjucatorii obisnuiti: menu, shop, top, history,"
+    - "&#CFCADFpay si withdraw."
+    - ""
+    - "&#7D7893[<sc>click – deschide</sc>]"
+  top:
+    name: "{color}Top jucatori"
+    lore:
+    - "&#CFCADFDeschide clasamentul exact asa"
+    - "&#CFCADFcum il vad jucatorii."
+    - ""
+    - "&#7D7893[<sc>click – deschide</sc>]"
+  extras:
+    name: "{color}Recompense si extra"
+    lore:
+    - "&#CFCADFRecompensa zilnica, tokenuri pentru timp jucat,"
+    - "&#CFCADFschimb, boostere si Discord."
+    - ""
+    - "&#7D7893[<sc>click – deschide</sc>]"
+  menu-skins:
+    name: "{color}Meniuri desenate"
+    lore:
+    - "&#CFCADFMeniuri desenate pe editor.tmstudio.dev:"
+    - "&#CFCADFo imagine ca fundal al meniului,"
+    - "&#CFCADFadusa de un resource pack."
+    - "&#CFCADFCine nu are pack-ul vede meniurile simple."
+    - ""
+    - "&#9A95B0<sc>stare</sc> &#F4F1FF{value}"
+    - "&#9A95B0<sc>flarecore</sc> {core}"
+    - "&#9A95B0<sc>pack</sc> {pack}"
+    - "&#9A95B0<sc>tu vezi</sc> {you}"
+    - "&#9A95B0<sc>meniuri cu skin</sc> &#F4F1FF{count}"
+    - ""
+    - "&#7D7893[<sc>click – porneste/opreste</sc>] [<sc>dreapta – ce lipseste</sc>]"
+    core-ready: "&#3DDC97instalat &#7D7893{version}"
+    core-missing: "&#FF6B8Bneinstalat &#7D7893(FlareCore.jar)"
+    core-disabled: "&#FF6B8Binstalat, dar oprit"
+    core-too-old: "&#FFB86Btrebuie actualizat &#7D7893{version}"
+    core-error: "&#FF6B8Bnu merge &#7D7893(vezi consola)"
+    pack-external: "&#F4F1FFtrimis de serverul tau"
+    pack-managed: "&#F4F1FFtrimis de FlareCore"
+    pack-problem: "&#FFB86Blipseste o setare &#7D7893(click dreapta)"
+    pack-none: "&#7D7893-"
+    you-drawn: "&#3DDC97meniuri desenate"
+    you-plain: "&#F4F1FFmeniuri simple &#7D7893(pack: {state})"
+    pack-state:
+      unknown: "niciun raspuns de la client"
+      accepted: "acceptat, se descarca"
+      downloaded: "descarcat"
+      successfully_loaded: "incarcat"
+      declined: "refuzat"
+      failed_download: "descarcare esuata"
+      failed_reload: "incarcare esuata"
+      invalid_url: "link gresit"
+      discarded: "scos"
+    core-restart: "&#FFB86B{version} descarcat &#7D7893(reporneste serverul)"
+    core-update: "&#FFB86Bactualizare gata &#7D7893{version}"
+    install-hint:
+    - "&#7D7893[<sc>shift + click – instaleaza FlareCore</sc>]"
+    update-hint:
+    - "&#7D7893[<sc>shift + click – actualizeaza FlareCore</sc>]"
+  reload:
+    name: "{color!}Reincarca fisierele"
+    lore:
+    - "&#CFCADFCiteste din nou toate fisierele: config,"
+    - "&#CFCADFlang, meniuri si magazine."
+    - "&#CFCADFFoloseste-l dupa ce editezi un fisier manual."
+    - ""
+    - "&#7D7893[<sc>click – reincarca</sc>]"
+  titles:
+    name: "{color}Titluri"
+    lore:
+      - "&#CFCADFUn titlu in mijlocul ecranului"
+      - "&#CFCADFcand un jucator primeste tokeni (misiuni,"
+      - "&#CFCADFrecompensa zilnica, voturi, premii de sezon)."
+      - "&#CFCADFCare: titles.show in config.yml."
+      - ""
+      - "&#9A95B0<sc>stare</sc> &#F4F1FF{value}"
+      - "&#7D7893[<sc>click – comuta</sc>]"
+  seasons:
+    name: "{color}Sezoane"
+    lore:
+      - "&#CFCADFClasamentul reporneste la fiecare sezon;"
+      - "&#CFCADFcei mai buni jucatori primesc un premiu."
+      - "&#CFCADFDurata si premii: seasons in config.yml."
+      - ""
+      - "&#9A95B0<sc>stare</sc> &#F4F1FF{value}"
+      - "&#7D7893[<sc>click – comuta</sc>]"
+  quests:
+    name: "{color}Misiuni"
+    lore:
+      - "&#CFCADFMisiuni zilnice, saptamanale si de sezon"
+      - "&#CFCADFcare platesc tokeni (/tokens quests)."
+      - "&#CFCADFEditeaza-le in quests.yml."
+      - ""
+      - "&#9A95B0<sc>misiuni</sc> &#F4F1FF{count}"
+      - "&#9A95B0<sc>stare</sc> &#F4F1FF{value}"
+      - "&#7D7893[<sc>click – comuta</sc>]"
+  sound:
+    name: "{color}{sound}"
+    lore:
+      - "&#CFCADF{info}"
+      - ""
+      - "&#9A95B0<sc>sunet</sc> &#F4F1FF{value}"
+      - "&#7D7893[<sc>click – schimba</sc>]"
+      - "&#7D7893[<sc>click dreapta – asculta</sc>]"
+  sound-names:
+    receive: "Tokeni primiti"
+    pay: "Plata trimisa"
+    redeem: "Cec incasat"
+    open-shop: "Magazin deschis"
+    buy: "Cumparare"
+    click: "Click in meniu"
+    error: "Eroare"
+  sound-info:
+    receive: "Il aude jucatorul care primeste tokeni."
+    pay: "Il aude jucatorul care trimite o plata."
+    redeem: "Se aude cand se incaseaza un cec."
+    open-shop: "Se aude cand se deschide meniul unui magazin."
+    buy: "Se aude dupa o cumparare intr-un magazin."
+    click: "Se aude la fiecare click intr-un meniu."
+    error: "Se aude cand ceva nu merge, ex. tokeni insuficienti."
+  look-aliases:
+    name: "{color}Nume de comanda"
+    lore:
+      - "&#CFCADFNume extra pentru comanda,"
+      - "&#CFCADFde exemplu coins sau gems."
+      - "&#CFCADFObisnuitul /tokens merge in continuare."
+      - ""
+      - "&#9A95B0<sc>actual</sc> &#F4F1FF{value}"
+      - "&#7D7893[<sc>click – schimba</sc>]"
+      - "&#7D7893[<sc>click dreapta – sterge tot</sc>]"
+  look-currency:
+    name: "{color}Numele monedei"
+    lore:
+      - "&#CFCADFCuvantul afisat pentru moneda in"
+      - "&#CFCADFtoate mesajele si meniurile, de exemplu"
+      - "&#CFCADFCoins. Gol = cuvantul implicit."
+      - ""
+      - "&#9A95B0<sc>actual</sc> &#F4F1FF{value}"
+      - "&#7D7893[<sc>click – schimba</sc>]"
+      - "&#7D7893[<sc>click dreapta – implicit</sc>]"
+  look-currency-one:
+    name: "{color}Nume la singular"
+    lore:
+      - "&#CFCADFCuvantul pentru o singura unitate, de"
+      - "&#CFCADFexemplu Coin. Gol = numele"
+      - "&#CFCADFfara ultimul s."
+      - ""
+      - "&#9A95B0<sc>actual</sc> &#F4F1FF{value}"
+      - "&#7D7893[<sc>click – schimba</sc>]"
+      - "&#7D7893[<sc>click dreapta – automat</sc>]"
+  look-prefix:
+    name: "{color}Prefix chat"
+    lore:
+      - "&#CFCADFInceputul fiecarui mesaj din chat."
+      - "&#CFCADFCodurile de culoare cu & si &#hex merg."
+      - ""
+      - "&#9A95B0<sc>actual</sc> {value}"
+      - "&#7D7893[<sc>click – schimba</sc>]"
+      - "&#7D7893[<sc>click dreapta – implicit</sc>]"
+  look-title:
+    name: "{color}Titlul pluginului"
+    lore:
+      - "&#CFCADFInlocuieste numele pluginului in"
+      - "&#CFCADFajutor si in pagina despre."
+      - "&#CFCADFGol = lasa asa."
+      - ""
+      - "&#9A95B0<sc>actual</sc> &#F4F1FF{value}"
+      - "&#7D7893[<sc>click – schimba</sc>]"
+      - "&#7D7893[<sc>click dreapta – implicit</sc>]"
+  look-import:
+    name: "&#5BC8FFImporta solduri"
+    lore:
+      - "&#CFCADFCopiaza soldurile altui plugin"
+      - "&#CFCADFsau ale unui fisier in acesta."
+      - "&#CFCADFTokenManager, PlayerPoints, CoinsEngine,"
+      - "&#CFCADFBeastTokens, TokenEnchant, Vault..."
+      - ""
+      - "&#7D7893[<sc>click – porneste</sc>]"
+  look-migrate:
+    name: "&#5BC8FFMuta stocarea"
+    lore:
+      - "&#CFCADFCopiaza toate soldurile intr-un alt tip"
+      - "&#CFCADFde stocare: yaml, sqlite sau mysql."
+      - "&#CFCADFApoi seteaza noul tip in config.yml."
+      - ""
+      - "&#9A95B0<sc>acum</sc> &#F4F1FF{value}"
+      - "&#7D7893[<sc>click – porneste</sc>]"
+  look-reset:
+    name: "&#FF6B8BReseteaza meniurile"
+    lore:
+      - "&#CFCADFInlocuieste meniurile si magazinele"
+      - "&#CFCADFimplicite cu cele din aceasta versiune."
+      - "&#CFCADFFisierele tale sunt salvate mai intai"
+      - "&#CFCADFintr-un folder de backup."
+      - ""
+      - "&#7D7893[<sc>click – cere confirmare</sc>]"
+  look-info:
+    name: "{color}Aspect si unelte"
+    lore:
+      - "&#CFCADFNumele, prefixul si titlul"
+      - "&#CFCADFpluginului, plus uneltele folosite"
+      - "&#CFCADFdoar din cand in cand."
+  sections:
+    visuals:
+      name: "{color!}Vizual"
+      lore:
+      - "&#CFCADFNotificari, stiluri de tooltip, ferestre,"
+      - "&#CFCADFclasamente si podiumuri."
+      - ""
+      - "&#7D7893[<sc>click – deschide</sc>]"
+    events:
+      name: "{color!}Evenimente"
+      lore:
+      - "&#CFCADFSezoane, recompense pe cap,"
+      - "&#CFCADFloteria si codurile."
+      - ""
+      - "&#7D7893[<sc>click – deschide</sc>]"
+    payments:
+      name: "{color!}Plati"
+      lore:
+      - "&#CFCADFPlati intre jucatori, cecuri,"
+      - "&#CFCADFcereri, schimb, panouri."
+      - ""
+      - "&#7D7893[<sc>click – deschide</sc>]"
+    economy:
+      name: "{color!}Economie"
+      lore:
+      - "&#CFCADFLimitele soldului si ale zilei,"
+      - "&#CFCADFdobanda, taxa, cifrele de azi."
+      - ""
+      - "&#7D7893[<sc>click – deschide</sc>]"
+    shops:
+      name: "{color!}Magazine si meniuri"
+      lore:
+      - "&#CFCADFMagazine, magazinul principal, reduceri,"
+      - "&#CFCADFmeniurile si editorul web."
+      - ""
+      - "&#7D7893[<sc>click – deschide</sc>]"
+    pack:
+      name: "{color!}Resource pack"
+      lore:
+      - "&#CFCADFMeniuri desenate aduse de un resource"
+      - "&#CFCADFpack, si FlareCore care il trimite."
+      - ""
+      - "&#7D7893[<sc>click – deschide</sc>]"
+    rewards:
+      name: "{color!}Recompense"
+      lore:
+      - "&#CFCADFMisiuni, zilnica, timp de joc,"
+      - "&#CFCADFvoturi, drop-uri, boostere, titluri."
+      - ""
+      - "&#7D7893[<sc>click – deschide</sc>]"
+    players:
+      name: "{color!}Jucatori"
+      lore:
+      - "&#CFCADFCe pot folosi jucatorii,"
+      - "&#CFCADFclasamentul si istoricul."
+      - ""
+      - "&#7D7893[<sc>click – deschide</sc>]"
+    look:
+      name: "{color!}Aspect si texte"
+      lore:
+      - "&#CFCADFNumele comenzilor, moneda, prefix,"
+      - "&#CFCADFtitlu, formatul numerelor, limba."
+      - ""
+      - "&#7D7893[<sc>click – deschide</sc>]"
+    sounds:
+      name: "{color!}Sunete"
+      lore:
+      - "&#CFCADFSunetul fiecarui eveniment:"
+      - "&#CFCADFplati, cumparari, click-uri..."
+      - ""
+      - "&#7D7893[<sc>click – deschide</sc>]"
+    system:
+      name: "{color!}Sistem"
+      lore:
+      - "&#CFCADFActualizari, pluginuri, import,"
+      - "&#CFCADFstocare, retea si Discord."
+      - ""
+      - "&#7D7893[<sc>click – deschide</sc>]"
+    adminlog:
+      name: "{color!}Jurnal admin"
+      lore:
+      - "&#CFCADFCine a dat, a luat sau a setat tokeni,"
+      - "&#CFCADFa creat coduri sau a schimbat setari."
+      - ""
+      - "&#7D7893[<sc>click – deschide</sc>]"
+  pack:
+    auto:
+      name: "{color}Configurare automata"
+      lore:
+        - "&#CFCADFFlareCore gaseste singur cum ajunge"
+        - "&#CFCADFpack-ul la jucatori, apoi il trimite."
+        - ""
+        - "&#9A95B0<sc>acum</sc> &#F4F1FF{pack}"
+        - "&#7D7893[<sc>click – configureaza</sc>]"
+        - "&#7D7893[<sc>click dreapta – ajutor</sc>]"
+    mode-itemsadder: "in pack-ul ItemsAdder"
+    mode-nexo: "in pack-ul Nexo"
+    mode-shared: "copie gata pe tmstudio.dev"
+    mode-self: "il da acest server"
+    mode-upload: "incarcat pe tmstudio.dev"
+    mode-none: "nu ajunge la jucatori"
+    mode-empty: "inca nimic de trimis"
+    mode-managed: "link-ul tau"
+    mode-external: "pack-ul serverului tau"
+    toggle:
+      name: "{color}Meniuri desenate"
+      lore:
+      - "&#CFCADFMeniuri desenate pe editor.tmstudio.dev:"
+      - "&#CFCADFo imagine ca fundal al meniului,"
+      - "&#CFCADFadusa de un resource pack."
+      - "&#CFCADFCine nu are pack-ul vede meniurile simple."
+      - ""
+      - "&#9A95B0<sc>stare</sc> &#F4F1FF{value}"
+      - "&#7D7893[<sc>click – comuta</sc>]"
+    core:
+      name: "{color}FlareCore"
+      lore:
+      - "&#CFCADFPluginul gratuit care trimite pack-ul"
+      - "&#CFCADFsi pune imaginile pe meniuri."
+      - ""
+      - "&#9A95B0<sc>flarecore</sc> {core}"
+    help-hint:
+    - "&#7D7893[<sc>click – ce lipseste</sc>]"
+    state:
+      name: "{color}Resource pack"
+      lore:
+      - "&#CFCADFCum ajunge pack-ul la jucatori."
+      - ""
+      - "&#9A95B0<sc>pack</sc> {pack}"
+      - "&#7D7893[<sc>click – ce lipseste</sc>]"
+    you:
+      name: "{color}Ce vezi tu"
+      lore:
+      - "&#CFCADFMeniurile tale acum: foloseste-l ca sa"
+      - "&#CFCADFcompari meniurile desenate cu cele simple."
+      - ""
+      - "&#9A95B0<sc>tu vezi</sc> {you}"
+      - "&#7D7893[<sc>click – desenate / simple</sc>]"
+    menus:
+      name: "{color}Meniuri desenate"
+      lore:
+      - "&#CFCADFMeniuri cu o imagine ca fundal."
+      - "&#CFCADFDeschide unul ca sa-i schimbi skin-ul."
+      - ""
+      - "&#9A95B0<sc>meniuri cu skin</sc> &#F4F1FF{count}"
+      - "&#7D7893[<sc>click – deschide</sc>]"
+    guide:
+      name: "{color}Ghid si editor"
+      lore:
+      - "&#CFCADFCum desenezi un meniu si trimiti"
+      - "&#CFCADFpack-ul, pas cu pas."
+      - ""
+      - "&#7D7893[<sc>click – linkuri in chat</sc>]"
+  web:
+    name: "{color}Editor web"
+    lore:
+    - "&#CFCADFEditeaza meniuri si magazine din"
+    - "&#CFCADFbrowser, pe editor.tmstudio.dev."
+    - ""
+    - "&#7D7893[<sc>click – primeste linkul</sc>]"
+  page-names:
+    p1: "Functii"
+    p2: "Valori"
+    p3: "Aspect"
+    p4: "Sunete"
+extras:
+  title: "<sc>Recompense si extra</sc>"
+  webhook-set: "&#3DDC97setat"
+  webhook-missing: "&#FF6B8Blipseste (config.yml discord.webhook-url)"
+  daily:
+    name: "{color}Recompensa zilnica"
+    lore:
+    - "&#CFCADF/tokens daily, mai mult pentru fiecare"
+    - "&#CFCADFzi la rand (&#F4F1FF{days} &#CFCADFdays)."
+    - ""
+    - "&#9A95B0<sc>stare</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>click – comuta</sc>]"
+  playtime:
+    name: "{color}Tokenuri pentru timp jucat"
+    lore:
+    - "&#CFCADF&#F4F1FF{amount} &#CFCADFtokenuri la fiecare &#F4F1FF{minutes} &#CFCADFminute"
+    - "&#CFCADFonline (jucatorii AFK nu primesc nimic)."
+    - ""
+    - "&#9A95B0<sc>stare</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>click stanga – comuta</sc>]"
+    - "&#7D7893[<sc>click dreapta – minute</sc>]"
+  exchange:
+    name: "{color}Schimb"
+    lore:
+    - "&#CFCADF/tokens exchange: bani <-> tokenuri."
+    - "&#9A95B0<sc>cumparare</sc> &#F4F1FF{buy} &#CFCADF· Vanzare: &#F4F1FF{sell}"
+    - ""
+    - "&#9A95B0<sc>stare</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>click stanga – comuta</sc>]"
+    - "&#7D7893[<sc>click dreapta – pret cumparare</sc>]"
+  paytoggle:
+    name: "{color}Refuza platile"
+    lore:
+    - "&#CFCADFJucatorii pot opri platile primite"
+    - "&#CFCADFcu /tokens paytoggle."
+    - ""
+    - "&#9A95B0<sc>stare</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>click – comuta</sc>]"
+  boosters:
+    name: "{color}Boostere"
+    lore:
+    - "&#CFCADFInmulteste recompensele de la mobi,"
+    - "&#CFCADFzilnice si de timp jucat pentru o vreme."
+    - "&#9A95B0<sc>pentru toti acum</sc> &#F4F1FF{active}"
+    - ""
+    - "&#9A95B0<sc>stare</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>click stanga – comuta</sc>]"
+    - "&#7D7893[<sc>click dreapta – porneste / opreste</sc>]"
+  bossbar:
+    name: "{color}Bara boss a boosterului"
+    lore:
+    - "&#CFCADFArata boosterul activ si"
+    - "&#CFCADFtimpul ramas (1.9+). Culoare: &#F4F1FF{color}"
+    - ""
+    - "&#9A95B0<sc>stare</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>click – comuta</sc>]"
+  discord:
+    name: "{color}Mesaje Discord"
+    lore:
+    - "&#CFCADFReduceri, boostere si cumparaturi"
+    - "&#CFCADFde la &#F4F1FF{min} &#CFCADFtokenuri pe Discord."
+    - "&#9A95B0<sc>webhook</sc> &#F4F1FF{webhook}"
+    - ""
+    - "&#9A95B0<sc>stare</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>click stanga – comuta</sc>]"
+    - "&#7D7893[<sc>click dreapta – limita cumparaturi</sc>]"
+
+access:
+  title: "<sc>Acces jucatori</sc>"
+  menu:
+    name: "{color}/tokens menu"
+    lore:
+    - "&#CFCADFMeniul de tokenuri."
+    - ""
+    - "&#9A95B0<sc>stare</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>click – comuta</sc>]"
+  shop:
+    name: "{color}Magazine"
+    lore:
+    - "&#CFCADF/tokens shop, /tokenshop si"
+    - "&#CFCADFcomenzile magazinelor."
+    - ""
+    - "&#9A95B0<sc>stare</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>click – comuta</sc>]"
+  top:
+    name: "{color}Top jucatori"
+    lore:
+    - "&#CFCADF/tokens top si meniul top."
+    - ""
+    - "&#9A95B0<sc>stare</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>click – comuta</sc>]"
+  history:
+    name: "{color}Istoric propriu"
+    lore:
+    - "&#CFCADF/tokens history."
+    - ""
+    - "&#9A95B0<sc>stare</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>click – comuta</sc>]"
+  pay:
+    name: "{color}Plati"
+    lore:
+    - "&#CFCADF/tokens pay."
+    - ""
+    - "&#9A95B0<sc>stare</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>click – comuta</sc>]"
+  withdraw:
+    name: "{color}Cecuri"
+    lore:
+    - "&#CFCADF/tokens withdraw."
+    - ""
+    - "&#9A95B0<sc>stare</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>click – comuta</sc>]"
+language:
+  title: "<sc>Limba</sc>"
+  help:
+    name: "{color}Limba chatului"
+    lore:
+    - "&#CFCADFSchimba mesajele din chat ale pluginului."
+    - "&#CFCADFTextele meniurilor se editeaza in menus/ si shops/."
+    - ""
+    - "&#9A95B0<sc>acum</sc> &#F4F1FF{value}"
+  entry:
+    name: "{color}{name}"
+    lore:
+    - "&#9A95B0<sc>fisier</sc> &#F4F1FFlang/{code}.yml"
+    - ""
+    - "&#7D7893[<sc>click – foloseste</sc>]"
+    current:
+    - "&#9A95B0<sc>fisier</sc> &#F4F1FFlang/{code}.yml"
+    - ""
+    - "&#3DDC97✔ &#3DDC97<sc>folosit</sc>"
+menus:
+  title: "<sc>Meniuri si magazine</sc>"
+  help:
+    name: "{color}Cum functioneaza"
+    lore:
+    - "&#9A95B0<sc>sus</sc> &#F4F1FFmeniurile pluginului."
+    - "&#9A95B0<sc>jos</sc> &#F4F1FFmagazinele tale (shops/*.yml)."
+    - ""
+    - "&#7D7893[<sc>click stanga – editeaza</sc>]"
+    - "&#7D7893[<sc>click dreapta – deschide ca jucator</sc>]"
+  builtin:
+    name: "{color}{menu}"
+    lore:
+    - "&#CFCADF{description}"
+    - "&#9A95B0<sc>stare</sc> &#F4F1FF{state}"
+    - ""
+    - "&#7D7893[<sc>click stanga – editeaza</sc>]"
+    - "&#7D7893[<sc>click dreapta – deschide</sc>]"
+  shop:
+    name: "{color}{menu}"
+    lore:
+    - "&#9A95B0<sc>obiecte</sc> &#F4F1FF{items} &#7D7893· &#9A95B0<sc>produse</sc> &#F4F1FF{products}"
+    - "&#9A95B0<sc>comenzi</sc> &#F4F1FF{commands}"
+    - "&#9A95B0<sc>stare</sc> &#F4F1FF{state}"
+    - ""
+    - "&#7D7893[<sc>click stanga – editeaza</sc>]"
+    - "&#7D7893[<sc>click dreapta – deschide</sc>]"
+  new:
+    name: "{color}+ Meniu nou"
+    lore:
+    - "&#CFCADFUn magazin sau o categorie goala."
+    - ""
+    - "&#7D7893[<sc>click – si scrie numele</sc>]"
+  descriptions:
+    tokens: "/tokens menu: sold, magazin, top, istoric"
+    top: "Jucatorii cu cele mai multe tokenuri"
+    history: "Tokenuri primite si cheltuite"
+    confirm: "Se deschide inainte de o cumparatura"
+    quests: "Misiuni care dau tokenuri"
+editor:
+  title: "<sc>Editare</sc> &#8C8C8C({menu})"
+  example:
+  - "&#7D7893Valori de exemplu: cele reale"
+  - "&#7D7893apar cand jucatorii deschid meniul."
+  admin-only-tag:
+  - "&#FF6B8B● doar admini"
+  actions-tag:
+  - "&#7D7893» {actions}"
+  more-tag:
+  - "&#7D7893+{count} obiect(e) in plus in acest slot"
+  product-tag:
+  - "&#7D7893» pret {price}"
+  list-slot:
+    name: "{color}Slot de lista #{number}"
+    lore:
+    - "&#CFCADFAici apar elementele listei."
+    - "&#CFCADFMuta-l sau scoate-l pentru a sterge slotul."
+  product-slot:
+    name: "{color}Produsul cumparat"
+    lore:
+    - "&#CFCADFProdusul cumparaturii"
+    - "&#CFCADFapare aici."
+  page: "&#8C8C8C· <sc>pagina</sc> {page}/{pages}"
+  # the tools that sit in your inventory while you edit a menu in game (/tokens editor)
+  tools:
+    selected: "&#B388FFUnealta: &#F4F1FF{tool} &#7D7893· apasa un slot din meniu"
+    click-an-item: "&#FF6B8BApasa un obiect din meniu."
+    not-here: "&#FF6B8BAceasta unealta nu merge pe acest obiect."
+    copied: "&#3DDC97Copiat. &#CFCADFApasa sloturile unde merge (click dreapta = copiaza altul)."
+    nothing-to-undo: "&#CFCADFNimic de anulat."
+    undone: "&#3DDC97Anulat. &#7D7893(inca {count})"
+    rows-now: "&#3DDC97Meniul are acum {rows} randuri."
+    rows-max: "&#CFCADFUn meniu are cel mult 6 randuri."
+    rows-min: "&#CFCADFUn meniu are cel putin 1 rand."
+    amount-now: "&#3DDC97Cantitate: {amount}"
+    glow-on: "&#3DDC97Acum straluceste."
+    glow-off: "&#CFCADFNu mai straluceste."
+    admin-only-on: "&#3DDC97Acum il vad doar adminii."
+    admin-only-off: "&#CFCADFAcum il vede toata lumea."
+    move:
+      name: "{color}Muta"
+      lore:
+      - "&#CFCADFIa obiectele din meniu si"
+      - "&#CFCADFpune-le unde vrei."
+      - ""
+      - "&#7D7893[<sc>click – foloseste</sc>]"
+    copy:
+      name: "{color}Copiaza"
+      lore:
+      - "&#CFCADFApasa-l, apoi slotul"
+      - "&#CFCADFunde merge copia."
+      - ""
+      - "&#7D7893[<sc>click – copiaza</sc>]"
+    delete:
+      name: "&#FF6B8BSterge"
+      lore:
+      - "&#CFCADFIl scoate din meniu."
+      - "&#CFCADFAnuleaza il pune inapoi."
+      - ""
+      - "&#7D7893[<sc>click – sterge</sc>]"
+    undo:
+      name: "{color}Anuleaza"
+      lore:
+      - "&#CFCADFMerge inapoi cu o schimbare."
+      - "&#7D7893{count} schimbari se pot anula."
+      - ""
+      - "&#7D7893[<sc>click – anuleaza</sc>]"
+    preview:
+      name: "{color}Previzualizare"
+      lore:
+      - "&#CFCADFDeschide meniul cum il vad jucatorii."
+      - "&#CFCADFInchide-l ca sa revii aici."
+      - ""
+      - "&#7D7893[<sc>click – previzualizeaza</sc>]"
+    rows:
+      name: "{color}Randuri: {rows}"
+      lore:
+      - "&#CFCADFCat de inalt este meniul."
+      - ""
+      - "&#7D7893[<sc>click stanga – inca unul</sc>]"
+      - "&#7D7893[<sc>click dreapta – unul mai putin</sc>]"
+    page:
+      name: "{color}Pagina {page}/{pages}"
+      lore:
+      - ""
+      - "&#7D7893[<sc>click stanga – pagina urmatoare</sc>]"
+      - "&#7D7893[<sc>click dreapta – pagina anterioara</sc>]"
+    help:
+      name: "{color}Cum functioneaza"
+      lore:
+      - "&#CFCADFClick stanga: iei un item si il muti."
+      - "&#CFCADFClick dreapta pe un item: il schimbi jos."
+      - "&#CFCADFClick dreapta pe un slot gol: adaugi ceva."
+      - ""
+      - "&#CFCADFObiectele tale sunt pastrate in siguranta"
+      - "&#CFCADFsi revin cand inchizi editorul."
+    exit:
+      name: "&#3DDC97&lSalveaza si inchide"
+      lore:
+      - "&#CFCADFInchide editorul pentru &#F4F1FF{menu}&#CFCADF."
+      - "&#CFCADFObiectele tale revin."
+      - ""
+      - "&#7D7893[<sc>click – inchide</sc>]"
+    tab-add:
+      name: "{color}Adauga"
+      lore:
+      - "&#CFCADFButoane: inchide, inapoi, pagini,"
+      - "&#CFCADFalte meniuri, comenzi, texte."
+      - ""
+      - "&#7D7893[<sc>click – arata</sc>]"
+    tab-edit:
+      name: "{color}Editeaza"
+      lore:
+      - "&#CFCADFNume, descriere, material,"
+      - "&#CFCADFcantitate, stralucire, actiuni, pret."
+      - ""
+      - "&#7D7893[<sc>click – arata</sc>]"
+    tab-fill:
+      name: "{color}Culori"
+      lore:
+      - "&#CFCADFGeamuri colorate, umple sloturile"
+      - "&#CFCADFgoale sau doar marginea."
+      - ""
+      - "&#7D7893[<sc>click – arata</sc>]"
+    tab-items:
+      name: "{color}Obiectele mele"
+      lore:
+      - "&#CFCADFObiectele tale: pune o copie in"
+      - "&#CFCADFmeniu sau vinde-le in magazin."
+      - ""
+      - "&#7D7893[<sc>click – arata</sc>]"
+    items-previous:
+      name: "{color}← Obiectele mele {page}/{pages}"
+      lore: []
+    items-next:
+      name: "{color}Obiectele mele {page}/{pages} →"
+      lore: []
+    items-empty:
+      name: "&#CFCADFInventarul tau este gol"
+      lore:
+      - "&#7D7893Inchide editorul, ia obiectele"
+      - "&#7D7893pe care vrei sa le folosesti si redeschide-l."
+    item:
+      lore:
+      - ""
+      - "&#7D7893[<sc>click – pune o copie aici</sc>]"
+      - "&#7D7893[<sc>shift + click – vinde-l aici</sc>]"
+      lore-menu:
+      - ""
+      - "&#7D7893[<sc>click – pune o copie aici</sc>]"
+    add-close:
+      name: "{color}Buton de inchidere"
+      lore:
+      - "&#CFCADFInchide meniul."
+      - ""
+      - "&#7D7893[<sc>click – pune-l aici</sc>]"
+    add-back:
+      name: "{color}Buton inapoi"
+      lore:
+      - "&#CFCADFMerge la meniul deschis inainte."
+      - ""
+      - "&#7D7893[<sc>click – pune-l aici</sc>]"
+    add-previous:
+      name: "{color}Buton pagina anterioara"
+      item: "&#F4F1FF&l← Pagina anterioara"
+      lore:
+      - ""
+      - "&#7D7893[<sc>click – pune-l aici</sc>]"
+    add-next:
+      name: "{color}Buton pagina urmatoare"
+      item: "&#F4F1FF&lPagina urmatoare →"
+      lore:
+      - ""
+      - "&#7D7893[<sc>click – pune-l aici</sc>]"
+    add-link:
+      name: "{color}Buton catre alt meniu"
+      lore:
+      - "&#CFCADFDeschide un magazin sau un meniu."
+      - ""
+      - "&#7D7893[<sc>click – pune-l aici</sc>]"
+    add-command:
+      name: "{color}Buton cu comanda"
+      item-lore:
+      - "&#7D7893[<sc>click</sc>]"
+      lore:
+      - "&#CFCADFJucatorul ruleaza o comanda"
+      - "&#CFCADF(o scrii in chat)."
+      - ""
+      - "&#7D7893[<sc>click – pune-l aici</sc>]"
+    add-message:
+      name: "{color}Buton cu mesaj"
+      item: "&#F4F1FF&lInfo"
+      lore:
+      - "&#CFCADFTrimite un mesaj in chat"
+      - "&#CFCADF(o scrii in chat)."
+      - ""
+      - "&#7D7893[<sc>click – pune-l aici</sc>]"
+    add-head:
+      name: "{color}Capul jucatorului cu sold"
+      lore:
+      - "&#CFCADFCapul celui care deschide meniul."
+      - ""
+      - "&#7D7893[<sc>click – pune-l aici</sc>]"
+    add-text:
+      name: "{color}Text"
+      lore:
+      - "&#CFCADFO tablita cu cuvinte, la click"
+      - "&#CFCADFnu se intampla nimic (o scrii in chat)."
+      - ""
+      - "&#7D7893[<sc>click – pune-l aici</sc>]"
+    add-element:
+      name: "{color}{element}"
+      lore:
+      - "&#CFCADFO parte din acest meniu."
+      - ""
+      - "&#7D7893[<sc>click – pune-l aici</sc>]"
+    edit-name:
+      name: "{color}Nume"
+      lore:
+      - "&#CFCADFScrie noul nume in chat."
+      - ""
+      - "&#7D7893[<sc>click – schimba</sc>]"
+    edit-lore:
+      name: "{color}Descriere"
+      lore:
+      - "&#CFCADFScrie randurile in chat."
+      - ""
+      - "&#7D7893[<sc>click – schimba</sc>]"
+    edit-material:
+      name: "{color}Material"
+      lore:
+      - "&#CFCADFScrie un material in chat"
+      - "&#CFCADF(DIAMOND, head:Notch...)."
+      - ""
+      - "&#7D7893[<sc>click – schimba</sc>]"
+    edit-amount:
+      name: "{color}Cantitate"
+      lore:
+      - "&#7D7893[<sc>click stanga – inca unul</sc>]"
+      - "&#7D7893[<sc>click dreapta – unul mai putin</sc>]"
+      - "&#7D7893[<sc>shift – cate zece</sc>]"
+    edit-glow:
+      name: "{color}Stralucire"
+      lore:
+      - "&#CFCADFPorneste sau opreste stralucirea."
+      - ""
+      - "&#7D7893[<sc>click – comuta</sc>]"
+    edit-admin:
+      name: "{color}Doar adminii"
+      lore:
+      - "&#CFCADFDoar adminii vad obiectul."
+      - ""
+      - "&#7D7893[<sc>click – comuta</sc>]"
+    edit-actions:
+      name: "{color}Actiuni"
+      lore:
+      - "&#CFCADFAdauga ce se intampla la click,"
+      - "&#CFCADFde exemplu [console] say salut."
+      - ""
+      - "&#7D7893[<sc>click – schimba</sc>]"
+    edit-sell:
+      name: "&#3DDC97Pret"
+      lore:
+      - "&#CFCADFFace din obiect un produs, sau"
+      - "&#CFCADFdeschide setarile unui produs."
+      - ""
+      - "&#7D7893[<sc>click – schimba</sc>]"
+    fill-color:
+      name: "{color}Geam colorat"
+      lore:
+      - "&#7D7893[<sc>click – alege aceasta culoare</sc>]"
+    fill-empty:
+      name: "{color}Umple sloturile goale"
+      lore:
+      - "&#CFCADFCu ultima culoare aleasa."
+      - ""
+      - "&#7D7893[<sc>click – umple</sc>]"
+    fill-border:
+      name: "{color}Margine"
+      lore:
+      - "&#CFCADFUmple sloturile goale de pe margine"
+      - "&#CFCADFcu ultima culoare aleasa."
+      - ""
+      - "&#7D7893[<sc>click – umple</sc>]"
+    fill-clear:
+      name: "&#FF6B8BScoate geamurile"
+      lore:
+      - "&#CFCADFScoate fiecare geam colorat"
+      - "&#CFCADFfara nume."
+      - ""
+      - "&#7D7893[<sc>click – scoate</sc>]"
+    start:
+      name: "{color}Click dreapta pe un slot din meniu"
+      lore:
+      - "&#CFCADFUn item: il schimbi, il copiezi sau il stergi."
+      - "&#CFCADFUn slot gol: adaugi un buton, un text,"
+      - "&#CFCADFsticla sau unul din itemele tale."
+      - ""
+      - "&#CFCADFJos: sticla pentru tot meniul."
+    slot-header:
+      name: "{color}Slot gol {slot}"
+      lore:
+      - "&#CFCADFAlege jos ce pui aici."
+      - ""
+      - "&#7D7893[<sc>click – deselecteaza</sc>]"
+    item-header:
+      lore:
+      - "&#3DDC97Selectat · slot {slot}"
+      - "&#7D7893[<sc>click – deselecteaza</sc>]"
+      - ""
+    part-info:
+      name: "{color}Parte din acest meniu"
+      lore:
+      - "&#CFCADFPoate fi mutata, copiata sau stearsa."
+      - "&#CFCADFTextele ei sunt in fisierul meniului."
+    view-items:
+      name: "{color}Obiectele mele"
+      lore:
+      - "&#CFCADFO copie a unuia din itemele tale."
+      - ""
+      - "&#7D7893[<sc>click – arata</sc>]"
+    view-parts:
+      name: "{color}Partile acestui meniu ({count})"
+      lore:
+      - "&#CFCADFPune inapoi o parte pe care ai scos-o."
+      - ""
+      - "&#7D7893[<sc>click – arata</sc>]"
+    view-back:
+      name: "&#FF6B8B← Inapoi"
+      lore: []
+    add-glass:
+      name: "{color}Geam colorat"
+      lore:
+      - "&#CFCADFIn culoarea aleasa ultima."
+      - ""
+      - "&#7D7893[<sc>click – pune-l aici</sc>]"
+      - "&#7D7893[<sc>click dreapta – culoarea urmatoare</sc>]"
+    unselected: "&#CFCADFNimic selectat."
+    picked-slot: "&#F4F1FFSlotul {slot} selectat &#7D7893· alege jos ce pui aici"
+    picked-item: "&#F4F1FF{name} selectat &#7D7893· alege jos ce schimbi"
+    copy-where: "&#CFCADFApasa slotul unde merge copia."
+    deleted: "&#CFCADFSters. Anuleaza il pune inapoi."
+palette:
+  title: "<sc>Adauga in slotul {slot}</sc>"
+  help:
+    name: "{color}Paleta"
+    lore:
+    - "&#CFCADFAlege ce pui in slot."
+    - "&#CFCADFPoti trage si obiecte din inventar"
+    - "&#CFCADFdirect in editor."
+  element:
+    lore:
+    - "&#CFCADFIn &#F4F1FF{amount} &#CFCADFslot(uri)"
+    - ""
+    - "&#7D7893[<sc>click – pune aici</sc>]"
+  glass:
+    name: "{color}Panou de sticla"
+    lore:
+    - "&#7D7893[<sc>click – pune aici</sc>]"
+  link:
+    name: "{color}Buton spre alt meniu"
+    lore:
+    - "&#CFCADFDeschide un magazin sau un meniu"
+    - "&#CFCADF([back] de acolo se intoarce aici)."
+    - ""
+    - "&#7D7893[<sc>click – deschide</sc>]"
+  back-button:
+    name: "{color}Buton inapoi"
+    lore:
+    - "&#CFCADFMerge la meniul anterior."
+    item: "&#F4F1FF&l← Inapoi"
+  close-button:
+    name: "{color}Buton de inchidere"
+    lore:
+    - "&#CFCADFInchide meniul."
+    item: "&#FF6B8B&lInchide"
+  balance:
+    name: "{color}Capul cu sold"
+    lore:
+    - "&#CFCADFCapul jucatorului"
+    - "&#CFCADFcu tokenurile sale."
+    item: "&#F4F1FF&l{player}"
+    item-lore:
+    - "&#9A95B0<sc>sold</sc> &#B388FF{tokens_commas} tokenuri"
+  sell-hand:
+    name: "{color}+ Vinde obiectul din mana"
+    lore:
+    - "&#CFCADFExact acel obiect (vrajile,"
+    - "&#CFCADFnumele, tot)."
+    - ""
+    - "&#7D7893[<sc>click – si scrie pretul</sc>]"
+  page-previous:
+    name: "{color}← Pagina anterioara"
+    lore:
+      - "&#CFCADFEditezi pagina &#F4F1FF{page}&#CFCADF din &#F4F1FF{pages}&#CFCADF."
+      - ""
+      - "&#7D7893[<sc>click – pagina anterioara</sc>]"
+  page-next:
+    name: "{color}Pagina urmatoare →"
+    lore:
+      - "&#CFCADFEditezi pagina &#F4F1FF{page}&#CFCADF din &#F4F1FF{pages}&#CFCADF."
+      - ""
+      - "&#7D7893[<sc>click – pagina urmatoare</sc>]"
+picker:
+  title: "<sc>Buton spre ce meniu?</sc>"
+  entry:
+    lore:
+    - "&#CFCADF{title}"
+    - ""
+    - "&#7D7893[<sc>click – alege</sc>]"
+  button-lore:
+  - ""
+  - "&#7D7893[<sc>click – deschide</sc>]"
+product:
+  title: "<sc>Editare » {item}</sc>"
+  for-sale: "&#3DDC97de vanzare"
+  not-for-sale: "&#9A95B0nu se vinde (doar un buton)"
+  info:
+    name: "{color}{item}"
+    lore:
+    - "&#CFCADF{state}"
+    - "&#9A95B0<sc>nume</sc> &#F4F1FF{name}"
+  price:
+    name: "{color}Pret"
+    lore:
+    - "&#CFCADFTokenurile pe care le costa."
+    - ""
+    - "&#9A95B0<sc>acum</sc> &#B388FF{value}"
+    - "&#7D7893[<sc>click stanga – schimba</sc>]"
+    - "&#7D7893[<sc>click dreapta – nu se vinde</sc>]"
+  confirm:
+    name: "{color}Meniu de confirmare"
+    lore:
+    - "&#CFCADFMai intai se deschide un meniu de confirmare."
+    - ""
+    - "&#9A95B0<sc>stare</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>click – comuta</sc>]"
+  limit:
+    name: "{color}Limita per jucator"
+    lore:
+    - "&#CFCADFDe cate ori il poate cumpara fiecare jucator."
+    - ""
+    - "&#9A95B0<sc>acum</sc> &#F4F1FF{value} &#7D7893· &#9A95B0<sc>resetare</sc> &#F4F1FF{reset}"
+    - "&#7D7893[<sc>click stanga – schimba</sc>]"
+    - "&#7D7893[<sc>click dreapta – timp resetare</sc>]"
+  stock:
+    name: "{color}Stoc"
+    lore:
+    - "&#CFCADFBucati pentru intregul server"
+    - "&#CFCADF(toate serverele cu MySQL)."
+    - ""
+    - "&#9A95B0<sc>acum</sc> &#F4F1FF{value} &#7D7893· &#9A95B0<sc>resetare</sc> &#F4F1FF{reset}"
+    - "&#7D7893[<sc>click stanga – schimba</sc>]"
+    - "&#7D7893[<sc>click dreapta – timp resetare</sc>]"
+  permission:
+    name: "{color}Permisiune de cumparare"
+    lore:
+    - ""
+    - "&#9A95B0<sc>acum</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>click stanga – schimba</sc>]"
+    - "&#7D7893[<sc>click dreapta – sterge</sc>]"
+  sale:
+    name: "{color}In reduceri limitate"
+    lore:
+    - "&#CFCADF/tokens sale ii scade pretul."
+    - ""
+    - "&#9A95B0<sc>stare</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>click – comuta</sc>]"
+  admin-only:
+    name: "{color}Doar admini"
+    lore:
+    - "&#CFCADFJucatorii obisnuiti nu il vad."
+    - ""
+    - "&#9A95B0<sc>stare</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>click – comuta</sc>]"
+  name:
+    name: "{color}Nume"
+    lore:
+    - "&#CFCADFCulorile si gradientele functioneaza."
+    - ""
+    - "&#9A95B0<sc>acum</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>click – schimba</sc>]"
+  commands:
+    name: "{color}Comenzi"
+    lore:
+    - "&#CFCADFComenzi de consola rulate la cumparare."
+    - ""
+    - "&#9A95B0<sc>comenzi</sc> &#F4F1FF{value}"
+    - "&#9A95B0<sc>ultima</sc> &#F4F1FF{last}"
+    - "&#7D7893[<sc>click stanga – adauga</sc>]"
+    - "&#7D7893[<sc>click dreapta – sterge ultimul</sc>]"
+  give:
+    name: "{color}Obiecte oferite"
+    lore:
+    - ""
+    - "&#9A95B0<sc>obiecte</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>click stanga – adauga obiectul din mana</sc>]"
+    - "&#7D7893[<sc>click dreapta – sterge ultimul</sc>]"
+  delete:
+    name: "&#FF6B8BSterge"
+    lore:
+    - "&#CFCADFScoate obiectul din meniu."
+    - ""
+    - "&#7D7893[<sc>shift click – sterge</sc>]"
+  resets:
+    never: "niciodata"
+    daily: "in fiecare zi"
+    weekly: "in fiecare saptamana"
+    monthly: "in fiecare luna"
+  dynamic:
+    name: "{color}Pret variabil"
+    lore:
+      - "&#CFCADFPretul se schimba singur:"
+      - "&#CFCADFdemand = mai scump la cumparare, apoi scade"
+      - "&#CFCADFrandom = un pret nou in fiecare ora"
+      - "&#CFCADFschedule = zilele si orele din fisier."
+      - ""
+      - "&#9A95B0<sc>mod</sc> &#F4F1FF{value}"
+      - "&#9A95B0<sc>limite</sc> &#F4F1FF{min}% &#7D7893– &#F4F1FF{max}%"
+      - "&#7D7893[<sc>click stanga – modul urmator</sc>]"
+      - "&#7D7893[<sc>click dreapta – minim si maxim</sc>]"
+      - "&#7D7893[<sc>shift click – viteza</sc>]"
+
+sound-menu:
+  # settings, page 4: pick the sound of an event by ear ({event} and {where} can be used in the title too)
+  title: "<sc>Sunete</sc> &#8C8C8C({page}/{pages})"
+  help:
+    name: "{color}{event}"
+    lore:
+    - "&#CFCADFAlege sunetul acestui eveniment."
+    - ""
+    - "&#9A95B0<sc>actual</sc> &#F4F1FF{value}"
+    - ""
+    - "&#7D7893[<sc>click stanga – asculta</sc>]"
+    - "&#7D7893[<sc>click dreapta – foloseste-l</sc>]"
+  category:
+    name: "{color}{name}"
+    lore:
+    - "&#9A95B0<sc>sunete</sc> &#F4F1FF{count}"
+    - ""
+    - "&#7D7893[<sc>click – deschide</sc>]"
+  categories:
+    suggested: "Recomandate"
+    entity: "Mobi si jucatori"
+    block: "Blocuri"
+    item: "Obiecte"
+    ui: "Interfata"
+    ambient: "Ambient"
+    music: "Muzica"
+    other: "Altele"
+  sound:
+    name: "&#B388FF{name}"
+    lore:
+    - "&#7D7893{key}"
+    used:
+    - "&#3DDC97✔ <sc>folosit</sc>"
+    - ""
+  none:
+    name: "&#FF6B8BFara sunet"
+    lore:
+    - "&#CFCADFAcest eveniment ramane fara sunet."
+    - ""
+    - "&#7D7893[<sc>click – foloseste-l</sc>]"
+  type:
+    name: "{color}Scrie numele"
+    lore:
+    - "&#CFCADFScrie in chat numele unui sunet."
+    - ""
+    - "&#7D7893[<sc>click – scrie</sc>]"
+
+import:
+  title: "<sc>Importa solduri</sc>"
+  running: "Plugin gasit"
+  files: "Date gasite, plugin oprit"
+  missing: "Nu e pe server"
+  missing-message: "{plugin} nu e pe server: nimic de importat."
+  info:
+    name: "{color}Cum merge importul"
+    lore:
+    - "&#CFCADFSoldurile altui plugin le inlocuiesc"
+    - "&#CFCADFpe cele de aici, pentru fiecare jucator."
+    - "&#CFCADFIn celalalt plugin nu se scrie nimic."
+  file:
+    name: "{color}Dintr-un fisier"
+    lore:
+    - "&#CFCADFOrice fisier .yml din plugins/ cu"
+    - "&#CFCADFjucatori si sume."
+    - ""
+    - "&#7D7893[<sc>click – scrie numele fisierului</sc>]"
+  tokenmanager:
+    name: "{color}{plugin}"
+    lore:
+    - "&#CFCADFTokenii din TokenManager, din"
+    - "&#CFCADFfisierele sau din MySQL-ul lui."
+    - ""
+    - "&#9A95B0<sc>stare</sc> {value}"
+    - "&#7D7893[<sc>{hint}</sc>]"
+  playerpoints:
+    name: "{color}{plugin}"
+    lore:
+    - "&#CFCADFPunctele din PlayerPoints."
+    - ""
+    - "&#9A95B0<sc>stare</sc> {value}"
+    - "&#7D7893[<sc>{hint}</sc>]"
+  coinsengine:
+    name: "{color}{plugin}"
+    lore:
+    - "&#CFCADFMoneda tokeni, coins sau gems"
+    - "&#CFCADFdin CoinsEngine."
+    - ""
+    - "&#9A95B0<sc>stare</sc> {value}"
+    - "&#7D7893[<sc>{hint}</sc>]"
+  beasttokens:
+    name: "{color}{plugin}"
+    lore:
+    - "&#CFCADFTokenii din BeastTokens, din"
+    - "&#CFCADFbaza de date sau din fisiere."
+    - ""
+    - "&#9A95B0<sc>stare</sc> {value}"
+    - "&#7D7893[<sc>{hint}</sc>]"
+  tokenenchant:
+    name: "{color}{plugin}"
+    lore:
+    - "&#CFCADFTokenii din TokenEnchant."
+    - ""
+    - "&#9A95B0<sc>stare</sc> {value}"
+    - "&#7D7893[<sc>{hint}</sc>]"
+  gemseconomy:
+    name: "{color}{plugin}"
+    lore:
+    - "&#CFCADFGemele din GemsEconomy."
+    - ""
+    - "&#9A95B0<sc>stare</sc> {value}"
+    - "&#7D7893[<sc>{hint}</sc>]"
+  hint-ok: "click – citeste, apoi confirma"
+  hint-no: "nu e pe server"
+
+economy:
+  title: "<sc>Economia de azi</sc>"
+  today: "azi"
+  week: "saptamana asta"
+  info:
+    name: "{color!}Castigati {period}"
+    lore:
+    - "&#CFCADFTokens creati de server pentru"
+    - "&#CFCADFjucatori: drop-uri, playtime, misiuni, voturi..."
+    - "&#CFCADFCumpararile, platile si comenzile de admin"
+    - "&#CFCADFnu sunt castiguri."
+    - ""
+    - "&#9A95B0<sc>castigati</sc> &#F4F1FF{total} tokeni"
+    - "&#9A95B0<sc>jucatori</sc> &#F4F1FF{players}"
+    - "&#9A95B0<sc>ciudati</sc> &#F4F1FF{strange}"
+  player:
+    name: "{color}#{place} {player}"
+    lore:
+    - ""
+    - "&#9A95B0<sc>castigati</sc> &#F4F1FF{amount} tokeni"
+    - "&#7D7893[<sc>click – istoric</sc>]"
+  player-odd:
+    name: "&#FF6B6B#{place} {player} ⚠"
+    lore:
+    - ""
+    - "&#CFCADFMult mai mult decat altii: verifica"
+    - "&#CFCADFistoricul lui."
+    - ""
+    - "&#9A95B0<sc>castigati</sc> &#FF6B6B{amount} tokeni"
+    - "&#7D7893[<sc>click – istoric</sc>]"
+  empty:
+    name: "{color}Inca nimic castigat"
+    lore: []
+  show-week:
+    name: "{color}Saptamana asta"
+    lore:
+    - "&#7D7893[<sc>click – schimba</sc>]"
+  show-today:
+    name: "{color}Azi"
+    lore:
+    - "&#7D7893[<sc>click – schimba</sc>]"
+need:
+  pack-lang: "&#FFB86B⚠ &#CFCADFTrebuie resource pack-ul (fisierul lui de limba)"
+  version: "&#FF6B6B✖ &#CFCADFTrebuie Minecraft &f{version}+ &#9A95B0(serverul asta: {server})"
+  paper: "&#FF6B6B✖ &#CFCADFTrebuie Paper &f{version}+ &#9A95B0(serverul asta: {software} {server})"
+  pack: "&#FFB86B⚠ &#CFCADFTrebuie imaginile in resource pack-ul tau"
+  fallback-toast:
+  - "&#9A95B0Pana atunci: textul in action bar."
+  fallback-display:
+  - "&#9A95B0Pana atunci: randuri plutitoare, fara chenar."
+  fallback-tooltip:
+  - "&#9A95B0Pana atunci: tooltip-ul normal."
+  fallback-mannequin:
+  - "&#9A95B0Pana atunci: armor stand-uri cu capul."
+  fallback-dialog:
+  - "&#9A95B0Pana atunci: meniuri cufar si comenzi in chat."
+undo-confirm:
+  title: "<sc>anulezi randul asta?</sc>"
+  item:
+    name: "&f{line}"
+    lore:
+    - "&#9A95B0<sc>jucator</sc> &#F4F1FF{target}"
+    - "&#9A95B0<sc>data</sc> &#F4F1FF{date}"
+    - ""
+    - "&#CFCADFO plata se anuleaza pentru amandoi."
+    - "&#FF6B6BUn rand se poate anula o singura data."
+  confirm:
+    name: "<gradient:#FF6B6B:#FF8A65><bold>ANULEAZA</bold></gradient>"
+    lore:
+    - "&#CFCADFDa inapoi sau ia inapoi acesti tokeni."
+    - ""
+    - "&#7D7893[<sc>click – anuleaza</sc>]"
+  cancel:
+    name: "<gradient:#3DDC97:#7EE787><bold>LASA ASA</bold></gradient>"
+    lore:
+    - "&#CFCADFNu se schimba nimic. Inapoi la istoric."
+    - ""
+    - "&#7D7893[<sc>click – inapoi</sc>]"
+
+# ---- generated: settings options
+opt-common:
+  all: "Toate"
+  status: "stare"
+  current: "acum"
+  hidden: "ascuns"
+  lines: "{n} randuri"
+  restart: "&#FFB86B⟳ &#CFCADFSe aplica dupa o repornire"
+  click-toggle: "click – schimba"
+  click-change: "click – modifica"
+  right-reset: "click dreapta – implicit"
+  click-next: "click – urmatorul"
+  right-previous: "click dreapta – anteriorul"
+  click-open: "click – deschide"
+  click-do: "click – executa"
+  hint-number: "un numar intreg de la {min} la {max}"
+  hint-percent: "un procent de la 0 la 100, ex. 1.5"
+  hint-decimal: "un numar, zecimale cu punct, ex. 1.5"
+  hint-list: "cuvinte despartite de un spatiu, - pentru niciunul"
+  hint-lines: "randuri despartite de |, - pentru niciunul"
+  hint-text: "textul nou, - pentru gol"
+  line: "{n} rand"
+  day: "Ziua {n}"
+  toasts-off: "&#FFB86B⚠ &#CFCADFNotificarile sunt oprite: porneste-le in Notificari"
+  hint-color: "o culoare ca #FFC83D"
+  hint-color-list: "culori despartite de un spatiu: #FFC83D #E4E4EE"
+  hint-item: "un obiect ca DIAMOND"
+  hint-item-list: "obiecte despartite de un spatiu: DIAMOND GOLD_INGOT"
+  hint-date: "o zi ca 2026-12-31"
+  hint-duration: "un timp ca 30d, 2w sau 12h"
+  hint-or-none: ", - pentru niciunul"
+  gone:
+    name: "{color}Negasit"
+    lore:
+    - "&#CFCADFAcest meniu nu mai exista."
+  unit:
+    quests: "{n} misiuni"
+    tokens: "{n} tokeni"
+    seconds: "{n} s"
+    minutes: "{n} min"
+    days: "{n} zile"
+    ticks: "{n} tick-uri"
+    ms: "{n} ms"
+    pixels: "{n} px"
+    percent: "{n}%"
+    places: "{n} locuri"
+    times: "{n}x"
+    blocks: "{n} blocuri"
+    xp: "{n} xp"
+    money: "{n} bani"
+    votes: "{n} voturi"
+    tickets: "{n} bilete"
+    players: "{n} jucatori"
+    players-one: "{n} jucator"
+    seasons: "{n} sezoane"
+    tokens-one: "{n} token"
+  choice:
+    "auto": "Automat"
+    "none": "Niciunul"
+    "space": "Spatiu"
+    "before": "Inainte"
+    "after": "Dupa"
+    "true": "Mereu"
+    "false": "Niciodata"
+    "strict": "Strict"
+    "simple": "Simplu"
+    "actionbar": "Action bar"
+    "chat": "Chat"
+    "length": "Dupa un timp"
+    "weekly": "Saptamana asta"
+    "monthly": "Luna asta"
+    "date": "Intr-o zi"
+    "earned": "Castigati"
+    "balance": "Sold"
+    "balances": "De la zero"
+    "percent": "Pastreaza o parte"
+    "task": "Sarcina"
+    "goal": "Obiectiv"
+    "challenge": "Provocare"
+    "columns": "Coloane"
+    "lines": "Randuri"
+    "fixed": "Fix"
+    "vertical": "Vertical"
+    "center": "Mereu intors"
+    "full": "Complet"
+    "short": "Scurt"
+    "slider": "Glisor"
+    "box": "Casuta"
+    "hide": "Ascunde"
+    "steve": "Skin de baza"
+    "armor-stand": "Armor stand"
+    "daily": "Azi"
+    "season": "Sezon"
+    "yesterday": "Ieri"
+    "last-week": "Saptamana trecuta"
+    "last-month": "Luna trecuta"
+    "yearly": "Anul acesta"
+    "last-year": "Anul trecut"
+    "alltime": "Dintotdeauna"
+    "always": "Mereu"
+opt:
+  "quests":
+    name: "Misiuni"
+    info:
+    - "Misiuni zilnice, saptamanale si de"
+    - "sezon care dau tokeni (/tokens quests)."
+  "q-rotation-daily":
+    name: "Misiuni zilnice active"
+    info:
+    - "Cate misiuni zilnice sunt active"
+    - "in fiecare zi, alese la intamplare."
+  "q-rotation-weekly":
+    name: "Misiuni saptamanale active"
+    info:
+    - "Cate misiuni saptamanale sunt active"
+    - "in fiecare saptamana, la intamplare."
+  "q-rotation-monthly":
+    name: "Misiuni lunare active"
+    info:
+    - "Cate misiuni lunare sunt active"
+    - "in fiecare luna, la intamplare."
+  "quest-list":
+    name: "Toate misiunile"
+    info:
+    - "Fiecare misiune: deschide una ca s-o"
+    - "schimbi, sau fa una noua."
+  "q-new":
+    name: "Misiune noua"
+    info:
+    - "Cere un id scurt (litere, cifre,"
+    - "- si _) si face misiunea."
+  "q-one":
+    name: "Misiune"
+    info:
+    - "Ce trebuie sa faca jucatorii, de cate"
+    - "ori si ce primesc."
+  "q-name":
+    name: "Nume"
+    info:
+    - "Aratat in meniu si in chat."
+  "q-description":
+    name: "Descriere"
+    info:
+    - "Randuri sub nume."
+  "q-icon":
+    name: "Iconita"
+    info:
+    - "Un obiect (DIAMOND_SWORD), head:Nume"
+    - "sau texture:<valoare>."
+  "q-type":
+    name: "Ce trebuie facut"
+    info:
+    - "Omori, spargi, pui, pescuiesti,"
+    - "craftezi, joci, votezi, castigi..."
+    choice:
+      kill: "Omoara mobi"
+      break: "Sparge blocuri"
+      place: "Pune blocuri"
+      fish: "Pescuieste"
+      craft: "Crafteaza obiecte"
+      play: "Joaca (minute)"
+      vote: "Voteaza"
+      earn: "Castiga tokeni"
+      spend: "Cheltuie tokeni"
+      buy: "Cumpara din magazin"
+      login: "Intra pe server"
+      chat: "Scrie in chat"
+      command: "Foloseste o comanda"
+  "q-targets":
+    name: "Tinte"
+    info:
+    - "Ce mobi, blocuri sau obiecte conteaza"
+    - "(ZOMBIE STONE). - = orice."
+  "q-amount":
+    name: "De cate ori"
+    info:
+    - "De cate ori trebuie facut."
+  "q-cycle":
+    name: "Se repeta"
+    info:
+    - "Cand incepe din nou."
+    choice:
+      daily: "In fiecare zi"
+      weekly: "In fiecare saptamana"
+      monthly: "In fiecare luna"
+      season: "In fiecare sezon"
+      once: "O singura data"
+  "q-tokens":
+    name: "Tokeni"
+    info:
+    - "Tokenii pe care ii da."
+  "q-commands":
+    name: "Comenzi"
+    info:
+    - "Comenzi de consola cand e gata."
+    - "{player} {quest} {tokens}"
+  "q-message":
+    name: "Mesaj"
+    info:
+    - "Mesaj in chat cand e gata."
+    - "Gol = cel standard."
+  "q-claim":
+    name: "Recompensa"
+    info:
+    - "Platita imediat, sau luata cu"
+    - "un click in meniu."
+    choice:
+      auto: "Platita imediat"
+      click: "Click ca s-o iei"
+  "q-worlds":
+    name: "Lumi"
+    info:
+    - "Doar in aceste lumi."
+    - "- = peste tot."
+  "q-permission":
+    name: "Permisiune"
+    info:
+    - "Doar jucatorii cu ea vad misiunea."
+    - "Gol = toti."
+  "q-delete":
+    name: "Sterge misiunea"
+    info:
+    - "Jucatorii pierd progresul."
+  "drops":
+    name: "Tokeni de la mobi"
+    info:
+    - "Tokeni pentru mobi omorati, minat,"
+    - "agricultura si pescuit (drops.yml)."
+  "drop-mobs":
+    name: "Mobi"
+    info:
+    - "Ce mobi dau tokeni, cat de"
+    - "des si cati."
+  "drop-blocks":
+    name: "Blocuri"
+    info:
+    - "Tokeni pentru minereuri si"
+    - "alte blocuri."
+  "drop-farming":
+    name: "Recolte"
+    info:
+    - "Tokeni pentru recolte crescute"
+    - "de tot."
+  "drop-fishing":
+    name: "Pescuit"
+    info:
+    - "Tokeni cand prinzi ceva."
+  "drop-one":
+    name: "Drop"
+    info:
+    - "Cat de des si cati tokeni."
+  "drop-chance":
+    name: "Sansa"
+    info:
+    - "Procentul de dati in care da"
+    - "tokeni (100 = mereu)."
+  "drop-amount":
+    name: "Tokeni"
+    info:
+    - "Cati (5, sau 2-8 la intamplare)."
+  "drop-actions":
+    name: "Actiuni"
+    info:
+    - "Rulate cand da tokeni"
+    - "([ACTIONBAR] +{amount} tokeni)."
+  "drop-delete":
+    name: "Sterge"
+    info:
+    - "Nu mai da tokeni."
+  "drop-multipliers":
+    name: "Multiplicatori pe permisiune"
+    info:
+    - "Mai multi tokeni cu o permisiune"
+    - "(vip 1.5 = flaretokens.multiplier.vip)."
+    hint: "nume si numar, virgula intre perechi: vip 1.5, mvp 2"
+  "drop-worlds":
+    name: "Lumi fara drop"
+    info:
+    - "Niciun token in aceste lumi."
+  "drop-spawners":
+    name: "Ignora mobii din spawnere"
+    info:
+    - "Mobii din spawnere si oua"
+    - "nu dau nimic."
+  "drop-reasons":
+    name: "Motive de spawn ignorate"
+    info:
+    - "Mobii nascuti asa nu dau nimic"
+    - "(SPAWNER SPAWNER_EGG...)."
+  "drop-silk":
+    name: "Ignora silk touch"
+    info:
+    - "Blocurile minate cu silk touch"
+    - "nu dau nimic."
+  "de-new":
+    name: "Adauga un mob"
+    info:
+    - "Cere mobul (ZOMBIE, BLAZE...)."
+    hint: "un mob ca ZOMBIE"
+  "db-new":
+    name: "Adauga un bloc"
+    info:
+    - "Cere blocul (COAL_ORE...)."
+  "df-new":
+    name: "Adauga o recolta"
+    info:
+    - "Cere recolta (WHEAT, CARROTS...)."
+  "sr-new":
+    name: "Adauga un loc"
+    info:
+    - "Cere locul (4, 5...) si ii da"
+    - "recompensa lui."
+  "sr-place":
+    name: "Recompensa de sezon"
+    info:
+    - "Ce primeste acest loc la finalul"
+    - "unui sezon."
+    place: "Locul {n}"
+    default: "Toti ceilalti"
+  "sr-tokens":
+    name: "Tokeni"
+    info:
+    - "Tokenii acestui loc."
+  "sr-commands":
+    name: "Comenzi"
+    info:
+    - "Comenzi de consola pentru castigator"
+    - "(un rank, un crate...). {player} {place}"
+  "sr-message":
+    name: "Mesaj"
+    info:
+    - "Mesaj in chat pentru castigator."
+    - "{season} {place} {reward}"
+  "sr-delete":
+    name: "Sterge locul"
+    info:
+    - "Acest loc primeste recompensa"
+    - "tuturor celorlalti."
+  "cheque-material":
+    name: "Obiectul cecului"
+    info:
+    - "Un obiect (PAPER), head:Nume sau"
+    - "[head] <valoare texture>."
+    head: "Cap personalizat"
+  "cheque-lore":
+    name: "Descrierea cecului"
+    info:
+    - "Randuri sub nume."
+    - "{amount_commas} {player}"
+  "playtime-ranks":
+    name: "Tokeni pe rank"
+    info:
+    - "Mai multi tokeni cu permisiunea"
+    - "flaretokens.playtime.<rank>."
+    hint: "rank si tokeni, virgula intre perechi: vip 15, mvp 25"
+  "admin-log":
+    name: "Jurnal admin"
+    info:
+    - "Tine minte ce fac adminii."
+  "interest":
+    name: "Dobanda"
+    info:
+    - "O data pe zi jucatorii primesc"
+    - "o parte din sold cadou."
+  "wealth-tax":
+    name: "Taxa pe avere"
+    info:
+    - "O data pe zi se ia o parte din"
+    - "soldul de peste o limita."
+  "format":
+    name: "Formatul numerelor"
+    info:
+    - "Cum se scriu sumele:"
+    - "1,000 · 1.000 · 1k · 100 ⛃"
+  "pay":
+    name: "Plati"
+    info:
+    - "Jucatorii isi trimit tokeni"
+    - "cu /tokens pay."
+  "cheques":
+    name: "Cecuri"
+    info:
+    - "Tokeni transformati intr-un obiect"
+    - "care se poate da sau schimba."
+  "requests":
+    name: "Cereri de plata"
+    info:
+    - "Un jucator cere tokeni altuia,"
+    - "care plateste cu un click."
+  "exchange":
+    name: "Schimb"
+    info:
+    - "Cumpara si vinde tokeni pe bani"
+    - "(Vault) sau experienta."
+  "signs":
+    name: "Panouri de magazin"
+    info:
+    - "Un panou cu antetul pe primul"
+    - "rand deschide un magazin."
+  "shop-more":
+    name: "Alte setari ale magazinelor"
+    info:
+    - "Comenzi, viteza meniurilor"
+    - "si editoarele."
+  "daily":
+    name: "Recompensa zilnica"
+    info:
+    - "Tokeni o data pe zi, mai multi"
+    - "pentru fiecare zi la rand."
+  "playtime":
+    name: "Timp de joc"
+    info:
+    - "Tokeni pentru timpul jucat,"
+    - "nu pentru stat AFK."
+  "votes":
+    name: "Voturi"
+    info:
+    - "Tokeni pentru fiecare vot pe"
+    - "listele de servere (Votifier)."
+  "boosters":
+    name: "Boostere"
+    info:
+    - "Multiplicatori ai recompenselor"
+    - "pentru un timp, cu boss bar."
+  "titles":
+    name: "Titluri"
+    info:
+    - "Textul mare din mijlocul"
+    - "ecranului dupa o recompensa."
+  "seasons":
+    name: "Sezoane"
+    info:
+    - "Clasamente care o iau de la capat,"
+    - "cu premii pentru cei mai buni."
+  "season-rewards":
+    name: "Premiile sezonului"
+    info:
+    - "Tokeni pentru primele locuri si"
+    - "pentru toti cei care au participat."
+  "bounty":
+    name: "Recompense pe cap"
+    info:
+    - "Tokeni pe capul unui jucator:"
+    - "cine il omoara ii ia."
+  "lottery":
+    name: "Loterie"
+    info:
+    - "Jucatorii cumpara bilete; la fiecare"
+    - "extragere un bilet castiga potul."
+  "codes":
+    name: "Coduri"
+    info:
+    - "Coduri scrise de jucatori cu /tokens"
+    - "redeem. Click pe un cod il sterge."
+  "top":
+    name: "Clasament"
+    info:
+    - "Meniul celor mai bogati si cat"
+    - "de des se recalculeaza."
+  "history":
+    name: "Istoric"
+    info:
+    - "Fiecare schimbare de sold, citita"
+    - "cu /tokens history."
+  "toasts":
+    name: "Notificari"
+    info:
+    - "Fereastra mica din dreapta sus:"
+    - "praguri si evenimente."
+  "tooltips":
+    name: "Stiluri de tooltip"
+    info:
+    - "Chenarul din jurul numelui si"
+    - "descrierii obiectelor."
+  "tip-style":
+    name: "Stil de tooltip"
+    info:
+    - "Culorile chenarului. Imaginile"
+    - "sunt desenate din ele."
+  "dialogs":
+    name: "Ferestre de dialog"
+    info:
+    - "Ferestre cu casute, glisoare si"
+    - "butoane in loc de chat si cufere."
+  "dialog-pay":
+    name: "Fereastra de plata"
+    info:
+    - "Se deschide cu /tokens pay fara"
+    - "suma."
+  "dialog-buy":
+    name: "Fereastra de cumparare"
+    info:
+    - "Cere confirmarea unei cumparari"
+    - "in magazine."
+  "leaderboards":
+    name: "Clasamente"
+    info:
+    - "Panouri cu cei mai bogati care"
+    - "plutesc in lume."
+  "podiums":
+    name: "Podiumuri"
+    info:
+    - "Statui ale primilor jucatori"
+    - "cu skin-ul lor."
+  "lb-board":
+    name: "Clasament"
+    info:
+    - "Un panou: unde e, ce numara"
+    - "si cate locuri arata."
+  "pd-board":
+    name: "Podium"
+    info:
+    - "Un podium: locurile lui, titlul"
+    - "si ce numara."
+  "lbs-look":
+    name: "Aspectul panourilor"
+    info:
+    - "Chenar, rama, marime si cum"
+    - "se intorc."
+  "lbs-text":
+    name: "Textele panourilor"
+    info:
+    - "Antet, subsol si cum se scrie"
+    - "fiecare loc."
+  "lbs-color":
+    name: "Culori si spatii"
+    info:
+    - "Culorile locurilor si numelor,"
+    - "spatiul dintre coloane."
+  "pds-look":
+    name: "Aspectul podiumurilor"
+    info:
+    - "Statui, titlu, etichete si"
+    - "marimile lor."
+  "pds-text":
+    name: "Textele podiumurilor"
+    info:
+    - "Etichetele de deasupra statuilor"
+    - "si culorile lor."
+  "auto-install":
+    name: "Instaleaza pluginuri"
+    info:
+    - "La pornire se descarca pluginurile"
+    - "care lipsesc."
+  "storage":
+    name: "Setarile stocarii"
+    info:
+    - "Tabel si MySQL. Pentru a muta"
+    - "datele foloseste Muta stocarea."
+  "network":
+    name: "Retea"
+    info:
+    - "Mai multe servere pe acelasi"
+    - "MySQL: nume si sincronizare."
+  "discord":
+    name: "Discord"
+    info:
+    - "Mesaje intr-un canal Discord:"
+    - "reduceri, boostere, cumparari."
+  "on":
+    name: "Stare"
+    info:
+    - "Pornit: functioneaza. Oprit: oprit"
+    - "pentru toti."
+  "alert-earned":
+    name: "Alerta pentru staff"
+    info:
+    - "Un mesaj catre staff cand un jucator"
+    - "castiga mai mult intr-o zi."
+  "interest-percent":
+    name: "Procent"
+    info:
+    - "Partea din sold data"
+    - "in fiecare zi."
+  "interest-max":
+    name: "Maxim pe zi"
+    info:
+    - "Dobanda dintr-o zi nu trece"
+    - "de atat. 0 = fara limita."
+  "interest-min":
+    name: "Sold minim"
+    info:
+    - "Sub acest sold nu se"
+    - "da dobanda."
+  "wealth-above":
+    name: "Limita"
+    info:
+    - "Se taxeaza doar partea din sold"
+    - "de peste aceasta suma."
+  "wealth-percent":
+    name: "Procent"
+    info:
+    - "Partea luata in fiecare zi."
+  "format-thousands":
+    name: "Mii"
+    info:
+    - "Semnul dintre mii."
+    - "auto: dupa limba."
+  "format-symbol":
+    name: "Simbol"
+    info:
+    - "Un simbol in loc de cuvant langa"
+    - "sume (⛃). Gol: cuvantul."
+  "format-position":
+    name: "Pozitia simbolului"
+    info:
+    - "Inainte (⛃ 100) sau dupa"
+    - "(100 ⛃) numar."
+  "format-suffixes":
+    name: "Sume scurte"
+    info:
+    - "Literele din 1k, 1M, 1B..."
+  "format-small-caps":
+    name: "Majuscule mici"
+    info:
+    - "Textele scrise ca <sc>text</sc>"
+    - "cu ᴍᴀᴊᴜꜱᴄᴜʟᴇ ᴍɪᴄɪ."
+  "pay-offline":
+    name: "Jucatori offline"
+    info:
+    - "Se pot trimite tokeni celor"
+    - "care nu sunt online."
+  "pay-min":
+    name: "Plata minima"
+    info:
+    - "Cea mai mica suma a"
+    - "unei plati."
+  "pay-cooldown":
+    name: "Asteptare intre plati"
+    info:
+    - "Secunde intre doua plati ale unui"
+    - "jucator. 0 = deloc."
+  "pay-tax":
+    name: "Taxa"
+    info:
+    - "Partea din fiecare plata"
+    - "care se ia."
+  "pay-toggle":
+    name: "Refuza plati"
+    info:
+    - "Jucatorii pot opri platile"
+    - "pe care le primesc."
+  "cheque-min":
+    name: "Cec minim"
+    info:
+    - "Cea mai mica suma a"
+    - "unui cec."
+  "cheque-name":
+    name: "Numele cecului"
+    info:
+    - "Numele obiectului."
+  "cheque-glow":
+    name: "Stralucire"
+    info:
+    - "Cecul straluceste ca un"
+    - "obiect vrajit."
+  "cheque-style":
+    name: "Stil de tooltip"
+    info:
+    - "Chenarul cecului: un stil din"
+    - "Stiluri de tooltip. Gol: normal."
+  "request-expire":
+    name: "Expira dupa"
+    info:
+    - "Secunde pana dispare"
+    - "o cerere."
+  "exchange-buy":
+    name: "Pret de cumparare"
+    info:
+    - "Bani pentru un token."
+  "exchange-sell":
+    name: "Pret de vanzare"
+    info:
+    - "Bani dati inapoi pentru un token."
+    - "0 = nu se pot vinde."
+  "exchange-min":
+    name: "Schimb minim"
+    info:
+    - "Cea mai mica suma a"
+    - "unui schimb."
+  "xp-to-tokens":
+    name: "Experienta pentru un token"
+    info:
+    - "Puncte de experienta pentru un"
+    - "token. 0 = oprit."
+  "tokens-to-xp":
+    name: "Experienta pentru tokeni"
+    info:
+    - "Puncte de experienta date pentru"
+    - "un token. 0 = oprit."
+  "sign-header":
+    name: "Antet"
+    info:
+    - "Primul rand al unui panou."
+  "shop-commands":
+    name: "Comenzile magazinului"
+    info:
+    - "Comenzi care deschid magazinul"
+    - "principal (tokenshop)."
+  "shop-update":
+    name: "Reimprospatarea meniurilor"
+    info:
+    - "Tick-uri intre doua actualizari ale"
+    - "unui meniu deschis (20 = 1 sec)."
+  "shop-click":
+    name: "Asteptare intre click-uri"
+    info:
+    - "Milisecunde intre doua click-uri"
+    - "intr-un magazin."
+  "editor-toolbar":
+    name: "Uneltele editorului"
+    info:
+    - "Uneltele din inventar cand"
+    - "editezi un meniu in joc."
+  "web-editor":
+    name: "Editor web"
+    info:
+    - "/tokens web da un link pentru a"
+    - "edita meniurile in browser."
+  "web-minutes":
+    name: "Durata linkului"
+    info:
+    - "Minute in care linkul editorului"
+    - "functioneaza."
+  "daily-rewards":
+    name: "Recompense"
+    info:
+    - "Tokenii fiecarei zile, in ordine"
+    - "(10 15 20 sau 10-20 la intamplare)."
+  "daily-repeat":
+    name: "Repeta ultima"
+    info:
+    - "Dupa ultima zi ramane ultima"
+    - "recompensa, in loc sa o ia de la capat."
+  "daily-remind":
+    name: "Aminteste la intrare"
+    info:
+    - "Un mesaj cand un jucator intra"
+    - "si recompensa e gata."
+  "daily-timezone":
+    name: "Fus orar"
+    info:
+    - "Cand incepe o zi noua"
+    - "(Europe/Bucharest). Gol: al serverului."
+  "playtime-every":
+    name: "La fiecare"
+    info:
+    - "Minute de joc pentru o"
+    - "recompensa."
+  "playtime-amount":
+    name: "Tokeni"
+    info:
+    - "Tokenii unei recompense (10, sau"
+    - "5-15 la intamplare)."
+  "playtime-afk":
+    name: "AFK dupa"
+    info:
+    - "Minute fara miscare pana cand un"
+    - "jucator e AFK. 0 = oprit."
+  "playtime-afk-check":
+    name: "Verificare AFK"
+    info:
+    - "strict: mersul in apa sau minecart nu"
+    - "conteaza. simple: conteaza."
+  "playtime-message":
+    name: "Mesaj"
+    info:
+    - "Unde se scrie recompensa."
+  "votes-tokens":
+    name: "Tokeni pe vot"
+    info:
+    - "Tokeni pentru fiecare vot (5, sau"
+    - "3-8 la intamplare)."
+  "votes-bonus-votes":
+    name: "Voturi pentru bonus"
+    info:
+    - "Voturi intr-o zi pentru bonus."
+    - "0 = fara bonus."
+  "votes-bonus-tokens":
+    name: "Bonus"
+    info:
+    - "Tokenii bonusului zilnic."
+  "votes-broadcast":
+    name: "Anunta pe toti"
+    info:
+    - "Un mesaj pentru toti cand"
+    - "cineva voteaza."
+  "votes-links":
+    name: "Linkuri de vot"
+    info:
+    - "Linkurile aratate de /tokens vote."
+  "booster-applies":
+    name: "Multiplica"
+    info:
+    - "Ce multiplica un booster:"
+    - "drops, daily, playtime."
+  "booster-max":
+    name: "Multiplicator maxim"
+    info:
+    - "Cel mai mare multiplicator pe"
+    - "care il poate avea un booster."
+  "booster-bar":
+    name: "Boss bar"
+    info:
+    - "O bara sus pe ecran cat"
+    - "timp merge un booster."
+  "booster-color":
+    name: "Culoarea barei"
+    info:
+    - "Culoarea boss bar-ului."
+  "booster-style":
+    name: "Stilul barei"
+    info:
+    - "Intreaga sau pe bucati."
+  "title-quest":
+    name: "Dupa o misiune"
+    info:
+    - "Titlul cand termini o misiune."
+  "title-daily":
+    name: "Dupa recompensa zilnica"
+    info:
+    - "Titlul cand iei recompensa"
+    - "zilnica."
+  "title-vote":
+    name: "Dupa un vot"
+    info:
+    - "Titlul dupa un vot."
+  "title-season":
+    name: "Dupa un sezon"
+    info:
+    - "Titlul premiilor sezonului."
+  "title-playtime":
+    name: "Dupa timpul de joc"
+    info:
+    - "Titlul fiecarei recompense de"
+    - "timp de joc."
+  "title-fade-in":
+    name: "Aparitie"
+    info:
+    - "Tick-uri pana apare (20 = 1 secunda)."
+  "title-stay":
+    name: "Ramane"
+    info:
+    - "Tick-uri cat ramane pe ecran."
+  "title-fade-out":
+    name: "Disparitie"
+    info:
+    - "Tick-uri pana dispare."
+  "season-name":
+    name: "Nume"
+    info:
+    - "Numele unui sezon ({number})."
+  "season-mode":
+    name: "Cum se termina"
+    info:
+    - "length: dupa un timp · weekly ·"
+    - "monthly · date: intr-o zi."
+  "season-length":
+    name: "Durata"
+    info:
+    - "Cat dureaza un sezon"
+    - "(30d, 2w, 12h)."
+  "season-start":
+    name: "Primul start"
+    info:
+    - "Ziua in care incepe primul sezon"
+    - "(2026-12-01). Gol: acum."
+  "season-end":
+    name: "Ultima zi"
+    info:
+    - "Cu modul date: ziua in care"
+    - "se termina (2026-12-31)."
+  "season-ranking":
+    name: "Clasament"
+    info:
+    - "earned: tokeni castigati in sezon"
+    - "· balance: cei mai bogati la final."
+  "season-top":
+    name: "Locuri pastrate"
+    info:
+    - "Cate locuri pastreaza arhiva."
+  "season-announce":
+    name: "Anunta pe toti"
+    info:
+    - "Un mesaj pentru toti la final."
+  "season-history":
+    name: "Sezoane pastrate"
+    info:
+    - "Cate sezoane pastreaza arhiva."
+  "season-reset":
+    name: "La final"
+    info:
+    - "none: soldurile raman · balances:"
+    - "inapoi la start · percent: o parte."
+  "season-keep":
+    name: "Parte pastrata"
+    info:
+    - "Cu percent: partea din fiecare"
+    - "sold care ramane."
+  "reward-1":
+    name: "Locul 1"
+    info:
+    - "Tokenii locului intai."
+  "reward-2":
+    name: "Locul 2"
+    info:
+    - "Tokenii locului doi."
+  "reward-3":
+    name: "Locul 3"
+    info:
+    - "Tokenii locului trei."
+  "reward-default":
+    name: "Alte locuri"
+    info:
+    - "Tokenii celorlalte locuri pana la"
+    - "Locuri pastrate."
+  "participation-min":
+    name: "Pentru participare"
+    info:
+    - "Tokeni de castigat in sezon pentru"
+    - "premiul de participare."
+  "participation-tokens":
+    name: "Pentru participare"
+    info:
+    - "Tokeni pentru toti care au"
+    - "participat. 0 = nimic."
+  "bounty-min":
+    name: "Recompensa minima"
+    info:
+    - "Cea mai mica suma pe cap."
+  "bounty-ip":
+    name: "Aceeasi adresa"
+    info:
+    - "Fara premiu cand ucigasul are"
+    - "aceeasi adresa (doua conturi)."
+  "bounty-max":
+    name: "Recompensa maxima"
+    info:
+    - "Cea mai mare suma a unei"
+    - "recompense. 0 = fara limita."
+  "bounty-max-total":
+    name: "Maxim pe un jucator"
+    info:
+    - "Tokeni pe un jucator, toate"
+    - "recompensele. 0 = fara limita."
+  "bounty-max-active":
+    name: "Recompense de jucator"
+    info:
+    - "Pe cati jucatori poate avea cineva"
+    - "recompense deodata. 0 = fara limita."
+  "bounty-cooldown":
+    name: "Pauza intre recompense"
+    info:
+    - "Timp pana cand acelasi jucator"
+    - "poate pune alta."
+  "bounty-expire":
+    name: "Expirarea recompensei"
+    info:
+    - "Dupa aceste zile tokenii se intorc"
+    - "la cine i-a pus. 0 = niciodata."
+  "bounty-tax":
+    name: "Partea serverului"
+    info:
+    - "Partea din fiecare recompensa"
+    - "pastrata de server. 0 = nimic."
+  "bounty-online":
+    name: "Doar jucatori online"
+    info:
+    - "Recompense doar pe cei"
+    - "care sunt pe server."
+  "bounty-announce":
+    name: "Anunta pe toti"
+    info:
+    - "Un mesaj in chat pentru tot"
+    - "serverul la fiecare recompensa."
+  "bounty-tag":
+    name: "Text langa nume"
+    info:
+    - "Textul lui %flaretokens_bounty_tag%"
+    - "pentru TAB: {amount} = 1.2k."
+  "lottery-price":
+    name: "Pretul biletului"
+    info:
+    - "Tokenii unui bilet."
+  "lottery-max":
+    name: "Bilete pe jucator"
+    info:
+    - "Cele mai multe bilete ale unui"
+    - "jucator la o extragere."
+  "lottery-times":
+    name: "Orele extragerilor"
+    info:
+    - "Cand sunt extragerile"
+    - "(20:00 08:00)."
+  "lottery-players":
+    name: "Minim de jucatori"
+    info:
+    - "Jucatori cu bilete necesari"
+    - "pentru o extragere."
+  "lottery-pot":
+    name: "Pot initial"
+    info:
+    - "Tokeni in pot la inceput."
+  "lottery-cut":
+    name: "Partea casei"
+    info:
+    - "Partea din pot care nu"
+    - "ajunge la castigator."
+  "lottery-draw":
+    name: "Extrage acum"
+    info:
+    - "Extrage loteria imediat."
+  "top-open":
+    name: "Deschide clasamentul"
+    info:
+    - "Meniul celor mai bogati."
+  "top-size":
+    name: "Locuri"
+    info:
+    - "Cate locuri are clasamentul."
+  "top-refresh":
+    name: "Recalculat la"
+    info:
+    - "Secunde intre doua calcule ale"
+    - "clasamentului."
+  "history-days":
+    name: "Pastrat"
+    info:
+    - "Zile cat se pastreaza un rand"
+    - "din istoric."
+  "history-logs":
+    name: "Fisiere log"
+    info:
+    - "Fiecare schimbare scrisa si in"
+    - "logs/ (un fisier pe zi)."
+  "toast-milestones":
+    name: "Praguri"
+    info:
+    - "O notificare cand soldul trece"
+    - "de o suma."
+  "toast-amounts":
+    name: "Sume"
+    info:
+    - "Sumele pragurilor"
+    - "(1000 10000 100000)."
+  "toast-icon":
+    name: "Iconita"
+    info:
+    - "Obiectul din notificare."
+  "toast-frame":
+    name: "Rama"
+    info:
+    - "task si goal: rand galben ·"
+    - "challenge: rand mov."
+  "toast-text":
+    name: "Text"
+    info:
+    - "Textul unui prag"
+    - "({milestone} {balance})."
+  "toast-header":
+    name: "Randul de sus"
+    info:
+    - "Randul de deasupra textului, in pack."
+    - "Schimba toate notificarile acelei rame."
+  "toast-header-frame":
+    name: "Randul pentru"
+    info:
+    - "Rama al carei rand se schimba"
+    - "(si pentru notificarile vanilla)."
+  "toast-test":
+    name: "Incearca"
+    info:
+    - "Iti arata notificarea"
+    - "pragului."
+  "tip-new":
+    name: "Stil nou"
+    info:
+    - "O copie a lui cheque cu un"
+    - "nume nou."
+  "tip-bg-top":
+    name: "Chenar, sus"
+    info:
+    - "Culoarea chenarului sus."
+  "tip-bg-bottom":
+    name: "Chenar, jos"
+    info:
+    - "Culoarea chenarului jos."
+  "tip-opacity":
+    name: "Opacitatea chenarului"
+    info:
+    - "100 = plin, 0 = invizibil."
+  "tip-border-top":
+    name: "Rama, sus"
+    info:
+    - "Culoarea ramei sus."
+  "tip-border-bottom":
+    name: "Rama, jos"
+    info:
+    - "Culoarea ramei jos."
+  "tip-border-width":
+    name: "Grosimea ramei"
+    info:
+    - "De la 1 la 3 pixeli."
+  "tip-inner":
+    name: "Linia interioara"
+    info:
+    - "O linie subtire in interiorul"
+    - "ramei. Gol: deloc."
+  "tip-inner-opacity":
+    name: "Opacitatea liniei"
+    info:
+    - "100 = plina, 0 = invizibila."
+  "tip-corners":
+    name: "Colturi"
+    info:
+    - "Un punct pe fiecare colt."
+    - "Gol: deloc."
+  "tip-delete":
+    name: "Sterge stilul"
+    info:
+    - "Obiectele care il folosesc revin"
+    - "la chenarul normal."
+  "pack-files":
+    name: "Fisierele resource pack"
+    info:
+    - "Scrie din nou imaginile si zip-ul"
+    - "si spune unde sunt."
+  "dialog-try":
+    name: "Incearca"
+    info:
+    - "Iti deschide fereastra de plata."
+  "d-title":
+    name: "Titlu"
+    info:
+    - "Titlul din varful ferestrei."
+  "d-show-item":
+    name: "Arata obiectul"
+    info:
+    - "Obiectul cu tooltip-ul lui in"
+    - "fereastra."
+  "d-item-text":
+    name: "Textul obiectului"
+    info:
+    - "Randurile de langa obiect."
+  "d-body":
+    name: "Text"
+    info:
+    - "Randurile de text ale ferestrei."
+  "d-width":
+    name: "Latime"
+    info:
+    - "Latimea textelor si casutelor, in pixeli."
+  "d-player-label":
+    name: "Casuta jucatorului"
+    info:
+    - "Eticheta casutei jucatorului."
+  "d-amount-label":
+    name: "Suma"
+    info:
+    - "Eticheta sumei."
+  "d-amount-input":
+    name: "Cum se alege suma"
+    info:
+    - "slider: glisor · box: scrisa ·"
+    - "auto: glisor pana la o limita."
+  "d-slider-max":
+    name: "Glisor pana la"
+    info:
+    - "balance: toti tokenii jucatorului,"
+    - "sau un numar."
+  "d-slider-step":
+    name: "Pasul glisorului"
+    info:
+    - "Cat se misca un pas al"
+    - "glisorului."
+  "d-start":
+    name: "Glisorul incepe de la"
+    info:
+    - "Un numar, sau un procent din"
+    - "maxim (10%)."
+  "d-yes":
+    name: "Butonul da"
+    info:
+    - "Textul butonului care"
+    - "confirma."
+  "d-yes-tooltip":
+    name: "Indiciu pentru da"
+    info:
+    - "Textul aratat cu mouse-ul pe el."
+    - "Gol: nimic."
+  "d-no":
+    name: "Butonul nu"
+    info:
+    - "Textul butonului care se"
+    - "intoarce."
+  "d-no-tooltip":
+    name: "Indiciu pentru nu"
+    info:
+    - "Textul aratat cu mouse-ul pe el."
+    - "Gol: nimic."
+  "d-button-width":
+    name: "Latimea butoanelor"
+    info:
+    - "Latimea butoanelor, in pixeli."
+  "d-escape":
+    name: "Inchide cu Esc"
+    info:
+    - "Fereastra se inchide cu"
+    - "tasta Esc."
+  "lb-refresh":
+    name: "Citire la"
+    info:
+    - "Secunde intre doua citiri ale"
+    - "clasamentului de catre panouri."
+  "lb-new":
+    name: "Panou nou aici"
+    info:
+    - "Un panou unde stai, intors"
+    - "spre unde te uiti."
+  "board-ranking":
+    name: "Clasament"
+    info:
+    - "Ce numara: sold, azi, saptamana"
+    - "asta, luna asta, sezonul."
+  "board-size":
+    name: "Locuri"
+    info:
+    - "Cate locuri arata."
+  "board-style":
+    name: "Stil"
+    info:
+    - "Stilul pe care il foloseste."
+  "board-move":
+    name: "Muta aici"
+    info:
+    - "Il muta unde stai."
+  "board-tp":
+    name: "Mergi acolo"
+    info:
+    - "Te duce la el."
+  "board-delete":
+    name: "Sterge"
+    info:
+    - "Il sterge definitiv."
+  "lb-layout":
+    name: "Asezare"
+    info:
+    - "columns: coloane drepte ·"
+    - "lines: un rand centrat pe loc."
+  "lb-scale":
+    name: "Marime"
+    info:
+    - "Cat de mare e textul."
+  "lb-billboard":
+    name: "Rotire"
+    info:
+    - "fixed: fix ca un panou · vertical:"
+    - "stanga si dreapta · center: mereu."
+  "lb-background":
+    name: "Culoarea chenarului"
+    info:
+    - "Culoarea chenarului."
+  "lb-opacity":
+    name: "Opacitatea chenarului"
+    info:
+    - "100 = plin, 0 = invizibil."
+  "lb-border":
+    name: "Culoarea ramei"
+    info:
+    - "Culoarea ramei."
+    - "Gol: fara rama."
+  "lb-border-size":
+    name: "Grosimea ramei"
+    info:
+    - "Pixelii ramei."
+  "lb-separator":
+    name: "Separator"
+    info:
+    - "Linia sub antet si deasupra"
+    - "subsolului. Gol: deloc."
+  "lb-shadow":
+    name: "Umbra textului"
+    info:
+    - "O umbra sub litere."
+  "lb-through":
+    name: "Vazut prin blocuri"
+    info:
+    - "Panoul se vede prin"
+    - "pereti."
+  "lb-range":
+    name: "Vazut de la"
+    info:
+    - "1.0 ≈ 64 de blocuri."
+  "lb-padding":
+    name: "Spatiu interior"
+    info:
+    - "Pixeli intre text si marginea"
+    - "chenarului."
+  "lb-header":
+    name: "Antet"
+    info:
+    - "Randurile de sus ({ranking}"
+    - "{size} {refresh})."
+  "lb-footer":
+    name: "Subsol"
+    info:
+    - "Randurile de jos."
+  "lb-rank":
+    name: "Loc"
+    info:
+    - "Cum se scrie un loc (#{rank})."
+  "lb-name":
+    name: "Nume"
+    info:
+    - "Cum se scrie un nume ({name})."
+  "lb-amount":
+    name: "Suma"
+    info:
+    - "Cum se scrie o suma"
+    - "({amount} {currency})."
+  "lb-amount-format":
+    name: "Formatul sumei"
+    info:
+    - "full: 12,500 · short: 12.5k"
+  "lb-empty":
+    name: "Loc liber"
+    info:
+    - "Ce arata un loc fara"
+    - "jucator."
+  "lb-line":
+    name: "Rand"
+    info:
+    - "Cu asezarea lines: cum se scrie"
+    - "un loc."
+  "lb-bold":
+    name: "Locuri ingrosate"
+    info:
+    - "Primele locuri scrise ingrosat."
+  "lb-rank-colors":
+    name: "Culorile locurilor"
+    info:
+    - "Culorile locurilor 1, 2, 3..."
+  "lb-other-rank":
+    name: "Culoarea celorlalte locuri"
+    info:
+    - "Culoarea locurilor de dupa."
+  "lb-name-colors":
+    name: "Culorile numelor"
+    info:
+    - "Culorile numelor locurilor"
+    - "1, 2, 3..."
+  "lb-other-name":
+    name: "Culoarea celorlalte nume"
+    info:
+    - "Culoarea numelor de dupa."
+  "lb-gap-name":
+    name: "Spatiu inainte de nume"
+    info:
+    - "Pixeli intre loc si nume."
+  "lb-gap-amount":
+    name: "Spatiu inainte de suma"
+    info:
+    - "Pixeli intre nume si suma."
+  "pd-new":
+    name: "Podium nou aici"
+    info:
+    - "Locul intai unde stai, intors"
+    - "spre unde te uiti."
+  "pd-place":
+    name: "Pune un loc aici"
+    info:
+    - "Cere numarul locului si il"
+    - "pune unde stai."
+  "pd-title-here":
+    name: "Titlu aici"
+    info:
+    - "Titlul pluteste unde esti."
+  "pd-title-auto":
+    name: "Titlu peste primul"
+    info:
+    - "Titlul inapoi deasupra"
+    - "locului intai."
+  "pd-statue":
+    name: "Statuie"
+    info:
+    - "auto: manechin de la 1.21.9 ·"
+    - "armor-stand: mereu armor stand."
+  "pd-title":
+    name: "Titlu"
+    info:
+    - "Textul de deasupra podiumului."
+    - "Gol: fara titlu."
+  "pd-title-height":
+    name: "Inaltimea titlului"
+    info:
+    - "Blocuri deasupra locului intai."
+  "pd-title-scale":
+    name: "Marimea titlului"
+    info:
+    - "Cat de mare e titlul."
+  "pd-label-height":
+    name: "Inaltimea etichetei"
+    info:
+    - "Blocuri deasupra picioarelor"
+    - "statuii."
+  "pd-label-scale":
+    name: "Marimea etichetelor"
+    info:
+    - "Cat de mari sunt etichetele."
+  "pd-label-background":
+    name: "Chenarul etichetelor"
+    info:
+    - "Culoarea chenarului"
+    - "etichetelor."
+  "pd-label-opacity":
+    name: "Opacitatea chenarului"
+    info:
+    - "100 = plin, 0 = invizibil."
+  "pd-label-shadow":
+    name: "Umbra etichetelor"
+    info:
+    - "O umbra sub litere."
+  "pd-empty":
+    name: "Locuri libere"
+    info:
+    - "hide: fara statuie · steve: o"
+    - "statuie cu skin-ul de baza."
+  "pd-armor":
+    name: "Culorile armurii"
+    info:
+    - "Armura de piele a armor stand-urilor"
+    - "locurilor 1, 2, 3."
+  "pd-hands":
+    name: "Obiecte in mana"
+    info:
+    - "Un obiect in mana locurilor"
+    - "1, 2, 3 (GOLDEN_SWORD)."
+  "pd-label-lines":
+    name: "Eticheta"
+    info:
+    - "Randurile de deasupra fiecarei"
+    - "statui ({rank} {name} {amount})."
+  "pd-empty-label":
+    name: "Eticheta unui loc liber"
+    info:
+    - "Randurile de deasupra unui loc"
+    - "fara jucator."
+  "pd-rank-colors":
+    name: "Culorile locurilor"
+    info:
+    - "Culorile locurilor 1, 2, 3..."
+  "pd-other-rank":
+    name: "Culoarea celorlalte locuri"
+    info:
+    - "Culoarea locurilor de dupa."
+  "install-papi":
+    name: "PlaceholderAPI"
+    info:
+    - "Descarca PlaceholderAPI daca"
+    - "lipseste."
+  "install-vault":
+    name: "Vault"
+    info:
+    - "Descarca Vault daca lipseste"
+    - "(pentru schimb si preturi in bani)."
+  "storage-table":
+    name: "Numele tabelului"
+    info:
+    - "Numele tabelului cu solduri."
+  "storage-refresh":
+    name: "Recitire la"
+    info:
+    - "MySQL: secunde intre doua citiri ale"
+    - "jucatorilor online. 0 = oprit."
+  "mysql-host":
+    name: "Adresa MySQL"
+    info:
+    - "Adresa bazei de date."
+  "mysql-port":
+    name: "Portul MySQL"
+    info:
+    - "De obicei 3306."
+  "mysql-database":
+    name: "Baza de date"
+    info:
+    - "Numele bazei de date."
+  "mysql-user":
+    name: "Utilizator"
+    info:
+    - "Utilizatorul bazei de date."
+  "mysql-password":
+    name: "Parola"
+    info:
+    - "Nu se arata. Ce scrii in chat"
+    - "e ascuns de ceilalti."
+  "mysql-flags":
+    name: "Optiuni de conexiune"
+    info:
+    - "Optiuni adaugate la conexiune."
+  "server-name":
+    name: "Numele serverului"
+    info:
+    - "Numele acestui server in retea."
+    - "Gol: automat."
+  "network-sync":
+    name: "Sincronizare la"
+    info:
+    - "Secunde intre doua verificari ale"
+    - "schimbarilor altor servere."
+  "network-notify":
+    name: "Anunta jucatorul"
+    info:
+    - "Un mesaj cand soldul se schimba"
+    - "pe alt server."
+  "discord-webhook":
+    name: "Webhook"
+    info:
+    - "Linkul webhook-ului Discord."
+    - "Nu se arata."
+  "discord-name":
+    name: "Numele expeditorului"
+    info:
+    - "Numele expeditorului in Discord."
+  "discord-color":
+    name: "Culoare"
+    info:
+    - "Culoarea liniei de langa"
+    - "mesaj."
+  "discord-sale":
+    name: "Reduceri"
+    info:
+    - "Un mesaj cand incepe o"
+    - "reducere."
+  "discord-booster":
+    name: "Boostere"
+    info:
+    - "Un mesaj cand porneste un"
+    - "booster."
+  "discord-min":
+    name: "Cumparari de la"
+    info:
+    - "Se trimit cumpararile de la acest"
+    - "pret. 0 = deloc."
+  "stats":
+    name: "Statistici anonime"
+    info:
+    - "Trimite numere anonime (versiune,"
+    - "jucatori) pentru a imbunatati pluginul."
+  "daily-milestones":
+    name: "Praguri"
+    info:
+    - "Premii in plus in unele zile la"
+    - "rand (ziua 7, ziua 30...)."
+  "toast-daily":
+    name: "Praguri zilnice"
+    info:
+    - "Care praguri ale recompensei zilnice"
+    - "arata o notificare."
+  "dm-day":
+    name: "Prag"
+    info:
+    - "Premiile acestei zile la rand."
+  "dm-actions":
+    name: "Premii"
+    info:
+    - "Actiunile zilei ([tokens_give] 500,"
+    - "[booster] 2 1h, [message] ...)."
+  "dm-broadcast":
+    name: "Anunta pe toti"
+    info:
+    - "Un mesaj pentru toti cand cineva"
+    - "ajunge la aceasta zi."
+  "dm-toast":
+    name: "Notificare"
+    info:
+    - "Fereastra mica din colt in aceasta"
+    - "zi. Acelasi buton in Notificari."
+  "dm-toast-text":
+    name: "Textul notificarii"
+    info:
+    - "Text propriu al notificarii acestei"
+    - "zile. Gol: textul comun."
+  "dm-delete":
+    name: "Sterge pragul"
+    info:
+    - "Aceasta zi nu mai da premii"
+    - "in plus."
+  "dm-new":
+    name: "Prag nou"
+    info:
+    - "Cere ziua la rand si il creeaza."
+  "toast-daily-icon":
+    name: "Iconita"
+    info:
+    - "Obiectul din notificarea"
+    - "pragurilor zilnice."
+  "toast-daily-frame":
+    name: "Rama"
+    info:
+    - "task si goal: rand galben ·"
+    - "challenge: rand mov."
+  "toast-daily-text":
+    name: "Text comun"
+    info:
+    - "Textul notificarii ({day})."
+    - "O zi poate avea textul ei."
+  "board-columns":
+    name: "Grupuri de locuri"
+    info:
+    - "Clasamente lungi in grupuri alaturate."
+    - "auto: 1 pana la 15, 2 pana la 40, apoi 3."
+  "lb-gap-groups":
+    name: "Spatiu intre grupuri"
+    info:
+    - "Pixeli intre doua grupuri de locuri."
+  "lbs-new":
+    name: "Stil nou"
+    info:
+    - "O copie a lui default cu un nume nou."
+  "pds-new":
+    name: "Stil nou"
+    info:
+    - "O copie a lui default cu un nume nou."
+  "lb-style":
+    name: "Stil"
+    info:
+    - "Aspectul, textele si culorile panourilor"
+    - "care il folosesc."
+  "pd-style":
+    name: "Stil"
+    info:
+    - "Aspectul si textele podiumurilor care"
+    - "il folosesc."
+  "style-copy":
+    name: "Copiaza"
+    info:
+    - "Un stil nou care porneste de la acesta."
+  "style-delete":
+    name: "Sterge stilul"
+    info:
+    - "Panourile care il folosesc revin la default."
+  "tip-players":
+    name: "Cine le vede"
+    info:
+    - "auto: cine a incarcat pack-ul serverului ·"
+    - "always: toti (pack de la proxy)."
+  "pd-tool":
+    name: "Unealta podiumului"
+    info:
+    - "Click dreapta pe un bloc: urmatorul loc"
+    - "merge acolo, intors spre tine."
+  "pd-unplace":
+    name: "Scoate un loc"
+    info:
+    - "Cere numarul si il scoate."
+  "top-hide-zero":
+    name: "Ascunde 0 tokeni"
+    info:
+    - "Cine are 0 tokeni nu apare in"
+    - "niciun clasament."
+  "top-count-commands":
+    name: "Numara /tokens give"
+    info:
+    - "Tokenii dati cu /tokens give (staff,"
+    - "cufere, voturi...) conteaza ca castigati."
+  tip-try:
+    name: "Incearca"
+    info:
+    - "Iti da o foaie cu acest stil."
+    sample: "&#FFC83DStil de tooltip: {style}"
+    sample-lore:
+    - "&7Un exemplu al stilului."
+    - "&7Trebuie fisierele resource pack."
+codes:
+  code:
+    name: "{color}{code}"
+    lore:
+    - "&#9A95B0<sc>tokeni</sc> &#F4F1FF{amount}"
+    - "&#9A95B0<sc>folosiri</sc> &#F4F1FF{uses}"
+    - "&#9A95B0<sc>zile ramase</sc> &#F4F1FF{days}"
+    - "&#9A95B0<sc>facut de</sc> &#F4F1FF{by}"
+    - "&#7D7893[<sc>click – sterge</sc>]"
+  new:
+    name: "{color}Cod nou"
+    lore:
+    - "&#CFCADFScrie in chat: COD suma [folosiri] [zile]"
+    - "&#7D7893[<sc>click – creeaza</sc>]"
+delete-confirm:
+  title: "<sc>stergi {name}?</sc>"
+  confirm:
+    name: "<gradient:#FF6B6B:#FF8A65><bold>STERGE</bold></gradient>"
+    lore:
+    - "&#CFCADF{name} dispare definitiv."
+    - ""
+    - "&#7D7893[<sc>click – sterge</sc>]"
+  cancel:
+    name: "<gradient:#3DDC97:#7EE787><bold>LASA ASA</bold></gradient>"
+    lore:
+    - "&#CFCADFNu se schimba nimic."
+    - ""
+    - "&#7D7893[<sc>click – inapoi</sc>]"
+# ---- end of settings options
+
+# Settings → Resource pack → Drawn menus
+drawn:
+  title: "<sc>meniuri desenate</sc>"
+  versions-title: "<sc>versiuni</sc> &8({menu})"
+  copy-title: "<sc>desen pentru</sc> &8{menu}"
+  help:
+    name: "{color}Meniuri desenate"
+    lore:
+      - "&#CFCADFFiecare meniu cu desenul lui sau niciunul."
+      - ""
+      - "&#CFCADFClick: editorul se deschide pe acel meniu,"
+      - "&#CFCADFdesenezi sau alegi, Salveaza pe server,"
+      - "&#CFCADFapoi [Aplica] in chat."
+      - "&#CFCADFClick dreapta: versiuni mai vechi."
+      - "&#CFCADFShift + click: desenul altui meniu."
+  menu:
+    name: "{color}{menu}"
+    lore:
+      - "&#9A95B0<sc>desen</sc> {state}"
+      - "&#9A95B0<sc>randuri</sc> &#F4F1FF{rows}"
+      - ""
+      - "&#7D7893[<sc>click – editeaza online</sc>]"
+      - "&#7D7893[<sc>click dreapta – versiuni</sc>]"
+      - "&#7D7893[<sc>shift + click – desenul altui meniu</sc>]"
+  source:
+    name: "{color}{menu}"
+    lore:
+      - "&#9A95B0<sc>randuri</sc> &#F4F1FF{rows}"
+      - ""
+      - "&#7D7893[<sc>click – foloseste acest desen</sc>]"
+  version:
+    name: "{color}{when}"
+    lore:
+      - "&#9A95B0<sc>desen</sc> {state}"
+      - "&#7D7893{name}"
+      - ""
+      - "&#7D7893[<sc>click – pune-o inapoi</sc>]"
+  state-drawn: "&#5EE08Eare un desen"
+  state-plain: "&#9A95B0niciunul"
+  state-newer: "&#FFB86Btrebuie un FlareCore mai nou"
+  copy-none:
+    name: "{color}Niciun desen de copiat"
+    lore:
+      - "&#CFCADFNiciun alt meniu nu are inca un desen."
+  versions-none:
+    name: "{color}Nicio versiune veche"
+    lore:
+      - "&#CFCADFO copie se pastreaza de fiecare data"
+      - "&#CFCADFcand meniul se schimba din editor."
+
+adminlog:
+  title: "<sc>jurnal admin</sc>"
+  entry:
+    name: "{color}{admin} &#7D7893· &#F4F1FF{action}"
+    lore:
+      - "&#9A95B0<sc>jucator</sc> &#F4F1FF{target}"
+      - "&#9A95B0<sc>suma</sc> &#F4F1FF{amount}"
+      - "&#9A95B0<sc>detalii</sc> &#CFCADF{detail}"
+      - "&#9A95B0<sc>cand</sc> &#F4F1FF{time}"
+      - "&#9A95B0<sc>server</sc> &#F4F1FF{server}"
+      - ""
+      - "&#7D7893[<sc>click – doar acest admin</sc>]"
+  empty:
+    name: "{color}Nimic inca"
+    lore:
+      - "&#CFCADFAici apar actiunile adminilor:"
+      - "&#CFCADFtokeni dati si luati, coduri, setari."
+  filter:
+    name: "{color}Filtru"
+    lore:
+      - "&#9A95B0<sc>arata</sc> &#F4F1FF{filter}"
+      - "&#9A95B0<sc>admin</sc> &#F4F1FF{admin}"
+      - "&#9A95B0<sc>intrari</sc> &#F4F1FF{count}"
+      - ""
+      - "&#7D7893[<sc>click – filtrul urmator</sc>]"
+      - "&#7D7893[<sc>click dreapta – toti adminii</sc>]"
+  filters:
+    all: "tot"
+    tokens: "tokeni"
+    settings: "setari si editor"
+    codes: "coduri"
+  everyone: "toti"
+  act:
+    give: "a dat tokeni"
+    remove: "a luat tokeni"
+    set: "a setat un sold"
+    give-all: "a dat tokeni tuturor"
+    remove-all: "a luat tokeni de la toti"
+    undo: "a anulat o linie"
+    code-create: "a creat un cod"
+    code-delete: "a sters un cod"
+    import: "a importat soldurile"
+    migrate: "a mutat stocarea"
+    web-apply: "a aplicat modificari din editor"
+    web-undo: "a anulat modificari din editor"
+    setting: "a schimbat o setare"
+
+help:
+  players: "pentru jucatori"
+  admins: "pentru staff"
+  placeholders: "placeholdere"
+  click: "click – in chat, gata de copiat"
+  chat-title: "comenzi si placeholdere"
+  hover-write: "Click ca sa-l scrii"
+  hover-copy: "Click ca sa-l copiezi"
+  args:
+    player: "jucator"
+    amount: "suma"
+    tickets: "bilete"
+    levels: "niveluri"
+    shop: "magazin"
+    multiplier: "multiplicator"
+    time: "timp"
+    name: "nume"
+  d:
+    pay: "trimite tokeni unui jucator"
+    paytoggle: "accepta sau refuza platile"
+    withdraw:
+    - "tokeni intr-un cec; click"
+    - "dreapta ca sa-l incasezi"
+    request:
+    - "cere tokeni unui jucator,"
+    - "el plateste cu un click"
+    exchange-buy: "bani in tokeni"
+    exchange-sell: "tokeni in bani"
+    exchange-levels: "tokeni in niveluri"
+    sign:
+    - "antetul pe randul 1 al unei placute, magazinul"
+    - "pe randul 2: click dreapta il deschide"
+    shop: "deschide magazinul"
+    daily: "ia premiul zilei"
+    playtime:
+    - "tokeni la cateva minute jucate,"
+    - "nimic cand e AFK"
+    vote: "linkuri de vot, tokeni la fiecare vot"
+    booster-see: "vede boosterele active"
+    booster-give:
+    - "porneste un booster pentru un jucator"
+    - "sau pentru toti (*)"
+    season: "sezonul de acum si castigatorii"
+    bounty-place:
+    - "tokeni pe capul unui jucator:"
+    - "cine il omoara ii ia"
+    bounty-list: "cele mai mari recompense"
+    bounty-show: "recompensa pe un jucator"
+    lottery-open: "potul si biletele tale"
+    lottery-buy: "cumpara bilete"
+    top: "cei mai bogati jucatori"
+    history: "tokeni primiti si cheltuiti"
+    lb-create: "un clasament plutitor aici"
+  p:
+    daily_streak: "zile la rand"
+    daily_ready: "gata sau deja luat"
+    daily_time: "timp pana la urmatorul premiu"
+    playtime_next: "minute pana la urmatorii tokeni"
+    booster: "multiplicatorul jucatorului"
+    booster_time: "timp ramas din booster"
+    booster_global: "multiplicator pentru toti"
+    booster_global_time: "timp ramas pentru toti"
+    bounty_tag:
+    - "pentru TAB sau nume: ☠ 1.2k,"
+    - "gol fara recompensa"
+    bounty: "recompensa pe jucator"
+    bounty_formatted: "la fel, scurt (1.2k)"
+    bounties: "jucatori cu recompensa"
+    bounty_top_1_name: "cea mai mare recompensa: nume (1, 2, 3...)"
+    bounty_top_1_amount: "cea mai mare recompensa: tokeni"
+    position: "locul in clasament"
+    top_1_name: "cel mai bogat jucator (1, 2, 3...)"
+    top_1_tokens: "tokenii lui"
+    top_weekly_1_name:
+    - "primul saptamanii (si"
+    - "daily, monthly)"
+    tokens: "sold"
+    tokens_formatted: "sold scurt (1.2k)"
+    tokens_commas: "sold cu separatori"
+
+# Settings > Players > Manage a player
+players:
+  title: "<sc>jucator</sc> &#8C8C8C{player}"
+  online: "&#5EE08Eonline &#7D7893· {server}"
+  offline: "&#9A95B0offline"
+  booster-hint: "multiplicator si timp, ex. 2 1h"
+  head:
+    name: "{color}{player}"
+    lore:
+    - "&#9A95B0<sc>tokeni</sc> &#F4F1FF{tokens}"
+    - "&#9A95B0<sc>acum</sc> {state}"
+    - "&#9A95B0<sc>istoric</sc> &#F4F1FF{history}"
+    - "&#9A95B0<sc>seria zilnica</sc> &#F4F1FF{streak}"
+    - "&#9A95B0<sc>recompensa pe cap</sc> &#F4F1FF{bounty}"
+    - "&#9A95B0<sc>booster</sc> &#F4F1FF{booster}"
+  give:
+    name: "{color}Da tokeni"
+    lore:
+    - "&#CFCADFAdauga tokeni lui {player}."
+    - ""
+    - "&#7D7893[<sc>click – scrie suma</sc>]"
+  take:
+    name: "{color}Ia tokeni"
+    lore:
+    - "&#CFCADFIa tokeni de la {player}."
+    - ""
+    - "&#7D7893[<sc>click – scrie suma</sc>]"
+  set:
+    name: "{color}Seteaza soldul"
+    lore:
+    - "&#CFCADFSoldul devine exact suma"
+    - "&#CFCADFpe care o scrii."
+    - ""
+    - "&#9A95B0<sc>acum</sc> &#F4F1FF{tokens}"
+    - "&#7D7893[<sc>click – scrie suma</sc>]"
+  history:
+    name: "{color}Istoric"
+    lore:
+    - "&#CFCADFFiecare token primit si cheltuit."
+    - ""
+    - "&#9A95B0<sc>intrari</sc> &#F4F1FF{history}"
+    - "&#7D7893[<sc>click – deschide</sc>]"
+  booster:
+    name: "{color}Booster personal"
+    lore:
+    - "&#CFCADFMai multi tokeni doar pentru {player}."
+    - ""
+    - "&#9A95B0<sc>acum</sc> &#F4F1FF{booster}"
+    - "&#7D7893[<sc>click – da</sc>] [<sc>click dreapta – opreste</sc>]"
+  bounty:
+    name: "{color}Recompensa pe cap"
+    lore:
+    - "&#CFCADFIa recompensa pe cap de pe {player}: tokenii"
+    - "&#CFCADFse intorc la cine a pus-o."
+    - ""
+    - "&#9A95B0<sc>pe el</sc> &#F4F1FF{bounty}"
+    - "&#7D7893[<sc>click – scoate</sc>]"
+  daily:
+    name: "{color}Seria zilnica"
+    lore:
+    - "&#CFCADFSeria incepe din nou de la ziua 1"
+    - "&#CFCADFsi premiul de azi poate fi luat."
+    - ""
+    - "&#9A95B0<sc>acum</sc> &#F4F1FF{streak}"
+    - "&#7D7893[<sc>click – reseteaza</sc>]"
+  limits:
+    name: "{color}Limite de cumparare"
+    lore:
+    - "&#CFCADF{player} poate cumpara din nou"
+    - "&#CFCADFprodusele cu limita pe jucator."
+    - ""
+    - "&#7D7893[<sc>click – reseteaza</sc>]"
+  quests:
+    name: "{color}Misiuni"
+    lore:
+    - "&#CFCADFFiecare misiune a lui {player}"
+    - "&#CFCADFincepe din nou de la zero."
+    - ""
+    - "&#7D7893[<sc>click – reseteaza</sc>]"
+  refresh:
+    name: "{color}Reimprospateaza"
+    lore:
+    - "&#CFCADFCiteste din nou datele."
+    - ""
+    - "&#7D7893[<sc>click – reimprospateaza</sc>]"
+  bounty-confirm:
+    title: "<sc>sigur?</sc>"
+    confirm:
+      name: "<gradient:#FF6B6B:#FF8A65><bold>CONFIRMA</bold></gradient>"
+      lore:
+      - "&#CFCADFRecompensa pe cap de pe {player} dispare"
+      - "&#CFCADFsi tokenii se intorc."
+      - ""
+      - "&#7D7893[<sc>click – confirma</sc>]"
+    cancel:
+      name: "<gradient:#3DDC97:#7EE787><bold>ANULEAZA</bold></gradient>"
+      lore:
+      - "&#CFCADFNu se schimba nimic."
+      - ""
+      - "&#7D7893[<sc>click – inapoi</sc>]"
+  daily-confirm:
+    title: "<sc>sigur?</sc>"
+    confirm:
+      name: "<gradient:#FF6B6B:#FF8A65><bold>CONFIRMA</bold></gradient>"
+      lore:
+      - "&#CFCADFSeria zilnica a lui {player}"
+      - "&#CFCADFincepe din nou de la ziua 1."
+      - ""
+      - "&#7D7893[<sc>click – confirma</sc>]"
+    cancel:
+      name: "<gradient:#3DDC97:#7EE787><bold>ANULEAZA</bold></gradient>"
+      lore:
+      - "&#CFCADFNu se schimba nimic."
+      - ""
+      - "&#7D7893[<sc>click – inapoi</sc>]"
+  limits-confirm:
+    title: "<sc>sigur?</sc>"
+    confirm:
+      name: "<gradient:#FF6B6B:#FF8A65><bold>CONFIRMA</bold></gradient>"
+      lore:
+      - "&#CFCADFLimitele de cumparare ale lui"
+      - "&#CFCADF{player} incep din nou."
+      - ""
+      - "&#7D7893[<sc>click – confirma</sc>]"
+    cancel:
+      name: "<gradient:#3DDC97:#7EE787><bold>ANULEAZA</bold></gradient>"
+      lore:
+      - "&#CFCADFNu se schimba nimic."
+      - ""
+      - "&#7D7893[<sc>click – inapoi</sc>]"
+  quests-confirm:
+    title: "<sc>sigur?</sc>"
+    confirm:
+      name: "<gradient:#FF6B6B:#FF8A65><bold>CONFIRMA</bold></gradient>"
+      lore:
+      - "&#CFCADFMisiunile lui {player}"
+      - "&#CFCADFincep din nou de la zero."
+      - ""
+      - "&#7D7893[<sc>click – confirma</sc>]"
+    cancel:
+      name: "<gradient:#3DDC97:#7EE787><bold>ANULEAZA</bold></gradient>"
+      lore:
+      - "&#CFCADFNu se schimba nimic."
+      - ""
+      - "&#7D7893[<sc>click – inapoi</sc>]"
+  pick:
+    name: "Gestioneaza un jucator"
+    info:
+    - "Da click pe un jucator online, sau cauta"
+    - "pe oricine a intrat vreodata."
+    player:
+      name: "{color}{player}"
+      lore:
+      - "&#9A95B0<sc>tokeni</sc> &#F4F1FF{tokens}"
+      - ""
+      - "&#7D7893[<sc>click – deschide</sc>]"
+    nobody:
+      name: "{color}Nimeni online"
+      lore:
+      - "&#CFCADFCauta un jucator dupa nume."
+    search:
+      name: "{color}Cauta un jucator"
+      lore:
+      - "&#CFCADFOrice jucator care a intrat vreodata."
+      - ""
+      - "&#7D7893[<sc>click – scrie numele</sc>]"

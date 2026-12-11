@@ -1,0 +1,789 @@
+#  Flare Tokens · lang/ro.yml · chat messages (menu texts are in menus/ and shops/)
+#  One line or a list of lines   ·   "" or [] = off   ·   {prefix} = the prefix below
+#
+#  ── Format ──────────────────────────────────────────────
+#  Colors    &a &c &e &f &7 ...   &l bold  &o italic  &n underline
+#  Hex       "&#b57bffText"   Gradient "<gradient:#8e2de2:#c471f5>Text</gradient>"
+#  Click     "<click:run_command:'/tokens'>Text</click>"   Hover "<hover:show_text:'Text'>Text</hover>"
+#  Every message also understands PlaceholderAPI placeholders.
+
+prefix: "<gradient:#8e2de2:#c471f5><bold>TOKENS</bold></gradient> &7» &7"
+
+general:
+  player-offline: "{prefix}&f{target} &7nu este online."
+  no-permission: "{prefix}&cNu ai permisiunea sa faci asta."
+  players-only: "{prefix}&cDoar jucatorii pot folosi asta."
+  player-not-found: "{prefix}&f{target} &7nu a intrat niciodata pe server."
+  invalid-amount: "{prefix}&f{input} &7nu este o cantitate valida."
+  unknown-command: "{prefix}&7Comanda necunoscuta. <click:run_command:'/{label} help'><hover:show_text:'&7Click pentru a vedea comenzile'>&#b57bff/{label} help</hover></click>"
+  reloaded: "{prefix}&7Fisierele au fost reincarcate &8(&7{shops} magazine&8)&7."
+  config-broken: "{prefix}&cconfig.yml are o greseala &7(vezi consola): nu s-a reincarcat nimic. Repara fisierul si foloseste /tokens reload."
+  menus-reset-warn: "{prefix}&7Asta inlocuieste meniurile implicite (&ftokens, top, history, confirm&7) si magazinele (&fmain, ranks, items&7) cu noul aspect. Fisierele tale actuale sunt salvate mai intai. Scrie &f/tokens menus reset confirm &7pentru a continua."
+  menus-reset-done: "{prefix}&7Meniurile au fost resetate. Fisierele vechi sunt salvate in &f{folder}&7."
+  menus-reset-failed: "{prefix}&cNu s-au putut reseta meniurile: &7{error}"
+  everyone: "toata lumea"
+  cancelled: "{prefix}&7Alt plugin a blocat aceasta schimbare."
+  wait: "{prefix}&7Asteapta putin inainte sa faci asta din nou."
+
+# Shown when a player writes /tokens
+balance:
+  self: "{prefix}&7Ai &#b57bff{tokens_commas} &7tokenuri."
+  other: "{prefix}&f{target} &7are &#b57bff{amount_commas} &7tokenuri."
+  hint: "{prefix}<click:run_command:'/{label} help'><hover:show_text:'&7Click pentru a vedea comenzile'>&7Comenzi: &#b57bff/{label} help</hover></click>"
+
+first-join: "{prefix}&7Bun venit! Ai primit &#b57bff{amount_commas} &7tokenuri."
+
+help:
+  # Only the commands the player can use are shown. Lines are clickable.
+  header:
+    - ""
+    - " <gradient:#8e2de2:#c471f5>FLARE TOKENS</gradient> &7v{version}"
+    - ""
+  # only for the staff (who has a staff command): a short note with the link to the wiki
+  admin:
+    - " &7Economia cu tokeni a serverului tau: premii, shop, clasamente si altele."
+    - " &7Totul se seteaza din &f/{label} settings&7, fiecare optiune e explicata pe <click:open_url:'https://tmstudio.dev/wiki/flaretokens'><hover:show_text:'&7Click ca sa deschizi wiki-ul'>&#b57bff&nwiki</hover></click>&7."
+    - ""
+  sections:
+    mine: " &#B57BFF▍ &#E9DDFF&lTokenii tai"
+    earn: " &#B57BFF▍ &#E9DDFF&lCastiga tokeni"
+    use: " &#B57BFF▍ &#E9DDFF&lFoloseste tokenii"
+    balances: " &#FFC83D▍ &#FFE7A8&lSolduri"
+    events: " &#FFC83D▍ &#FFE7A8&lBoostere, reduceri si coduri"
+    visuals: " &#FFC83D▍ &#FFE7A8&lClasamente si grafica"
+    server: " &#FFC83D▍ &#FFE7A8&lServer"
+  staff: " &#5F5A70━━━━━━━━ &#FFC83D&lStaff &#5F5A70━━━━━━━━"
+  lines:
+    leaderboard: " <click:suggest_command:'/{label} leaderboard '><hover:show_text:'&7Click pentru a-l scrie'>&#b57bff/{label} leaderboard &7<create|move|ranking|size|columns|style|delete|list> <name></hover></click> &7- clasamente plutitoare"
+    podium: " <click:suggest_command:'/{label} podium '><hover:show_text:'&7Click pentru a-l scrie'>&#b57bff/{label} podium &7<create|place|unplace|tool|title|delete> <name></hover></click> &7- podiumuri cu statui"
+    toast: " <click:suggest_command:'/{label} toast '><hover:show_text:'&7Click pentru a-l scrie'>&#b57bff/{label} toast &7<player> [ITEM] <text></hover></click> &7- incearca o notificare"
+    pack: " <click:suggest_command:'/{label} pack '><hover:show_text:'&7Click pentru a-l scrie'>&#b57bff/{label} pack</hover></click> &7- fisierele resource pack si SHA-1"
+    balance: " <click:suggest_command:'/{label} balance '><hover:show_text:'&7Click pentru a scrie'>&#b57bff/{label} balance &7[player]</hover></click> &7- vezi un sold"
+    pay: " <click:suggest_command:'/{label} pay '><hover:show_text:'&7Click pentru a scrie'>&#b57bff/{label} pay &7<player> <amount></hover></click> &7- trimite tokenuri"
+    daily: " <click:run_command:'/{label} daily'><hover:show_text:'&7Click pentru a ridica'>&#b57bff/{label} daily</hover></click> &7- recompensa zilnica"
+    exchange: " <click:run_command:'/{label} exchange'><hover:show_text:'&7Click pentru a vedea preturile'>&#b57bff/{label} exchange &7<buy|sell> <amount></hover></click> &7- bani sau niveluri <-> tokenuri"
+    booster-status: " <click:run_command:'/{label} booster'><hover:show_text:'&7Click pentru a le vedea'>&#b57bff/{label} booster</hover></click> &7- boostere de tokenuri active"
+    booster: " <click:suggest_command:'/{label} booster '><hover:show_text:'&7Click pentru a scrie'>&#b57bff/{label} booster &7<multiplier> <time> [player|*] | stop</hover></click> &7- boostere de tokenuri"
+    paytoggle: " <click:run_command:'/{label} paytoggle'><hover:show_text:'&7Click pentru a schimba'>&#b57bff/{label} paytoggle</hover></click> &7- accepta sau refuza platile"
+    withdraw: " <click:suggest_command:'/{label} withdraw '><hover:show_text:'&7Click pentru a scrie'>&#b57bff/{label} withdraw &7<amount></hover></click> &7- transforma tokenurile intr-un cec"
+    menu: " <click:run_command:'/{label} menu'><hover:show_text:'&7Click pentru a deschide'>&#b57bff/{label} menu</hover></click> &7- meniul tau de tokenuri"
+    shop: " <click:run_command:'/{label} shop'><hover:show_text:'&7Click pentru a deschide'>&#b57bff/{label} shop &7[shop]</hover></click> &7- deschide magazinul"
+    top: " <click:run_command:'/{label} top'><hover:show_text:'&7Click pentru a deschide'>&#b57bff/{label} top &7[ranking]</hover></click> &7- cei mai bogati jucatori"
+    vote: " <click:run_command:'/{label} vote'><hover:show_text:'&7Click pentru a le vedea'>&#b57bff/{label} vote</hover></click> &7- linkuri de vot"
+    redeem: " <click:suggest_command:'/{label} redeem '><hover:show_text:'&7Click ca sa o scrii'>&#b57bff/{label} redeem &7<cod></hover></click> &7- tokeni dintr-un cod"
+    request: " <click:suggest_command:'/{label} request '><hover:show_text:'&7Click ca sa o scrii'>&#b57bff/{label} request &7<jucator> <suma></hover></click> &7- cere tokeni unui jucator"
+    bounty: " <click:suggest_command:'/{label} bounty '><hover:show_text:'&7Click ca sa o scrii'>&#b57bff/{label} bounty &7[jucator] [suma]</hover></click> &7- recompense pe jucatori"
+    lottery: " <click:run_command:'/{label} lottery'><hover:show_text:'&7Click ca sa deschizi'>&#b57bff/{label} lottery &7[buy <bilete>]</hover></click> &7- loteria"
+    code: " <click:suggest_command:'/{label} code '><hover:show_text:'&7Click ca sa o scrii'>&#b57bff/{label} code &7<create|delete|list></hover></click> &7- coduri de revendicat"
+    history: " <click:run_command:'/{label} history'><hover:show_text:'&7Click pentru a deschide'>&#b57bff/{label} history &7[player]</hover></click> &7- tokenuri primite si cheltuite"
+    give: " <click:suggest_command:'/{label} give '><hover:show_text:'&7Click pentru a scrie'>&#b57bff/{label} give &7<player|*> <amount> [-s]</hover></click> &7- da tokenuri"
+    remove: " <click:suggest_command:'/{label} remove '><hover:show_text:'&7Click pentru a scrie'>&#b57bff/{label} remove &7<player|*> <amount> [-s]</hover></click> &7- ia tokenuri"
+    set: " <click:suggest_command:'/{label} set '><hover:show_text:'&7Click pentru a scrie'>&#b57bff/{label} set &7<player> <amount> [-s]</hover></click> &7- seteaza un sold"
+    sale: " <click:suggest_command:'/{label} sale '><hover:show_text:'&7Click pentru a scrie'>&#b57bff/{label} sale &7<percent> <time> [shop] | stop</hover></click> &7- reducere temporara"
+    settings: " <click:run_command:'/{label} settings'><hover:show_text:'&7Click pentru a deschide'>&#b57bff/{label} settings</hover></click> &7- toate optiunile intr-un meniu"
+    editor: " <click:run_command:'/{label} editor'><hover:show_text:'&7Click pentru a deschide'>&#b57bff/{label} editor &7[menu]</hover></click> &7- editeaza meniuri si magazine in joc &8(si /{label} layout)"
+    reload: " <click:run_command:'/{label} reload'><hover:show_text:'&7Click pentru a reincarca'>&#b57bff/{label} reload</hover></click> &7- reincarca fisierele"
+    import: " <click:suggest_command:'/{label} import '><hover:show_text:'&7Click pentru a scrie'>&#b57bff/{label} import &7<plugin|file></hover></click> &7- solduri dintr-un alt plugin"
+    migrate: " <click:suggest_command:'/{label} migrate '><hover:show_text:'&7Click pentru a scrie'>&#b57bff/{label} migrate &7<yaml|sqlite|mysql></hover></click> &7- copiaza toate soldurile"
+    version: " <click:run_command:'/{label} about'><hover:show_text:'&7Click pentru a deschide'>&#b57bff/{label} about</hover></click> &7- informatii despre plugin si actualizari"
+    quests: " <click:run_command:'/{label} quests'><hover:show_text:'&7Click pentru a deschide'>&#b57bff/{label} quests</hover></click> &7- misiuni care platesc tokeni"
+    season: " <click:run_command:'/{label} season'><hover:show_text:'&7Click pentru a vedea'>&#b57bff/{label} season</hover></click> &7- sezonul actual si castigatorii"
+    web: " <click:run_command:'/{label} web'><hover:show_text:'&7Click ca sa deschizi editorul web'>&#b57bff/{label} web</hover></click> &7- editezi meniurile si magazinele pe site"
+  footer:
+    - " &7-s = silentios (jucatorul nu primeste mesaj)"
+    - ""
+
+usage:
+  import: "{prefix}&7Foloseste &#b57bff/{label} import <tokenmanager|playerpoints|coinsengine|beasttokens|tokenenchant|gemseconomy|file <file>>"
+  balance: "{prefix}&7Foloseste &#b57bff/{label} balance [player]"
+  pay: "{prefix}&7Foloseste &#b57bff/{label} pay <player> <amount>"
+  withdraw: "{prefix}&7Foloseste &#b57bff/{label} withdraw <amount>"
+  give: "{prefix}&7Foloseste &#b57bff/{label} give <player|*> <amount> [-s]"
+  remove: "{prefix}&7Foloseste &#b57bff/{label} remove <player|*> <amount> [-s]"
+  set: "{prefix}&7Foloseste &#b57bff/{label} set <player> <amount> [-s]"
+  migrate: "{prefix}&7Foloseste &#b57bff/{label} migrate <yaml|sqlite|mysql>"
+  history: "{prefix}&7Foloseste &#b57bff/{label} history <player> [page]"
+
+admin:
+  give: "{prefix}&7I-ai dat lui &f{target} &#b57bff{amount_commas} &7tokenuri&7. &8({tokens_after})"
+  give-all: "{prefix}&7Ai dat &#b57bff{amount_commas} &7tokenuri la &f{count} &7jucatori online."
+  remove: "{prefix}&7I-ai luat lui &f{target} &#b57bff{amount_commas} &7tokenuri&7. &8({tokens_after})"
+  remove-all: "{prefix}&7Ai luat &#b57bff{amount_commas} &7tokenuri de la &f{count} &7jucatori online."
+  set: "{prefix}&7Soldul lui &f{target} &7este acum &#b57bff{amount_commas}&7."
+  migrate-start: "{prefix}&7Se copiaza toate soldurile in &f{target}&7..."
+  migrate-done: "{prefix}&7Au fost copiate &#b57bff{count} &7conturi in &f{target}&7. Seteaza storage.type pe &f{target} &7si reporneste serverul pentru a-l folosi."
+  migrate-same: "{prefix}&7Stocarea este deja &f{target}&7."
+  migrate-error: "{prefix}&cNu s-au putut copia soldurile: &7{error}"
+
+# Messages to the player whose balance changed
+received:
+  give: "{prefix}&7Ai primit &#b57bff{amount_commas} &7tokenuri."
+  remove: "{prefix}&#b57bff{amount_commas} &7tokenuri ti-au fost luate din sold."
+  set: "{prefix}&7Soldul tau este acum &#b57bff{amount_commas} &7tokenuri."
+  # At the join: payments and votes that arrived while the player was offline
+  offline: "{prefix}&7Cat ai lipsit, ai primit &#b57bff{amount_commas} &7tokenuri &8(&7de {count} ori&8)&7."
+
+pay:
+  disabled: "{prefix}&7Platile sunt dezactivate."
+  sent: "{prefix}&7I-ai trimis &#b57bff{amount_commas} &7tokenuri lui &f{target}&7."
+  received: "{prefix}&f{player} &7ti-a trimis &#b57bff{amount_commas} &7tokenuri."
+  self: "{prefix}&7Nu iti poti trimite tokenuri singur."
+  not-enough: "{prefix}&7Nu ai &#b57bff{amount_commas} &7tokenuri &8(&7ai {tokens_commas}&8)&7."
+  min: "{prefix}&7Poti trimite minimum &#b57bff{min} &7tokenuri."
+  offline: "{prefix}&f{target} &7nu este online."
+  cooldown: "{prefix}&7Asteapta &f{seconds}s &7inainte sa platesti din nou."
+  # Shown to the sender when pay.tax-percent is above 0
+  tax: "{prefix}&7Taxa: &#b57bff{tax_commas} &7tokenuri &8({percent}%)&7, &f{target} &7a primit &#b57bff{received_commas}&7."
+  blocked: "{prefix}&f{target} &7nu accepta plati momentan."
+
+# /tokens daily
+daily:
+  claimed: "{prefix}&7Recompensa zilnica: &#b57bff+{amount_commas} tokenuri &8(&7ziua &f{streak}&8)&7. Maine: &#b57bff{next}&7."
+  boosted: "{prefix}&7Booster &f{multiplier}x &7aplicat &8(&7{base} fara el&8)&7."
+  already: "{prefix}&7Ai ridicat-o deja azi. Urmatoarea recompensa in &f{time}&7."
+  reminder: "{prefix}&7Recompensa ta zilnica este gata &8(&7ziua &f{day}&8)&7: <click:run_command:'/{label} daily'><hover:show_text:'&7Click pentru a ridica'>&#b57bff/{label} daily</hover></click>"
+  disabled: "{prefix}&7Recompensele zilnice sunt dezactivate pe acest server."
+  # config.yml daily.milestones.<day>.broadcast
+  milestone-broadcast: "{prefix}&f{player} &7a ridicat recompensa zilnica &#b57bff{day} zile la rand&7!"
+  error: "{prefix}&7Recompensa ta nu a putut fi citita acum, incearca din nou imediat."
+  # %flaretokens_daily_ready%
+  placeholder-ready: "Gata"
+  placeholder-claimed: "Ridicata"
+
+# Tokens for time played ({prefix} is left out in the action bar)
+playtime:
+  reward: "{prefix}&#b57bff+{amount_commas} tokenuri &7pentru {minutes} minute de joc"
+
+# /tokens exchange
+exchange:
+  info-buy: "{prefix}&7Cumpara tokenuri: &f{price} &7bucata. <click:suggest_command:'/{label} exchange buy '><hover:show_text:'&7Click pentru a scrie'>&#b57bff/{label} exchange buy <amount></hover></click>"
+  info-sell: "{prefix}&7Vinde tokenuri: &f{price} &7bucata. <click:suggest_command:'/{label} exchange sell '><hover:show_text:'&7Click pentru a scrie'>&#b57bff/{label} exchange sell <amount|all></hover></click>"
+  bought: "{prefix}&7Ai cumparat &#b57bff{amount_commas} tokenuri &7cu &f{money}&7."
+  sold: "{prefix}&7Ai vandut &#b57bff{amount_commas} tokenuri &7cu &f{money}&7."
+  not-enough-money: "{prefix}&7Ai nevoie de &f{money} &7pentru &#b57bff{amount_commas} tokenuri&7."
+  min: "{prefix}&7Poti schimba minimum &#b57bff{min} &7tokenuri."
+  buy-off: "{prefix}&7Cumpararea de tokenuri este dezactivata."
+  sell-off: "{prefix}&7Vanzarea de tokenuri este dezactivata."
+  usage: "{prefix}&7Foloseste &#b57bff/{label} exchange <buy|sell> <amount> &7sau &#b57bff/{label} exchange <xp|levels> <levels>"
+  disabled: "{prefix}&7Schimbul este dezactivat pe acest server."
+  no-economy: "{prefix}&7Schimbul are nevoie de Vault si de un plugin de economie."
+  failed: "{prefix}&7Pluginul de economie nu a acceptat plata, tokenurile ti-au fost returnate."
+  info-xp: "{prefix}&7Vinde niveluri: &#b57bff{tokens} tokenuri &7pe nivel. <click:suggest_command:'/{label} exchange xp '><hover:show_text:'&7Click pentru a scrie'>&#b57bff/{label} exchange xp <levels|all></hover></click>"
+  info-levels: "{prefix}&7Cumpara niveluri: &#b57bff{tokens} tokenuri &7pe nivel. <click:suggest_command:'/{label} exchange levels '><hover:show_text:'&7Click pentru a scrie'>&#b57bff/{label} exchange levels <levels></hover></click>"
+  sold-xp: "{prefix}&7Ai vandut &f{levels} niveluri &7pentru &#b57bff{amount_commas} tokenuri&7."
+  bought-xp: "{prefix}&7Ai cumparat &f{levels} niveluri &7pentru &#b57bff{amount_commas} tokenuri&7."
+  not-enough-xp: "{prefix}&7Nu ai &f{levels} niveluri&7."
+  xp-off: "{prefix}&7Vanzarea de niveluri este dezactivata."
+  levels-off: "{prefix}&7Cumpararea de niveluri este dezactivata."
+
+# Token boosters
+booster:
+  started: "{prefix}&a&lBOOSTER! &f{multiplier}x tokenuri &7pentru toata lumea timp de &f{time}&7!"
+  ended: "{prefix}&7Boosterul de tokenuri s-a terminat."
+  personal: "{prefix}&7Ai primit un booster de tokenuri &f{multiplier}x &7pentru &f{time}&7!"
+  personal-ended: "{prefix}&7Boosterul tau de tokenuri s-a terminat."
+  status-global: "{prefix}&7Booster pentru toti: &f{multiplier}x&7, se termina in &f{time}&7."
+  status-personal: "{prefix}&7Boosterul tau: &f{multiplier}x&7, se termina in &f{time}&7."
+  none: "{prefix}&7Nu exista niciun booster activ acum."
+  given: "{prefix}&7I-ai dat lui &f{target} &7un booster &f{multiplier}x &7pentru &f{time}&7."
+  cleared: "{prefix}&7Boosterele lui &f{target} &7au fost sterse."
+  usage: "{prefix}&7Foloseste &#b57bff/{label} booster <multiplier> <time> [player|*] &7(max {max}x, timp: 30m, 1h, 1d) sau &#b57bff/{label} booster stop [player|*]"
+  disabled: "{prefix}&7Boosterele sunt dezactivate pe acest server."
+  # Boss bar while a booster is active (config.yml booster.bossbar)
+  bossbar-global: "&#b57bff&l{multiplier}x TOKENURI &7pentru toti &8· &f{time}"
+  bossbar-personal: "&#b57bff&l{multiplier}x TOKENURI &8· &f{time}"
+  ask: "{prefix}&7Scrie &fmultiplicatorul &7si &ftimpul &7boosterului pentru toata lumea (ex. &f2 1h&7)."
+  stronger-active: "{prefix}&7Un booster mai puternic este deja activ (&f{multiplier}x&7, se termina in &f{time}&7). Opreste-l mai intai: &#b57bff/{label} booster stop"
+
+# Tokens for votes (config.yml votes)
+votes:
+  thanks: "{prefix}&7Multumim pentru vot! &#b57bff+{amount_commas} tokenuri&7."
+  bonus: "{prefix}&7{votes} voturi azi: &#b57bff+{amount_commas} tokenuri &7bonus!"
+  broadcast: "{prefix}&f{player} &7a votat si a primit &#b57bff{amount_commas} &7tokenuri. &8(/tokens vote)"
+  links-header: "{prefix}&7Voteaza serverul si castiga tokenuri:"
+  no-links: "{prefix}&7Nu exista inca linkuri de vot."
+
+# Shop signs (config.yml signs). {shop} = shop name
+signs:
+  line-1: "&#8E2DE2&l[Tokens]"
+  line-2: "{shop}"
+  line-3: "&7Click dreapta"
+  line-4: "&7pentru a deschide"
+  created: "{prefix}&7Firma magazinului pentru &f{shop} &7a fost creat."
+  unknown-shop: "{prefix}&7Nu exista niciun magazin numit &f{shop}&7."
+
+# /tokens import <plugin>|file <file>
+import:
+  reading: "{prefix}&7Se citesc soldurile..."
+  found: "{prefix}&7Am gasit &f{count} &7solduri (&#b57bff{total} tokenuri&7) in &f{source}&7. Ele inlocuiesc soldul FlareTokens al acestor jucatori. Pentru a le scrie: <click:suggest_command:'{command}'><hover:show_text:'&7Click pentru a scrie'>&#b57bff{command}</hover></click>"
+  start: "{prefix}&7Se importa &f{count} &7solduri..."
+  done: "{prefix}&aAu fost importate &f{count} &asolduri (&#b57bff{total} tokenuri&a) din &f{source}&a."
+  empty: "{prefix}&7Nu s-au gasit solduri in &f{source}&7."
+  unknown-names: "{prefix}&7{count} jucatori sunt cunoscuti doar dupa nume si nu au intrat niciodata pe acest server, deci sunt omisi: &f{names}"
+  error: "{prefix}&cNu s-a putut importa: &f{error}"
+  usage: "{prefix}&7Foloseste &#b57bff/{label} import <tokenmanager|playerpoints|coinsengine|beasttokens|tokenenchant|gemseconomy> &7sau &#b57bff/{label} import file <OtherPlugin/file.yml>"
+
+# Discord messages (config.yml discord). **bold** works, colors are removed.
+discord:
+  sale: "**{percent}% reducere** la toate preturile din magazinul de tokenuri timp de **{time}**!"
+  sale-shop: "**{percent}% reducere** in magazinul **{shop}** timp de **{time}**!"
+  booster: "**{multiplier}x tokenuri** pentru toata lumea timp de **{time}**!"
+  purchase: "**{player}** a cumparat **{product}** cu **{price} tokenuri**."
+
+# /tokens paytoggle (only when pay.allow-toggle is true in config.yml)
+paytoggle:
+  refused: "{prefix}&7Nu mai accepti plati. &8(/{label} paytoggle pentru a le activa)"
+  accepted: "{prefix}&7Accepti din nou plati."
+  disabled: "{prefix}&7Aceasta optiune este dezactivata pe acest server."
+  error: "{prefix}&7Nu s-a putut schimba acum, incearca din nou imediat."
+
+withdraw:
+  disabled: "{prefix}&7Cecurile sunt dezactivate."
+  done: "{prefix}&7Ai transformat &#b57bff{amount_commas} &7tokenuri intr-un cec."
+  not-enough: "{prefix}&7Nu ai &#b57bff{amount_commas} &7tokenuri."
+  min: "{prefix}&7Poti retrage minimum &#b57bff{min} &7tokenuri."
+  inventory-full: "{prefix}&7Ai nevoie de un loc liber in inventar."
+  redeemed: "{prefix}&7Ai incasat &#b57bff{amount_commas} &7tokenuri."
+  creative: "{prefix}&7Cecurile nu pot fi folosite in modul creativ."
+  used: "{prefix}&7Acest cec a fost deja incasat."
+  invalid: "{prefix}&7Acest cec nu este valid."
+  error: "{prefix}&7Cecul nu a putut fi verificat acum, incearca din nou imediat."
+
+# /tokens top in chat. PlaceholderAPI placeholders in "line" are of the player of that line,
+# e.g. a rank before the name: " &#b57bff#{position} %luckperms_prefix%&f{name} &7- {amount_commas}"
+top:
+  period-alltime: " &7Castigati &fdintotdeauna"
+  period-last-year: " &7Castigati &fanul trecut"
+  period-yearly: " &7Castigati &fanul acesta"
+  period-last-month: " &7Castigati &fluna trecuta"
+  period-last-week: " &7Castigati &fsaptamana trecuta"
+  period-yesterday: " &7Castigati &fieri"
+  header:
+    - ""
+    - " <gradient:#8e2de2:#c471f5><bold>TOP TOKENS</bold></gradient>"
+    - ""
+  line: " &#b57bff#{position} &f{name} &7- {amount_commas}"
+  empty: " &7Nimeni nu are inca tokenuri."
+  footer: ""
+  # /tokens top daily | weekly | monthly (tokens earned in that time), shown above the list
+  period-daily: " &7Castigate &fazi"
+  period-weekly: " &7Castigate &fin aceasta saptamana"
+  period-monthly: " &7Castigate &fin aceasta luna"
+  period-season: " &7Castigat in &f{season}"
+
+shop:
+  disabled: "{prefix}&7Magazinul este dezactivat."
+  not-found: "{prefix}&7Nu exista niciun magazin numit &f{shop}&7."
+  requirements: "{prefix}&7Nu poti deschide acest magazin acum."
+  not-enough: "{prefix}&7Ai nevoie de &#b57bff{price} &7tokenuri &8(&7iti lipsesc {missing}&8)&7."
+  not-enough-money: "{prefix}&7Ai nevoie de &#b57bff{price} &7pentru asta."
+  opened-for: "{prefix}&7Ai deschis &f{shop} &7pentru &f{target}&7."
+  bought: "{prefix}&7Ai cumparat {product} &7cu &#b57bff{price} &7tokenuri."
+  no-permission-item: "{prefix}&7Nu poti cumpara {product}&7."
+  limit-reached: "{prefix}&7Nu poti cumpara {product} &7din nou deocamdata."
+  sold-out: "{prefix}{product} &7este epuizat."
+  price-changed: "{prefix}&7Pretul pentru {product} &7s-a schimbat: verifica-l din nou."
+  error: "{prefix}&cCeva nu a mers bine, incearca din nou imediat."
+
+# /tokens about (also /tokens version): plugin info for admins
+about:
+  header:
+    - ""
+    - " <gradient:#8e2de2:#c471f5>FLARE TOKENS</gradient>"
+  checking: " &7Se cauta actualizari..."
+  # first line, depends on the update check
+  latest: " &7Versiunea pluginului: &a{version} &8- &aultima versiune!"
+  outdated: " &7Versiunea pluginului: &c{version} &8- &c&lPERIMATA! &7Te rugam sa actualizezi la &#b57bff{latest} <click:open_url:'{url}'><hover:show_text:'&7Click pentru a deschide pagina de descarcare'>&#b57bff&n[Descarca]</hover></click>"
+  failed: " &7Versiunea pluginului: &f{version} &8- &7acum nu s-au putut cauta actualizari"
+  check-off: " &7Versiunea pluginului: &f{version} &8- &7cautarea de actualizari este oprita"
+  info:
+    - " &7Versiune server: &f{minecraft} &8({server})"
+    - " &7Java: &f{java} &8| &7Stocare: &f{storage}"
+    - " &7Notificare actualizari: {notifier}"
+    - " &7Integrari plugin: {hooks}"
+    - " &7Permisiuni: <click:run_command:'/{label} about permissions'><hover:show_text:'&7Click pentru a vedea toate permisiunile'>&#b57bff&n[Arata lista]</hover></click>"
+  notifier-on: "&atrue"
+  notifier-off: "&cfalse"
+  # {hook} = name of the plugin; hooked = installed and in use, missing = not installed
+  hooked: "&a✔ {hook}"
+  missing: "&8✘ {hook}"
+  separator: "&7, "
+  permissions:
+    header:
+      - ""
+      - " <gradient:#8e2de2:#c471f5>FLARE TOKENS</gradient> &7permisiuni"
+    line: " <click:copy_to_clipboard:'{permission}'><hover:show_text:'&7Click pentru a copia'>&#b57bff{permission}</hover></click> &8- &7{description} &8({default})"
+    # who has it without a permissions plugin
+    everyone: "toata lumea"
+    op: "op"
+    not-op: "nu op"
+    nobody: "nimeni"
+
+# Sent to admins (flaretokens.admin) when they join and a new version is out
+update:
+  available: "{prefix}&7FlareTokens &#b57bff{latest} &7a aparut &8(&7tu ai {version}&8)&7. <click:open_url:'{url}'><hover:show_text:'&7Click pentru a deschide pagina de descarcare'>&#b57bff&n[Descarca]</hover></click>"
+
+drops:
+  # Default message of drops.yml (when a mob has no "actions")
+  received: "&#b57bff+{amount} tokenuri"
+
+history:
+  header:
+    - ""
+    - " <gradient:#8e2de2:#c471f5><bold>ISTORIC</bold></gradient> &7al lui &f{target} &8(&7pagina {page}&8)"
+  line: " &8{date} &#b57bff{sign}{amount} &7→ &f{balance} &8· &7{cause} &8({server})"
+  empty: " &7Nu este nimic aici."
+
+# Timed sales (/tokens sale). {percent} {time} {shop}
+sale:
+  started: "{prefix}&a&lREDUCERE! &f-{percent}% &7la {shop} &7timp de &f{time}&7!"
+  ended: "{prefix}&7Reducerea s-a terminat."
+  every-shop: "toate magazinele"
+  status: "{prefix}&7Reducere: &f-{percent}% &7la {shop}&7, se termina in &f{time}&7."
+  none: "{prefix}&7Nu exista nicio reducere acum."
+  usage: "{prefix}&7Foloseste &#b57bff/{label} sale <percent> <time> [shop] &7(timp: 30m, 2h, 1d) sau &#b57bff/{label} sale stop"
+  ask: "{prefix}&7Scrie &f<percent> <time> [magazin] &7in chat, ex. &f20 2h&7."
+
+# "Write it in chat" of the admin menus
+input:
+  hint: "{prefix}<click:suggest_command:'{current}'><hover:show_text:'&7Click pentru a scrie'>&8[&7acum: &f{current}&8]</hover></click> &7Scrie <click:run_command:'/flaretokens input cancel'><hover:show_text:'&7Click ca sa anulezi'>&f&ncancel</hover></click> &7pentru a te intoarce."
+  hint-empty: "{prefix}&7Scrie <click:run_command:'/flaretokens input cancel'><hover:show_text:'&7Click ca sa anulezi'>&f&ncancel</hover></click> &7pentru a te intoarce."
+  cancelled: "{prefix}&7Anulat."
+
+editor:
+  editing: "{prefix}&7Editezi &f{menu}&7: muta obiectele, &fshift + click dreapta &7pe un slot pentru paleta, &fshift + click stanga &7pe un obiect pentru setarile produsului. Inchide meniul pentru a salva."
+  saved: "{prefix}&7Salvat: &f{menu}&7."
+  admin-only-on: "{prefix}&7Acum il vad doar adminii."
+  admin-only-off: "{prefix}&7Acum il vede oricine."
+  ask-price: "{prefix}&7Scrie &fpretul &7in tokenuri."
+  ask-limit: "{prefix}&7Scrie de cate ori &fiecare jucator &7il poate cumpara (0 = fara limita)."
+  ask-stock: "{prefix}&7Scrie cate bucati sunt pentru &fintregul server &7(0 = fara stoc)."
+  ask-permission: "{prefix}&7Scrie &fpermisiunea &7necesara pentru a-l cumpara (none = oricine)."
+  ask-name: "{prefix}&7Scrie &fnumele &7obiectului (culorile si gradientele functioneaza)."
+  ask-command: "{prefix}&7Scrie &fcomanda de consola &7care ruleaza la cumparare ({player} {uuid})."
+  ask-new-menu: "{prefix}&7Scrie &fnumele &7noului meniu (litere, cifre, - si _)."
+  new-menu: "{prefix}&7A fost creat &fshops/{menu}.yml&7. Deschide-l cu &#b57bff/tokens shop {menu}&7 sau leaga-l dintr-un alt meniu."
+  new-menu-taken: "{prefix}&f{menu} &7nu este un nume valid sau este deja folosit."
+  product-created: "{prefix}&7Produs creat pentru &#b57bff{price} &7tokenuri: cumparatorii primesc exact acest obiect."
+  empty-hand: "{prefix}&7Tine mai intai obiectul in mana."
+  delete-shift: "{prefix}&7Shift + click pentru a-l sterge."
+  deleted: "{prefix}&7Sters: &f{item}&7."
+  broken: "{prefix}&cmenus/{menu}.yml are o greseala &7(vezi consola): repara fisierul si foloseste /tokens reload, apoi editeaza-l."
+  editing-tools: "{prefix}&7Editezi &f{menu}&7. Obiectele tale sunt in siguranta si revin cand inchizi editorul. &fClick stanga &7muta un item, &fclick dreapta &7selecteaza un item sau un slot gol: ce poti face apare in inventarul tau."
+  toolbar-failed: "{prefix}&cInventarul tau nu a putut fi pastrat in siguranta, asa ca editorul se deschide fara unelte &7(vezi consola)."
+  inventory-back: "{prefix}&7Obiectele pe care le aveai inainte de a deschide editorul de meniuri sunt din nou in inventarul tau."
+  tools-help: "{prefix}&fClick stanga &7ia un item din meniu si il muta. &fClick dreapta &7pe un item: il schimbi, il copiezi sau il stergi cu obiectele din inventar. &fClick dreapta &7pe un slot gol: adaugi un buton, un text, sticla sau unul din itemele tale. &fAnuleaza &7da inapoi o schimbare, &fSalveaza si inchide &7termina."
+  ask-lore: "{prefix}&7Scrie &fdescrierea&7: randuri separate cu &f|&7, sau &f- &7pentru niciuna."
+  ask-material: "{prefix}&7Scrie &fmaterialul &7(de exemplu &fDIAMOND&7 sau &fhead:Notch&7)."
+  bad-material: "{prefix}&f{input} &7nu este un material al acestui server."
+  ask-action: "{prefix}&7Scrie o &factiune &7de adaugat (de exemplu &f[console] say salut&7), sau &f- &7ca sa le scoti pe toate."
+  bad-action: "{prefix}&7O actiune incepe cu tipul ei intre paranteze, de exemplu &f[player] spawn&7."
+  ask-button-command: "{prefix}&7Scrie &fcomanda &7pe care o ruleaza jucatorul (de exemplu &fspawn&7)."
+  ask-button-message: "{prefix}&7Scrie &fmesajul &7pe care il trimite butonul."
+  ask-dynamic-range: "{prefix}&7Scrie &fpretul minim si maxim&7 ca % din pretul normal (de exemplu &f50 200&7)."
+  ask-dynamic-demand: "{prefix}&7Scrie &f+% la fiecare cumparare&7 si &f-% la fiecare 10 minute&7 (de exemplu &f3 2&7)."
+  ask-dynamic-swing: "{prefix}&7Scrie cu cate % se poate muta pretul in sus sau in jos (de exemplu &f20&7)."
+
+settings:
+  ask-player: "{prefix}&7Scrie &fnumele &7jucatorului."
+  ask-player-give: "{prefix}&7Scrie cati tokeni sa &fdai &7lui &f{player}&7."
+  ask-player-remove: "{prefix}&7Scrie cati tokeni sa &fiei &7de la &f{player}&7."
+  ask-player-set: "{prefix}&7Scrie noul &fsold &7al lui &f{player}&7."
+  ask-booster: "{prefix}&7Scrie &fmultiplicatorul &7si &ftimpul &7boosterului lui &f{player}&7 (ex. 2 1h)."
+  ask-quest: "{prefix}&7Scrie un &fid &7scurt pentru misiunea noua (litere, cifre, - si _)."
+  ask-mob: "{prefix}&7Scrie &fmobul &7(ex. ZOMBIE, BLAZE, WARDEN)."
+  ask-block: "{prefix}&7Scrie &fblocul &7(ex. COAL_ORE, DIAMOND_ORE)."
+  ask-crop: "{prefix}&7Scrie &frecolta &7(ex. WHEAT, CARROTS, MELON)."
+  ask-season-place: "{prefix}&7Scrie &flocul &7care primeste recompensa lui (4, 5...)."
+  ask-map: "{prefix}&7Scrie &f{option}&7: {hint}. &f- &7pentru nimic."
+  pack-setup-step: " &8› &7{step}"
+  pack-setup-start: "{prefix}&7Pregatesc pack-ul meniurilor desenate..."
+  ask-day: "{prefix}&7Scrie ziua la rand (7, 14, 30...)."
+  ask-option: "{prefix}&7Scrie valoarea noua pentru &f{option}&7 ({hint})."
+  option-invalid: "{prefix}&c\"{input}\" nu e valid aici: &7{hint}."
+  ask-style-name: "{prefix}&7Scrie numele stilului nou (litere, cifre, - si _)."
+  ask-board-name: "{prefix}&7Scrie numele clasamentului nou (litere, cifre, - si _). Se face unde stai."
+  ask-podium-name: "{prefix}&7Scrie numele podiumului nou (litere, cifre, - si _). Locul intai e unde stai."
+  ask-place: "{prefix}&7Scrie numarul locului (1, 2, 3...). Se pune unde stai."
+  ask-code: "{prefix}&7Scrie codul: &fCOD suma [folosiri] [zile]&7 (ex. VARA 500 100 7)."
+  name-bad: "{prefix}&c\"{input}\" nu e un nume valid: doar litere, cifre, - si _."
+  dialog-off: "{prefix}&7Ferestrele de dialog nu se pot deschide pe acest server, sau sunt oprite."
+  skins-help:
+    head: "{prefix}&fMeniuri desenate &7- ce trebuie:"
+    core-missing: "&8 • &7Pune &fFlareCore.jar &7in folderul &fplugins &7si reporneste. E gratuit si folosit de toate pluginurile Flare."
+    core-disabled: "&8 • &fFlareCore &7e instalat dar oprit: vezi in consola de ce."
+    core-old: "&8 • &7Actualizeaza &fFlareCore.jar&7: aceasta versiune de FlareTokens cere una mai noua."
+    core-error: "&8 • &fFlareCore &7nu a raspuns: uita-te in consola la pornirea serverului."
+    switch-off: "&8 • &7Porneste &fMeniuri desenate &7(click pe acest buton)."
+    pack-problem: "&8 • &7In &fplugins/FlareCore/config.yml&7: {problem}"
+    all-set: "&8 • &aTotul e gata. &7Jucatorii vad meniurile desenate cand clientul lor a incarcat pack-ul."
+    player: "&8 • &7Fiecare jucator alege cu &f/flare skin on&7, &foff &7sau &fauto&7. &8(\"on\" e cuvantul jucatorului: serverul nu poate verifica un pack pe care nu l-a trimis el.)"
+  # settings > Resource pack > Guide and editor
+  pack-guide: "{prefix}&7Ghid: <click:open_url:'https://tmstudio.dev/wiki/flaretokens/menu-skins'><hover:show_text:'&7Apasa ca sa-l deschizi'>&#b57bff&ntmstudio.dev/wiki/flaretokens/menu-skins</hover></click> &8| &7Editor: <click:run_command:'/tokens web'><hover:show_text:'&7Apasa ca sa primesti linkul'>&#b57bff/tokens web</hover></click>"
+  changed: "{prefix}&f{option} &7este acum {value}&7."
+  ask-first-join: "{prefix}&7Scrie tokenurile date la &fprima intrare&7."
+  ask-pay-min: "{prefix}&7Scrie suma &fminima &7pentru /tokens pay."
+  ask-max-balance: "{prefix}&7Scrie &fsoldul maxim &7(0 = fara maxim)."
+  ask-earn-limit: "{prefix}&7Scrie cati tokeni poate &fcastiga pe zi &7un jucator (0 = fara limita)."
+  ask-pay-limit: "{prefix}&7Scrie cati tokeni poate &ftrimite pe zi &7un jucator (0 = fara limita)."
+  ask-interest: "{prefix}&7Scrie &fdobanda &7pe o zi in procente (ex. 1 sau 0.5)."
+  ask-wealth-percent: "{prefix}&7Scrie &ftaxa pe avere &7pe o zi in procente (ex. 1)."
+  ask-wealth-above: "{prefix}&7Scrie soldul &fpeste care &7se plateste taxa pe avere."
+  ask-ticket-price: "{prefix}&7Scrie &fpretul &7unui bilet la loterie."
+  ask-pay-cooldown: "{prefix}&7Scrie &fsecundele &7dintre doua plati."
+  ask-confirm-above: "{prefix}&7Produsele care costa &fcel putin &7atat cer o confirmare (0 = doar confirm: true)."
+  ask-history-days: "{prefix}&7Scrie cate &fzile &7de istoric se pastreaza (0 = pentru totdeauna)."
+  ask-main-shop: "{prefix}&7Scrie &fmagazinul &7deschis de /tokens shop."
+  ask-playtime-minutes: "{prefix}&7Scrie la cate &fminute &7jucatorii online primesc recompensa pentru timpul jucat."
+  ask-exchange-buy: "{prefix}&7Scrie &fbanii &7platiti pentru 1 token (0 = cumpararea este oprita)."
+  ask-discord-min: "{prefix}&7Cumparaturile din magazin de cel putin atatea &ftokenuri &7sunt trimise pe Discord (0 = oprit)."
+  ask-sound: "{prefix}&7Scrie &fnumele sunetului&7 (de exemplu &fENTITY_PLAYER_LEVELUP&7), sau &f-&7 pentru fara sunet."
+  ask-aliases: "{prefix}&7Scrie &fnumele extra ale comenzii&7, separate prin spatii (de exemplu &fcoins gems&7)."
+  ask-currency: "{prefix}&7Scrie &fnumele monedei &7(de exemplu &fCoins&7)."
+  ask-currency-one: "{prefix}&7Scrie numele pentru &funul &7(de exemplu &fCoin&7)."
+  ask-prefix: "{prefix}&7Scrie noul &fprefix &7al mesajelor din chat. Codurile de culoare merg."
+  ask-title: "{prefix}&7Scrie noul &ftitlu &7afisat in ajutor."
+  ask-import: "{prefix}&7Scrie fisierul din care importi, de exemplu &fAltPlugin/data.yml&7."
+  ask-migrate: "{prefix}&7Scrie stocarea spre care muti: &fyaml&7, &fsqlite &7sau &fmysql&7."
+  ask-reset: "{prefix}&7Asta inlocuieste meniurile si magazinele implicite (fisierele tale sunt salvate mai intai). Scrie &fconfirm &7pentru a continua."
+  aliases-bad: "{prefix}&cIn numele unei comenzi sunt permise doar litere, cifre, - si _."
+  core-install:
+    # settings > Menu skins, shift click: FlareCore downloaded from tmstudio.dev and started
+    confirm: "{prefix}&7Asta descarca &fFlareCore &7de pe &ftmstudio.dev &7in folderul plugins si il porneste. &fShift + click din nou &7in 15 secunde ca sa continui."
+    confirm-update: "{prefix}&7Asta descarca noul &fFlareCore &7de pe &ftmstudio.dev&7. Va fi folosit de la urmatorul restart. &fShift + click din nou &7in 15 secunde ca sa continui."
+    starting: "{prefix}&7Descarc FlareCore..."
+    started: "{prefix}&aFlareCore {version} este instalat si pornit. &7Nu e nevoie de restart."
+    restart: "{prefix}&aFlareCore {version} a fost descarcat. &7Reporneste serverul ca sa-l folosesti."
+    not-available: "{prefix}&7Site-ul nu are acum un FlareCore de descarcat. Ia-l de pe &ftmstudio.dev &7si pune-l in folderul plugins."
+    failed: "{prefix}&cFlareCore nu a putut fi descarcat. &7Nu s-a schimbat nimic; motivul este in consola."
+    busy: "{prefix}&7FlareCore se descarca deja."
+
+titles:
+  quest:
+    title: "&#b57bff+{tokens} tokeni"
+    subtitle: "&7Misiune terminata: &f{quest}"
+  daily:
+    title: "&#b57bff+{amount_commas} tokeni"
+    subtitle: "&7Recompensa zilnica &8· &7ziua &f{streak}"
+  vote:
+    title: "&#b57bff+{amount_commas} tokeni"
+    subtitle: "&7Multumim pentru vot!"
+  season:
+    title: "&#b57bff+{reward} tokeni"
+    subtitle: "&7Locul &f#{place} &7in &f{season}"
+  playtime:
+    title: "&#b57bff+{amount_commas} tokeni"
+    subtitle: "&7Pentru timpul petrecut pe server"
+quests:
+  not-enabled: "{prefix}&7Misiunile sunt oprite. Un admin le poate porni din &f/{label} settings&7 > Recompense > Misiuni."
+  none: "{prefix}&7Nu sunt misiuni azi. Revino mai tarziu!"
+  header:
+    - ""
+    - " <gradient:#8e2de2:#c471f5><bold>MISIUNI</bold></gradient>"
+  line: " &7▪ &f{quest} &8- &7{progress}/{amount} &8(&#b57bff+{tokens}&8) &8· &7{time}"
+  line-ready: " <click:run_command:'/{label} quests claim {id}'><hover:show_text:'&7Click pentru a colecta'>&a✔ &f{quest} &8- &aclick pentru a colecta &8(&#b57bff+{tokens}&8)</hover></click>"
+  line-claimed: " &8✔ &7{quest} &8- terminata"
+  ready: "{prefix}&7Misiunea &f{quest} &7este terminata! Colecteaz-o cu &f/tokens quests&7."
+  done: "{prefix}&7Misiunea &f{quest} &7terminata: &#b57bff+{tokens} &7tokeni!"
+  cannot-claim: "{prefix}&7Nu poti colecta acea misiune acum."
+seasons:
+  not-enabled: "{prefix}&7Sezoanele sunt oprite. Un admin le poate porni in &f/{label} settings&7."
+  info:
+    - ""
+    - " <gradient:#8e2de2:#c471f5><bold>{season}</bold></gradient> &7se termina in &f{time}"
+    - " &7Locul tau: &f{place} &7cu &f{amount} &7tokeni castigati"
+    - " <click:run_command:'/{label} season top'><hover:show_text:'&7Click pentru a deschide'>&#b57bff/{label} season top</hover></click> &7- clasamentul"
+    - " <click:run_command:'/{label} season history'><hover:show_text:'&7Click pentru a vedea'>&#b57bff/{label} season history</hover></click> &7- ultimii castigatori"
+    - ""
+  ended:
+    - ""
+    - " <gradient:#8e2de2:#c471f5><bold>{season}</bold></gradient> &7s-a terminat! &f{next} &7incepe acum."
+  winner: " &#b57bff#{place} &f{player} &7- {amount} tokeni"
+  reward: "{prefix}&7Ai obtinut locul &f#{place} &7in &f{season}&7: &f{reward} tokeni&7."
+  history-header: "{prefix}&7Castigatorii din &f{season}"
+  history-line: " &#b57bff#{place} &f{player} &7- {amount}"
+  history-none: "{prefix}&7Nu exista inca niciun sezon in arhiva."
+  ending: "{prefix}&7Se incheie sezonul..."
+
+skin:
+  # /tokens skin: sends the player to /flare skin (FlareCore), where he turns drawn menus on or off for himself
+  no-core: "{prefix}&7Meniurile desenate nu sunt disponibile pe acest server."
+
+web:
+  skins-turned-on: "{prefix}&7Meniurile desenate erau oprite: acum sunt pornite."
+  pictures-no-core: "{prefix}&7Meniurile sunt salvate, dar ca imaginile sa ajunga la jucatori trebuie &fFlareCore 1.2 &7sau mai nou."
+  pictures-sent: "{prefix}&7Imaginile sunt in pack: jucatorii online il primesc acum."
+  change-pictures: "&8 + &f{file} &7imagini ale meniurilor desenate"
+  change-pictures-too-big: "&8 ! &c{file} &7imagini lasate pe dinafara: prea mari (maxim 2 MB fiecare, 16 MB in total)"
+  # /tokens web: the menus and shops in Menucraft, the menu editor on editor.tmstudio.dev
+  disabled: "{prefix}&7Editorul web este oprit &8(web-editor.enabled in config.yml)&7."
+  usage: "{prefix}&7Foloseste &#b57bff/{label} web &8| &#b57bff/{label} web apply <cod> &8| &#b57bff/{label} web close"
+  usage-apply: "{prefix}&7Foloseste &#b57bff/{label} web apply <cod> &7cu codul de la &fSave to server&7. Adauga &#b57bff force &7ca sa inlocuiesti fisierele schimbate pe server dupa link-ul tau."
+  opening: "{prefix}&7Deschid editorul web..."
+  link: "{prefix}&7Editorul tau e gata pentru &f{time}&7: <click:open_url:'{link}'><hover:show_text:'&7Click ca sa-l deschizi'>&#b57bff&n{link}</hover></click>"
+  link-console: "{prefix}&7Editorul tau e gata pentru &f{time}&7: &f{link}"
+  no-session: "{prefix}&7Niciun editor deschis. Foloseste mai intai &#b57bff/{label} web&7."
+  fetching: "{prefix}&7Iau modificarile tale..."
+  bad-code: "{prefix}&7Codul nu este valid sau este de la alt editor. Foloseste din nou &fSave to server&7."
+  changes-header: "{prefix}&7Modificari din editor &8(&f{count}&8)&7:"
+  change-new: "  &a+ &f{file} &8nou"
+  change-changed: "  &e~ &f{file} &8modificat"
+  change-bad: "  &c✖ &f{file} &8nefolosit: &7{reason}"
+  change-conflict: "  &6! &f{file} &8modificat pe server dupa link-ul tau: &7nefolosit"
+  change-glyph: "  &e~ &f{file} &8imaginea lui era folosita de alt meniu: &7a primit una libera. Descarca din nou pack-ul."
+  conflicts: "{prefix}&6{count} fisier(e) s-au schimbat pe server dupa ce ai facut link-ul &8(in joc, de mana sau de alt admin)&7. Au ramas cum erau, deci nu se pierde nimic. Fa un link nou cu &#b57bff/{label} web&7 sau inlocuieste-le oricum: &#b57bff/{label} web apply {code} force"
+  changes-same: "{prefix}&7Nimic diferit fata de fisierele de pe server."
+  nothing-good: "{prefix}&7Nu este nimic de aplicat."
+  confirm: "{prefix}&7Aplici &f{count} &7fisier(e)? <click:run_command:'/{label} web confirm'><hover:show_text:'&7Mai intai se face un backup'>&a[Aplica]</hover></click> <click:run_command:'/{label} web cancel'><hover:show_text:'&7Nu se schimba nimic'>&c[Anuleaza]</hover></click>"
+  nothing-pending: "{prefix}&7Nu este nimic care asteapta sa fie aplicat."
+  try-hint: "{prefix}&7Vrei sa-l vezi mai intai? <click:run_command:'/{label} web try'><hover:show_text:'&7Doar tu il vezi, nu se salveaza nimic'>&e[Incearca]</hover></click>"
+  try-player: "{prefix}&7Doar un jucator din joc il poate incerca."
+  try-sending: "{prefix}&7Fac un pack cu pozele noi, doar pentru tine..."
+  try-no-pack: "{prefix}&7Nu iti pot arata pozele noi ({reason}): meniul se deschide cu cele vechi."
+  trying: "{prefix}&7Acum doar tu il vezi. <click:run_command:'/{label} web confirm'><hover:show_text:'&7Mai intai se face un backup'>&a[Aplica]</hover></click> <click:run_command:'/{label} web cancel'><hover:show_text:'&7Nu se schimba nimic'>&c[Anuleaza]</hover></click>"
+  try-failed: "{prefix}&cAcest meniu nu se poate deschide de proba. Aplica-l ca sa-l vezi."
+  cancelled: "{prefix}&7Anulat. Nu s-a schimbat nimic."
+  applied: "{prefix}&aAplicat &8(&f{count} &7fisier(e), backup &f{backup}&8)&7. Anulezi cu &#b57bff/tokens web undo&7."
+  failed: "{prefix}&cNu a mers: &7{error}"
+  undone: "{prefix}&7Ultima aplicare a revenit cum era."
+  nothing-undo: "{prefix}&7Nu este nimic de anulat."
+  error-network: "{prefix}&cSite-ul nu a raspuns. Incearca din nou peste putin."
+  error-busy: "{prefix}&cPrea multe editoare deschise. Incearca mai tarziu."
+  error-large: "{prefix}&cMeniurile sunt prea mari pentru editor."
+  error-refused: "{prefix}&cSite-ul nu a acceptat fisierele."
+  closed: "{prefix}&7Link-ul editorului este inchis."
+  nothing-close: "{prefix}&7Nu este niciun link de editor deschis."
+  cooldown: "{prefix}&7Asteapta &f{time} s &7inainte sa-l deschizi din nou."
+
+# Maximum balance, daily limits, interest and wealth tax (config.yml economy)
+economy:
+  alert: "{prefix}&c⚠ &f{player} &7a castigat &f{amount} tokeni &7azi (peste {line}). Verifica-i istoricul."
+  max-reached: "{prefix}&7Ai ajuns la soldul maxim de &f{max} tokeni&7."
+  earn-limit: "{prefix}&7Azi ai castigat maximul de tokeni (&f{limit}&7). Mai multi maine!"
+  pay-limit: "{prefix}&7Poti trimite cel mult &f{limit} tokeni &7pe zi. Ramasi azi: &f{left}&7."
+  receiver-full: "{prefix}&f{target} &7nu poate primi atat: soldul maxim este &f{max} tokeni&7."
+  cheque-full: "{prefix}&7Acest cec nu incape: soldul maxim este &f{max} tokeni&7."
+  interest: "{prefix}&aDobanda zilei: &f+{amount} tokeni &a({percent}%)."
+  wealth-tax: "{prefix}&7Taxa pe avere a zilei: &f-{amount} tokeni &7({percent}% din partea peste {above})."
+
+# Undo a history line (admins, history menu)
+undo:
+  hint: "&#7D7893[<sc>shift + click dreapta – anuleaza</sc>]"
+  confirm: "{prefix}&7Anulezi &f{line}&7? Shift + click dreapta din nou in 10 secunde."
+  done: "{prefix}&aAnulat pentru &f{target}&a: &f{line}"
+  already: "{prefix}&7Aceasta linie a fost deja anulata."
+  error: "{prefix}&cNu s-a putut anula: incearca din nou."
+  other: "{prefix}&7Si pentru &f{target}&7: &f{amount}"
+  other-missing: "{prefix}&7Celalalt jucator (&f{target}&7) nu a fost gasit: s-a anulat doar aceasta parte."
+
+codes:
+  exists: "{prefix}&cCodul &f{code} &cexista deja: &7sterge-l intai (&f/{label} code delete {code}&7) sau alege alt nume."
+  redeem-usage: "{prefix}&7Foloseste &#b57bff/{label} redeem <cod>"
+  slow: "{prefix}&7Asteapta putin inainte sa incerci alt cod."
+  unknown: "{prefix}&7Acest cod nu exista."
+  expired: "{prefix}&7Acest cod a expirat."
+  already: "{prefix}&7Ai folosit deja acest cod."
+  used-up: "{prefix}&7Acest cod a fost folosit deja de prea multi jucatori."
+  redeemed: "{prefix}&aCodul &f{code} &arevendicat: &f+{amount} tokeni&a!"
+  usage: "{prefix}&7Foloseste &#b57bff/{label} code create <COD> <suma> [utilizari] [zile]&7, &#b57bff/{label} code delete <COD> &7sau &#b57bff/{label} code list"
+  created: "{prefix}&aCodul &f{code} &acreat: &f{amount} tokeni&a, utilizari &f{uses}&a, zile &f{days}&a."
+  deleted: "{prefix}&7Codul &f{code} &7sters."
+  none: "{prefix}&7Nu exista coduri."
+  list-header: " &#b57bff&lCODURI"
+  list-line: " &f{code} &8· &#b57bff{amount} tokeni &8· &7utilizari {uses} &8· &7zile ramase {days}"
+
+
+requests:
+  disabled: "{prefix}&7Cererile de plata sunt oprite."
+  usage: "{prefix}&7Foloseste &#b57bff/{label} request <jucator> <suma>"
+  self: "{prefix}&7Nu iti poti cere tie."
+  pending: "{prefix}&7I-ai cerut deja lui &f{target}&7: asteapta raspunsul."
+  busy: "{prefix}&f{target} &7are prea multe cereri acum."
+  sent: "{prefix}&7I-ai cerut &f{amount} tokeni &7lui &f{target}&7."
+  received: "{prefix}&f{player} &7iti cere &f{amount} tokeni&7. <click:run_command:'/{label} request accept {player}'><hover:show_text:'&aPlateste {amount} tokeni'>&a&l[PLATESTE]</hover></click> <click:run_command:'/{label} request deny {player}'><hover:show_text:'&cRefuza'>&c&l[REFUZA]</hover></click> &8({seconds}s)"
+  none: "{prefix}&7Nicio cerere de la &f{player}&7 (sau a expirat)."
+  denied: "{prefix}&7Ai refuzat cererea lui &f{player}&7."
+  denied-you: "{prefix}&f{target} &7ti-a refuzat cererea de &f{amount} tokeni&7."
+
+
+bounty:
+  disabled: "{prefix}&7Recompensele sunt oprite."
+  on-player: "{prefix}&7Recompensa pe &f{target}&7: &#b57bff{amount} tokeni"
+  min: "{prefix}&7Recompensa minima este &f{min} tokeni&7."
+  self: "{prefix}&7Nu poti pune o recompensa pe tine."
+  placed: "{prefix}&f{player} &7a pus &#b57bff{amount} tokeni &7pe &f{target}&7! Total: &#b57bff{total} tokeni"
+  claimed: "{prefix}&f{player} &7l-a omorat pe &f{target} &7si a luat recompensa de &#b57bff{amount} tokeni&7!"
+  none: "{prefix}&7Nu exista recompense."
+  list-header: " &#b57bff&lRECOMPENSE"
+  list-line: " &7#{place} &f{target} &8· &#b57bff{amount} tokeni"
+  max: "{prefix}&7Recompensa maxima este &f{max} tokeni&7."
+  max-total: "{prefix}&f{target} &7nu poate avea mai mult: poti adauga cel mult &f{max} tokeni&7."
+  max-active: "{prefix}&7Ai deja numarul maxim de recompense active (&f{max}&7)."
+  placed-you: "{prefix}&7Ai pus &#b57bff{amount} tokeni &7pe &f{target}&7. Total: &#b57bff{total} tokeni"
+  cooldown: "{prefix}&7Asteapta &f{time} &7inainte de urmatoarea recompensa."
+  busy: "{prefix}&7Asteapta, ultima ta recompensa inca se pune."
+  offline: "{prefix}&f{target} &7nu e online: recompense doar pe jucatorii online."
+  exempt: "{prefix}&7Nu poti pune o recompensa pe &f{target}&7."
+  expired: "{prefix}&7Recompensa ta pe &f{target} &7a expirat: ai primit inapoi &#b57bff{amount} tokeni&7."
+
+
+lottery:
+  disabled: "{prefix}&7Loteria este oprita."
+  info: "{prefix}&7Loterie: pot &#b57bff{pot} tokeni&7, bilet &f{price} tokeni&7, ai &f{have} &7bilete, extragerea in &f{time}&7. <click:suggest_command:'/{label} lottery buy 1'><hover:show_text:'&7Click ca sa o scrii'>&a&l[CUMPARA]</hover></click>"
+  max: "{prefix}&7Cel mult &f{max} &7bilete pe extragere (ai &f{have}&7)."
+  bought: "{prefix}&aAi cumparat &f{tickets} &abilete cu &f{cost} tokeni&a. Ai &f{have}&a, pot &#b57bff{pot} tokeni&a, extragerea in &f{time}&a."
+  postponed: "{prefix}&7Prea putini jucatori la loterie (minim {min}): biletele raman pentru urmatoarea extragere."
+  winner: "{prefix}&f{player} &aa castigat loteria: &#b57bff{amount} tokeni&a! &8({tickets} din {total} bilete)"
+
+
+# visuals.yml: leaderboards, podiums, toasts, resource pack files
+visuals:
+  bad-item: "{prefix}&c\"{input}\" nu e un obiect: &7scrie un nume ca DIAMOND sau GOLD_INGOT."
+  bad-columns: "{prefix}&c\"{input}\" nu e un numar de grupuri: &7scrie auto sau de la 1 la 4."
+  bad-ranking: "{prefix}&c\"{input}\" nu e un clasament. &7Alege: &f{list}"
+  bad-style: "{prefix}&c\"{input}\" nu e un stil. &7Stiluri: &f{list}"
+  bad-size: "{prefix}&c\"{input}\" nu e un numar de locuri: &7scrie de la 1 la 100."
+  podium-title-auto: "{prefix}&aTitlul lui &f{id} &ae din nou deasupra locului intai."
+  no-place: "{prefix}&7&f{id} &7nu are locul &f{place}&7."
+  place-taken: "{prefix}&cLocul &f{place} &ce deja pe acest bloc: &7urca pe alt bloc."
+  tool-name: "&#FFC83DUnealta podiumului &7({id})"
+  tool-given: "{prefix}&aUnealta podiumului pentru &f{id}&a: click dreapta pe un bloc ca sa pui acolo urmatorul loc (statuia se uita la tine). Shift + click dreapta in aer ca sa o pui deoparte."
+  tool-done: "{prefix}&7Unealta podiumului &f{id} &7pusa deoparte."
+  pay-none: "{prefix}&7Nu ai tokeni de trimis (cel putin &f{min}&7)."
+  pay-no-player: "{prefix}&7Scrie numele jucatorului in fereastra."
+  pay-no-amount: "{prefix}&7Alege cati tokeni sa trimiti."
+  tooltips-off: "{prefix}&7Stilurile de tooltip sunt oprite: porneste-le in Settings → Vizual → Stiluri de tooltip."
+  tool-lore:
+    - "&7Click dreapta pe un bloc: urmatorul loc."
+    - "&7Shift + click dreapta in aer: pune deoparte."
+  toast-off: "{prefix}&7Notificarile sunt oprite: porneste-le in Settings → Vizual → Notificari."
+  turned-on: "{prefix}&7{kind} erau oprite: acum sunt pornite (Settings → Vizual pentru a le opri)."
+  ranking:
+    yesterday: "Cei care au castigat cel mai mult ieri"
+    last-week: "Cei care au castigat cel mai mult saptamana trecuta"
+    last-month: "Cei care au castigat cel mai mult luna trecuta"
+    yearly: "Cei care au castigat cel mai mult anul acesta"
+    last-year: "Cei care au castigat cel mai mult anul trecut"
+    alltime: "Cei care au castigat cel mai mult dintotdeauna"
+    balance: "Cei mai bogati"
+    daily: "Cei care au castigat cel mai mult azi"
+    weekly: "Cei care au castigat cel mai mult saptamana asta"
+    monthly: "Cei care au castigat cel mai mult luna asta"
+    season: "Clasamentul sezonului"
+  minutes: "{n} min"
+  seconds: "{n} s"
+  board-list: "{prefix}&7{kind}: &f{list}"
+  board-old: "{prefix}&7Serverul e mai vechi de &f{version}&7: clasamentul apare ca randuri plutitoare, fara chenar."
+  podium-old: "{prefix}&7Serverul e mai vechi de &f{version}&7: statuile sunt armor stand-uri cu capul jucatorului."
+  board-usage: "{prefix}&7Foloseste &#b57bff/{label} leaderboard create|move|delete|ranking|size|columns|style <nume>&7 sau &#b57bff/{label} leaderboard list"
+  podium-usage: "{prefix}&7Foloseste &#b57bff/{label} podium create <nume> [clasament]&7, &#b57bff/{label} podium place <nume> <loc>&7, &#b57bff/{label} podium unplace <nume> <loc>&7, &#b57bff/{label} podium tool <nume>&7, &#b57bff/{label} podium title <nume>&7 sau &#b57bff/{label} podium delete <nume>"
+  board-exists: "{prefix}&7Exista deja unul numit &f{id}&7."
+  board-missing: "{prefix}&7Nu exista niciunul numit &f{id}&7."
+  board-created: "{prefix}&aClasamentul &f{id} &aa fost creat aici (&f{ranking}&a). E intors spre unde te uiti."
+  board-moved: "{prefix}&aClasamentul &f{id} &aa fost mutat aici."
+  board-deleted: "{prefix}&7&f{id} &7a fost sters."
+  board-changed: "{prefix}&a&f{id} &aa fost schimbat."
+  podium-created: "{prefix}&aPodiumul &f{id} &aa fost creat: locul intai e aici. Acum urca pe al doilea si scrie &f/{label} podium place {id} 2&a."
+  podium-placed: "{prefix}&aLocul &f{place} &adin &f{id} &ae aici."
+  podium-title: "{prefix}&aTitlul lui &f{id} &apluteste aici."
+  toast-usage: "{prefix}&7Foloseste &#b57bff/{label} toast <jucator> [OBIECT] <text>"
+  toast-sent: "{prefix}&7Notificare aratata lui &f{player}&7."
+  pack-written: "{prefix}&7Fisierele resource pack-ului au fost scrise: &f{folder} &7si &f{zip}&7. SHA-1 pentru server.properties: &f<click:copy_to_clipboard:'{sha1}'><hover:show_text:'&7Click pentru a copia'>{sha1}</hover></click>"
+
+drawn:
+  failed: "{prefix}&cNu s-a putut: &7{error}"
+  copied: "{prefix}&7Desenul lui &f{from} &7e acum pe &f{menu}&7: se deschide editorul ca sa il potrivesti pe butoanele lui."
+  restored: "{prefix}&7Meniul &f{menu} &7e din nou cum era (versiunea de dinainte ramane salvata)."
+
+# Reasons shown with an error (an import, a change from the web editor...)
+reasons:
+  import-unknown: "sursa necunoscuta"
+  import-inside: "fisierul trebuie sa fie in folderul plugins"
+  import-not-found: "fisier negasit: {0}"
+  import-yml: "doar fisiere .yml"
+  import-write-file: "scrie fisierul, de ex. AltPlugin/data.yml"
+  import-tm-table: "nume de tabel ciudat in config-ul TokenManager"
+  import-pp-table: "niciun tabel de puncte in baza de date PlayerPoints"
+  import-pp-none: "nu s-au gasit date PlayerPoints. Cu MySQL ruleaza intai /points export, apoi importa din nou"
+  import-missing: "{0} nu e pe acest server (nici plugin, nici folderul plugins/{1})"
+  import-no-data: "nu pot intreba {0} si plugins/{1} nu are date"
+  import-no-balances: "nu s-au gasit solduri in plugins/{0} (daca foloseste MySQL, porneste plugin-ul ca sa fie folosit API-ul lui)"
+  web-not-text: "nu e text"
+  web-too-large: "prea mare"
+  web-bad-yaml: "YAML invalid"
+  web-button-missing: "lipseste butonul '{0}'"
+  web-slot-out: "slot in afara meniului"
+  web-negative: "numar negativ"
+  web-rows: "randurile trebuie sa fie 1-6"
+  web-name: "nume nepermis"
+  core-too-old: "FlareCore e prea vechi"
+  core-needed: "trebuie FlareCore 1.2 sau mai nou"
+  no-skin: "niciun desen in {0}"
+# Texts of visuals.yml that players see: a text still equal to the English one of visuals.yml is shown with these.
+visual-texts:
+  exact:
+    milestone: "&#FFC83DAi {milestone} tokeni"
+    milestone-big: "&#FFC83D&l{milestone} tokeni!"
+    daily: "&#FFC83D{day} zile la rand!"
+    pay-title: "&#FFC83D&lPlateste tokeni"
+    pay-body1: "&#D9B8FFTrimite tokeni altui jucator"
+    pay-body2: "&7Soldul tau: &#FFC83D{balance} tokeni"
+    pay-player: "&#D9B8FFJucator"
+    pay-amount: "&#FFC83DSuma"
+    pay-send: "&aTrimite"
+    pay-send-tip: "&7Trimite tokenii"
+    cancel: "&cAnuleaza"
+    buy-title: "&#FFC83D&lConfirma cumpararea"
+    buy-price: "&7Pret: &#FFC83D{price} tokeni"
+    buy-body: "&fCumperi {product} &fpentru &#FFC83D{price} tokeni&f?"
+    confirm-yes: "&aDa"
+    confirm-no: "&cNu"
+  parts:
+    top: "TOP TOKENI"
+    updated: "Actualizat la fiecare {refresh}"
+
+# Settings > Players > Manage a player
+players:
+  no-bounty: "{prefix}&7Nu exista nicio recompensa pe capul lui &f{target}&7."
+  bounty-removed: "{prefix}&7Recompensa pe capul lui &f{target} &7a fost scoasa: &#b57bff{amount} tokeni &7s-au intors la cine a pus-o."
+  daily-reset: "{prefix}&7Seria zilnica a lui &f{target} &7incepe din nou de la ziua 1."
+  limits-reset: "{prefix}&7Limitele de cumparare ale lui &f{target} &7au fost resetate (&f{count}&7)."
+  quests-reset: "{prefix}&7Misiunile lui &f{target} &7incep din nou de la zero."
+
+# Showcase mode (TMDevelopment showcase server only)
+showcase:
+  inactive: "{prefix}&7Modul vitrina este oprit."
+  not-unlocked: "{prefix}&cNu este deblocat."
+  wait: "{prefix}&7Prea multe incercari. Asteapta {minutes} min."
+  checking: "{prefix}&7Se verifica..."
+  unlocked: "{prefix}&aModul vitrina este PORNIT pe acest server."
+  locked: "{prefix}&7Modul vitrina este oprit si cheia a fost stearsa."
+  no-connection: "{prefix}&cNu am putut contacta tmstudio.dev. Incearca mai tarziu."
+  state-on: "&aPORNIT"
+  state-off: "&cOPRIT"
+  status:
+    - "{prefix}&7Mod vitrina: {state}"
+    - "&7ID server: &f{server}"
+    - "&7Deblocat: &f{when}"
+    - "&7Sesiuni acum: &f{sessions}"
+  usage: "{prefix}&7Folosire: /{label} showcase <unlock|lock|status|start <jucator>|end <jucator>>"
+  ask-password: "{prefix}&7Scrie parola in chat (nu o vede nimeni altcineva). Scrie &fcancel&7 ca sa renunti."
+  no-password-in-command: "{prefix}&cNu scrie parola in comanda: serverul salveaza comenzile in log. Foloseste &f/{label} showcase unlock&c si scrie-o in chat."
+  console-only: "{prefix}&7Doar consola poate porni sau opri o sesiune."
+  op-only: "{prefix}&7Doar consola sau un operator poate face asta."
+  not-online: "{prefix}&7{player} nu este online."
+  started: "{prefix}&7{player} este acum intr-o sesiune vitrina."
+  ended: "{prefix}&7Sesiunea vitrina a lui {player} s-a terminat."
+  already: "{prefix}&7{player} este deja intr-o sesiune."
+  not-in: "{prefix}&7{player} nu este intr-o sesiune."
+  bye: "{prefix}&7Vitrina s-a terminat: tokenii de proba au disparut si nu s-a salvat nimic."
+  disabled: "{prefix}&cDezactivat in vitrina."
+  actions-skipped: "{prefix}&8In vitrina, comenzile de server ale recompenselor si meniurilor nu ruleaza."
+  daily-day: "{prefix}&8Vitrina: fiecare revendicare conteaza ca o zi noua, ca sa vezi seria si pragurile."
+  welcome:
+    - "&8&m                                        "
+    - "&d&lFlareTokens &7vitrina"
+    - "&7Vezi pluginul ca un admin si ai &f{balance} &7tokeni de proba, doar pentru aceasta vizita."
+    - "&7Incearca &f/{label} shop&7, &f/{label} daily &7si &f/{label} settings&7."
+    - "&7Nimic din ce faci aici nu se salveaza si nu il vad alti jucatori."
+    - "&8&m                                        "

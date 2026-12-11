@@ -1,0 +1,423 @@
+#  Flare Tokens · visuals.yml
+#  Toasts, tooltip styles, dialog windows, floating leaderboards and podiums.
+#  Everything here can also be changed in game: /tokens settings → Visuals.
+#  Everything starts turned OFF: turn on (enabled: true) only what you want. Creating a leaderboard or a podium with
+#  its command turns that part on by itself.
+#
+#  Every visual needs a version of Minecraft. On an older server it falls back to what the server can do, and the
+#  settings menu says what is missing:
+#    toasts ............ 1.12+          (before: the text in the action bar)
+#    leaderboards ...... 1.19.4+        (before: one floating line per player, without the box)
+#    tooltip styles .... 1.21.2+        (before: the normal tooltip) · they also need the pictures in a resource pack
+#    podium statues .... 1.21.9+        (before: an armor stand with the head of the player)
+#    dialog windows .... Paper 1.21.7+  (before, or on Spigot: the chest menus and the chat commands as always)
+#
+#  ── Format ──────────────────────────────────────────────
+#  Colors    &a &c &e &f &7 ...   &l bold   Hex "&#FFC83DText"   Gradient "<gradient:#8e2de2:#c471f5>Text</gradient>"
+#  Tip       always write texts between "quotes"
+
+# ════════════════════════════════════════════════════════════
+#  TOASTS: the little window in the top right corner
+# ════════════════════════════════════════════════════════════
+# Shown only to the player it is about. The toasts of the milestones are prepared when the server starts (and when you
+# change them), so reaching one costs nothing. Keep the texts the same for everyone: {milestone} and {day} are fine; a
+# text that changes for every player (a placeholder of PlaceholderAPI) is prepared again each time, which costs more.
+toasts:
+  enabled: false
+  # The line above the text is a text of the game ("Goal Reached!"). FlareTokens can write a new one into its resource
+  # pack files (see "Resource pack files" at the end): every toast of that frame shows it, also the vanilla ones.
+  # "" = the line of the game.
+  header:
+    text: ""                     # e.g. "&dMilestone reached!"
+    frame: goal                  # the frame whose line changes: task, goal or challenge
+
+  # When the balance goes past an amount (from below to at least it). Only the highest one reached at once is shown.
+  milestones:
+    enabled: true
+    icon: GOLD_INGOT             # any item
+    frame: goal                  # task (yellow line) · goal (yellow line, rounded frame) · challenge (purple line, spiky frame)
+    text: "&#FFC83DYou have {milestone} tokens"     # {milestone}
+    amounts:
+      # amount: own text   ·   or a section with text, icon, frame
+      "1000": ""
+      "10000": ""
+      "100000":
+        text: "&#FFC83D&l{milestone} tokens!"
+        icon: GOLD_BLOCK
+        frame: challenge
+
+  # The milestones of the daily reward (config.yml daily.milestones): which days show a toast is chosen on each day
+  # (toast: true), in Settings → Daily reward → Milestones or here in Settings → Visuals → Toasts: the same switch.
+  daily:
+    icon: CLOCK
+    frame: goal
+    text: "&#FFC83D{day} days in a row!"        # {day} · a day can have its own toast-text
+
+# ════════════════════════════════════════════════════════════
+#  TOOLTIP STYLES: the box around the name and lore of an item
+# ════════════════════════════════════════════════════════════
+# Use one on any item: "tooltip-style: cheque" (cheque.item in config.yml, the items of the menus and shops).
+# FlareTokens draws the two pictures of each style from these colours into plugins/FlareTokens/resourcepack/ and
+# FlareTokens-pack.zip (at every start and /tokens reload). Put them in the resource pack your server sends (or send the
+# zip as it is; /tokens pack tells its SHA-1 for server.properties). Players without the pack see the normal tooltip.
+# A style of another pack works too: "tooltip-style: myserver:gold".
+tooltips:
+  enabled: false
+  # Who sees the styles: auto = the players whose client loaded the resource pack of this server (the others see the
+  # normal tooltip, never a missing texture) · always = everyone (packs sent by a proxy: Velocity, BungeeCord)
+  players-have-pack: auto
+  styles:
+    cheque:
+      background-top: "#2A0C45"       # the box: a gradient from top to bottom
+      background-bottom: "#160528"
+      opacity: 96                     # 0-100
+      border-top: "#FFD75A"           # the frame: a gradient from top to bottom
+      border-bottom: "#E3B039"
+      border-width: 1                 # 1-3 pixels
+      inner-line: "#9F475C"           # a thin line inside the frame ("" = none)
+      inner-opacity: 67
+      corners: "#FFEC96"              # a dot on each corner ("" = none)
+    shop:
+      background-top: "#10233A"
+      background-bottom: "#081421"
+      opacity: 96
+      border-top: "#7FE0C2"
+      border-bottom: "#3FA889"
+      border-width: 1
+      inner-line: ""
+      inner-opacity: 60
+      corners: "#C9FFF0"
+    royal:
+      background-top: "#2A0A0E"
+      background-bottom: "#14050A"
+      opacity: 96
+      border-top: "#FFD75A"
+      border-bottom: "#B8862A"
+      border-width: 2
+      inner-line: "#7A2A2A"
+      inner-opacity: 70
+      corners: "#FFF2B0"
+    emerald:
+      background-top: "#0B2416"
+      background-bottom: "#06150D"
+      opacity: 96
+      border-top: "#7DF0A8"
+      border-bottom: "#2FA866"
+      border-width: 1
+      inner-line: "#1E5C38"
+      inner-opacity: 70
+      corners: "#D7FFE6"
+
+# ════════════════════════════════════════════════════════════
+#  DIALOG WINDOWS (Paper 1.21.7+)
+# ════════════════════════════════════════════════════════════
+# Windows of the game with boxes, sliders and buttons. Where they cannot open (older server, Spigot), nothing changes:
+# /tokens pay asks for its arguments and purchases use the chest menu 'confirm'.
+dialogs:
+  enabled: false
+  # /tokens pay without an amount (or /tokens pay Steve). Send runs /tokens pay as the player: limits, cooldown and the
+  # other rules of payments stay the same.
+  pay:
+    enabled: true
+    title: "&#FFC83D&lPay tokens"
+    body:                                   # {balance} {min} {target}
+      - "&#D9B8FFSend tokens to another player"
+      - "&7Your balance: &#FFC83D{balance} tokens"
+    width: 240                              # of the texts and boxes, in pixels
+    player-label: "&#D9B8FFPlayer"
+    amount-label: "&#FFC83DAmount"
+    amount-input: auto                      # slider · box (write the amount) · auto (slider up to slider-limit, box above)
+    slider-max: balance                     # balance (all the tokens of the player) or a number
+    slider-limit: 100000
+    slider-step: 1
+    start-amount: "10%"                     # where the slider starts: a number, or a percent of the maximum
+    box-start: ""                           # what the box shows at the start (amount-input: box)
+    send: "&aSend"
+    send-tooltip: "&7Send the tokens"
+    cancel: "&cCancel"
+    button-width: 150
+    close-with-escape: true
+  # Before a purchase that asks to confirm (confirm: true on the product, or shop.confirm-above in config.yml)
+  buy:
+    enabled: true
+    title: "&#FFC83D&lConfirm purchase"
+    show-item: true                         # the item of the shop, with its tooltip
+    item-text:                              # next to the item · {product} {price} {amount} {balance}
+      - "{product}"
+      - "&7Price: &#FFC83D{price} tokens"
+    body:
+      - "&fBuy {product} &ffor &#FFC83D{price} tokens&f?"
+    width: 240
+    confirm: "&aYes"
+    confirm-tooltip: ""
+    cancel: "&cNo"
+    cancel-tooltip: ""
+    button-width: 150
+    close-with-escape: true
+
+# ════════════════════════════════════════════════════════════
+#  FLOATING LEADERBOARDS (1.19.4+)
+# ════════════════════════════════════════════════════════════
+# Make one where you stand (it faces where you look): /tokens leaderboard create <name> [balance|daily|weekly|monthly|season] [size]
+# Move it: /tokens leaderboard move <name>  ·  delete: /tokens leaderboard delete <name>  ·  or in Settings → Visuals.
+# They are never saved with the world: after a restart they come back by themselves, nothing is left behind.
+leaderboards:
+  enabled: false
+  refresh-seconds: 30            # how often the boards read the ranking (that refreshes every top.refresh-seconds of config.yml)
+  boards:
+    # spawn:
+    #   enabled: true
+    #   location: "world, 0.5, 66, 9.5, 180"   # world, x, y, z, direction it faces
+    #   ranking: balance                       # balance · daily · yesterday · weekly · last-week · monthly · last-month
+    #                                          # yearly · last-year · alltime · season (daily...alltime = tokens earned)
+    #   size: 10                               # places, 1-100
+    #   columns: auto                          # groups of places side by side: auto (1 up to 15, 2 up to 40, then 3) or 1-4
+    #   style: default                         # a style below
+  styles:
+    default:
+      layout: columns            # columns: place, name and amount in straight columns · lines: one centred line per place
+      scale: 1.4                 # size of the text
+      billboard: fixed           # fixed: flat like a sign · vertical: turns left and right toward who looks · center: always faces him
+      header:                    # {ranking} {size} {refresh}
+        - "&#FFC83D&l✦ TOP TOKENS ✦"
+        - "&#D9B8FF{ranking}"
+      footer:
+        - "&#8C7AA8Updated every {refresh}"
+      separator: "#B46CFF"       # the line under the header and over the footer ("" = none)
+      background: "#220B3D"
+      background-opacity: 100
+      border: "#D9A02A"          # the frame ("" = none)
+      border-size: 3             # pixels
+      padding: 8                 # space inside the box, in pixels
+      gap-name: 7                # space between place and name
+      gap-amount: 14             # space between name and amount
+      rank: "#{rank}"
+      rank-colors: ["#FFC83D", "#E4E4EE", "#E8904A"]    # places 1, 2, 3 ...
+      other-rank-color: "#A898C0"                       # the places after
+      name: "{name}"
+      name-colors: ["#FFC83D", "#E4E4EE", "#E8904A"]
+      other-name-color: "#FFFFFF"
+      bold-top: 3                # the first places in bold
+      amount: "&#FFC83D{amount} &#D9B8FF{currency}"
+      amount-format: full        # full: 12,500 · short: 12.5k
+      empty: "&8—"               # a free place
+      line-format: "{rank_color}&l#{rank} &r{name_color}{name}  &#FFC83D{amount} &#D9B8FF{currency}"   # layout: lines
+      shadow: true
+      see-through: false         # true: seen through blocks
+      view-range: 1.0            # 1.0 ≈ 64 blocks
+      gap-groups: 24             # space between groups of places (columns: 2 or more on a board)
+    # Ready themes: pick one per board (Settings → Visuals → Floating leaderboards → the board → Style), or copy one
+    # into a new style and change what you like.
+    ocean:
+      layout: columns
+      scale: 1.4
+      billboard: fixed
+      header:
+        - "&#7FE8FF&l≈ TOP TOKENS ≈"
+        - "&#B8EEFF{ranking}"
+      footer:
+        - "&#6C9BB8Updated every {refresh}"
+      separator: "#3FB8E0"
+      background: "#0A2238"
+      background-opacity: 95
+      border: "#3FB8E0"
+      border-size: 2
+      padding: 8
+      gap-name: 7
+      gap-amount: 14
+      rank: "#{rank}"
+      rank-colors: ["#7FE8FF", "#C8F4FF", "#5FC9E8"]
+      other-rank-color: "#6C9BB8"
+      name: "{name}"
+      name-colors: ["#7FE8FF", "#E6FAFF", "#5FC9E8"]
+      other-name-color: "#FFFFFF"
+      bold-top: 3
+      amount: "&#7FE8FF{amount} &#B8EEFF{currency}"
+      amount-format: full
+      empty: "&8—"
+      line-format: "{rank_color}&l#{rank} &r{name_color}{name}  &#7FE8FF{amount} &#B8EEFF{currency}"
+      shadow: true
+      see-through: false
+      view-range: 1.0
+    emerald:
+      layout: columns
+      scale: 1.4
+      billboard: fixed
+      header:
+        - "&#7DF0A8&l◆ TOP TOKENS ◆"
+        - "&#C4F7D6{ranking}"
+      footer:
+        - "&#6FA886Updated every {refresh}"
+      separator: "#3FCF7E"
+      background: "#0B2416"
+      background-opacity: 95
+      border: "#3FCF7E"
+      border-size: 2
+      padding: 8
+      gap-name: 7
+      gap-amount: 14
+      rank: "#{rank}"
+      rank-colors: ["#FFD75A", "#D7F7E3", "#7DF0A8"]
+      other-rank-color: "#6FA886"
+      name: "{name}"
+      name-colors: ["#FFD75A", "#FFFFFF", "#7DF0A8"]
+      other-name-color: "#E8FFF1"
+      bold-top: 3
+      amount: "&#7DF0A8{amount} &#C4F7D6{currency}"
+      amount-format: full
+      empty: "&8—"
+      line-format: "{rank_color}&l#{rank} &r{name_color}{name}  &#7DF0A8{amount} &#C4F7D6{currency}"
+      shadow: true
+      see-through: false
+      view-range: 1.0
+    royal:
+      layout: columns
+      scale: 1.4
+      billboard: fixed
+      header:
+        - "&#FFD75A&l★ TOP TOKENS ★"
+        - "&#FFB8B8{ranking}"
+      footer:
+        - "&#B87C7CUpdated every {refresh}"
+      separator: "#D9A02A"
+      background: "#2A0A0E"
+      background-opacity: 100
+      border: "#D9A02A"
+      border-size: 3
+      padding: 8
+      gap-name: 7
+      gap-amount: 14
+      rank: "#{rank}"
+      rank-colors: ["#FFD75A", "#E4E4EE", "#E8904A"]
+      other-rank-color: "#B87C7C"
+      name: "{name}"
+      name-colors: ["#FFD75A", "#E4E4EE", "#E8904A"]
+      other-name-color: "#FFE9E9"
+      bold-top: 3
+      amount: "&#FFD75A{amount} &#FFB8B8{currency}"
+      amount-format: full
+      empty: "&8—"
+      line-format: "{rank_color}&l#{rank} &r{name_color}{name}  &#FFD75A{amount} &#FFB8B8{currency}"
+      shadow: true
+      see-through: false
+      view-range: 1.0
+    minimal:
+      layout: lines
+      scale: 1.2
+      billboard: vertical
+      header:
+        - "&f&lTOP TOKENS"
+      footer: []
+      separator: ""
+      background: "#000000"
+      background-opacity: 35
+      border: ""
+      border-size: 1
+      padding: 6
+      gap-name: 7
+      gap-amount: 14
+      rank: "#{rank}"
+      rank-colors: ["#FFD75A", "#DDDDDD", "#E8904A"]
+      other-rank-color: "#AAAAAA"
+      name: "{name}"
+      name-colors: ["#FFFFFF"]
+      other-name-color: "#FFFFFF"
+      bold-top: 0
+      amount: "&7{amount}"
+      amount-format: short
+      empty: "&8—"
+      line-format: "{rank_color}#{rank} &f{name} &7{amount}"
+      shadow: true
+      see-through: false
+      view-range: 1.0
+
+# ════════════════════════════════════════════════════════════
+#  PODIUMS: statues of the first players (1.21.9+)
+# ════════════════════════════════════════════════════════════
+# Stand on the block of the first place, look at the players: /tokens podium create <name> [ranking]
+# Then the other places: /tokens podium place <name> 2  ·  /tokens podium place <name> 3 ...
+# The title floats over the first place; somewhere else: /tokens podium title <name>  (auto = back over the first place).
+podiums:
+  enabled: false
+  boards:
+    # spawn:
+    #   enabled: true
+    #   ranking: balance
+    #   style: default
+    #   places:
+    #     "1": "world, 0.5, 66, -8.5, 0"
+    #     "2": "world, -2.5, 65, -8.5, 0"
+    #     "3": "world, 3.5, 64, -8.5, 0"
+  styles:
+    default:
+      statue: auto               # auto: mannequin on 1.21.9+, armor stand before · armor-stand: always the armor stand
+      title:
+        text: "&#FFC83D&l✦ TOP 3 ✦"   # {ranking} · "" = no title
+        height: 3.6              # above the first place
+        scale: 1.8
+      label:                     # above each statue · {rank} {rank_color} {name} {amount} {currency} {ranking}
+        lines:
+          - "{rank_color}&l#{rank} &f{name}"
+          - "&#FFC83D{amount} &#D9B8FF{currency}"
+        height: 2.1
+        scale: 1.15
+        background: "#220B3D"
+        background-opacity: 70
+        shadow: true
+      rank-colors: ["#FFC83D", "#E4E4EE", "#E8904A"]
+      other-rank-color: "#A898C0"
+      empty-place: hide          # nobody at that place yet: hide (no statue) · steve (a statue with the default skin)
+      empty-label:
+        - "{rank_color}&l#{rank}"
+        - "&8—"
+      hand-items: ["", "", ""]   # an item in the hand of places 1, 2, 3 (e.g. "GOLDEN_SWORD"), "" = none
+      armor-stand:
+        armor-colors: ["#FFC83D", "#E4E4EE", "#E8904A"]   # leather armour of the armor stands, "" = none
+    ocean:
+      statue: auto
+      title:
+        text: "&#7FE8FF&l≈ TOP 3 ≈"
+        height: 3.6
+        scale: 1.8
+      label:
+        lines:
+          - "{rank_color}&l#{rank} &f{name}"
+          - "&#7FE8FF{amount} &#B8EEFF{currency}"
+        height: 2.1
+        scale: 1.15
+        background: "#0A2238"
+        background-opacity: 70
+        shadow: true
+      rank-colors: ["#7FE8FF", "#C8F4FF", "#5FC9E8"]
+      other-rank-color: "#6C9BB8"
+      empty-place: hide
+      empty-label:
+        - "{rank_color}&l#{rank}"
+        - "&8—"
+      hand-items: ["", "", ""]
+      armor-stand:
+        armor-colors: ["#3FB8E0", "#C8F4FF", "#1F6F99"]
+    royal:
+      statue: auto
+      title:
+        text: "&#FFD75A&l★ TOP 3 ★"
+        height: 3.6
+        scale: 1.8
+      label:
+        lines:
+          - "{rank_color}&l#{rank} &f{name}"
+          - "&#FFD75A{amount} &#FFB8B8{currency}"
+        height: 2.1
+        scale: 1.15
+        background: "#2A0A0E"
+        background-opacity: 75
+        shadow: true
+      rank-colors: ["#FFD75A", "#E4E4EE", "#E8904A"]
+      other-rank-color: "#B87C7C"
+      empty-place: hide
+      empty-label:
+        - "{rank_color}&l#{rank}"
+        - "&8—"
+      hand-items: ["GOLDEN_SWORD", "", ""]
+      armor-stand:
+        armor-colors: ["#FFD75A", "#E4E4EE", "#E8904A"]

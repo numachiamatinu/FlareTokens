@@ -1,0 +1,3571 @@
+#  Flare Tokens · lang/gui/nl.yml · texts of the admin menus (/tokens settings, language, editor)
+#  They are bundled per language (lang/gui/<code>.yml) and follow "language" in config.yml.
+#  Placeholders {value} {menu} ... are filled by the plugin, keep them.
+#  <sc>text</sc> = small capitals (only a-z), &#rrggbb = colour, &l = bold.
+
+common:
+  "on": "&#3DDC97Aan"
+  "off": "&#FF6B8BUit"
+  back:
+    name: "&#FF6B8B&l← Terug"
+    lore: []
+  close:
+    name: "&#FF6B8B&lSluiten"
+    lore: []
+  previous:
+    name: "{color}← Vorige pagina"
+    lore: []
+  next:
+    name: "{color}Volgende pagina →"
+    lore: []
+settings:
+  players-manage:
+    name: "{color}Een speler beheren"
+    lore:
+    - "&#CFCADFSaldo, geschiedenis, booster, kopgeld,"
+    - "&#CFCADFdagreeks, limieten en missies"
+    - "&#CFCADFvan één speler."
+    - ""
+    - "&#9A95B0<sc>online</sc> &#F4F1FF{online}"
+    - "&#7D7893[<sc>klik – openen</sc>]"
+  title: "<sc>Instellingen</sc> &#8C8C8C({page}/{pages})"
+  titles:
+    name: "{color}Titels"
+    lore:
+    - "&#CFCADFEen titel midden op het scherm"
+    - "&#CFCADFwanneer een speler tokens krijgt (missies,"
+    - "&#CFCADFdagelijkse beloning, stemmen, seizoensprijzen)."
+    - "&#CFCADFWelke: titles.show in config.yml."
+    - ""
+    - "&#9A95B0<sc>status</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik – aan/uit</sc>]"
+  seasons:
+    name: "{color}Seizoenen"
+    lore:
+    - "&#CFCADFDe ranglijst start elk seizoen opnieuw;"
+    - "&#CFCADFde beste spelers winnen een prijs."
+    - "&#CFCADFDuur en prijzen: seasons in config.yml."
+    - ""
+    - "&#9A95B0<sc>status</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik – aan/uit</sc>]"
+  quests:
+    name: "{color}Missies"
+    lore:
+    - "&#CFCADFDagelijkse, wekelijkse en seizoensmissies"
+    - "&#CFCADFdie tokens opleveren (/tokens quests)."
+    - "&#CFCADFBewerk ze in quests.yml."
+    - ""
+    - "&#9A95B0<sc>missies</sc> &#F4F1FF{count}"
+    - "&#9A95B0<sc>status</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik – aan/uit</sc>]"
+  sound:
+    name: "{color}{sound}"
+    lore:
+    - "&#CFCADF{info}"
+    - ""
+    - "&#9A95B0<sc>geluid</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik – wijzigen</sc>]"
+    - "&#7D7893[<sc>rechtsklik – beluisteren</sc>]"
+  sound-names:
+    receive: "Tokens ontvangen"
+    pay: "Betaling verstuurd"
+    redeem: "Cheque ingewisseld"
+    open-shop: "Winkel geopend"
+    buy: "Aankoop"
+    click: "Menuklik"
+    error: "Fout"
+  sound-info:
+    receive: "Hoort de speler die tokens krijgt."
+    pay: "Hoort de speler die een betaling stuurt."
+    redeem: "Klinkt als een cheque wordt ingewisseld."
+    open-shop: "Klinkt als een winkelmenu opent."
+    buy: "Klinkt na een aankoop in een winkel."
+    click: "Klinkt bij elke klik in een menu."
+    error: "Klinkt als iets mislukt, bv. te weinig tokens."
+  language:
+    name: "{color}Taal"
+    lore:
+    - "&#CFCADFTaal van de chatberichten."
+    - "&#CFCADFMenuteksten pas je aan in menus/."
+    - ""
+    - "&#9A95B0<sc>huidig</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik – kiezen</sc>]"
+  info-hook-on: "&#5EE08E✔ &#F4F1FF{hook}"
+  info-hook-off: "&#5F5A70✘ {hook}"
+  info-network: "&#7D7893(netwerk)"
+  info-update-latest: "&#5EE08Enieuwste versie"
+  info-update-new: "&#FFC83D{latest} beschikbaar"
+  info-update-off: "&#7D7893controle uit"
+  info-update-unknown: "&#7D7893nog niet gecontroleerd"
+  info:
+    name: "<gradient:#B388FF:#E07BFF><bold>FlareTokens</bold></gradient> &#9A95B0v{version}"
+    lore:
+    - "&#9A95B0<sc>minecraft</sc> &#F4F1FF{minecraft} &#7D7893({software})"
+    - "&#9A95B0<sc>java</sc> &#F4F1FF{java}"
+    - ""
+    - "&#9A95B0<sc>opslag</sc> &#F4F1FF{storage}"
+    - "&#9A95B0<sc>accounts</sc> &#F4F1FF{accounts}"
+    - "&#9A95B0<sc>shops</sc> &#F4F1FF{shops}"
+    - "&#9A95B0<sc>taal</sc> &#F4F1FF{language}"
+    - "&#9A95B0<sc>deze server</sc> &#F4F1FF{server}"
+    - ""
+    - "&#9A95B0<sc>plugins</sc> {hooks}"
+    - "&#9A95B0<sc>updates</sc> {update}"
+    - ""
+    - "&#7D7893[<sc>klik – wiki openen</sc>]"
+  pay:
+    name: "{color}Betalingen"
+    lore:
+    - "&#CFCADFSpelers kunnen tokens naar elkaar sturen"
+    - "&#CFCADFmet /tokens pay."
+    - "&#CFCADFUit: het commando is geblokkeerd."
+    - ""
+    - "&#9A95B0<sc>status</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik – wisselen</sc>]"
+  pay-offline:
+    name: "{color}Offline spelers betalen"
+    lore:
+    - "&#CFCADF/tokens pay werkt ook voor spelers"
+    - "&#CFCADFdie niet online zijn."
+    - "&#CFCADFUit: allebei moeten online zijn."
+    - ""
+    - "&#9A95B0<sc>status</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik – wisselen</sc>]"
+  cheques:
+    name: "{color}Cheques"
+    lore:
+    - "&#CFCADFSpelers zetten tokens om in een cheque-item"
+    - "&#CFCADFmet /tokens withdraw en kunnen die"
+    - "&#CFCADFdoorgeven: wie hem inwisselt krijgt de tokens."
+    - ""
+    - "&#9A95B0<sc>status</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik – wisselen</sc>]"
+  shop:
+    name: "{color}Winkels"
+    lore:
+    - "&#CFCADFLaat spelers de winkels uit de map"
+    - "&#CFCADFshops/ openen. Admins kunnen ze altijd openen."
+    - "&#CFCADFUit: winkels zijn dicht voor spelers."
+    - ""
+    - "&#9A95B0<sc>status</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik – wisselen</sc>]"
+  drops:
+    name: "{color}Mob-drops"
+    lore:
+    - "&#CFCADFSpelers verdienen tokens door mobs te doden."
+    - "&#CFCADFWelke mobs en hoeveel: drops.yml."
+    - ""
+    - "&#9A95B0<sc>status</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik – wisselen</sc>]"
+  sounds:
+    name: "{color}Geluiden"
+    lore:
+    - "&#CFCADFSpeelt een geluid bij menuklikken,"
+    - "&#CFCADFbetalingen en aankopen."
+    - ""
+    - "&#9A95B0<sc>status</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik – wisselen</sc>]"
+  update-check:
+    name: "{color}Updatecontrole"
+    lore:
+    - "&#CFCADFMeldt admins bij het joinen"
+    - "&#CFCADFdat er een nieuwe versie is."
+    - ""
+    - "&#9A95B0<sc>status</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik – wisselen</sc>]"
+  first-join:
+    name: "{color}Tokens bij eerste join"
+    lore:
+    - "&#CFCADFTokens die een nieuwe speler de"
+    - "&#CFCADFeerste keer krijgt. 0 = geen."
+    - ""
+    - "&#9A95B0<sc>huidig</sc> &#F4F1FF{value} tokens"
+    - "&#7D7893[<sc>klik – wijzigen</sc>]"
+  look-aliases:
+    name: "{color}Commandonamen"
+    lore:
+    - "&#CFCADFExtra namen voor het commando,"
+    - "&#CFCADFbijvoorbeeld coins of gems."
+    - "&#CFCADFHet gewone /tokens blijft werken."
+    - ""
+    - "&#9A95B0<sc>huidig</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik – wijzigen</sc>]"
+    - "&#7D7893[<sc>rechtsklik – alles wissen</sc>]"
+  look-currency:
+    name: "{color}Naam van de valuta"
+    lore:
+    - "&#CFCADFHet woord voor de valuta in"
+    - "&#CFCADFalle berichten en menu's, bijvoorbeeld"
+    - "&#CFCADFCoins. Leeg = het standaardwoord."
+    - ""
+    - "&#9A95B0<sc>huidig</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik – wijzigen</sc>]"
+    - "&#7D7893[<sc>rechtsklik – standaard</sc>]"
+  look-currency-one:
+    name: "{color}Naam voor één"
+    lore:
+    - "&#CFCADFHet woord voor één eenheid,"
+    - "&#CFCADFbijvoorbeeld Coin. Leeg = de naam"
+    - "&#CFCADFzonder de laatste s."
+    - ""
+    - "&#9A95B0<sc>huidig</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik – wijzigen</sc>]"
+    - "&#7D7893[<sc>rechtsklik – automatisch</sc>]"
+  look-prefix:
+    name: "{color}Chatprefix"
+    lore:
+    - "&#CFCADFHet begin van elk chatbericht."
+    - "&#CFCADFKleurcodes met & en &#hex werken."
+    - ""
+    - "&#9A95B0<sc>huidig</sc> {value}"
+    - "&#7D7893[<sc>klik – wijzigen</sc>]"
+  look-title:
+    name: "{color}Plugintitel"
+    lore:
+    - "&#CFCADFVervangt de pluginnaam in de"
+    - "&#CFCADFhelp en op de infopagina."
+    - "&#CFCADFLeeg = ongewijzigd."
+    - ""
+    - "&#9A95B0<sc>huidig</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik – wijzigen</sc>]"
+    - "&#7D7893[<sc>rechtsklik – standaard</sc>]"
+  look-import:
+    name: "&#5BC8FFSaldo's importeren"
+    lore:
+    - "&#CFCADFKopieer de saldo's van een andere"
+    - "&#CFCADFplugin of van een bestand hierheen."
+    - "&#CFCADFTokenManager, PlayerPoints, CoinsEngine,"
+    - "&#CFCADFBeastTokens, TokenEnchant, Vault..."
+    - ""
+    - "&#7D7893[<sc>klik – starten</sc>]"
+  look-migrate:
+    name: "&#5BC8FFOpslag verplaatsen"
+    lore:
+    - "&#CFCADFKopieer alle saldo's naar een ander"
+    - "&#CFCADFopslagtype: yaml, sqlite of mysql."
+    - "&#CFCADFStel daarna het nieuwe type in in config.yml."
+    - ""
+    - "&#9A95B0<sc>nu</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik – starten</sc>]"
+  look-reset:
+    name: "&#FF6B8BMenu's resetten"
+    lore:
+    - "&#CFCADFVervangt de standaardmenu's en winkels"
+    - "&#CFCADFdoor die van deze versie."
+    - "&#CFCADFJe bestanden worden eerst in een"
+    - "&#CFCADFbackupmap bewaard."
+    - ""
+    - "&#7D7893[<sc>klik – vraagt om bevestiging</sc>]"
+  look-info:
+    name: "{color}Uiterlijk en tools"
+    lore:
+    - "&#CFCADFNamen, prefix en titel van de"
+    - "&#CFCADFplugin, en de tools die je maar"
+    - "&#CFCADFzo nu en dan gebruikt."
+  requests:
+    name: "{color}Betaalverzoeken"
+    lore:
+    - "&#CFCADFSpelers vragen elkaar om tokens"
+    - "&#CFCADFmet /tokens request; de ander"
+    - "&#CFCADFbetaalt met een klik."
+    - ""
+    - "&#9A95B0<sc>status</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik – wisselen</sc>]"
+  max-balance:
+    name: "{color}Hoogste saldo"
+    lore:
+    - "&#CFCADFHet meeste aantal tokens dat een speler"
+    - "&#CFCADFkan hebben. Betalingen en cheques die niet"
+    - "&#CFCADFpassen worden geweigerd."
+    - ""
+    - "&#9A95B0<sc>huidig</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik – aanpassen, 0 = uit</sc>]"
+  earn-limit:
+    name: "{color}Verdienlimiet per dag"
+    lore:
+    - "&#CFCADFTokens die een speler per dag kan verdienen"
+    - "&#CFCADFmet drops, speeltijd, quests en stemmen."
+    - "&#CFCADFAankopen en betalingen tellen niet mee."
+    - ""
+    - "&#9A95B0<sc>huidig</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik – aanpassen, 0 = uit</sc>]"
+  pay-limit:
+    name: "{color}Stuurlimiet per dag"
+    lore:
+    - "&#CFCADFTokens die een speler per dag kan sturen"
+    - "&#CFCADFmet /tokens pay."
+    - ""
+    - "&#9A95B0<sc>huidig</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik – aanpassen, 0 = uit</sc>]"
+  bounty:
+    name: "{color}Kopgeld"
+    lore:
+    - "&#CFCADFTokens op het hoofd van een speler met"
+    - "&#CFCADF/tokens bounty: wie hem verslaat,"
+    - "&#CFCADFpakt ze."
+    - ""
+    - "&#9A95B0<sc>status</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik – wisselen</sc>]"
+  economy-today:
+    name: "{color}Economie vandaag"
+    lore:
+    - "&#CFCADFWie vandaag de meeste tokens verdiende"
+    - "&#CFCADFen wat er raar uitziet."
+    - ""
+    - "&#7D7893[<sc>klik – openen</sc>]"
+  interest:
+    name: "{color}Rente"
+    lore:
+    - "&#CFCADFOp een dag krijg je {percent} van het"
+    - "&#CFCADFsaldo cadeau, maximaal {max} tokens."
+    - ""
+    - "&#9A95B0<sc>status</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>linksklik – wisselen</sc>]"
+    - "&#7D7893[<sc>rechtsklik – procent</sc>]"
+  wealth-tax:
+    name: "{color}Vermogensbelasting"
+    lore:
+    - "&#CFCADFEen keer per dag wordt {percent} van het deel"
+    - "&#CFCADFvan het saldo boven {above} afgehouden."
+    - ""
+    - "&#9A95B0<sc>status</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>linksklik – wisselen</sc>]"
+    - "&#7D7893[<sc>rechtsklik – procent</sc>]"
+    - "&#7D7893[<sc>shift + rechtsklik – de grens</sc>]"
+  lottery:
+    name: "{color}Loterij"
+    lore:
+    - "&#CFCADFSpelers kopen loten van {price} tokens;"
+    - "&#CFCADFbij elke trekking wint een lot de pot."
+    - ""
+    - "&#9A95B0<sc>status</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>linksklik – wisselen</sc>]"
+    - "&#7D7893[<sc>rechtsklik – prijs van het lot</sc>]"
+  pay-min:
+    name: "{color}Minimumbetaling"
+    lore:
+    - "&#CFCADFHet kleinste bedrag dat een speler"
+    - "&#CFCADFkan sturen met /tokens pay."
+    - ""
+    - "&#9A95B0<sc>huidig</sc> &#F4F1FF{value} tokens"
+    - "&#7D7893[<sc>klik – wijzigen</sc>]"
+  pay-cooldown:
+    name: "{color}Wachttijd betalingen"
+    lore:
+    - "&#CFCADFSeconden die een speler moet wachten"
+    - "&#CFCADFtussen twee betalingen. 0 = geen."
+    - ""
+    - "&#9A95B0<sc>huidig</sc> &#F4F1FF{value} seconden"
+    - "&#7D7893[<sc>klik – wijzigen</sc>]"
+  confirm-above:
+    name: "{color}Bevestiging vanaf"
+    lore:
+    - "&#CFCADFAankopen die minstens zoveel kosten"
+    - "&#CFCADFopenen eerst een bevestigingsmenu."
+    - "&#CFCADF0 = alleen producten met bevestiging."
+    - ""
+    - "&#9A95B0<sc>huidig</sc> &#F4F1FF{value} tokens"
+    - "&#7D7893[<sc>klik – wijzigen</sc>]"
+  history:
+    name: "{color}Geschiedenis"
+    lore:
+    - "&#CFCADFSlaat elke saldowijziging op, zodat"
+    - "&#CFCADFspelers het kunnen lezen met /tokens history."
+    - "&#CFCADFRechtsklik stelt in hoelang het blijft."
+    - ""
+    - "&#9A95B0<sc>status</sc> &#F4F1FF{value}"
+    - "&#9A95B0<sc>bewaard</sc> &#F4F1FF{days} dagen"
+    - "&#7D7893[<sc>linksklik – wisselen</sc>]"
+    - "&#7D7893[<sc>rechtsklik – dagen</sc>]"
+  sale:
+    name: "{color}Flitsuitverkoop"
+    lore:
+    - "&#CFCADFVerlaagt de prijzen van de winkels voor"
+    - "&#CFCADFeen beperkte tijd, bijv. 20% voor 2 uur."
+    - "&#CFCADFTyp na de klik: 20 2h (procent, tijd)."
+    - ""
+    - "&#9A95B0<sc>nu</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>linksklik – starten</sc>]"
+    - "&#7D7893[<sc>rechtsklik – nu stoppen</sc>]"
+  main-shop:
+    name: "{color}Hoofdwinkel"
+    lore:
+    - "&#CFCADFDe winkel die /tokens shop opent."
+    - "&#CFCADFTyp de bestandsnaam, zonder .yml."
+    - ""
+    - "&#9A95B0<sc>huidig</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik – wijzigen</sc>]"
+  menus:
+    name: "{color}Menu's en winkels"
+    lore:
+    - "&#CFCADFBewerk elk menu met slepen en neerzetten:"
+    - "&#CFCADFiconen, slots, prijzen en teksten."
+    - "&#CFCADF{shops} winkels + de menu's van de plugin."
+    - ""
+    - "&#7D7893[<sc>klik – openen</sc>]"
+  access:
+    name: "{color}Toegang voor spelers"
+    lore:
+    - "&#CFCADFKies welke commando's gewone spelers"
+    - "&#CFCADFmogen gebruiken: menu, winkel, top, history,"
+    - "&#CFCADFpay en withdraw."
+    - ""
+    - "&#7D7893[<sc>klik – openen</sc>]"
+  top:
+    name: "{color}Topspelers"
+    lore:
+    - "&#CFCADFOpent de ranglijst precies zoals"
+    - "&#CFCADFspelers hem zien."
+    - ""
+    - "&#7D7893[<sc>klik – openen</sc>]"
+  extras:
+    name: "{color}Beloningen en extra's"
+    lore:
+    - "&#CFCADFDagelijkse beloning, speeltijdtokens,"
+    - "&#CFCADFruilen, boosters en Discord."
+    - ""
+    - "&#7D7893[<sc>klik – openen</sc>]"
+  menu-skins:
+    name: "{color}Menu-skins"
+    lore:
+    - "&#CFCADFGetekende menu's van editor.tmstudio.dev:"
+    - "&#CFCADFeen afbeelding als achtergrond van een menu,"
+    - "&#CFCADFgeleverd via een resourcepack."
+    - "&#CFCADFSpelers zonder pack zien de gewone menu's."
+    - ""
+    - "&#9A95B0<sc>status</sc> &#F4F1FF{value}"
+    - "&#9A95B0<sc>flarecore</sc> {core}"
+    - "&#9A95B0<sc>pack</sc> {pack}"
+    - "&#9A95B0<sc>jij ziet</sc> {you}"
+    - "&#9A95B0<sc>menu's met skin</sc> &#F4F1FF{count}"
+    - ""
+    - "&#7D7893[<sc>klik – aan/uit</sc>] [<sc>rechtsklik – wat ontbreekt</sc>]"
+    core-ready: "&#3DDC97geïnstalleerd &#7D7893{version}"
+    core-missing: "&#FF6B8Bniet geïnstalleerd &#7D7893(FlareCore.jar)"
+    core-disabled: "&#FF6B8Bgeïnstalleerd, maar uitgeschakeld"
+    core-too-old: "&#FFB86Bwerk het bij &#7D7893{version}"
+    core-error: "&#FF6B8Bwerkt niet &#7D7893(zie de console)"
+    pack-external: "&#F4F1FFverstuurd door je server"
+    pack-managed: "&#F4F1FFverstuurd door FlareCore"
+    pack-problem: "&#FFB86Bmist een instelling &#7D7893(rechtsklik)"
+    pack-none: "&#7D7893-"
+    you-drawn: "&#3DDC97getekende menu's"
+    you-plain: "&#F4F1FFgewone menu's &#7D7893(pack: {state})"
+    pack-state:
+      unknown: "nog geen antwoord van de client"
+      accepted: "geaccepteerd, aan het downloaden"
+      downloaded: "gedownload"
+      successfully_loaded: "geladen"
+      declined: "geweigerd"
+      failed_download: "download mislukt"
+      failed_reload: "laden mislukt"
+      invalid_url: "foute link"
+      discarded: "verwijderd"
+    core-update: "&#FFB86Bupdate klaar &#7D7893{version}"
+    core-restart: "&#FFB86B{version} gedownload &#7D7893(herstart de server)"
+    install-hint:
+    - "&#7D7893[<sc>shift-klik – FlareCore installeren</sc>]"
+    update-hint:
+    - "&#7D7893[<sc>shift-klik – FlareCore bijwerken</sc>]"
+  reload:
+    name: "{color!}Bestanden herladen"
+    lore:
+    - "&#CFCADFLeest alle bestanden opnieuw: config,"
+    - "&#CFCADFlang, menu's en winkels."
+    - "&#CFCADFGebruik dit na het handmatig bewerken."
+    - ""
+    - "&#7D7893[<sc>klik – herladen</sc>]"
+  # one word per page, shown in the title after the page number (keep it short: it must fit the menu)
+  sections:
+    visuals:
+      name: "{color!}Visueel"
+      lore:
+      - "&#CFCADFToasts, tooltip-stijlen, dialoogvensters,"
+      - "&#CFCADFranglijsten en podia."
+      - ""
+      - "&#7D7893[<sc>klik – openen</sc>]"
+    events:
+      name: "{color!}Events"
+      lore:
+      - "&#CFCADFSeizoenen, kopgeld, de loterij"
+      - "&#CFCADFen de inwisselcodes."
+      - ""
+      - "&#7D7893[<sc>klik – openen</sc>]"
+    payments:
+      name: "{color!}Betalingen"
+      lore:
+      - "&#CFCADFBetalingen tussen spelers, cheques,"
+      - "&#CFCADFverzoeken, omwisselen, winkelbordjes."
+      - ""
+      - "&#7D7893[<sc>klik – openen</sc>]"
+    economy:
+      name: "{color!}Economie"
+      lore:
+      - "&#CFCADFBetalingen tussen spelers, cheques"
+      - "&#CFCADFen de tokens bij de eerste join."
+      - ""
+      - "&#7D7893[<sc>klik – openen</sc>]"
+    shops:
+      name: "{color!}Winkels en menu's"
+      lore:
+      - "&#CFCADFWinkels, hoofdwinkel, uitverkoop,"
+      - "&#CFCADFde menu's en de web-editor."
+      - ""
+      - "&#7D7893[<sc>klik – openen</sc>]"
+    pack:
+      name: "{color!}Resourcepack"
+      lore:
+      - "&#CFCADFGetekende menu's via een resource-"
+      - "&#CFCADFpack, en FlareCore dat het stuurt."
+      - ""
+      - "&#7D7893[<sc>klik – openen</sc>]"
+    rewards:
+      name: "{color!}Beloningen"
+      lore:
+      - "&#CFCADFMissies, seizoenen, titels, mob-drops,"
+      - "&#CFCADFdagelijkse beloning, speeltijd en boosters."
+      - ""
+      - "&#7D7893[<sc>klik – openen</sc>]"
+    players:
+      name: "{color!}Spelers"
+      lore:
+      - "&#CFCADFWat spelers mogen gebruiken,"
+      - "&#CFCADFde ranglijst en de geschiedenis."
+      - ""
+      - "&#7D7893[<sc>klik – openen</sc>]"
+    look:
+      name: "{color!}Stijl en teksten"
+      lore:
+      - "&#CFCADFCommandonamen, valuta, chat-"
+      - "&#CFCADFprefix, plugintitel en taal."
+      - ""
+      - "&#7D7893[<sc>klik – openen</sc>]"
+    sounds:
+      name: "{color!}Geluiden"
+      lore:
+      - "&#CFCADFHet geluid van elk event:"
+      - "&#CFCADFbetalingen, aankopen, klikken..."
+      - ""
+      - "&#7D7893[<sc>klik – openen</sc>]"
+    system:
+      name: "{color!}Systeem"
+      lore:
+      - "&#CFCADFUpdate-check, saldo's importeren,"
+      - "&#CFCADFopslag verhuizen, menu's resetten."
+      - ""
+      - "&#7D7893[<sc>klik – openen</sc>]"
+    adminlog:
+      name: "{color!}Admin-logboek"
+      lore:
+      - "&#CFCADFWie tokens gaf, afnam of instelde,"
+      - "&#CFCADFcodes maakte of instellingen wijzigde."
+      - ""
+      - "&#7D7893[<sc>klik – openen</sc>]"
+  pack:
+    auto:
+      name: "{color}Automatisch instellen"
+      lore:
+        - "&#CFCADFFlareCore zoekt zelf uit hoe het pakket"
+        - "&#CFCADFbij de spelers komt en stuurt het dan."
+        - ""
+        - "&#9A95B0<sc>nu</sc> &#F4F1FF{pack}"
+        - "&#7D7893[<sc>klik – instellen</sc>]"
+        - "&#7D7893[<sc>rechtsklik – hulp</sc>]"
+    mode-itemsadder: "in het pakket van ItemsAdder"
+    mode-nexo: "in het pakket van Nexo"
+    mode-shared: "kant-en-klare kopie op tmstudio.dev"
+    mode-self: "gegeven door deze server"
+    mode-upload: "geüpload naar tmstudio.dev"
+    mode-none: "komt niet bij de spelers"
+    mode-empty: "nog niets om te sturen"
+    mode-managed: "je eigen link"
+    mode-external: "het pakket van je server"
+    toggle:
+      name: "{color}Menu-skins"
+      lore:
+      - "&#CFCADFGetekende menu's van editor.tmstudio.dev:"
+      - "&#CFCADFeen afbeelding als achtergrond van een menu,"
+      - "&#CFCADFgeleverd via een resourcepack."
+      - "&#CFCADFSpelers zonder pack zien de gewone menu's."
+      - ""
+      - "&#9A95B0<sc>status</sc> &#F4F1FF{value}"
+      - "&#7D7893[<sc>klik – wisselen</sc>]"
+    core:
+      name: "{color}FlareCore"
+      lore:
+      - "&#CFCADFDe gratis plugin die het pack stuurt"
+      - "&#CFCADFen de afbeeldingen op de menu's zet."
+      - ""
+      - "&#9A95B0<sc>flarecore</sc> {core}"
+    help-hint:
+    - "&#7D7893[<sc>klik – wat ontbreekt</sc>]"
+    state:
+      name: "{color}Resourcepack"
+      lore:
+      - "&#CFCADFHoe het pack bij de spelers komt."
+      - ""
+      - "&#9A95B0<sc>pack</sc> {pack}"
+      - "&#7D7893[<sc>klik – wat ontbreekt</sc>]"
+    you:
+      name: "{color}Wat jij ziet"
+      lore:
+      - "&#CFCADFJouw menu's nu: om getekende en"
+      - "&#CFCADFgewone menu's te vergelijken."
+      - ""
+      - "&#9A95B0<sc>jij ziet</sc> {you}"
+      - "&#7D7893[<sc>klik – getekend / gewoon</sc>]"
+    menus:
+      name: "{color}Menu's met skin"
+      lore:
+      - "&#CFCADFMenu's met een afbeelding als achtergrond."
+      - "&#CFCADFOpen er een om de skin te wijzigen."
+      - ""
+      - "&#9A95B0<sc>menu's met skin</sc> &#F4F1FF{count}"
+      - "&#7D7893[<sc>klik – openen</sc>]"
+    guide:
+      name: "{color}Gids en editor"
+      lore:
+      - "&#CFCADFHoe je een menu tekent en het"
+      - "&#CFCADFpack stuurt, stap voor stap."
+      - ""
+      - "&#7D7893[<sc>klik – links in de chat</sc>]"
+  web:
+    name: "{color}Web-editor"
+    lore:
+    - "&#CFCADFBewerk menu's en winkels in de"
+    - "&#CFCADFbrowser, op editor.tmstudio.dev."
+    - ""
+    - "&#7D7893[<sc>klik – link ophalen</sc>]"
+  page-names:
+    p1: "Opties"
+    p2: "Regels"
+    p3: "Stijl"
+    p4: "Geluid"
+extras:
+  title: "<sc>Beloningen en extra's</sc>"
+  webhook-set: "&#3DDC97ingesteld"
+  webhook-missing: "&#FF6B8Bontbreekt (config.yml discord.webhook-url)"
+  daily:
+    name: "{color}Dagelijkse beloning"
+    lore:
+    - "&#CFCADF/tokens daily, meer voor elke"
+    - "&#CFCADFdag op rij (&#F4F1FF{days} &#CFCADFdagen)."
+    - ""
+    - "&#9A95B0<sc>status</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik – wisselen</sc>]"
+  playtime:
+    name: "{color}Tokens voor speeltijd"
+    lore:
+    - "&#CFCADF&#F4F1FF{amount} &#CFCADFtokens elke &#F4F1FF{minutes} &#CFCADFminuten"
+    - "&#CFCADFonline (AFK-spelers krijgen niets)."
+    - ""
+    - "&#9A95B0<sc>status</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>linksklik – wisselen</sc>]"
+    - "&#7D7893[<sc>rechtsklik – minuten</sc>]"
+  exchange:
+    name: "{color}Tokens ruilen"
+    lore:
+    - "&#CFCADF/tokens exchange: geld <-> tokens."
+    - "&#9A95B0<sc>kopen</sc> &#F4F1FF{buy} &#CFCADF· verkopen: &#F4F1FF{sell}"
+    - ""
+    - "&#9A95B0<sc>status</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>linksklik – wisselen</sc>]"
+    - "&#7D7893[<sc>rechtsklik – koopprijs</sc>]"
+  paytoggle:
+    name: "{color}Betalingen weigeren"
+    lore:
+    - "&#CFCADFSpelers kunnen inkomende betalingen"
+    - "&#CFCADFuitzetten met /tokens paytoggle."
+    - ""
+    - "&#9A95B0<sc>status</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik – wisselen</sc>]"
+  boosters:
+    name: "{color}Boosters"
+    lore:
+    - "&#CFCADFVermenigvuldig drops, dagelijkse en"
+    - "&#CFCADFspeeltijdtokens voor een tijdje."
+    - "&#9A95B0<sc>nu voor iedereen</sc> &#F4F1FF{active}"
+    - ""
+    - "&#9A95B0<sc>status</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>linksklik – wisselen</sc>]"
+    - "&#7D7893[<sc>rechtsklik – start / stop</sc>]"
+  bossbar:
+    name: "{color}Booster-bossbar"
+    lore:
+    - "&#CFCADFToont de actieve booster en"
+    - "&#CFCADFde resterende tijd (1.9+). Kleur: &#F4F1FF{color}"
+    - ""
+    - "&#9A95B0<sc>status</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik – wisselen</sc>]"
+  discord:
+    name: "{color}Discord-berichten"
+    lore:
+    - "&#CFCADFUitverkopen, boosters en aankopen"
+    - "&#CFCADFvanaf &#F4F1FF{min} &#CFCADFtokens in Discord."
+    - "&#9A95B0<sc>webhook</sc> &#F4F1FF{webhook}"
+    - ""
+    - "&#9A95B0<sc>status</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>linksklik – wisselen</sc>]"
+    - "&#7D7893[<sc>rechtsklik – aankoopgrens</sc>]"
+
+access:
+  title: "<sc>Toegang voor spelers</sc>"
+  menu:
+    name: "{color}/tokens menu"
+    lore:
+    - "&#CFCADFHet tokensmenu."
+    - ""
+    - "&#9A95B0<sc>status</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik – wisselen</sc>]"
+  shop:
+    name: "{color}Winkels"
+    lore:
+    - "&#CFCADF/tokens shop, /tokenshop en"
+    - "&#CFCADFde commando's van de winkels."
+    - ""
+    - "&#9A95B0<sc>status</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik – wisselen</sc>]"
+  top:
+    name: "{color}Topspelers"
+    lore:
+    - "&#CFCADF/tokens top en het topmenu."
+    - ""
+    - "&#9A95B0<sc>status</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik – wisselen</sc>]"
+  history:
+    name: "{color}Eigen geschiedenis"
+    lore:
+    - "&#CFCADF/tokens history."
+    - ""
+    - "&#9A95B0<sc>status</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik – wisselen</sc>]"
+  pay:
+    name: "{color}Betalingen"
+    lore:
+    - "&#CFCADF/tokens pay."
+    - ""
+    - "&#9A95B0<sc>status</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik – wisselen</sc>]"
+  withdraw:
+    name: "{color}Cheques"
+    lore:
+    - "&#CFCADF/tokens withdraw."
+    - ""
+    - "&#9A95B0<sc>status</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik – wisselen</sc>]"
+language:
+  title: "<sc>Taal</sc>"
+  help:
+    name: "{color}Chattaal"
+    lore:
+    - "&#CFCADFWijzigt de chatberichten van de plugin."
+    - "&#CFCADFMenuteksten pas je aan in menus/ en shops/."
+    - ""
+    - "&#9A95B0<sc>huidig</sc> &#F4F1FF{value}"
+  entry:
+    name: "{color}{name}"
+    lore:
+    - "&#9A95B0<sc>bestand</sc> &#F4F1FFlang/{code}.yml"
+    - ""
+    - "&#7D7893[<sc>klik – gebruiken</sc>]"
+    current:
+    - "&#9A95B0<sc>bestand</sc> &#F4F1FFlang/{code}.yml"
+    - ""
+    - "&#3DDC97✔ &#3DDC97<sc>in gebruik</sc>"
+menus:
+  title: "<sc>Menus en winkels</sc>"
+  help:
+    name: "{color}Hoe het werkt"
+    lore:
+    - "&#9A95B0<sc>boven</sc> &#F4F1FFde menu's van de plugin."
+    - "&#9A95B0<sc>onder</sc> &#F4F1FFjouw winkels (shops/*.yml)."
+    - ""
+    - "&#7D7893[<sc>linksklik – bewerken met slepen</sc>]"
+    - "&#7D7893[<sc>rechtsklik – openen als speler</sc>]"
+  builtin:
+    name: "{color}{menu}"
+    lore:
+    - "&#CFCADF{description}"
+    - "&#9A95B0<sc>status</sc> &#F4F1FF{state}"
+    - ""
+    - "&#7D7893[<sc>linksklik – bewerken</sc>]"
+    - "&#7D7893[<sc>rechtsklik – openen</sc>]"
+  shop:
+    name: "{color}{menu}"
+    lore:
+    - "&#9A95B0<sc>items</sc> &#F4F1FF{items} &#7D7893· &#9A95B0<sc>producten</sc> &#F4F1FF{products}"
+    - "&#9A95B0<sc>commando's</sc> &#F4F1FF{commands}"
+    - "&#9A95B0<sc>status</sc> &#F4F1FF{state}"
+    - ""
+    - "&#7D7893[<sc>linksklik – bewerken</sc>]"
+    - "&#7D7893[<sc>rechtsklik – openen</sc>]"
+  new:
+    name: "{color}+ Nieuw menu"
+    lore:
+    - "&#CFCADFEen nieuwe lege winkel of categorie."
+    - ""
+    - "&#7D7893[<sc>klik – en typ de naam</sc>]"
+  descriptions:
+    tokens: "/tokens menu: saldo, winkel, top, history"
+    top: "Spelers met de meeste tokens"
+    history: "Verdiende en uitgegeven tokens"
+    confirm: "Opent vóór een aankoop"
+    quests: "Missies die tokens opleveren"
+editor:
+  title: "<sc>Bewerken</sc> &#8C8C8C({menu})"
+  page: "&#8C8C8C· <sc>pagina</sc> {page}/{pages}"
+  example:
+  - "&#7D7893Voorbeeldwaarden: de echte worden"
+  - "&#7D7893ingevuld als spelers het openen."
+  admin-only-tag:
+  - "&#FF6B8B● alleen admins"
+  actions-tag:
+  - "&#7D7893» {actions}"
+  more-tag:
+  - "&#7D7893+{count} meer item(s) in dit slot"
+  product-tag:
+  - "&#7D7893» prijs {price}"
+  list-slot:
+    name: "{color}Lijstslot #{number}"
+    lore:
+    - "&#CFCADFHier komen de items van de lijst."
+    - "&#CFCADFVerplaats het, of haal het weg om het slot te verwijderen."
+  product-slot:
+    name: "{color}Product dat wordt gekocht"
+    lore:
+    - "&#CFCADFHet product van de aankoop"
+    - "&#CFCADFwordt hier getoond."
+  # the tools that sit in your inventory while you edit a menu in game (/tokens editor)
+  tools:
+    selected: "&#B388FFGereedschap: &#F4F1FF{tool} &#7D7893· klik op een slot van het menu"
+    click-an-item: "&#FF6B8BKlik op een item van het menu."
+    not-here: "&#FF6B8BDit gereedschap werkt niet op dit item."
+    copied: "&#3DDC97Gekopieerd. &#CFCADFKlik de slots waar het heen moet (rechterklik = ander kopiëren)."
+    nothing-to-undo: "&#CFCADFNiets om ongedaan te maken."
+    undone: "&#3DDC97Ongedaan gemaakt. &#7D7893(nog {count})"
+    rows-now: "&#3DDC97Het menu heeft nu {rows} rijen."
+    rows-max: "&#CFCADFEen menu heeft hoogstens 6 rijen."
+    rows-min: "&#CFCADFEen menu heeft minstens 1 rij."
+    amount-now: "&#3DDC97Aantal: {amount}"
+    glow-on: "&#3DDC97Het glimt nu."
+    glow-off: "&#CFCADFHet glimt niet meer."
+    admin-only-on: "&#3DDC97Nu zien alleen admins het."
+    admin-only-off: "&#CFCADFNu ziet iedereen het."
+    move:
+      name: "{color}Verplaatsen"
+      lore:
+      - "&#CFCADFPak items van het menu en"
+      - "&#CFCADFzet ze waar je wilt."
+      - ""
+      - "&#7D7893[<sc>klik – gebruiken</sc>]"
+    copy:
+      name: "{color}Kopiëren"
+      lore:
+      - "&#CFCADFKlik erop, dan op de plek"
+      - "&#CFCADFwaar de kopie komt."
+      - ""
+      - "&#7D7893[<sc>klik – kopiëren</sc>]"
+    delete:
+      name: "&#FF6B8BVerwijderen"
+      lore:
+      - "&#CFCADFHaalt het uit het menu."
+      - "&#CFCADFOngedaan maken zet het terug."
+      - ""
+      - "&#7D7893[<sc>klik – verwijderen</sc>]"
+    undo:
+      name: "{color}Ongedaan maken"
+      lore:
+      - "&#CFCADFGaat één wijziging terug."
+      - "&#7D7893{count} wijziging(en) terug te draaien."
+      - ""
+      - "&#7D7893[<sc>klik – ongedaan maken</sc>]"
+    preview:
+      name: "{color}Voorbeeld"
+      lore:
+      - "&#CFCADFOpent het menu zoals spelers het zien."
+      - "&#CFCADFSluit het om hier terug te komen."
+      - ""
+      - "&#7D7893[<sc>klik – voorbeeld</sc>]"
+    rows:
+      name: "{color}Rijen: {rows}"
+      lore:
+      - "&#CFCADFHoe hoog het menu is."
+      - ""
+      - "&#7D7893[<sc>linkerklik – een meer</sc>]"
+      - "&#7D7893[<sc>rechterklik – een minder</sc>]"
+    page:
+      name: "{color}Pagina {page}/{pages}"
+      lore:
+      - ""
+      - "&#7D7893[<sc>linkerklik – volgende pagina</sc>]"
+      - "&#7D7893[<sc>rechterklik – vorige pagina</sc>]"
+    help:
+      name: "{color}Zo werkt het"
+      lore:
+      - "&#CFCADFLinksklik: pak een item en verplaats het."
+      - "&#CFCADFRechtsklik op een item: wijzig het hieronder."
+      - "&#CFCADFRechtsklik op een lege plek: voeg iets toe."
+      - ""
+      - "&#CFCADFJe eigen items worden veilig bewaard en"
+      - "&#CFCADFkomen terug als je de editor sluit."
+    exit:
+      name: "&#3DDC97&lOpslaan en sluiten"
+      lore:
+      - "&#CFCADFSluit de editor van &#F4F1FF{menu}&#CFCADF."
+      - "&#CFCADFJe items komen terug."
+      - ""
+      - "&#7D7893[<sc>klik – sluiten</sc>]"
+    tab-add:
+      name: "{color}Toevoegen"
+      lore:
+      - "&#CFCADFKnoppen: sluiten, terug, pagina's,"
+      - "&#CFCADFandere menu's, commando's, teksten."
+      - ""
+      - "&#7D7893[<sc>klik – tonen</sc>]"
+    tab-edit:
+      name: "{color}Bewerken"
+      lore:
+      - "&#CFCADFNaam, beschrijving, materiaal,"
+      - "&#CFCADFaantal, glans, acties, prijs."
+      - ""
+      - "&#7D7893[<sc>klik – tonen</sc>]"
+    tab-fill:
+      name: "{color}Kleuren"
+      lore:
+      - "&#CFCADFGlazen panelen, vul de lege slots"
+      - "&#CFCADFof alleen de rand."
+      - ""
+      - "&#7D7893[<sc>klik – tonen</sc>]"
+    tab-items:
+      name: "{color}Mijn items"
+      lore:
+      - "&#CFCADFJe eigen items: zet een kopie in"
+      - "&#CFCADFhet menu of verkoop ze in de winkel."
+      - ""
+      - "&#7D7893[<sc>klik – tonen</sc>]"
+    items-previous:
+      name: "{color}← Mijn items {page}/{pages}"
+      lore: []
+    items-next:
+      name: "{color}Mijn items {page}/{pages} →"
+      lore: []
+    items-empty:
+      name: "&#CFCADFJe inventaris is leeg"
+      lore:
+      - "&#7D7893Sluit de editor, pak de items die"
+      - "&#7D7893je wilt gebruiken en open hem weer."
+    item:
+      lore:
+      - ""
+      - "&#7D7893[<sc>klik – kopie hier</sc>]"
+      - "&#7D7893[<sc>shift + klik – hier verkopen</sc>]"
+      lore-menu:
+      - ""
+      - "&#7D7893[<sc>klik – kopie hier</sc>]"
+    add-close:
+      name: "{color}Sluitknop"
+      lore:
+      - "&#CFCADFSluit het menu."
+      - ""
+      - "&#7D7893[<sc>klik – hier neerzetten</sc>]"
+    add-back:
+      name: "{color}Terugknop"
+      lore:
+      - "&#CFCADFGaat naar het menu dat eerder open was."
+      - ""
+      - "&#7D7893[<sc>klik – hier neerzetten</sc>]"
+    add-previous:
+      name: "{color}Knop vorige pagina"
+      item: "&#F4F1FF&l← Vorige pagina"
+      lore:
+      - ""
+      - "&#7D7893[<sc>klik – hier neerzetten</sc>]"
+    add-next:
+      name: "{color}Knop volgende pagina"
+      item: "&#F4F1FF&lVolgende pagina →"
+      lore:
+      - ""
+      - "&#7D7893[<sc>klik – hier neerzetten</sc>]"
+    add-link:
+      name: "{color}Knop naar een ander menu"
+      lore:
+      - "&#CFCADFOpent een winkel of een menu."
+      - ""
+      - "&#7D7893[<sc>klik – hier neerzetten</sc>]"
+    add-command:
+      name: "{color}Commandoknop"
+      item-lore:
+      - "&#7D7893[<sc>klik</sc>]"
+      lore:
+      - "&#CFCADFDe speler voert een commando uit"
+      - "&#CFCADF(je typt het in de chat)."
+      - ""
+      - "&#7D7893[<sc>klik – hier neerzetten</sc>]"
+    add-message:
+      name: "{color}Berichtknop"
+      item: "&#F4F1FF&lInfo"
+      lore:
+      - "&#CFCADFStuurt een bericht in de chat"
+      - "&#CFCADF(je typt het in de chat)."
+      - ""
+      - "&#7D7893[<sc>klik – hier neerzetten</sc>]"
+    add-head:
+      name: "{color}Spelershoofd met saldo"
+      lore:
+      - "&#CFCADFHet hoofd van wie het menu opent."
+      - ""
+      - "&#7D7893[<sc>klik – hier neerzetten</sc>]"
+    add-text:
+      name: "{color}Tekst"
+      lore:
+      - "&#CFCADFEen bord met woorden, er gebeurt"
+      - "&#CFCADFniets bij een klik (je typt het in de chat)."
+      - ""
+      - "&#7D7893[<sc>klik – hier neerzetten</sc>]"
+    add-element:
+      name: "{color}{element}"
+      lore:
+      - "&#CFCADFEen deel van dit menu."
+      - ""
+      - "&#7D7893[<sc>klik – hier neerzetten</sc>]"
+    edit-name:
+      name: "{color}Naam"
+      lore:
+      - "&#CFCADFTyp een nieuwe naam in de chat."
+      - ""
+      - "&#7D7893[<sc>klik – wijzigen</sc>]"
+    edit-lore:
+      name: "{color}Beschrijving"
+      lore:
+      - "&#CFCADFTyp de regels in de chat."
+      - ""
+      - "&#7D7893[<sc>klik – wijzigen</sc>]"
+    edit-material:
+      name: "{color}Materiaal"
+      lore:
+      - "&#CFCADFTyp een materiaal in de chat"
+      - "&#CFCADF(DIAMOND, head:Notch...)."
+      - ""
+      - "&#7D7893[<sc>klik – wijzigen</sc>]"
+    edit-amount:
+      name: "{color}Aantal"
+      lore:
+      - "&#7D7893[<sc>linkerklik – een meer</sc>]"
+      - "&#7D7893[<sc>rechterklik – een minder</sc>]"
+      - "&#7D7893[<sc>shift – tien tegelijk</sc>]"
+    edit-glow:
+      name: "{color}Glans"
+      lore:
+      - "&#CFCADFZet de glans aan of uit."
+      - ""
+      - "&#7D7893[<sc>klik – wisselen</sc>]"
+    edit-admin:
+      name: "{color}Alleen admins"
+      lore:
+      - "&#CFCADFAlleen admins zien het item."
+      - ""
+      - "&#7D7893[<sc>klik – wisselen</sc>]"
+    edit-actions:
+      name: "{color}Acties"
+      lore:
+      - "&#CFCADFVoegt toe wat er bij een klik gebeurt,"
+      - "&#CFCADFbijvoorbeeld [console] say hoi."
+      - ""
+      - "&#7D7893[<sc>klik – wijzigen</sc>]"
+    edit-sell:
+      name: "&#3DDC97Prijs"
+      lore:
+      - "&#CFCADFMaakt van het item een product, of"
+      - "&#CFCADFopent de instellingen van een product."
+      - ""
+      - "&#7D7893[<sc>klik – wijzigen</sc>]"
+    fill-color:
+      name: "{color}Glazen paneel"
+      lore:
+      - "&#7D7893[<sc>klik – deze kleur kiezen</sc>]"
+    fill-empty:
+      name: "{color}Lege slots vullen"
+      lore:
+      - "&#CFCADFMet de laatst gekozen kleur."
+      - ""
+      - "&#7D7893[<sc>klik – vullen</sc>]"
+    fill-border:
+      name: "{color}Rand"
+      lore:
+      - "&#CFCADFVult de lege slots van de rand"
+      - "&#CFCADFmet de laatst gekozen kleur."
+      - ""
+      - "&#7D7893[<sc>klik – vullen</sc>]"
+    fill-clear:
+      name: "&#FF6B8BGlas weghalen"
+      lore:
+      - "&#CFCADFHaalt elk glazen paneel"
+      - "&#CFCADFzonder naam weg."
+      - ""
+      - "&#7D7893[<sc>klik – weghalen</sc>]"
+    start:
+      name: "{color}Rechtsklik op een plek van het menu"
+      lore:
+      - "&#CFCADFEen item: wijzigen, kopiëren of verwijderen."
+      - "&#CFCADFEen lege plek: een knop, tekst, glas"
+      - "&#CFCADFof een van je items toevoegen."
+      - ""
+      - "&#CFCADFHieronder: glas voor het hele menu."
+    slot-header:
+      name: "{color}Lege plek {slot}"
+      lore:
+      - "&#CFCADFKies hieronder wat hier komt."
+      - ""
+      - "&#7D7893[<sc>klik – deselecteren</sc>]"
+    item-header:
+      lore:
+      - "&#3DDC97Gekozen · plek {slot}"
+      - "&#7D7893[<sc>klik – deselecteren</sc>]"
+      - ""
+    part-info:
+      name: "{color}Deel van dit menu"
+      lore:
+      - "&#CFCADFKan verplaatst, gekopieerd of verwijderd worden."
+      - "&#CFCADFDe teksten staan in het menubestand."
+    view-items:
+      name: "{color}Mijn items"
+      lore:
+      - "&#CFCADFEen kopie van een van je items."
+      - ""
+      - "&#7D7893[<sc>klik – tonen</sc>]"
+    view-parts:
+      name: "{color}Delen van dit menu ({count})"
+      lore:
+      - "&#CFCADFZet een verwijderd deel terug."
+      - ""
+      - "&#7D7893[<sc>klik – tonen</sc>]"
+    view-back:
+      name: "&#FF6B8B← Terug"
+      lore: []
+    add-glass:
+      name: "{color}Glazen paneel"
+      lore:
+      - "&#CFCADFIn de laatst gekozen kleur."
+      - ""
+      - "&#7D7893[<sc>klik – hier neerzetten</sc>]"
+      - "&#7D7893[<sc>rechtsklik – volgende kleur</sc>]"
+    unselected: "&#CFCADFNiets gekozen."
+    picked-slot: "&#F4F1FFPlek {slot} gekozen &#7D7893· kies hieronder wat hier komt"
+    picked-item: "&#F4F1FF{name} gekozen &#7D7893· kies hieronder wat je wijzigt"
+    copy-where: "&#CFCADFKlik op de plek waar de kopie komt."
+    deleted: "&#CFCADFVerwijderd. Ongedaan maken zet het terug."
+palette:
+  title: "<sc>Toevoegen aan slot {slot}</sc>"
+  page-previous:
+    name: "{color}← Vorige pagina"
+    lore:
+    - "&#CFCADFJe bewerkt pagina &#F4F1FF{page}&#CFCADF van &#F4F1FF{pages}&#CFCADF."
+    - ""
+    - "&#7D7893[<sc>klik – naar de vorige pagina</sc>]"
+  page-next:
+    name: "{color}Volgende pagina →"
+    lore:
+    - "&#CFCADFJe bewerkt pagina &#F4F1FF{page}&#CFCADF van &#F4F1FF{pages}&#CFCADF."
+    - ""
+    - "&#7D7893[<sc>klik – naar de volgende pagina</sc>]"
+  help:
+    name: "{color}Palet"
+    lore:
+    - "&#CFCADFKies wat je in het slot zet."
+    - "&#CFCADFItems uit je inventaris kun je ook"
+    - "&#CFCADFdirect in de editor slepen."
+  element:
+    lore:
+    - "&#CFCADFIn &#F4F1FF{amount} &#CFCADFslot(s)"
+    - ""
+    - "&#7D7893[<sc>klik – hier plaatsen</sc>]"
+  glass:
+    name: "{color}Glazen paneel"
+    lore:
+    - "&#7D7893[<sc>klik – hier plaatsen</sc>]"
+  link:
+    name: "{color}Knop naar een ander menu"
+    lore:
+    - "&#CFCADFOpent een winkel of een menu"
+    - "&#CFCADF([back] daar brengt je hier terug)."
+    - ""
+    - "&#7D7893[<sc>klik – openen</sc>]"
+  back-button:
+    name: "{color}Terugknop"
+    lore:
+    - "&#CFCADFGaat naar het vorige menu."
+    item: "&#F4F1FF&l← Terug"
+  close-button:
+    name: "{color}Sluitknop"
+    lore:
+    - "&#CFCADFSluit het menu."
+    item: "&#FF6B8B&lSluiten"
+  balance:
+    name: "{color}Saldohoofd"
+    lore:
+    - "&#CFCADFHet hoofd van de speler"
+    - "&#CFCADFmet zijn tokens."
+    item: "&#F4F1FF&l{player}"
+    item-lore:
+    - "&#9A95B0<sc>saldo</sc> &#B388FF{tokens_commas} tokens"
+  sell-hand:
+    name: "{color}+ Verkoop het item in je hand"
+    lore:
+    - "&#CFCADFPrecies dat item (enchantments,"
+    - "&#CFCADFnaam, alles)."
+    - ""
+    - "&#7D7893[<sc>klik – en typ de prijs</sc>]"
+picker:
+  title: "<sc>Knop naar welk menu?</sc>"
+  entry:
+    lore:
+    - "&#CFCADF{title}"
+    - ""
+    - "&#7D7893[<sc>klik – kiezen</sc>]"
+  button-lore:
+  - ""
+  - "&#7D7893[<sc>klik – openen</sc>]"
+product:
+  title: "<sc>Bewerken » {item}</sc>"
+  for-sale: "&#3DDC97te koop"
+  not-for-sale: "&#9A95B0niet te koop (alleen een knop)"
+  info:
+    name: "{color}{item}"
+    lore:
+    - "&#CFCADF{state}"
+    - "&#9A95B0<sc>naam</sc> &#F4F1FF{name}"
+  price:
+    name: "{color}Prijs"
+    lore:
+    - "&#CFCADFTokens die het kost."
+    - ""
+    - "&#9A95B0<sc>huidig</sc> &#B388FF{value}"
+    - "&#7D7893[<sc>linksklik – wijzigen</sc>]"
+    - "&#7D7893[<sc>rechtsklik – niet te koop</sc>]"
+  confirm:
+    name: "{color}Bevestigingsmenu"
+    lore:
+    - "&#CFCADFEr opent eerst een bevestigingsmenu."
+    - ""
+    - "&#9A95B0<sc>status</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik – wisselen</sc>]"
+  limit:
+    name: "{color}Limiet per speler"
+    lore:
+    - "&#CFCADFHoe vaak elke speler het mag kopen."
+    - ""
+    - "&#9A95B0<sc>huidig</sc> &#F4F1FF{value} &#7D7893· &#9A95B0<sc>reset</sc> &#F4F1FF{reset}"
+    - "&#7D7893[<sc>linksklik – wijzigen</sc>]"
+    - "&#7D7893[<sc>rechtsklik – resettijd</sc>]"
+  stock:
+    name: "{color}Voorraad"
+    lore:
+    - "&#CFCADFStuks voor de hele server"
+    - "&#CFCADF(alle servers met MySQL)."
+    - ""
+    - "&#9A95B0<sc>huidig</sc> &#F4F1FF{value} &#7D7893· &#9A95B0<sc>reset</sc> &#F4F1FF{reset}"
+    - "&#7D7893[<sc>linksklik – wijzigen</sc>]"
+    - "&#7D7893[<sc>rechtsklik – resettijd</sc>]"
+  permission:
+    name: "{color}Permissie om te kopen"
+    lore:
+    - ""
+    - "&#9A95B0<sc>huidig</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>linksklik – wijzigen</sc>]"
+    - "&#7D7893[<sc>rechtsklik – verwijderen</sc>]"
+  dynamic:
+    name: "{color}Variabele prijs"
+    lore:
+    - "&#CFCADFDe prijs verandert vanzelf:"
+    - "&#CFCADFdemand = duurder na aankoop, zakt dan weer"
+    - "&#CFCADFrandom = elk uur een nieuwe prijs"
+    - "&#CFCADFschedule = dagen en uren in het bestand."
+    - ""
+    - "&#9A95B0<sc>modus</sc> &#F4F1FF{value}"
+    - "&#9A95B0<sc>limieten</sc> &#F4F1FF{min}% &#7D7893– &#F4F1FF{max}%"
+    - "&#7D7893[<sc>linksklik – volgende modus</sc>]"
+    - "&#7D7893[<sc>rechtsklik – laagste en hoogste</sc>]"
+    - "&#7D7893[<sc>shift-klik – snelheid</sc>]"
+  sale:
+    name: "{color}In tijdelijke uitverkopen"
+    lore:
+    - "&#CFCADF/tokens sale verlaagt de prijs."
+    - ""
+    - "&#9A95B0<sc>status</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik – wisselen</sc>]"
+  admin-only:
+    name: "{color}Alleen admins"
+    lore:
+    - "&#CFCADFGewone spelers zien het niet."
+    - ""
+    - "&#9A95B0<sc>status</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik – wisselen</sc>]"
+  name:
+    name: "{color}Naam"
+    lore:
+    - "&#CFCADFKleuren en gradients werken."
+    - ""
+    - "&#9A95B0<sc>huidig</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik – wijzigen</sc>]"
+  commands:
+    name: "{color}Commando's"
+    lore:
+    - "&#CFCADFConsolecommando's bij aankoop."
+    - ""
+    - "&#9A95B0<sc>commando's</sc> &#F4F1FF{value}"
+    - "&#9A95B0<sc>laatste</sc> &#F4F1FF{last}"
+    - "&#7D7893[<sc>linksklik – toevoegen</sc>]"
+    - "&#7D7893[<sc>rechtsklik – laatste weg</sc>]"
+  give:
+    name: "{color}Gegeven items"
+    lore:
+    - ""
+    - "&#9A95B0<sc>items</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>linksklik – item in je hand toevoegen</sc>]"
+    - "&#7D7893[<sc>rechtsklik – laatste weg</sc>]"
+  delete:
+    name: "&#FF6B8BVerwijderen"
+    lore:
+    - "&#CFCADFHaalt het item uit het menu."
+    - ""
+    - "&#7D7893[<sc>shift-klik – verwijderen</sc>]"
+  resets:
+    never: "nooit"
+    daily: "elke dag"
+    weekly: "elke week"
+    monthly: "elke maand"
+sound-menu:
+  # settings, page 4: pick the sound of an event by ear ({event} and {where} can be used in the title too)
+  title: "<sc>Geluiden</sc> &#8C8C8C({page}/{pages})"
+  help:
+    name: "{color}{event}"
+    lore:
+    - "&#CFCADFKies het geluid van deze gebeurtenis."
+    - ""
+    - "&#9A95B0<sc>huidig</sc> &#F4F1FF{value}"
+    - ""
+    - "&#7D7893[<sc>linksklik – beluisteren</sc>]"
+    - "&#7D7893[<sc>rechtsklik – gebruiken</sc>]"
+  category:
+    name: "{color}{name}"
+    lore:
+    - "&#9A95B0<sc>geluiden</sc> &#F4F1FF{count}"
+    - ""
+    - "&#7D7893[<sc>klik – openen</sc>]"
+  categories:
+    suggested: "Aanbevolen"
+    entity: "Mobs en spelers"
+    block: "Blokken"
+    item: "Voorwerpen"
+    ui: "Interface"
+    ambient: "Omgeving"
+    music: "Muziek"
+    other: "Overig"
+  sound:
+    name: "&#B388FF{name}"
+    lore:
+    - "&#7D7893{key}"
+    used:
+    - "&#3DDC97✔ <sc>in gebruik</sc>"
+    - ""
+  none:
+    name: "&#FF6B8BGeen geluid"
+    lore:
+    - "&#CFCADFDeze gebeurtenis blijft stil."
+    - ""
+    - "&#7D7893[<sc>klik – gebruiken</sc>]"
+  type:
+    name: "{color}Naam typen"
+    lore:
+    - "&#CFCADFTyp de naam van een geluid in de chat."
+    - ""
+    - "&#7D7893[<sc>klik – typen</sc>]"
+
+import:
+  title: "<sc>Saldo importeren</sc>"
+  running: "Plugin gevonden"
+  files: "Gegevens gevonden, plugin uit"
+  missing: "Niet op deze server"
+  missing-message: "{plugin} staat niet op deze server: er is niets om te importeren."
+  info:
+    name: "{color}Zo werkt importeren"
+    lore:
+    - "&#CFCADFDe saldo's van een andere plugin vervangen"
+    - "&#CFCADFde saldo's hier, voor alle spelers."
+    - "&#CFCADFEr wordt niets in de andere plugin geschreven."
+  file:
+    name: "{color}Uit een bestand"
+    lore:
+    - "&#CFCADFElk .yml-bestand in plugins/ met"
+    - "&#CFCADFspelers en bedragen."
+    - ""
+    - "&#7D7893[<sc>klik – bestandsnaam typen</sc>]"
+  tokenmanager:
+    name: "{color}{plugin}"
+    lore:
+    - "&#CFCADFTokens van TokenManager, uit zijn"
+    - "&#CFCADFbestanden of zijn MySQL."
+    - ""
+    - "&#9A95B0<sc>status</sc> {value}"
+    - "&#7D7893[<sc>{hint}</sc>]"
+  playerpoints:
+    name: "{color}{plugin}"
+    lore:
+    - "&#CFCADFPunten van PlayerPoints."
+    - ""
+    - "&#9A95B0<sc>status</sc> {value}"
+    - "&#7D7893[<sc>{hint}</sc>]"
+  coinsengine:
+    name: "{color}{plugin}"
+    lore:
+    - "&#CFCADFDe valuta tokens, coins of gems"
+    - "&#CFCADFvan CoinsEngine."
+    - ""
+    - "&#9A95B0<sc>status</sc> {value}"
+    - "&#7D7893[<sc>{hint}</sc>]"
+  beasttokens:
+    name: "{color}{plugin}"
+    lore:
+    - "&#CFCADFTokens van BeastTokens, uit zijn"
+    - "&#CFCADFdatabase of bestanden."
+    - ""
+    - "&#9A95B0<sc>status</sc> {value}"
+    - "&#7D7893[<sc>{hint}</sc>]"
+  tokenenchant:
+    name: "{color}{plugin}"
+    lore:
+    - "&#CFCADFTokens van TokenEnchant."
+    - ""
+    - "&#9A95B0<sc>status</sc> {value}"
+    - "&#7D7893[<sc>{hint}</sc>]"
+  gemseconomy:
+    name: "{color}{plugin}"
+    lore:
+    - "&#CFCADFGems van GemsEconomy."
+    - ""
+    - "&#9A95B0<sc>status</sc> {value}"
+    - "&#7D7893[<sc>{hint}</sc>]"
+  hint-ok: "klik – lezen, dan bevestigen"
+  hint-no: "niet op deze server"
+
+economy:
+  title: "<sc>Economie vandaag</sc>"
+  today: "vandaag"
+  week: "deze week"
+  info:
+    name: "{color!}Verdiend {period}"
+    lore:
+    - "&#CFCADFTokens die de server aan de"
+    - "&#CFCADFspelers gaf: drops, speeltijd, quests, stemmen..."
+    - "&#CFCADFAankopen, betalingen en admin-commando's"
+    - "&#CFCADFzijn geen inkomsten."
+    - ""
+    - "&#9A95B0<sc>verdiend</sc> &#F4F1FF{total} tokens"
+    - "&#9A95B0<sc>spelers</sc> &#F4F1FF{players}"
+    - "&#9A95B0<sc>vreemd</sc> &#F4F1FF{strange}"
+  player:
+    name: "{color}#{place} {player}"
+    lore:
+    - ""
+    - "&#9A95B0<sc>verdiend</sc> &#F4F1FF{amount} tokens"
+    - "&#7D7893[<sc>klik – geschiedenis</sc>]"
+  player-odd:
+    name: "&#FF6B6B#{place} {player} ⚠"
+    lore:
+    - ""
+    - "&#CFCADFVeel meer dan de anderen: bekijk"
+    - "&#CFCADFzijn geschiedenis."
+    - ""
+    - "&#9A95B0<sc>verdiend</sc> &#FF6B6B{amount} tokens"
+    - "&#7D7893[<sc>klik – geschiedenis</sc>]"
+  empty:
+    name: "{color}Nog niets verdiend"
+    lore: []
+  show-week:
+    name: "{color}Deze week"
+    lore:
+    - "&#7D7893[<sc>klik – wisselen</sc>]"
+  show-today:
+    name: "{color}Vandaag"
+    lore:
+    - "&#7D7893[<sc>klik – wisselen</sc>]"
+need:
+  pack-lang: "&#FFB86B⚠ &#CFCADFHeeft de resourcepack nodig (het taalbestand)"
+  version: "&#FF6B6B✖ &#CFCADFVereist Minecraft &f{version}+ &#9A95B0(deze server: {server})"
+  paper: "&#FF6B6B✖ &#CFCADFVereist Paper &f{version}+ &#9A95B0(deze server: {software} {server})"
+  pack: "&#FFB86B⚠ &#CFCADFHeeft de plaatjes in je resourcepack nodig"
+  fallback-toast:
+  - "&#9A95B0Tot dan: de tekst in de actionbar."
+  fallback-display:
+  - "&#9A95B0Tot dan: zwevende regels, zonder kader."
+  fallback-tooltip:
+  - "&#9A95B0Tot dan: de gewone tooltip."
+  fallback-mannequin:
+  - "&#9A95B0Tot dan: armor stands met het hoofd."
+  fallback-dialog:
+  - "&#9A95B0Tot dan: kistmenu's en chatcommando's."
+undo-confirm:
+  title: "<sc>deze regel ongedaan maken?</sc>"
+  item:
+    name: "&f{line}"
+    lore:
+    - "&#9A95B0<sc>speler</sc> &#F4F1FF{target}"
+    - "&#9A95B0<sc>datum</sc> &#F4F1FF{date}"
+    - ""
+    - "&#CFCADFEen betaling wordt voor beide spelers ongedaan gemaakt."
+    - "&#FF6B6BEen regel kan maar een keer ongedaan gemaakt worden."
+  confirm:
+    name: "<gradient:#FF6B6B:#FF8A65><bold>ONGEDAAN</bold></gradient>"
+    lore:
+    - "&#CFCADFGeeft deze tokens terug of neemt ze terug."
+    - ""
+    - "&#7D7893[<sc>klik – ongedaan maken</sc>]"
+  cancel:
+    name: "<gradient:#3DDC97:#7EE787><bold>HOUDEN</bold></gradient>"
+    lore:
+    - "&#CFCADFEr verandert niets. Terug naar de geschiedenis."
+    - ""
+    - "&#7D7893[<sc>klik – terug</sc>]"
+
+# ---- generated: settings options
+opt-common:
+  all: "Allemaal"
+  status: "status"
+  current: "huidig"
+  hidden: "verborgen"
+  lines: "{n} regels"
+  restart: "&#FFB86B⟳ &#CFCADFWordt na een herstart toegepast"
+  click-toggle: "klik – wisselen"
+  click-change: "klik – aanpassen"
+  right-reset: "rechtsklik – standaard"
+  click-next: "klik – volgende"
+  right-previous: "rechtsklik – vorige"
+  click-open: "klik – openen"
+  click-do: "klik – uitvoeren"
+  hint-number: "een heel getal van {min} tot {max}"
+  hint-percent: "een procent van 0 tot 100, bijv. 1.5"
+  hint-decimal: "een getal, decimalen met een punt, bijv. 1.5"
+  hint-list: "woorden met een spatie ertussen, - voor niets"
+  hint-lines: "regels met | ertussen, - voor niets"
+  hint-text: "de nieuwe tekst, - voor leeg"
+  line: "{n} regel"
+  day: "Dag {n}"
+  toasts-off: "&#FFB86B⚠ &#CFCADFToasts staan uit: zet ze aan bij Toasts"
+  hint-color: "een kleur zoals #FFC83D"
+  hint-color-list: "kleuren met een spatie ertussen: #FFC83D #E4E4EE"
+  hint-item: "een item zoals DIAMOND"
+  hint-item-list: "items met een spatie ertussen: DIAMOND GOLD_INGOT"
+  hint-date: "een dag zoals 2026-12-31"
+  hint-duration: "een tijd zoals 30d, 2w of 12h"
+  hint-or-none: ", - voor niets"
+  gone:
+    name: "{color}Niet gevonden"
+    lore:
+    - "&#CFCADFDit menu bestaat niet meer."
+  unit:
+    quests: "{n} missies"
+    tokens: "{n} tokens"
+    seconds: "{n} s"
+    minutes: "{n} min"
+    days: "{n} dagen"
+    ticks: "{n} ticks"
+    ms: "{n} ms"
+    pixels: "{n} px"
+    percent: "{n}%"
+    places: "{n} plaatsen"
+    times: "{n}x"
+    blocks: "{n} blokken"
+    xp: "{n} xp"
+    money: "{n} geld"
+    votes: "{n} stemmen"
+    tickets: "{n} loten"
+    players: "{n} spelers"
+    players-one: "{n} speler"
+    seasons: "{n} seizoenen"
+    tokens-one: "{n} token"
+  choice:
+    "auto": "Automatisch"
+    "none": "Geen"
+    "space": "Spatie"
+    "before": "Ervoor"
+    "after": "Erna"
+    "true": "Altijd"
+    "false": "Nooit"
+    "strict": "Streng"
+    "simple": "Simpel"
+    "actionbar": "Actionbar"
+    "chat": "Chat"
+    "length": "Na een tijd"
+    "weekly": "Deze week"
+    "monthly": "Deze maand"
+    "date": "Op een dag"
+    "earned": "Verdiend"
+    "balance": "Saldo"
+    "balances": "Terug naar begin"
+    "percent": "Een deel houden"
+    "task": "Taak"
+    "goal": "Doel"
+    "challenge": "Uitdaging"
+    "columns": "Kolommen"
+    "lines": "Regels"
+    "fixed": "Vast"
+    "vertical": "Verticaal"
+    "center": "Kijkt altijd"
+    "full": "Volledig"
+    "short": "Kort"
+    "slider": "Schuif"
+    "box": "Kader"
+    "hide": "Verbergen"
+    "steve": "Standaard skin"
+    "armor-stand": "Armor stand"
+    "daily": "Vandaag"
+    "season": "Seizoen"
+    "yesterday": "Gisteren"
+    "last-week": "Vorige week"
+    "last-month": "Vorige maand"
+    "yearly": "Dit jaar"
+    "last-year": "Vorig jaar"
+    "alltime": "Aller tijden"
+    "always": "Altijd"
+opt:
+  "quests":
+    name: "Missies"
+    info:
+    - "Dagelijkse, wekelijkse en seizoens-"
+    - "missies die tokens geven (/tokens quests)."
+  "q-rotation-daily":
+    name: "Dagelijkse missies tegelijk"
+    info:
+    - "Hoeveel dagelijkse missies elke dag"
+    - "actief zijn, willekeurig gekozen."
+  "q-rotation-weekly":
+    name: "Wekelijkse missies tegelijk"
+    info:
+    - "Hoeveel wekelijkse missies elke week"
+    - "actief zijn, willekeurig gekozen."
+  "q-rotation-monthly":
+    name: "Maandelijkse missies tegelijk"
+    info:
+    - "Hoeveel maandelijkse missies elke"
+    - "maand actief zijn, willekeurig gekozen."
+  "quest-list":
+    name: "Alle missies"
+    info:
+    - "Elke missie: open er een om hem aan"
+    - "te passen, of maak een nieuwe."
+  "q-new":
+    name: "Nieuwe missie"
+    info:
+    - "Vraagt een korte id (letters, cijfers,"
+    - "- en _) en maakt de missie."
+  "q-one":
+    name: "Missie"
+    info:
+    - "Wat spelers moeten doen, hoe vaak"
+    - "en wat ze krijgen."
+  "q-name":
+    name: "Naam"
+    info:
+    - "Getoond in het menu en in de chat."
+  "q-description":
+    name: "Beschrijving"
+    info:
+    - "Regels onder de naam."
+  "q-icon":
+    name: "Icoon"
+    info:
+    - "Een item (DIAMOND_SWORD), head:Naam"
+    - "of texture:<waarde>."
+  "q-type":
+    name: "Wat te doen"
+    info:
+    - "Doden, breken, plaatsen, vissen,"
+    - "craften, spelen, stemmen, verdienen..."
+    choice:
+      kill: "Mobs doden"
+      break: "Blokken breken"
+      place: "Blokken plaatsen"
+      fish: "Vissen"
+      craft: "Items craften"
+      play: "Spelen (minuten)"
+      vote: "Stemmen"
+      earn: "Tokens verdienen"
+      spend: "Tokens uitgeven"
+      buy: "Kopen in een winkel"
+      login: "De server joinen"
+      chat: "In de chat schrijven"
+      command: "Een commando gebruiken"
+  "q-targets":
+    name: "Doelen"
+    info:
+    - "Welke mobs, blokken of items tellen"
+    - "(ZOMBIE STONE). - = alles."
+  "q-amount":
+    name: "Hoe vaak"
+    info:
+    - "Zo vaak moet het gebeuren."
+  "q-cycle":
+    name: "Herhaalt"
+    info:
+    - "Wanneer hij opnieuw begint."
+    choice:
+      daily: "Elke dag"
+      weekly: "Elke week"
+      monthly: "Elke maand"
+      season: "Elk seizoen"
+      once: "Maar één keer"
+  "q-tokens":
+    name: "Tokens"
+    info:
+    - "Tokens die hij geeft."
+  "q-commands":
+    name: "Commando's"
+    info:
+    - "Consolecommando's als hij klaar is."
+    - "{player} {quest} {tokens}"
+  "q-message":
+    name: "Bericht"
+    info:
+    - "Chatbericht als hij klaar is."
+    - "Leeg = het standaardbericht."
+  "q-claim":
+    name: "Beloning"
+    info:
+    - "Meteen uitbetaald, of met een"
+    - "klik in het menu opgehaald."
+    choice:
+      auto: "Meteen uitbetaald"
+      click: "Klik om op te halen"
+  "q-worlds":
+    name: "Werelden"
+    info:
+    - "Alleen in deze werelden."
+    - "- = overal."
+  "q-permission":
+    name: "Permissie"
+    info:
+    - "Alleen spelers met deze permissie"
+    - "zien hem. Leeg = iedereen."
+  "q-delete":
+    name: "Missie verwijderen"
+    info:
+    - "Spelers verliezen hun voortgang."
+  "drops":
+    name: "Tokens van mobs"
+    info:
+    - "Tokens voor mobs doden, mijnen,"
+    - "boeren en vissen (drops.yml)."
+  "drop-mobs":
+    name: "Mobs"
+    info:
+    - "Welke mobs tokens geven, hoe"
+    - "vaak en hoeveel."
+  "drop-blocks":
+    name: "Blokken"
+    info:
+    - "Tokens voor het mijnen van ertsen"
+    - "en andere blokken."
+  "drop-farming":
+    name: "Gewassen"
+    info:
+    - "Tokens voor het oogsten van"
+    - "volgroeide gewassen."
+  "drop-fishing":
+    name: "Vissen"
+    info:
+    - "Tokens als je iets vangt."
+  "drop-one":
+    name: "Drop"
+    info:
+    - "Hoe vaak en hoeveel tokens."
+  "drop-chance":
+    name: "Kans"
+    info:
+    - "Percentage van de keren dat het"
+    - "tokens geeft (100 = altijd)."
+  "drop-amount":
+    name: "Tokens"
+    info:
+    - "Hoeveel (5, of 2-8 willekeurig)."
+  "drop-actions":
+    name: "Acties"
+    info:
+    - "Uitgevoerd als het tokens geeft"
+    - "([ACTIONBAR] +{amount} tokens)."
+  "drop-delete":
+    name: "Verwijderen"
+    info:
+    - "Het geeft geen tokens meer."
+  "drop-multipliers":
+    name: "Vermenigvuldigers per permissie"
+    info:
+    - "Meer tokens met een permissie"
+    - "(vip 1.5 = flaretokens.multiplier.vip)."
+    hint: "naam en getal, komma tussen paren: vip 1.5, mvp 2"
+  "drop-worlds":
+    name: "Werelden zonder drops"
+    info:
+    - "Geen tokens in deze werelden."
+  "drop-spawners":
+    name: "Spawner-mobs negeren"
+    info:
+    - "Mobs uit spawners en eieren"
+    - "geven niets."
+  "drop-reasons":
+    name: "Genegeerde spawnredenen"
+    info:
+    - "Mobs die zo ontstaan geven niets"
+    - "(SPAWNER SPAWNER_EGG...)."
+  "drop-silk":
+    name: "Zijden aanraking negeren"
+    info:
+    - "Blokken gemijnd met zijden"
+    - "aanraking geven niets."
+  "de-new":
+    name: "Mob toevoegen"
+    info:
+    - "Vraagt de mob (ZOMBIE, BLAZE...)."
+    hint: "een mob zoals ZOMBIE"
+  "db-new":
+    name: "Blok toevoegen"
+    info:
+    - "Vraagt het blok (COAL_ORE...)."
+  "df-new":
+    name: "Gewas toevoegen"
+    info:
+    - "Vraagt het gewas (WHEAT, CARROTS...)."
+  "sr-new":
+    name: "Plaats toevoegen"
+    info:
+    - "Vraagt de plaats (4, 5...) en geeft"
+    - "die een eigen beloning."
+  "sr-place":
+    name: "Seizoensbeloning"
+    info:
+    - "Wat deze plaats krijgt aan het"
+    - "eind van een seizoen."
+    place: "Plaats {n}"
+    default: "Alle anderen"
+  "sr-tokens":
+    name: "Tokens"
+    info:
+    - "Tokens van deze plaats."
+  "sr-commands":
+    name: "Commando's"
+    info:
+    - "Consolecommando's voor de winnaar"
+    - "(een rang, een kist...). {player} {place}"
+  "sr-message":
+    name: "Bericht"
+    info:
+    - "Chatbericht aan de winnaar."
+    - "{season} {place} {reward}"
+  "sr-delete":
+    name: "Plaats verwijderen"
+    info:
+    - "Deze plaats krijgt de beloning"
+    - "van alle anderen."
+  "cheque-material":
+    name: "Item van de cheque"
+    info:
+    - "Een item (PAPER), head:Naam of"
+    - "[head] <texture-waarde>."
+    head: "Eigen hoofd"
+  "cheque-lore":
+    name: "Beschrijving van de cheque"
+    info:
+    - "Regels onder de naam."
+    - "{amount_commas} {player}"
+  "playtime-ranks":
+    name: "Tokens per rang"
+    info:
+    - "Meer tokens met de permissie"
+    - "flaretokens.playtime.<rang>."
+    hint: "rang en tokens, komma tussen paren: vip 15, mvp 25"
+  "admin-log":
+    name: "Adminlogboek"
+    info:
+    - "Houdt bij wat de admins doen."
+  "interest":
+    name: "Rente"
+    info:
+    - "Een keer per dag krijgen spelers een deel"
+    - "van hun saldo cadeau."
+  "wealth-tax":
+    name: "Vermogensbelasting"
+    info:
+    - "Een keer per dag wordt een deel van het saldo"
+    - "boven een grens afgehouden."
+  "format":
+    name: "Getalnotatie"
+    info:
+    - "Hoe bedragen worden geschreven:"
+    - "1,000 · 1.000 · 1k · 100 ⛃"
+  "pay":
+    name: "Betalingen"
+    info:
+    - "Spelers sturen elkaar tokens"
+    - "met /tokens pay."
+  "cheques":
+    name: "Cheques"
+    info:
+    - "Tokens veranderd in een item"
+    - "dat je kunt geven of ruilen."
+  "requests":
+    name: "Betaalverzoeken"
+    info:
+    - "Spelers vragen anderen om tokens:"
+    - "de ander klikt om te betalen."
+  "exchange":
+    name: "Omwisselen"
+    info:
+    - "Tokens kopen en verkopen voor geld"
+    - "(Vault) of ervaring."
+  "signs":
+    name: "Winkelbordjes"
+    info:
+    - "Een bordje met de kop op de eerste"
+    - "regel opent een winkel."
+  "shop-more":
+    name: "Meer winkelinstellingen"
+    info:
+    - "Commando's, snelheid van de menu's"
+    - "en de editors."
+  "daily":
+    name: "Dagelijkse beloning"
+    info:
+    - "Een keer per dag tokens, meer voor"
+    - "elke dag achter elkaar."
+  "playtime":
+    name: "Speeltijd"
+    info:
+    - "Tokens voor de gespeelde tijd,"
+    - "niet voor AFK staan."
+  "votes":
+    name: "Stemmen"
+    info:
+    - "Tokens voor elke stem op de"
+    - "serverlijsten (Votifier)."
+  "boosters":
+    name: "Boosters"
+    info:
+    - "Vermenigvuldigers van de beloningen"
+    - "voor een tijdje, met een bossbar."
+  "titles":
+    name: "Titels"
+    info:
+    - "De grote tekst midden op het"
+    - "scherm na een beloning."
+  "seasons":
+    name: "Seizoenen"
+    info:
+    - "Ranglijsten die steeds opnieuw beginnen,"
+    - "met beloningen voor de besten."
+  "season-rewards":
+    name: "Seizoensbeloningen"
+    info:
+    - "Tokens voor de eerste plaatsen en"
+    - "voor iedereen die meedeed."
+  "bounty":
+    name: "Kopgeld"
+    info:
+    - "Tokens op het hoofd van een speler:"
+    - "wie hem verslaat, pakt ze."
+  "lottery":
+    name: "Loterij"
+    info:
+    - "Spelers kopen loten; bij elke"
+    - "trekking wint een lot de pot."
+  "codes":
+    name: "Inwisselcodes"
+    info:
+    - "Codes die spelers typen met /tokens"
+    - "redeem. Klik op een code om hem te verwijderen."
+  "top":
+    name: "Ranglijst"
+    info:
+    - "Het menu van de rijkste spelers"
+    - "en hoe vaak er geteld wordt."
+  "history":
+    name: "Geschiedenis"
+    info:
+    - "Elke verandering van het saldo, te lezen"
+    - "met /tokens history."
+  "toasts":
+    name: "Toasts"
+    info:
+    - "Het kleine venster rechtsboven:"
+    - "mijlpalen en events."
+  "tooltips":
+    name: "Tooltip-stijlen"
+    info:
+    - "Het kader om de naam en lore"
+    - "van items, zoals de cheque."
+  "tip-style":
+    name: "Tooltip-stijl"
+    info:
+    - "De kleuren van het kader. De"
+    - "plaatjes worden ermee getekend."
+  "dialogs":
+    name: "Dialoogvensters"
+    info:
+    - "Vensters met vakjes, schuiven en"
+    - "knoppen in plaats van chat en kisten."
+  "dialog-pay":
+    name: "Betaalvenster"
+    info:
+    - "Opent bij /tokens pay zonder"
+    - "bedrag."
+  "dialog-buy":
+    name: "Aankoopvenster"
+    info:
+    - "Vraagt om een aankoop in de"
+    - "winkels te bevestigen."
+  "leaderboards":
+    name: "Ranglijsten"
+    info:
+    - "Borden met de rijkste spelers"
+    - "die in de wereld zweven."
+  "podiums":
+    name: "Podia"
+    info:
+    - "Standbeelden van de eerste spelers"
+    - "met hun skin."
+  "lb-board":
+    name: "Ranglijst"
+    info:
+    - "Een bord: waar het staat, wat het"
+    - "telt en hoeveel plaatsen."
+  "pd-board":
+    name: "Podium"
+    info:
+    - "Een podium: zijn plaatsen, zijn titel"
+    - "en wat het telt."
+  "lbs-look":
+    name: "Uiterlijk van de borden"
+    info:
+    - "Kader, rand, grootte en hoe de"
+    - "borden draaien."
+  "lbs-text":
+    name: "Teksten van de borden"
+    info:
+    - "Kop, voet en hoe elke plaats"
+    - "wordt geschreven."
+  "lbs-color":
+    name: "Kleuren en ruimtes"
+    info:
+    - "Kleuren van de plaatsen en namen,"
+    - "ruimte tussen de kolommen."
+  "pds-look":
+    name: "Uiterlijk van de podia"
+    info:
+    - "Standbeelden, titel, labels en hun"
+    - "groottes."
+  "pds-text":
+    name: "Podium-teksten"
+    info:
+    - "De labels boven de standbeelden"
+    - "en hun kleuren."
+  "auto-install":
+    name: "Plugins installeren"
+    info:
+    - "Bij het opstarten worden ontbrekende"
+    - "plugins gedownload."
+  "storage":
+    name: "Opslaginstellingen"
+    info:
+    - "Tabel en MySQL. Om de gegevens te"
+    - "verplaatsen gebruik je Opslag verplaatsen."
+  "network":
+    name: "Netwerk"
+    info:
+    - "Meerdere servers op dezelfde"
+    - "MySQL: naam en sync."
+  "discord":
+    name: "Discord"
+    info:
+    - "Berichten in een Discord-kanaal:"
+    - "verkopen, boosters, aankopen."
+  "on":
+    name: "Status"
+    info:
+    - "Aan: het werkt. Uit: voor"
+    - "iedereen uitgezet."
+  "alert-earned":
+    name: "Melding aan staff"
+    info:
+    - "Een bericht aan de staff als een"
+    - "speler meer verdient op een dag."
+  "interest-percent":
+    name: "Procent"
+    info:
+    - "Het deel van het saldo dat"
+    - "elke dag wordt gegeven."
+  "interest-max":
+    name: "Maximum per dag"
+    info:
+    - "De rente van een dag gaat nooit"
+    - "hierboven. 0 = geen limiet."
+  "interest-min":
+    name: "Kleinste saldo"
+    info:
+    - "Onder dit saldo is er"
+    - "geen rente."
+  "wealth-above":
+    name: "Grens"
+    info:
+    - "Alleen het deel van het saldo boven"
+    - "dit bedrag wordt belast."
+  "wealth-percent":
+    name: "Procent"
+    info:
+    - "Het deel dat elke dag wordt afgehouden."
+  "format-thousands":
+    name: "Duizendtallen"
+    info:
+    - "Het teken tussen duizendtallen."
+    - "auto: uit de taal."
+  "format-symbol":
+    name: "Symbool"
+    info:
+    - "Een symbool in plaats van het woord naast"
+    - "bedragen (⛃). Leeg: het woord."
+  "format-position":
+    name: "Plek van het symbool"
+    info:
+    - "Voor (⛃ 100) of na"
+    - "(100 ⛃) het getal."
+  "format-suffixes":
+    name: "Korte bedragen"
+    info:
+    - "De letters van 1k, 1M, 1B..."
+  "format-small-caps":
+    name: "Kleine hoofdletters"
+    info:
+    - "Teksten die als <sc>text</sc> staan"
+    - "in ꜱᴍᴀʟʟ ᴄᴀᴘɪᴛᴀʟꜱ."
+  "pay-offline":
+    name: "Offline spelers"
+    info:
+    - "Tokens kunnen naar spelers worden"
+    - "gestuurd die niet online zijn."
+  "pay-min":
+    name: "Kleinste betaling"
+    info:
+    - "Het kleinste bedrag van een"
+    - "betaling."
+  "pay-cooldown":
+    name: "Wachttijd tussen betalingen"
+    info:
+    - "Seconden tussen twee betalingen"
+    - "van een speler. 0 = geen."
+  "pay-tax":
+    name: "Belasting"
+    info:
+    - "Het deel van elke betaling"
+    - "dat wordt afgehouden."
+  "pay-toggle":
+    name: "Betalingen weigeren"
+    info:
+    - "Spelers kunnen de betalingen die ze"
+    - "krijgen uitzetten."
+  "cheque-min":
+    name: "Kleinste cheque"
+    info:
+    - "Het kleinste bedrag van een"
+    - "cheque."
+  "cheque-name":
+    name: "Naam van de cheque"
+    info:
+    - "De naam van het item."
+  "cheque-glow":
+    name: "Gloed"
+    info:
+    - "De cheque glimt als een"
+    - "betoverd item."
+  "cheque-style":
+    name: "Tooltip-stijl"
+    info:
+    - "Het kader van de cheque: een stijl"
+    - "uit Tooltip-stijlen. Leeg: normaal."
+  "request-expire":
+    name: "Verloopt na"
+    info:
+    - "Seconden voordat een verzoek"
+    - "verdwijnt."
+  "exchange-buy":
+    name: "Koopprijs"
+    info:
+    - "Geld voor een token."
+  "exchange-sell":
+    name: "Verkoopprijs"
+    info:
+    - "Geld terug voor een token."
+    - "0 = tokens kunnen niet verkocht worden."
+  "exchange-min":
+    name: "Kleinste omwisseling"
+    info:
+    - "Het kleinste bedrag van een"
+    - "omwisseling."
+  "xp-to-tokens":
+    name: "Ervaring voor een token"
+    info:
+    - "Ervaringspunten voor een"
+    - "token. 0 = uit."
+  "tokens-to-xp":
+    name: "Ervaring voor tokens"
+    info:
+    - "Ervaringspunten die je krijgt voor een"
+    - "token. 0 = uit."
+  "sign-header":
+    name: "Kop"
+    info:
+    - "De eerste regel van een winkelbordje."
+  "shop-commands":
+    name: "Winkelcommando's"
+    info:
+    - "Commando's die de hoofdwinkel"
+    - "openen (tokenshop)."
+  "shop-update":
+    name: "Verversen van menu's"
+    info:
+    - "Ticks tussen twee verversingen van"
+    - "een open menu (20 = 1 seconde)."
+  "shop-click":
+    name: "Wachttijd tussen klikken"
+    info:
+    - "Milliseconden tussen twee klikken"
+    - "in een winkel."
+  "editor-toolbar":
+    name: "Editor-gereedschap"
+    info:
+    - "Het gereedschap in je inventaris terwijl"
+    - "je in het spel een menu bewerkt."
+  "web-editor":
+    name: "Webeditor"
+    info:
+    - "/tokens web geeft een link om de"
+    - "menu's in de browser te bewerken."
+  "web-minutes":
+    name: "Link duurt"
+    info:
+    - "Minuten dat een link van de"
+    - "webeditor werkt."
+  "daily-rewards":
+    name: "Beloningen"
+    info:
+    - "De tokens van elke dag, op volgorde"
+    - "(10 15 20 of 10-20 voor willekeurig)."
+  "daily-repeat":
+    name: "Laatste herhalen"
+    info:
+    - "Na de laatste dag blijft de laatste"
+    - "beloning, in plaats van opnieuw te beginnen."
+  "daily-remind":
+    name: "Herinneren bij inloggen"
+    info:
+    - "Een bericht als een speler inlogt en"
+    - "de beloning klaar is."
+  "daily-timezone":
+    name: "Tijdzone"
+    info:
+    - "Wanneer een nieuwe dag begint (Europe/Rome)."
+    - "Leeg: die van de server."
+  "playtime-every":
+    name: "Elke"
+    info:
+    - "Speelminuten voor een beloning."
+  "playtime-amount":
+    name: "Tokens"
+    info:
+    - "De tokens van een beloning (10, of"
+    - "5-15 voor willekeurig)."
+  "playtime-afk":
+    name: "AFK na"
+    info:
+    - "Minuten zonder bewegen voordat een"
+    - "speler als AFK telt. 0 = uit."
+  "playtime-afk-check":
+    name: "AFK-controle"
+    info:
+    - "strict: lopen in water of mijnkarretjes"
+    - "telt niet. simple: telt wel."
+  "playtime-message":
+    name: "Bericht"
+    info:
+    - "Waar de beloning wordt geschreven."
+  "votes-tokens":
+    name: "Tokens per stem"
+    info:
+    - "Tokens voor elke stem (5, of"
+    - "3-8 voor willekeurig)."
+  "votes-bonus-votes":
+    name: "Stemmen voor de bonus"
+    info:
+    - "Stemmen op een dag voor de bonus."
+    - "0 = geen bonus."
+  "votes-bonus-tokens":
+    name: "Bonus"
+    info:
+    - "De tokens van de dagelijkse bonus."
+  "votes-broadcast":
+    name: "Aan iedereen vertellen"
+    info:
+    - "Een bericht aan iedereen als iemand"
+    - "stemt."
+  "votes-links":
+    name: "Stemlinks"
+    info:
+    - "De links die /tokens vote toont."
+  "booster-applies":
+    name: "Vermenigvuldigt"
+    info:
+    - "Wat een booster vermenigvuldigt:"
+    - "drops, daily, speeltijd."
+  "booster-max":
+    name: "Hoogste vermenigvuldiger"
+    info:
+    - "De grootste vermenigvuldiger die een"
+    - "booster kan hebben."
+  "booster-bar":
+    name: "Bossbar"
+    info:
+    - "Een balk bovenaan het scherm"
+    - "terwijl een booster loopt."
+  "booster-color":
+    name: "Kleur van de balk"
+    info:
+    - "De kleur van de bossbar."
+  "booster-style":
+    name: "Stijl van de balk"
+    info:
+    - "Heel of in stukjes."
+  "title-quest":
+    name: "Na een missie"
+    info:
+    - "De titel als een missie klaar is."
+  "title-daily":
+    name: "Na de dagelijkse beloning"
+    info:
+    - "De titel als de dagelijkse beloning"
+    - "wordt opgehaald."
+  "title-vote":
+    name: "Na een stem"
+    info:
+    - "De titel na een stem."
+  "title-season":
+    name: "Na een seizoen"
+    info:
+    - "De titel van de seizoensbeloningen."
+  "title-playtime":
+    name: "Na speeltijd"
+    info:
+    - "De titel van elke speeltijdbeloning."
+  "title-fade-in":
+    name: "Infaden"
+    info:
+    - "Ticks om te verschijnen (20 = 1 seconde)."
+  "title-stay":
+    name: "Blijft staan"
+    info:
+    - "Ticks dat hij op het scherm blijft."
+  "title-fade-out":
+    name: "Uitfaden"
+    info:
+    - "Ticks om te verdwijnen."
+  "season-name":
+    name: "Naam"
+    info:
+    - "De naam van een seizoen ({number})."
+  "season-mode":
+    name: "Hoe het eindigt"
+    info:
+    - "length: na een tijd · weekly ·"
+    - "monthly · date: op een dag."
+  "season-length":
+    name: "Duur"
+    info:
+    - "Hoe lang een seizoen duurt"
+    - "(30d, 2w, 12h)."
+  "season-start":
+    name: "Eerste start"
+    info:
+    - "De dag dat het eerste seizoen begint"
+    - "(2026-12-01). Leeg: nu."
+  "season-end":
+    name: "Laatste dag"
+    info:
+    - "Bij de modus date: de dag waarop het"
+    - "eindigt (2026-12-31)."
+  "season-ranking":
+    name: "Ranglijst"
+    info:
+    - "earned: tokens verdiend in het seizoen"
+    - "· balance: de rijksten aan het eind."
+  "season-top":
+    name: "Bewaarde plaatsen"
+    info:
+    - "Hoeveel plaatsen het archief bewaart."
+  "season-announce":
+    name: "Aan iedereen vertellen"
+    info:
+    - "Een bericht aan iedereen aan het eind."
+  "season-history":
+    name: "Bewaarde seizoenen"
+    info:
+    - "Hoeveel seizoenen het archief"
+    - "bewaart."
+  "season-reset":
+    name: "Aan het eind"
+    info:
+    - "none: saldo's blijven · balances:"
+    - "terug naar begin · percent: een deel."
+  "season-keep":
+    name: "Bewaard deel"
+    info:
+    - "Bij percent: het deel van elk"
+    - "saldo dat blijft."
+  "reward-1":
+    name: "1e plaats"
+    info:
+    - "Tokens van de eerste plaats."
+  "reward-2":
+    name: "2e plaats"
+    info:
+    - "Tokens van de tweede plaats."
+  "reward-3":
+    name: "3e plaats"
+    info:
+    - "Tokens van de derde plaats."
+  "reward-default":
+    name: "Andere plaatsen"
+    info:
+    - "Tokens van de andere plaatsen tot"
+    - "Bewaarde plaatsen."
+  "participation-min":
+    name: "Om mee te doen"
+    info:
+    - "Tokens die je in het seizoen moet verdienen"
+    - "om de beloning voor meedoen te krijgen."
+  "participation-tokens":
+    name: "Voor meedoen"
+    info:
+    - "Tokens voor iedereen die meedeed."
+    - "0 = geen."
+  "bounty-min":
+    name: "Kleinste kopgeld"
+    info:
+    - "Het kleinste bedrag van een kopgeld."
+  "bounty-ip":
+    name: "Zelfde adres"
+    info:
+    - "Geen beloning als de killer hetzelfde"
+    - "adres heeft (twee accounts)."
+  "bounty-max":
+    name: "Hoogste kopgeld"
+    info:
+    - "Het hoogste bedrag van één"
+    - "kopgeld. 0 = geen grens."
+  "bounty-max-total":
+    name: "Maximum op één speler"
+    info:
+    - "Tokens op één speler, alle"
+    - "kopgelden samen. 0 = geen grens."
+  "bounty-max-active":
+    name: "Kopgelden per speler"
+    info:
+    - "Op hoeveel spelers iemand tegelijk"
+    - "kopgeld kan hebben. 0 = geen grens."
+  "bounty-cooldown":
+    name: "Wachten tussen kopgelden"
+    info:
+    - "Tijd voordat dezelfde speler"
+    - "er nog een kan zetten."
+  "bounty-expire":
+    name: "Kopgeld verloopt"
+    info:
+    - "Na deze dagen gaan de tokens terug"
+    - "naar wie ze zette. 0 = nooit."
+  "bounty-tax":
+    name: "Deel van de server"
+    info:
+    - "Deel van elk kopgeld dat de"
+    - "server houdt. 0 = niets."
+  "bounty-online":
+    name: "Alleen online spelers"
+    info:
+    - "Kopgeld alleen op spelers"
+    - "die op de server zijn."
+  "bounty-announce":
+    name: "Iedereen laten weten"
+    info:
+    - "Een chatbericht aan de hele"
+    - "server bij elk nieuw kopgeld."
+  "bounty-tag":
+    name: "Tekst naast de naam"
+    info:
+    - "Tekst van %flaretokens_bounty_tag%"
+    - "voor TAB: {amount} = 1,2k."
+  "lottery-price":
+    name: "Prijs van een lot"
+    info:
+    - "Tokens voor een lot."
+  "lottery-max":
+    name: "Loten per speler"
+    info:
+    - "De meeste loten van een speler"
+    - "in een trekking."
+  "lottery-times":
+    name: "Trekkingstijden"
+    info:
+    - "Wanneer de trekkingen zijn (20:00 08:00)."
+  "lottery-players":
+    name: "Minste spelers"
+    info:
+    - "Spelers met loten die nodig zijn"
+    - "voor een trekking."
+  "lottery-pot":
+    name: "Startpot"
+    info:
+    - "Tokens in de pot aan het begin."
+  "lottery-cut":
+    name: "Deel van het huis"
+    info:
+    - "Het deel van de pot dat niet"
+    - "naar de winnaar gaat."
+  "lottery-draw":
+    name: "Nu trekken"
+    info:
+    - "Trekt de loterij meteen."
+  "top-open":
+    name: "Ranglijst openen"
+    info:
+    - "Het menu van de rijkste spelers."
+  "top-size":
+    name: "Plaatsen"
+    info:
+    - "Hoeveel plaatsen de ranglijst heeft."
+  "top-refresh":
+    name: "Geteld elke"
+    info:
+    - "Seconden tussen twee tellingen van"
+    - "de ranglijst."
+  "history-days":
+    name: "Bewaard voor"
+    info:
+    - "Dagen dat een regel van de geschiedenis bewaard blijft."
+  "history-logs":
+    name: "Logbestanden"
+    info:
+    - "Elke verandering wordt ook in"
+    - "logs/ geschreven (een bestand per dag)."
+  "toast-milestones":
+    name: "Mijlpalen"
+    info:
+    - "Een toast als het saldo een"
+    - "bedrag voorbijgaat."
+  "toast-amounts":
+    name: "Bedragen"
+    info:
+    - "De bedragen van de mijlpalen"
+    - "(1000 10000 100000)."
+  "toast-icon":
+    name: "Icoon"
+    info:
+    - "Het item in de toast."
+  "toast-frame":
+    name: "Kader"
+    info:
+    - "task en goal: gele lijn ·"
+    - "challenge: paarse lijn."
+  "toast-text":
+    name: "Tekst"
+    info:
+    - "De tekst van een mijlpaal"
+    - "({milestone} {balance})."
+  "toast-header":
+    name: "Regel erboven"
+    info:
+    - "De regel boven de tekst, in de pack. Hij"
+    - "verandert elke toast van dat kader."
+  "toast-header-frame":
+    name: "Regel van"
+    info:
+    - "Het kader waarvan de regel verandert"
+    - "(ook voor vanilla toasts)."
+  "toast-test":
+    name: "Proberen"
+    info:
+    - "Toont de mijlpaal-toast aan jou."
+  "tip-new":
+    name: "Nieuwe stijl"
+    info:
+    - "Een kopie van cheque met een nieuwe naam."
+  "tip-bg-top":
+    name: "Vak, boven"
+    info:
+    - "Kleur van het vak bovenaan."
+  "tip-bg-bottom":
+    name: "Vak, onder"
+    info:
+    - "Kleur van het vak onderaan."
+  "tip-opacity":
+    name: "Dekking van het vak"
+    info:
+    - "100 = vol, 0 = onzichtbaar."
+  "tip-border-top":
+    name: "Rand, boven"
+    info:
+    - "Kleur van de rand bovenaan."
+  "tip-border-bottom":
+    name: "Rand, onder"
+    info:
+    - "Kleur van de rand onderaan."
+  "tip-border-width":
+    name: "Breedte van de rand"
+    info:
+    - "1 tot 3 pixels."
+  "tip-inner":
+    name: "Binnenlijn"
+    info:
+    - "Een dunne lijn binnen de rand."
+    - "Leeg: geen."
+  "tip-inner-opacity":
+    name: "Dekking van de binnenlijn"
+    info:
+    - "100 = vol, 0 = onzichtbaar."
+  "tip-corners":
+    name: "Hoeken"
+    info:
+    - "Een stip op elke hoek."
+    - "Leeg: geen."
+  "tip-delete":
+    name: "Stijl verwijderen"
+    info:
+    - "Items die hem gebruiken krijgen"
+    - "weer het normale vak."
+  "pack-files":
+    name: "Resourcepack-bestanden"
+    info:
+    - "Schrijft de plaatjes en de zip"
+    - "opnieuw en zegt waar ze staan."
+  "dialog-try":
+    name: "Proberen"
+    info:
+    - "Opent het betaalvenster voor jou."
+  "d-title":
+    name: "Titel"
+    info:
+    - "De titel bovenaan het venster."
+  "d-show-item":
+    name: "Item tonen"
+    info:
+    - "Het item met zijn tooltip in het"
+    - "venster."
+  "d-item-text":
+    name: "Tekst van het item"
+    info:
+    - "De regels naast het item."
+  "d-body":
+    name: "Tekst"
+    info:
+    - "De tekstregels van het venster."
+  "d-width":
+    name: "Breedte"
+    info:
+    - "Breedte van teksten en vakjes, in pixels."
+  "d-player-label":
+    name: "Spelervak"
+    info:
+    - "Het label van het vak van de speler."
+  "d-amount-label":
+    name: "Bedrag"
+    info:
+    - "Het label van het bedrag."
+  "d-amount-input":
+    name: "Hoe het bedrag gekozen wordt"
+    info:
+    - "slider · box: getypt · auto:"
+    - "schuif tot een limiet, daarboven een vak."
+  "d-slider-max":
+    name: "Schuif tot"
+    info:
+    - "balance: alle tokens van de"
+    - "speler, of een getal."
+  "d-slider-step":
+    name: "Stap van de schuif"
+    info:
+    - "Hoeveel de schuif per stap"
+    - "opschuift."
+  "d-start":
+    name: "Schuif begint bij"
+    info:
+    - "Een getal, of een procent van het"
+    - "maximum (10%)."
+  "d-yes":
+    name: "Ja-knop"
+    info:
+    - "De tekst van de knop die"
+    - "bevestigt."
+  "d-yes-tooltip":
+    name: "Hint van de ja-knop"
+    info:
+    - "De tekst als de muis erop staat."
+    - "Leeg: geen."
+  "d-no":
+    name: "Nee-knop"
+    info:
+    - "De tekst van de knop die"
+    - "teruggaat."
+  "d-no-tooltip":
+    name: "Hint van de nee-knop"
+    info:
+    - "De tekst als de muis erop staat."
+    - "Leeg: geen."
+  "d-button-width":
+    name: "Breedte van knoppen"
+    info:
+    - "Breedte van de knoppen, in pixels."
+  "d-escape":
+    name: "Sluiten met Esc"
+    info:
+    - "Het venster kan met de"
+    - "Esc-toets gesloten worden."
+  "lb-refresh":
+    name: "Lezen elke"
+    info:
+    - "Seconden tussen twee keer lezen van de"
+    - "ranglijst door de borden."
+  "lb-new":
+    name: "Nieuw bord hier"
+    info:
+    - "Een bord waar je staat, gericht op"
+    - "waar je kijkt."
+  "board-ranking":
+    name: "Ranglijst"
+    info:
+    - "Wat het telt: saldo, vandaag,"
+    - "deze week, deze maand, het seizoen."
+  "board-size":
+    name: "Plaatsen"
+    info:
+    - "Hoeveel plaatsen het toont."
+  "board-style":
+    name: "Stijl"
+    info:
+    - "De stijl die het gebruikt."
+  "board-move":
+    name: "Hierheen verplaatsen"
+    info:
+    - "Verplaatst het naar waar je staat."
+  "board-tp":
+    name: "Ernaartoe gaan"
+    info:
+    - "Brengt je ernaartoe."
+  "board-delete":
+    name: "Verwijderen"
+    info:
+    - "Haalt het voorgoed weg."
+  "lb-layout":
+    name: "Indeling"
+    info:
+    - "columns: rechte kolommen ·"
+    - "lines: een gecentreerde regel per plaats."
+  "lb-scale":
+    name: "Grootte"
+    info:
+    - "Hoe groot de tekst is."
+  "lb-billboard":
+    name: "Draait"
+    info:
+    - "fixed: plat als een bordje · vertical:"
+    - "links en rechts · center: altijd."
+  "lb-background":
+    name: "Kleur van het vak"
+    info:
+    - "De kleur van het vak."
+  "lb-opacity":
+    name: "Dekking van het vak"
+    info:
+    - "100 = vol, 0 = onzichtbaar."
+  "lb-border":
+    name: "Kleur van de rand"
+    info:
+    - "De kleur van de rand."
+    - "Leeg: geen rand."
+  "lb-border-size":
+    name: "Grootte van de rand"
+    info:
+    - "Pixels van de rand."
+  "lb-separator":
+    name: "Scheidingslijn"
+    info:
+    - "De lijn onder de kop en boven"
+    - "de voet. Leeg: geen."
+  "lb-shadow":
+    name: "Tekstschaduw"
+    info:
+    - "Een schaduw onder de letters."
+  "lb-through":
+    name: "Zichtbaar door blokken"
+    info:
+    - "Het bord is door muren"
+    - "heen te zien."
+  "lb-range":
+    name: "Zichtbaar vanaf"
+    info:
+    - "1.0 ≈ 64 blokken."
+  "lb-padding":
+    name: "Ruimte binnenin"
+    info:
+    - "Pixels tussen de tekst en de"
+    - "rand van het vak."
+  "lb-header":
+    name: "Kop"
+    info:
+    - "De regels bovenaan ({ranking}"
+    - "{size} {refresh})."
+  "lb-footer":
+    name: "Voet"
+    info:
+    - "De regels onderaan."
+  "lb-rank":
+    name: "Plaats"
+    info:
+    - "Hoe een plaats wordt geschreven (#{rank})."
+  "lb-name":
+    name: "Naam"
+    info:
+    - "Hoe een naam wordt geschreven ({name})."
+  "lb-amount":
+    name: "Bedrag"
+    info:
+    - "Hoe een bedrag wordt geschreven"
+    - "({amount} {currency})."
+  "lb-amount-format":
+    name: "Bedragnotatie"
+    info:
+    - "full: 12,500 · short: 12.5k"
+  "lb-empty":
+    name: "Vrije plaats"
+    info:
+    - "Wat een plaats zonder speler"
+    - "toont."
+  "lb-line":
+    name: "Regel"
+    info:
+    - "Bij de indeling lines: hoe een plaats"
+    - "wordt geschreven."
+  "lb-bold":
+    name: "Vette plaatsen"
+    info:
+    - "De eerste plaatsen vetgedrukt."
+  "lb-rank-colors":
+    name: "Kleuren van de plaatsen"
+    info:
+    - "Kleuren van plaats 1, 2, 3..."
+  "lb-other-rank":
+    name: "Kleur van de andere plaatsen"
+    info:
+    - "De kleur van de plaatsen daarna."
+  "lb-name-colors":
+    name: "Kleuren van de namen"
+    info:
+    - "Kleuren van de namen van plaats"
+    - "1, 2, 3..."
+  "lb-other-name":
+    name: "Kleur van de andere namen"
+    info:
+    - "De kleur van de namen daarna."
+  "lb-gap-name":
+    name: "Ruimte voor de naam"
+    info:
+    - "Pixels tussen plaats en naam."
+  "lb-gap-amount":
+    name: "Ruimte voor het bedrag"
+    info:
+    - "Pixels tussen naam en bedrag."
+  "pd-new":
+    name: "Nieuw podium hier"
+    info:
+    - "De eerste plaats waar je staat,"
+    - "gericht op waar je kijkt."
+  "pd-place":
+    name: "Plaats hier zetten"
+    info:
+    - "Vraagt het nummer van de plaats en"
+    - "zet hem waar je staat."
+  "pd-title-here":
+    name: "Titel hier"
+    info:
+    - "De titel zweeft waar je bent."
+  "pd-title-auto":
+    name: "Titel boven de eerste"
+    info:
+    - "De titel weer boven de eerste"
+    - "plaats."
+  "pd-statue":
+    name: "Standbeeld"
+    info:
+    - "auto: mannequin vanaf 1.21.9+ ·"
+    - "armor-stand: altijd de armor stand."
+  "pd-title":
+    name: "Titel"
+    info:
+    - "De tekst boven het podium."
+    - "Leeg: geen titel."
+  "pd-title-height":
+    name: "Hoogte van de titel"
+    info:
+    - "Blokken boven de eerste plaats."
+  "pd-title-scale":
+    name: "Grootte van de titel"
+    info:
+    - "Hoe groot de titel is."
+  "pd-label-height":
+    name: "Hoogte van het label"
+    info:
+    - "Blokken boven de voeten van het"
+    - "standbeeld."
+  "pd-label-scale":
+    name: "Grootte van het label"
+    info:
+    - "Hoe groot de labels zijn."
+  "pd-label-background":
+    name: "Vak van het label"
+    info:
+    - "De kleur van het vak van de"
+    - "labels."
+  "pd-label-opacity":
+    name: "Dekking van het labelvak"
+    info:
+    - "100 = vol, 0 = onzichtbaar."
+  "pd-label-shadow":
+    name: "Schaduw van het label"
+    info:
+    - "Een schaduw onder de letters."
+  "pd-empty":
+    name: "Vrije plaatsen"
+    info:
+    - "hide: geen standbeeld · steve: een standbeeld"
+    - "met de standaard skin."
+  "pd-armor":
+    name: "Kleuren van de armor"
+    info:
+    - "Leren armor van de armor stands"
+    - "van plaats 1, 2, 3."
+  "pd-hands":
+    name: "Items in de hand"
+    info:
+    - "Een item in de hand van plaats"
+    - "1, 2, 3 (GOLDEN_SWORD)."
+  "pd-label-lines":
+    name: "Label"
+    info:
+    - "De regels boven elk standbeeld"
+    - "({rank} {name} {amount})."
+  "pd-empty-label":
+    name: "Label van een vrije plaats"
+    info:
+    - "De regels boven een plaats zonder"
+    - "speler."
+  "pd-rank-colors":
+    name: "Kleuren van de plaatsen"
+    info:
+    - "Kleuren van plaats 1, 2, 3..."
+  "pd-other-rank":
+    name: "Kleur van de andere plaatsen"
+    info:
+    - "De kleur van de plaatsen daarna."
+  "install-papi":
+    name: "PlaceholderAPI"
+    info:
+    - "Downloadt PlaceholderAPI als"
+    - "het ontbreekt."
+  "install-vault":
+    name: "Vault"
+    info:
+    - "Downloadt Vault als het ontbreekt"
+    - "(voor omwisselen en geldprijzen)."
+  "storage-table":
+    name: "Tabelnaam"
+    info:
+    - "De naam van de tabel met"
+    - "de saldo's."
+  "storage-refresh":
+    name: "Opnieuw lezen elke"
+    info:
+    - "MySQL: seconden tussen twee keer lezen"
+    - "van de online spelers. 0 = uit."
+  "mysql-host":
+    name: "MySQL-adres"
+    info:
+    - "Het adres van de database."
+  "mysql-port":
+    name: "MySQL-poort"
+    info:
+    - "Meestal 3306."
+  "mysql-database":
+    name: "Database"
+    info:
+    - "De naam van de database."
+  "mysql-user":
+    name: "Gebruiker"
+    info:
+    - "De gebruiker van de database."
+  "mysql-password":
+    name: "Wachtwoord"
+    info:
+    - "Wordt nooit getoond. Wat je in de"
+    - "chat typt, is voor anderen verborgen."
+  "mysql-flags":
+    name: "Verbindingsopties"
+    info:
+    - "Opties die aan de verbinding worden toegevoegd."
+  "server-name":
+    name: "Servernaam"
+    info:
+    - "De naam van deze server in het"
+    - "netwerk. Leeg: automatisch."
+  "network-sync":
+    name: "Sync elke"
+    info:
+    - "Seconden tussen twee controles van de"
+    - "veranderingen van de andere servers."
+  "network-notify":
+    name: "Speler berichten"
+    info:
+    - "Een bericht als het saldo op een"
+    - "andere server verandert."
+  "discord-webhook":
+    name: "Webhook"
+    info:
+    - "De link van de Discord-webhook."
+    - "Wordt nooit getoond."
+  "discord-name":
+    name: "Naam van de afzender"
+    info:
+    - "De naam van de afzender in Discord."
+  "discord-color":
+    name: "Kleur"
+    info:
+    - "De kleur van de lijn naast het"
+    - "bericht."
+  "discord-sale":
+    name: "Verkopen"
+    info:
+    - "Een bericht als een sale begint."
+  "discord-booster":
+    name: "Boosters"
+    info:
+    - "Een bericht als een booster begint."
+  "discord-min":
+    name: "Aankopen vanaf"
+    info:
+    - "Aankopen vanaf deze prijs worden gestuurd."
+    - "0 = geen."
+  "stats":
+    name: "Anonieme statistieken"
+    info:
+    - "Stuurt anonieme cijfers (versie,"
+    - "spelers) om de plugin te verbeteren."
+  "daily-milestones":
+    name: "Mijlpalen"
+    info:
+    - "Extra beloningen op sommige dagen van de"
+    - "reeks (dag 7, dag 30...)."
+  "toast-daily":
+    name: "Dagelijkse mijlpalen"
+    info:
+    - "Welke mijlpaaldagen van de dagelijkse"
+    - "beloning een toast tonen."
+  "dm-day":
+    name: "Mijlpaal"
+    info:
+    - "De beloningen van deze dag van de"
+    - "reeks."
+  "dm-actions":
+    name: "Beloningen"
+    info:
+    - "Acties van de dag ([tokens_give] 500,"
+    - "[booster] 2 1h, [message] ...)."
+  "dm-broadcast":
+    name: "Aan iedereen vertellen"
+    info:
+    - "Een bericht aan iedereen als iemand"
+    - "deze dag haalt."
+  "dm-toast":
+    name: "Toast"
+    info:
+    - "Het kleine venster in de hoek"
+    - "op deze dag. Zelfde schakelaar als bij Toasts."
+  "dm-toast-text":
+    name: "Toast-tekst"
+    info:
+    - "Eigen tekst van de toast van deze dag."
+    - "Leeg: de gewone tekst."
+  "dm-delete":
+    name: "Mijlpaal verwijderen"
+    info:
+    - "Deze dag geeft geen extra beloning"
+    - "meer."
+  "dm-new":
+    name: "Nieuwe mijlpaal"
+    info:
+    - "Vraagt de dag van de reeks"
+    - "en maakt hem."
+  "toast-daily-icon":
+    name: "Icoon"
+    info:
+    - "Het item in de toast van de"
+    - "dagelijkse mijlpalen."
+  "toast-daily-frame":
+    name: "Kader"
+    info:
+    - "task en goal: gele lijn ·"
+    - "challenge: paarse lijn."
+  "toast-daily-text":
+    name: "Gewone tekst"
+    info:
+    - "De tekst van de toast ({day})."
+    - "Een dag kan zijn eigen hebben."
+  "board-columns":
+    name: "Groepen plaatsen"
+    info:
+    - "Lange borden in groepen naast elkaar."
+    - "auto: 1 tot 15, 2 tot 40, dan 3."
+  "lb-gap-groups":
+    name: "Ruimte tussen groepen"
+    info:
+    - "Pixels tussen twee groepen plaatsen."
+  "lbs-new":
+    name: "Nieuwe stijl"
+    info:
+    - "Een kopie van default met een nieuwe naam."
+  "pds-new":
+    name: "Nieuwe stijl"
+    info:
+    - "Een kopie van default met een nieuwe naam."
+  "lb-style":
+    name: "Stijl"
+    info:
+    - "Uiterlijk, teksten en kleuren van de borden"
+    - "die hem gebruiken."
+  "pd-style":
+    name: "Stijl"
+    info:
+    - "Uiterlijk en teksten van de podia die"
+    - "hem gebruiken."
+  "style-copy":
+    name: "Kopiëren"
+    info:
+    - "Een nieuwe stijl die begint als deze."
+  "style-delete":
+    name: "Stijl verwijderen"
+    info:
+    - "Borden die hem gebruiken gaan terug naar default."
+  "tip-players":
+    name: "Wie ze ziet"
+    info:
+    - "auto: spelers die de pack van de"
+    - "server geladen hebben · always: iedereen (proxy)."
+  "pd-tool":
+    name: "Podium-gereedschap"
+    info:
+    - "Rechtsklik op een blok: de volgende plaats"
+    - "komt daar, naar jou gericht."
+  "pd-unplace":
+    name: "Plaats weghalen"
+    info:
+    - "Vraagt het nummer en haalt hem weg."
+  "top-hide-zero":
+    name: "0 tokens verbergen"
+    info:
+    - "Spelers met 0 tokens blijven buiten"
+    - "elke ranglijst."
+  "top-count-commands":
+    name: "/tokens give meetellen"
+    info:
+    - "Tokens gegeven met /tokens give (staff,"
+    - "kisten, votes...) tellen als verdiend."
+  tip-try:
+    name: "Proberen"
+    info:
+    - "Geeft je een papier met deze stijl."
+    sample: "&#FFC83DTooltip-stijl: {style}"
+    sample-lore:
+    - "&7Een voorbeeld van de stijl."
+    - "&7Heeft de bestanden van de resourcepack nodig."
+codes:
+  code:
+    name: "{color}{code}"
+    lore:
+    - "&#9A95B0<sc>tokens</sc> &#F4F1FF{amount}"
+    - "&#9A95B0<sc>gebruiken</sc> &#F4F1FF{uses}"
+    - "&#9A95B0<sc>dagen over</sc> &#F4F1FF{days}"
+    - "&#9A95B0<sc>gemaakt door</sc> &#F4F1FF{by}"
+    - "&#7D7893[<sc>klik – verwijderen</sc>]"
+  new:
+    name: "{color}Nieuwe code"
+    lore:
+    - "&#CFCADFTyp in de chat: CODE aantal [gebruiken] [dagen]"
+    - "&#7D7893[<sc>klik – maken</sc>]"
+delete-confirm:
+  title: "<sc>{name} verwijderen?</sc>"
+  confirm:
+    name: "<gradient:#FF6B6B:#FF8A65><bold>VERWIJDER</bold></gradient>"
+    lore:
+    - "&#CFCADF{name} verdwijnt voorgoed."
+    - ""
+    - "&#7D7893[<sc>klik – verwijderen</sc>]"
+  cancel:
+    name: "<gradient:#3DDC97:#7EE787><bold>HOUDEN</bold></gradient>"
+    lore:
+    - "&#CFCADFEr verandert niets."
+    - ""
+    - "&#7D7893[<sc>klik – terug</sc>]"
+# ---- end of settings options
+
+# Settings → Resource pack → Drawn menus
+drawn:
+  title: "<sc>getekende menu's</sc>"
+  versions-title: "<sc>versies</sc> &8({menu})"
+  copy-title: "<sc>tekening voor</sc> &8{menu}"
+  help:
+    name: "{color}Getekende menu's"
+    lore:
+      - "&#CFCADFElk menu met zijn tekening of zonder."
+      - ""
+      - "&#CFCADFKlik: de editor opent bij dat menu,"
+      - "&#CFCADFteken of kies er een, Save to server,"
+      - "&#CFCADFdan [Apply] in de chat."
+      - "&#CFCADFRechtsklik: oudere versies."
+      - "&#CFCADFShift + klik: de tekening van een ander menu."
+  menu:
+    name: "{color}{menu}"
+    lore:
+      - "&#9A95B0<sc>tekening</sc> {state}"
+      - "&#9A95B0<sc>rijen</sc> &#F4F1FF{rows}"
+      - ""
+      - "&#7D7893[<sc>klik – online bewerken</sc>]"
+      - "&#7D7893[<sc>rechtsklik – versies</sc>]"
+      - "&#7D7893[<sc>shift + klik – tekening van ander menu</sc>]"
+  source:
+    name: "{color}{menu}"
+    lore:
+      - "&#9A95B0<sc>rijen</sc> &#F4F1FF{rows}"
+      - ""
+      - "&#7D7893[<sc>klik – deze tekening gebruiken</sc>]"
+  version:
+    name: "{color}{when}"
+    lore:
+      - "&#9A95B0<sc>tekening</sc> {state}"
+      - "&#7D7893{name}"
+      - ""
+      - "&#7D7893[<sc>klik – terugzetten</sc>]"
+  state-drawn: "&#5EE08Eheeft een tekening"
+  state-plain: "&#9A95B0geen"
+  state-newer: "&#FFB86Bheeft een nieuwere FlareCore nodig"
+  copy-none:
+    name: "{color}Geen tekening om te kopiëren"
+    lore:
+      - "&#CFCADFGeen ander menu heeft al een tekening."
+  versions-none:
+    name: "{color}Geen oudere versie"
+    lore:
+      - "&#CFCADFEr wordt een kopie bewaard elke keer dat het menu"
+      - "&#CFCADFverandert in de editor."
+
+adminlog:
+  title: "<sc>admin-logboek</sc>"
+  entry:
+    name: "{color}{admin} &#7D7893· &#F4F1FF{action}"
+    lore:
+      - "&#9A95B0<sc>speler</sc> &#F4F1FF{target}"
+      - "&#9A95B0<sc>aantal</sc> &#F4F1FF{amount}"
+      - "&#9A95B0<sc>details</sc> &#CFCADF{detail}"
+      - "&#9A95B0<sc>wanneer</sc> &#F4F1FF{time}"
+      - "&#9A95B0<sc>server</sc> &#F4F1FF{server}"
+      - ""
+      - "&#7D7893[<sc>klik – alleen deze admin</sc>]"
+  empty:
+    name: "{color}Nog niets"
+    lore:
+      - "&#CFCADFHier staan de acties van admins:"
+      - "&#CFCADFtokens gegeven en afgenomen, codes, instellingen."
+  filter:
+    name: "{color}Filter"
+    lore:
+      - "&#9A95B0<sc>toon</sc> &#F4F1FF{filter}"
+      - "&#9A95B0<sc>admin</sc> &#F4F1FF{admin}"
+      - "&#9A95B0<sc>regels</sc> &#F4F1FF{count}"
+      - ""
+      - "&#7D7893[<sc>klik – volgend filter</sc>]"
+      - "&#7D7893[<sc>rechtsklik – alle admins</sc>]"
+  filters:
+    all: "alles"
+    tokens: "tokens"
+    settings: "instellingen en editor"
+    codes: "codes"
+  everyone: "iedereen"
+  act:
+    give: "gaf tokens"
+    remove: "nam tokens af"
+    set: "stelde een saldo in"
+    give-all: "gaf iedereen tokens"
+    remove-all: "nam iedereen tokens af"
+    undo: "draaide een regel terug"
+    code-create: "maakte een code"
+    code-delete: "verwijderde een code"
+    import: "importeerde saldi"
+    migrate: "verplaatste de opslag"
+    web-apply: "paste editor-wijzigingen toe"
+    web-undo: "draaide editor-wijzigingen terug"
+    setting: "wijzigde een instelling"
+
+help:
+  players: "voor de spelers"
+  admins: "voor het team"
+  placeholders: "placeholders"
+  click: "klik – in de chat, klaar om te kopiëren"
+  chat-title: "commando's en placeholders"
+  hover-write: "Klik om het te typen"
+  hover-copy: "Klik om te kopiëren"
+  args:
+    player: "speler"
+    amount: "bedrag"
+    tickets: "loten"
+    levels: "levels"
+    shop: "winkel"
+    multiplier: "vermenigvuldiger"
+    time: "tijd"
+    name: "naam"
+  d:
+    pay: "stuur tokens naar een speler"
+    paytoggle: "betalingen accepteren of weigeren"
+    withdraw:
+    - "tokens in een cheque; rechtsklik"
+    - "om hem te innen"
+    request:
+    - "vraag een speler om tokens,"
+    - "hij betaalt met één klik"
+    exchange-buy: "geld naar tokens"
+    exchange-sell: "tokens naar geld"
+    exchange-levels: "tokens naar levels"
+    sign:
+    - "kop op regel 1 van een bord, winkel"
+    - "op regel 2: rechtsklik opent hem"
+    shop: "open de winkel"
+    daily: "pak de dagelijkse beloning"
+    playtime:
+    - "tokens per paar minuten spelen,"
+    - "niets als je AFK bent"
+    vote: "stemlinks, tokens per stem"
+    booster-see: "actieve boosters zien"
+    booster-give:
+    - "start een booster voor een speler"
+    - "of iedereen (*)"
+    season: "het seizoen nu en de winnaars"
+    bounty-place:
+    - "tokens op het hoofd van een speler:"
+    - "wie hem doodt krijgt ze"
+    bounty-list: "de hoogste kopgelden"
+    bounty-show: "het kopgeld op één speler"
+    lottery-open: "de pot en je loten"
+    lottery-buy: "loten kopen"
+    top: "de rijkste spelers"
+    history: "ontvangen en uitgegeven tokens"
+    lb-create: "een zwevend klassement hier"
+  p:
+    daily_streak: "dagen op rij"
+    daily_ready: "klaar of al gepakt"
+    daily_time: "tijd tot de volgende"
+    playtime_next: "minuten tot de volgende tokens"
+    booster: "vermenigvuldiger van de speler"
+    booster_time: "resterende tijd van zijn booster"
+    booster_global: "vermenigvuldiger voor iedereen"
+    booster_global_time: "resterende tijd voor iedereen"
+    bounty_tag:
+    - "voor TAB of de naam: ☠ 1,2k,"
+    - "leeg zonder kopgeld"
+    bounty: "kopgeld op de speler"
+    bounty_formatted: "hetzelfde, kort (1,2k)"
+    bounties: "spelers met kopgeld"
+    bounty_top_1_name: "hoogste kopgeld: naam (1, 2, 3...)"
+    bounty_top_1_amount: "hoogste kopgeld: tokens"
+    position: "plaats in het klassement"
+    top_1_name: "rijkste speler (1, 2, 3...)"
+    top_1_tokens: "zijn tokens"
+    top_weekly_1_name:
+    - "eerste van de week (ook"
+    - "daily, monthly)"
+    tokens: "saldo"
+    tokens_formatted: "saldo kort (1,2k)"
+    tokens_commas: "saldo met scheidingstekens"
+
+# Settings > Players > Manage a player
+players:
+  title: "<sc>speler</sc> &#8C8C8C{player}"
+  online: "&#5EE08Eonline &#7D7893· {server}"
+  offline: "&#9A95B0offline"
+  booster-hint: "vermenigvuldiger en tijd, bv. 2 1h"
+  head:
+    name: "{color}{player}"
+    lore:
+    - "&#9A95B0<sc>tokens</sc> &#F4F1FF{tokens}"
+    - "&#9A95B0<sc>nu</sc> {state}"
+    - "&#9A95B0<sc>geschiedenis</sc> &#F4F1FF{history}"
+    - "&#9A95B0<sc>dagreeks</sc> &#F4F1FF{streak}"
+    - "&#9A95B0<sc>kopgeld</sc> &#F4F1FF{bounty}"
+    - "&#9A95B0<sc>booster</sc> &#F4F1FF{booster}"
+  give:
+    name: "{color}Tokens geven"
+    lore:
+    - "&#CFCADFGeeft {player} tokens."
+    - ""
+    - "&#7D7893[<sc>klik – schrijf het aantal</sc>]"
+  take:
+    name: "{color}Tokens afnemen"
+    lore:
+    - "&#CFCADFNeemt tokens af van {player}."
+    - ""
+    - "&#7D7893[<sc>klik – schrijf het aantal</sc>]"
+  set:
+    name: "{color}Saldo instellen"
+    lore:
+    - "&#CFCADFHet saldo wordt precies het"
+    - "&#CFCADFaantal dat je schrijft."
+    - ""
+    - "&#9A95B0<sc>nu</sc> &#F4F1FF{tokens}"
+    - "&#7D7893[<sc>klik – schrijf het aantal</sc>]"
+  history:
+    name: "{color}Geschiedenis"
+    lore:
+    - "&#CFCADFElke ontvangen en uitgegeven token."
+    - ""
+    - "&#9A95B0<sc>regels</sc> &#F4F1FF{history}"
+    - "&#7D7893[<sc>klik – openen</sc>]"
+  booster:
+    name: "{color}Persoonlijke booster"
+    lore:
+    - "&#CFCADFMeer tokens alleen voor {player}."
+    - ""
+    - "&#9A95B0<sc>nu</sc> &#F4F1FF{booster}"
+    - "&#7D7893[<sc>klik – geven</sc>] [<sc>rechtsklik – stoppen</sc>]"
+  bounty:
+    name: "{color}Kopgeld"
+    lore:
+    - "&#CFCADFHaalt het kopgeld van {player}: de"
+    - "&#CFCADFtokens gaan terug naar wie het zette."
+    - ""
+    - "&#9A95B0<sc>op hem</sc> &#F4F1FF{bounty}"
+    - "&#7D7893[<sc>klik – weghalen</sc>]"
+  daily:
+    name: "{color}Dagreeks"
+    lore:
+    - "&#CFCADFDe reeks begint weer bij dag 1 en"
+    - "&#CFCADFde beloning van vandaag kan opnieuw."
+    - ""
+    - "&#9A95B0<sc>nu</sc> &#F4F1FF{streak}"
+    - "&#7D7893[<sc>klik – resetten</sc>]"
+  limits:
+    name: "{color}Aankooplimieten"
+    lore:
+    - "&#CFCADF{player} kan producten met een"
+    - "&#CFCADFlimiet per speler weer kopen."
+    - ""
+    - "&#7D7893[<sc>klik – resetten</sc>]"
+  quests:
+    name: "{color}Missies"
+    lore:
+    - "&#CFCADFElke missie van {player}"
+    - "&#CFCADFbegint weer bij nul."
+    - ""
+    - "&#7D7893[<sc>klik – resetten</sc>]"
+  refresh:
+    name: "{color}Vernieuwen"
+    lore:
+    - "&#CFCADFLeest de gegevens opnieuw."
+    - ""
+    - "&#7D7893[<sc>klik – vernieuwen</sc>]"
+  bounty-confirm:
+    title: "<sc>zeker?</sc>"
+    confirm:
+      name: "<gradient:#FF6B6B:#FF8A65><bold>BEVESTIGEN</bold></gradient>"
+      lore:
+      - "&#CFCADFHet kopgeld op {player} verdwijnt"
+      - "&#CFCADFen de tokens gaan terug."
+      - ""
+      - "&#7D7893[<sc>klik – bevestigen</sc>]"
+    cancel:
+      name: "<gradient:#3DDC97:#7EE787><bold>ANNULEREN</bold></gradient>"
+      lore:
+      - "&#CFCADFEr verandert niets."
+      - ""
+      - "&#7D7893[<sc>klik – terug</sc>]"
+  daily-confirm:
+    title: "<sc>zeker?</sc>"
+    confirm:
+      name: "<gradient:#FF6B6B:#FF8A65><bold>BEVESTIGEN</bold></gradient>"
+      lore:
+      - "&#CFCADFDe dagreeks van {player}"
+      - "&#CFCADFbegint weer bij dag 1."
+      - ""
+      - "&#7D7893[<sc>klik – bevestigen</sc>]"
+    cancel:
+      name: "<gradient:#3DDC97:#7EE787><bold>ANNULEREN</bold></gradient>"
+      lore:
+      - "&#CFCADFEr verandert niets."
+      - ""
+      - "&#7D7893[<sc>klik – terug</sc>]"
+  limits-confirm:
+    title: "<sc>zeker?</sc>"
+    confirm:
+      name: "<gradient:#FF6B6B:#FF8A65><bold>BEVESTIGEN</bold></gradient>"
+      lore:
+      - "&#CFCADFDe aankooplimieten van {player}"
+      - "&#CFCADFbeginnen opnieuw."
+      - ""
+      - "&#7D7893[<sc>klik – bevestigen</sc>]"
+    cancel:
+      name: "<gradient:#3DDC97:#7EE787><bold>ANNULEREN</bold></gradient>"
+      lore:
+      - "&#CFCADFEr verandert niets."
+      - ""
+      - "&#7D7893[<sc>klik – terug</sc>]"
+  quests-confirm:
+    title: "<sc>zeker?</sc>"
+    confirm:
+      name: "<gradient:#FF6B6B:#FF8A65><bold>BEVESTIGEN</bold></gradient>"
+      lore:
+      - "&#CFCADFDe missies van {player}"
+      - "&#CFCADFbeginnen weer bij nul."
+      - ""
+      - "&#7D7893[<sc>klik – bevestigen</sc>]"
+    cancel:
+      name: "<gradient:#3DDC97:#7EE787><bold>ANNULEREN</bold></gradient>"
+      lore:
+      - "&#CFCADFEr verandert niets."
+      - ""
+      - "&#7D7893[<sc>klik – terug</sc>]"
+  pick:
+    name: "Een speler beheren"
+    info:
+    - "Klik op een speler die online is, of"
+    - "zoek iedereen die ooit gejoind heeft."
+    player:
+      name: "{color}{player}"
+      lore:
+      - "&#9A95B0<sc>tokens</sc> &#F4F1FF{tokens}"
+      - ""
+      - "&#7D7893[<sc>klik – openen</sc>]"
+    nobody:
+      name: "{color}Niemand online"
+      lore:
+      - "&#CFCADFZoek een speler op naam."
+    search:
+      name: "{color}Speler zoeken"
+      lore:
+      - "&#CFCADFElke speler die ooit gejoind heeft."
+      - ""
+      - "&#7D7893[<sc>klik – schrijf de naam</sc>]"

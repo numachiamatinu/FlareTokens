@@ -4,8 +4,15 @@ texts:
     info:
       - ""
       - "&7Price: &#b57bff{price} tokens"
+    dynamic:
+      - "&e{trend} &7market: &f{price_change}% &8(&7normal &f{base_price}&8)"
+    dynamic-timed:
+      - "&e{trend} &7market: &f{price_change}% &8(&7normal &f{base_price}&8)"
+      - "&7Changes in &f{next_change}"
     sale:
       - "&a&l-{sale}% &8(&7&m{original_price}&8) &7ends in &f{sale_ends}"
+    bulk:
+      - "&7Shift click: &f{bulk} &7for &f{bulk_price}"
     limit:
       - "&7Bought: &f{bought}&7/&f{limit}"
     stock:

@@ -10,7 +10,67 @@
 
 config-version: 1
 
+# Language of the messages: en, it, es, pt, de, fr, ru, pl, tr, nl, ro, uk, zh, ja, ko, id
+# (files in lang/, you can edit them or add your own; pt_BR and zh_CN also work)
 language: en
+
+# How the plugin is called. Everything here can also be changed in /tokens settings > Look.
+# command.aliases: extra names for /tokens, for example [coins, gems]. /tokens keeps working.
+command:
+  aliases: []
+
+# currency.name: the word used instead of "tokens" in messages and menus, for example "Coins" (empty = tokens).
+# name-singular: the word for one ("Coin"); empty = the name without its last s.
+# Languages that decline words (Russian, Polish, Turkish...) show the name as written, without the endings.
+currency:
+  name: ""
+  name-singular: ""
+
+# branding.title: replaces "FLARE TOKENS" in the help and the about page (empty = leave it).
+# The prefix of the chat messages is the "prefix" line of lang/<language>.yml.
+branding:
+  title: ""
+
+# Seasons: the ranking of tokens earned runs for a while, then the first places get their rewards, the winners go in the
+# archive (/tokens season history), balances can be reset and a new season starts. /tokens season shows the one now.
+seasons:
+  enabled: false
+  name: "Season {number}"
+  # How a season ends: length (every `length`) | weekly (Monday) | monthly (the 1st) | date (until `end-date`)
+  mode: length
+  length: "30d"           # 30d · 2w · 12h · 1d 12h
+  start: ""               # first season starts on this date (2026-12-01), empty = now
+  end-date: ""            # mode date: the last day (2026-12-31)
+  # earned = tokens earned during the season · balance = the richest at the end
+  ranking: earned
+  top-size: 10            # how many places the archive keeps and the rewards can reach
+  announce: true          # message to everyone at the end (texts: lang/ seasons.ended, seasons.winner)
+  keep-history: 12        # seasons kept in the archive
+  # At the end: none = balances stay · balances = everyone back to first-join-tokens · percent = keep a part
+  reset: none
+  keep-percent: 10        # reset: percent keeps this % of every balance
+  # Rewards by place. tokens = given at once · commands = run by the console ({player} {place} {amount} {season}) · message = text to the winner.
+  # "default" is used by the places that have no line of their own.
+  rewards:
+    "1":
+      tokens: 5000
+      commands: []
+      message: "&7You won &f{season}&7: &6place #{place}&7, &f{reward} tokens&7!"
+    "2":
+      tokens: 3000
+      commands: []
+      message: "&7{season}: &fplace #{place}&7, &f{reward} tokens&7!"
+    "3":
+      tokens: 1500
+      commands: []
+      message: "&7{season}: &fplace #{place}&7, &f{reward} tokens&7!"
+    default:
+      tokens: 250
+      commands: []
+  # Everyone who earned at least min-earned and is not in the rewards above.
+  participation:
+    min-earned: 100
+    tokens: 50
 
 # Anonymous usage statistics (TMDStats): plugin and Minecraft version, server software, player count,
 # storage type, number of shops, drops on/off. No player names, no IPs. false = this plugin sends nothing.
@@ -25,7 +85,7 @@ update-check: true
 # Sources are tried in order: modrinth:<slug>, hangar:<slug>, github:<owner/repo>, url:<direct link>
 # Vault only connects the money for [buy(money)]: you still need an economy plugin (EssentialsX, CMI...).
 auto-install:
-  enabled: true
+  enabled: false
   plugins:
     PlaceholderAPI:
       enabled: true
@@ -73,6 +133,11 @@ history:
   # Days to keep. 0 = forever
   keep-days: 90
 
+# What the admins did: tokens given, taken or set, codes, imports, editor changes and settings changed in the menus.
+# /tokens settings > Admin log. With MySQL every server of the network sees the same log.
+admin-log:
+  enabled: true
+
 # What normal players (without flaretokens.admin) can use. false = admins only.
 # Also in /tokens settings > Player access. Permissions (flaretokens.command.<name>) still apply.
 player-access:
@@ -105,20 +170,118 @@ pay:
   # true = players can refuse payments with /tokens paytoggle
   allow-toggle: false
 
+
+# Rules that keep the economy healthy. 0 / false = off.
+economy:
+  # The most tokens a player can have. Earnings stop at it, payments and cheques that do not fit are refused.
+  # flaretokens.bypass.max-balance = no maximum
+  max-balance: 0
+  # Tokens a player can earn per day from drops, playtime, quests, votes, the daily reward...
+  # Purchases, payments, cheques and admin commands do not count. flaretokens.bypass.earn-limit = no limit
+  daily-earn-limit: 0
+  # Tokens a player can send per day with /tokens pay. flaretokens.bypass.pay-limit = no limit
+  daily-pay-limit: 0
+  # Staff online is told when a player earns more than this in one day (Settings → Players → Economy today
+  # marks him too). Purchases, payments and admin commands are not earnings. 0 = off
+  alert-earned-per-day: 0
+  # Once a day, the first time a player is online: a part of the balance as a gift
+  interest:
+    enabled: false
+    percent: 1.0
+    # At most this many tokens a day (0 = no maximum)
+    max: 1000
+    # Only from this balance
+    min-balance: 100
+  # Once a day, the first time a player is online: a part of the balance above a line is taken away
+  # flaretokens.bypass.wealth-tax = never taxed
+  wealth-tax:
+    enabled: false
+    above: 100000
+    percent: 1.0
+
+
+# /tokens request <player> <amount>: ask a player for tokens, he pays with one click
+requests:
+  enabled: false
+  expire-seconds: 120
+
+# /tokens bounty <player> <amount>: tokens on a player's head, the one who kills him takes them.
+# The tokens are taken from who places it at once. /tokens bounty lists them, /tokens bounty <player> shows one.
+# Placeholders: %flaretokens_bounty% %flaretokens_bounty_formatted% %flaretokens_bounty_tag% (for TAB or the name
+# above the head: empty without a bounty) %flaretokens_bounties% %flaretokens_bounty_top_1_name% %flaretokens_bounty_top_1_amount%
+bounty:
+  enabled: false
+  min-amount: 100
+  # Biggest bounty at once (0 = no limit)
+  max-amount: 0
+  # Most tokens on one player, all bounties together (0 = no limit)
+  max-total: 0
+  # Players one player can have a bounty on at the same time (0 = no limit)
+  max-active: 0
+  # Seconds between two bounties of the same player (0 = none)
+  cooldown-seconds: 0
+  # After these days a bounty goes back to who put it (0 = never)
+  expire-days: 0
+  # Part of every bounty kept by the server, in percent (0 = none)
+  tax-percent: 0
+  # Bounties only on players who are online
+  only-online: false
+  # Tell the whole server when a bounty is placed
+  announce: true
+  # Kills between two players with the same address give nothing (alt accounts)
+  block-same-ip: true
+  # Text of %flaretokens_bounty_tag%: {amount} short (1.2k), {amount_commas} full. Players with
+  # flaretokens.bounty.exempt get no bounties.
+  tag: " &c☠ {amount}"
+
+# /tokens lottery: players buy tickets, at every draw one ticket wins the pot
+lottery:
+  enabled: false
+  ticket-price: 100
+  # Tickets one player can have in a draw
+  max-tickets: 10
+  # Draw times (server time zone)
+  draw-times: ["20:00"]
+  # Fewer players than this: no draw, the tickets stay for the next one
+  min-players: 2
+  # Tokens added to every pot by the server
+  start-pot: 0
+  # Part of the pot that is not paid out, in percent
+  house-cut-percent: 0
+
 # /tokens daily: tokens once per day, more for every day in a row. Missing a day starts again from day 1.
 # A new day starts at midnight (server time zone). Ranges work: "10-20".
 daily:
-  enabled: false
+  enabled: true
   # Day 1, day 2, day 3 ...
   rewards: ["10", "15", "20", "25", "30", "40", "75"]
   # After the last day: true = keep giving the last reward, false = start again from day 1
   repeat-last: false
   # Tell players on join that the reward is ready
-  remind-on-join: true
+  remind-on-join: false
   # Time zone of the new day, e.g. "Europe/Rome" (use the same on every server of a network). "" = the server one
   timezone: ""
+  # Extra rewards on some days of the streak (any action of the shops: [booster], [console], [tokens_give] ...).
+  # broadcast: true = everyone sees it (lang/en.yml daily.milestone-broadcast). Remove a day to turn it off
+  # toast: true = the little window in the corner (visuals.yml toasts; toast-text: its own text, "" = toasts.daily.text)
+  # (none at all: milestones: {}). Servers updated from an older version start with none.
+  milestones:
+    "7":
+      actions:
+        - "[booster] 2 1h"
+        - "[message] &#b57bff7 days in a row! &7You got a &f2x &7token booster for 1 hour."
+      broadcast: false
+      toast: false
+      toast-text: ""
+    "30":
+      actions:
+        - "[tokens_give] 500"
+        - "[message] &#b57bff30 days in a row! &7+500 tokens."
+      broadcast: true
+      toast: false
+      toast-text: ""
 
-# Tokens for time played. Players who do not move or look around for afk-minutes are AFK and get nothing.
+# Tokens for time played. Players who do nothing for afk-minutes are AFK and get nothing.
 playtime:
   enabled: false
   # A reward every ... minutes online
@@ -130,12 +293,16 @@ playtime:
   ranks:
     vip: "15"
     mvp: "25"
-  # Moving or looking around counts as active (AFK pools and minecarts are not caught). 0 = AFK players get it too
+  # Minutes doing nothing before a player is AFK (no reward). 0 = AFK players get it too
   afk-minutes: 5
+  # strict = only looking around, chat, commands, clicks and blocks count (water streams, minecarts and AFK pools
+  # do not). simple = walking counts too
+  afk-check: "strict"
   # Where the reward message is shown: actionbar, chat or none
   message: "actionbar"
 
-# /tokens exchange buy <tokens> (money -> tokens) and /tokens exchange sell <tokens> (tokens -> money). Needs Vault.
+# /tokens exchange buy <tokens> (money -> tokens) and /tokens exchange sell <tokens> (tokens -> money): money needs
+# Vault and an economy plugin. Experience levels (further down) work without Vault.
 exchange:
   enabled: false
   # Money paid for 1 token. 0 = buying is off
@@ -143,6 +310,23 @@ exchange:
   # Money received for 1 token, lower than buy-price. 0 = selling is off
   sell-price: 0
   min-amount: 1
+  # Experience levels (works without Vault). /tokens exchange xp <levels>: levels -> tokens, tokens given for 1 level
+  xp-to-tokens: 0
+  # /tokens exchange levels <levels>: tokens -> levels, tokens paid for 1 level (higher than xp-to-tokens). 0 = off
+  tokens-to-xp: 0
+
+# Tokens for votes. Needs NuVotifier (or Votifier). Players who are offline get them too and see it when they join.
+votes:
+  enabled: false
+  # Tokens for every vote. Ranges work: "3-6"
+  tokens: "5"
+  # Extra tokens when a player reaches this many votes in one day. 0 = off
+  daily-bonus-votes: 0
+  daily-bonus-tokens: "10"
+  # Tell everyone (lang > votes.broadcast)
+  broadcast: true
+  # Lines shown by /tokens vote (your vote sites). Empty = the command is hidden
+  links: []
 
 # Token boosters: /tokens booster <multiplier> <time> [player|*], or [booster] 2 1h in a shop.
 # Without a player (or with *) it is for everyone, on every server with MySQL. The highest active booster counts.
@@ -176,11 +360,19 @@ discord:
   purchase-min: 1000
 
 # /tokens withdraw <amount> turns tokens into an item; right click it to get them back.
-# Sneak + right click redeems the whole stack.
+# Every cheque has its own id and is paid once (a copied cheque is worth nothing), and it is signed by the server:
+# a cheque written by hand with a lore editor is not valid. Cheques made before 4.2.0 still work
+# (sneak + right click redeems a whole stack of those).
 # Placeholders: {amount} {amount_formatted} {amount_commas} {player}
 cheque:
   enabled: true
   min-amount: 1
+  # Only for Minecraft 1.8-1.13, where cheques made before 4.2.0 are just a hidden lore line: true keeps accepting
+  # them (default there), false refuses them. Set it to false once your players redeemed the old ones.
+  # accept-unsigned-lore: true
+  # Minecraft 1.14+: cheques made before 4.2.0 have no id and no signature. true keeps accepting them (default);
+  # false refuses them (only cheques with a signature are paid). Set it to false once your players redeemed the old ones.
+  # accept-unsigned: true
   item:
     material: "[head] eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTVmZDY3ZDU2ZmZjNTNmYjM2MGExNzg3OWQ5YjUzMzhkNzMzMmQ4ZjEyOTQ5MWE1ZTE3ZThkNmU4YWVhNmMzYSJ9fX0="
     display_name: "<gradient:#8e2de2:#c471f5><bold>Token Cheque</bold></gradient>"
@@ -190,6 +382,15 @@ cheque:
       - ""
       - "&#b57bffRight click &7to redeem"
     glow: false
+    # The box of the tooltip (1.21.2+, with the pictures in your resource pack): a style of visuals.yml, "" = the normal one
+    tooltip-style: "cheque"
+
+# Shop signs: write the header on the first line and the shop name on the second (empty = main shop).
+# Creating one needs flaretokens.admin.signs; right click opens the shop (flaretokens.signs.use, everyone).
+# Texts of the finished sign: signs.line-1 ... line-4 in lang/en.yml
+signs:
+  enabled: true
+  header: "[Tokens]"
 
 # Shops are the files in shops/: as many as you want (main.yml is the hub, ranks.yml and items.yml are examples).
 # Edit them in game with /tokens editor. Timed sales: /tokens sale <percent> <time> [shop].
@@ -208,14 +409,45 @@ shop:
   confirm-above: 0
 
 top:
-  # Players kept in the top list (/tokens top and %flaretokens_top_<n>_name%)
+  # Players kept in the top lists (/tokens top and %flaretokens_top_<n>_name%).
+  # /tokens top daily | weekly | monthly ...: who earned most today, this week, this month ...
+  # (drops, daily, playtime, votes, rewards, codes, /tokens give; payments between players, cheques,
+  #  refunds and imports do not count)
   size: 10
   # Seconds between two refreshes of the top list
   refresh-seconds: 60
+  # Players with 0 tokens are left out of the rankings (menus, placeholders, leaderboards, podiums)
+  hide-zero: true
+  # Tokens given with /tokens give (by staff, or by other plugins like crates and votes) count as earned
+  count-commands: true
 
 # Suffixes of the short format (1.2k, 3.4M ...)
 format:
   suffixes: ["k", "M", "B", "T", "Q"]
+  # Menu texts written as <sc>text</sc> are drawn in small capitals (ᴀʙᴄ). Only a-z are changed, other letters stay as written.
+  # auto = on from 1.13 · true = always · false = plain capitals
+  small-caps: auto
+  # Thousands separator of the amounts: auto (from the language: 1,000 · 1.000 · 1 000), ",", ".", " ", "'" or none
+  thousands: ","
+  # A symbol in place of the word next to an amount, e.g. "⛃" or "✦": 100 ⛃. "" = the word (100 tokens)
+  symbol: ""
+  # before = ⛃ 100 · after = 100 ⛃
+  symbol-position: after
+
+# A title in the middle of the screen when a player gets tokens. Texts: lang/*.yml, "titles" section.
+titles:
+  enabled: true
+  # which rewards show it (playtime is off by default: it comes often)
+  show:
+    quest: true
+    daily: true
+    vote: true
+    season: true
+    playtime: false
+  # in ticks (20 = 1 second)
+  fade-in: 6
+  stay: 40
+  fade-out: 12
 
 sounds:
   enabled: true
@@ -230,3 +462,27 @@ sounds:
 logs:
   # Every change of balance in logs/transactions.log
   transactions: true
+
+menu-skins:
+  # Drawn menus: a menu with a "skin" made on editor.tmstudio.dev shows a picture as its background.
+  #
+  # This switch only says that THIS plugin uses them. The work is done by another plugin, FlareCore:
+  #   1. put FlareCore.jar in the plugins folder (it is free, and shared by every Flare plugin);
+  #   2. set the resource pack in plugins/FlareCore/config.yml;
+  #   3. turn this on.
+  # With this on and no FlareCore you get a warning in the console and players get the plain menus.
+  # With this off, menus that have a skin are shown as plain menus.
+  enabled: false
+
+
+editor:
+  # /tokens editor: while you edit a menu in game, the tools sit in your inventory and your own items are kept
+  # in plugins/FlareTokens/editor-inventories until you close the editor (also after a crash: they come back when you join).
+  # false = the old editor without tools (move your own items in, shift + click for the palette).
+  toolbar: true
+web-editor:
+  # /tokens web gives a link to edit the menus and shops on editor.tmstudio.dev (permission flaretokens.admin.web).
+  # The website never changes your files: you apply the changes in game with /tokens web apply <code>, after a backup.
+  enabled: true
+  # How long the link works (5-1440 minutes)
+  link-minutes: 120

@@ -1,7 +1,11 @@
 package dev.tmdevelopment.flaretokens.menu;
 
 import dev.tmdevelopment.flaretokens.FlareTokens;
-import org.bukkit.Bukkit;
+import dev.tmdevelopment.flaretokens.util.Sched;
+import java.util.Map;
+import java.util.UUID;
+import java.util.concurrent.ConcurrentHashMap;
+import java.util.function.Consumer;
 import org.bukkit.entity.Player;
 import org.bukkit.event.EventHandler;
 import org.bukkit.event.EventPriority;
@@ -9,69 +13,108 @@ import org.bukkit.event.Listener;
 import org.bukkit.event.player.AsyncPlayerChatEvent;
 import org.bukkit.event.player.PlayerQuitEvent;
 
-import java.util.Map;
-import java.util.UUID;
-import java.util.concurrent.ConcurrentHashMap;
-import java.util.function.Consumer;
-
-/** "Write the value in chat" for the admin menus. "cancel" goes back. */
 public final class ChatInput implements Listener {
+   private final FlareTokens plugin;
+   private final Map<UUID, ChatInput.Ask> waiting = new ConcurrentHashMap<>();
 
-    private static final class Ask {
-        final Consumer<String> answer;
-        final Runnable cancel;
-        final long until;
+   public ChatInput(FlareTokens plugin) {
+      this.plugin = plugin;
+   }
 
-        Ask(Consumer<String> answer, Runnable cancel, long until) {
-            this.answer = answer;
-            this.cancel = cancel;
-            this.until = until;
-        }
-    }
+   public void ask(Player p, String prompt, String current, Consumer<String> answer, Runnable cancel) {
+      this.ask(p, prompt, current, answer, cancel, new String[0]);
+   }
 
-    private final FlareTokens plugin;
-    private final Map<UUID, Ask> waiting = new ConcurrentHashMap<>();
+   /** The same, with more placeholders for the prompt ({option}, {hint}...). */
+   public void ask(Player p, String prompt, String current, Consumer<String> answer, Runnable cancel, String... pairs) {
+      this.waiting.put(p.getUniqueId(), new ChatInput.Ask(answer, cancel, System.currentTimeMillis() + 120000L));
+      String[] all = new String[pairs.length + 2];
+      all[0] = "{current}";
+      all[1] = current == null ? "" : current;
+      System.arraycopy(pairs, 0, all, 2, pairs.length);
+      Sched.next(p, () -> {
+         p.closeInventory();
+         this.plugin.lang().send(p, prompt, all);
+         // the current value only when there is one; "cancel" can be clicked as well as written
+         if (current == null || current.isEmpty()) {
+            this.plugin.lang().send(p, "input.hint-empty");
+         } else {
+            this.plugin.lang().send(p, "input.hint", "{current}", current);
+         }
+      });
+   }
 
-    public ChatInput(FlareTokens plugin) {
-        this.plugin = plugin;
-    }
+   /** Drops a question still waiting for this player's answer. */
+   public void forget(UUID id) {
+      this.waiting.remove(id);
+   }
 
-    /**
-     * Closes the menu and waits for a chat line (2 minutes).
-     * @param prompt lang path of the question; {current} is the value now (click it to write it in the chat bar)
-     */
-    public void ask(Player p, String prompt, String current, Consumer<String> answer, Runnable cancel) {
-        waiting.put(p.getUniqueId(), new Ask(answer, cancel, System.currentTimeMillis() + 120_000L));
-        Bukkit.getScheduler().runTask(plugin, () -> {
-            p.closeInventory();
-            plugin.lang().send(p, prompt, "{current}", current == null ? "" : current);
-            plugin.lang().send(p, "input.hint", "{current}", current == null ? "" : current);
-        });
-    }
+   public boolean waiting(Player p) {
+      return this.waiting.containsKey(p.getUniqueId());
+   }
 
-    public boolean waiting(Player p) {
-        return waiting.containsKey(p.getUniqueId());
-    }
-
-    @EventHandler(priority = EventPriority.LOWEST, ignoreCancelled = true)
-    public void onChat(AsyncPlayerChatEvent e) {
-        Ask a = waiting.remove(e.getPlayer().getUniqueId());
-        if (a == null) return;
-        e.setCancelled(true);
-        String text = e.getMessage().trim();
-        Bukkit.getScheduler().runTask(plugin, () -> {
-            if (!e.getPlayer().isOnline()) return;
-            if (System.currentTimeMillis() > a.until || text.equalsIgnoreCase("cancel")) {
-                plugin.lang().send(e.getPlayer(), "input.cancelled");
-                if (a.cancel != null) a.cancel.run();
-                return;
+   @EventHandler(
+      priority = EventPriority.LOWEST,
+      ignoreCancelled = true
+   )
+   public void onChat(AsyncPlayerChatEvent e) {
+      ChatInput.Ask a = this.waiting.remove(e.getPlayer().getUniqueId());
+      if (a != null) {
+         e.setCancelled(true);
+         String text = e.getMessage().trim();
+         Sched.next(e.getPlayer(), () -> {
+            if (e.getPlayer().isOnline()) {
+               if (System.currentTimeMillis() <= a.until && !text.equalsIgnoreCase("cancel")) {
+                  if (dev.tmdevelopment.flaretokens.feature.Showcase.in(e.getPlayer())) {
+                     dev.tmdevelopment.flaretokens.feature.Showcase.as(e.getPlayer(), () -> a.answer.accept(text));
+                  } else if (e.getPlayer().hasPermission("flaretokens.admin") || e.getPlayer().isOp()) {
+                     dev.tmdevelopment.flaretokens.data.AdminLog.as(e.getPlayer().getName(), () -> a.answer.accept(text));
+                  } else {
+                     a.answer.accept(text);
+                  }
+               } else {
+                  this.plugin.lang().send(e.getPlayer(), "input.cancelled");
+                  if (a.cancel != null) {
+                     a.cancel.run();
+                  }
+               }
             }
-            a.answer.accept(text);
-        });
-    }
+         });
+      }
+   }
 
-    @EventHandler
-    public void onQuit(PlayerQuitEvent e) {
-        waiting.remove(e.getPlayer().getUniqueId());
-    }
+   /** The clickable "cancel" of the hint runs /flaretokens input cancel: the same as writing cancel. */
+   @EventHandler(priority = EventPriority.LOWEST)
+   public void onCommand(org.bukkit.event.player.PlayerCommandPreprocessEvent e) {
+      String m = e.getMessage().trim().toLowerCase(java.util.Locale.ROOT);
+      if (!m.matches("/[a-z0-9_:]*\\s+input\\s+cancel") || !(m.startsWith("/flaretokens ") || m.startsWith("/flaretokens:flaretokens "))) {
+         return;
+      }
+
+      e.setCancelled(true);
+      ChatInput.Ask a = this.waiting.remove(e.getPlayer().getUniqueId());
+      if (a != null) {
+         this.plugin.lang().send(e.getPlayer(), "input.cancelled");
+         if (a.cancel != null) {
+            Sched.next(e.getPlayer(), a.cancel);
+         }
+      }
+   }
+
+   @EventHandler
+   public void onQuit(PlayerQuitEvent e) {
+      this.waiting.remove(e.getPlayer().getUniqueId());
+   }
+
+   private static final class Ask {
+      final Consumer<String> answer;
+      final Runnable cancel;
+      final long until;
+
+      Ask(Consumer<String> answer, Runnable cancel, long until) {
+         this.answer = answer;
+         this.cancel = cancel;
+         this.until = until;
+      }
+   }
 }

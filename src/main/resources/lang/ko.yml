@@ -1,0 +1,790 @@
+#  Flare Tokens · lang/ko.yml · chat messages (menu texts are in menus/ and shops/)
+#  One line or a list of lines   ·   "" or [] = off   ·   {prefix} = the prefix below
+#
+#  ── Format ──────────────────────────────────────────────
+#  Colors    &a &c &e &f &7 ...   &l bold  &o italic  &n underline
+#  Hex       "&#b57bffText"   Gradient "<gradient:#8e2de2:#c471f5>Text</gradient>"
+#  Click     "<click:run_command:'/tokens'>Text</click>"   Hover "<hover:show_text:'Text'>Text</hover>"
+#  Every message also understands PlaceholderAPI placeholders.
+
+prefix: "<gradient:#8e2de2:#c471f5><bold>TOKENS</bold></gradient> &7» &7"
+
+general:
+  player-offline: "{prefix}&f{target}&7님은 접속 중이 아닙니다."
+  no-permission: "{prefix}&c이 작업을 할 권한이 없어요."
+  players-only: "{prefix}&c플레이어만 사용할 수 있어요."
+  player-not-found: "{prefix}&f{target}&7님은 서버에 접속한 적이 없어요."
+  invalid-amount: "{prefix}&7올바른 수량이 아니에요: &f{input}"
+  unknown-command: "{prefix}&7알 수 없는 명령어예요. <click:run_command:'/{label} help'><hover:show_text:'&7클릭해서 명령어 보기'>&#b57bff/{label} help</hover></click>"
+  reloaded: "{prefix}&7파일을 다시 불러왔어요 &8(&7상점 {shops}개&8)&7."
+  config-broken: "{prefix}&cconfig.yml에 오류가 있어요 &7(콘솔을 확인해 주세요): 아무것도 다시 불러오지 않았어요. 파일을 고친 뒤 /tokens reload를 입력해 주세요."
+  menus-reset-warn: "{prefix}&7기본 메뉴(&ftokens, top, history, confirm&7)와 상점(&fmain, ranks, items&7)을 새 디자인으로 교체해요. 현재 파일은 먼저 백업해 둬요. 계속하려면 &f/tokens menus reset confirm&7을 입력해 주세요."
+  menus-reset-done: "{prefix}&7메뉴를 초기화했어요. 이전 파일은 &f{folder}&7에 저장했어요."
+  menus-reset-failed: "{prefix}&c메뉴를 초기화하지 못했어요: &7{error}"
+  everyone: "모두"
+  cancelled: "{prefix}&7다른 플러그인이 이 변경을 막았어요."
+  wait: "{prefix}&7잠시 기다린 뒤 다시 시도해 주세요."
+
+# Shown when a player writes /tokens
+balance:
+  self: "{prefix}&7토큰을 &#b57bff{tokens_commas}&7개 가지고 있어요."
+  other: "{prefix}&f{target}&7님은 토큰을 &#b57bff{amount_commas}&7개 가지고 있어요."
+  hint: "{prefix}<click:run_command:'/{label} help'><hover:show_text:'&7클릭해서 명령어 보기'>&7명령어: &#b57bff/{label} help</hover></click>"
+
+first-join: "{prefix}&7환영해요! 토큰 &#b57bff{amount_commas}&7개를 받았어요."
+
+help:
+  # Only the commands the player can use are shown. Lines are clickable.
+  header:
+    - ""
+    - " <gradient:#8e2de2:#c471f5>FLARE TOKENS</gradient> &7v{version}"
+    - ""
+  # only for the staff (who has a staff command): a short note with the link to the wiki
+  admin:
+    - " &7서버의 토큰 경제: 보상, 상점, 순위 등."
+    - " &7모든 설정은 &f/{label} settings&7 에서. 각 옵션 설명은 <click:open_url:'https://tmstudio.dev/wiki/flaretokens'><hover:show_text:'&7클릭하면 위키가 열립니다'>&#b57bff&n위키</hover></click>&7."
+    - ""
+  sections:
+    mine: " &#B57BFF▍ &#E9DDFF&l내 토큰"
+    earn: " &#B57BFF▍ &#E9DDFF&l토큰 벌기"
+    use: " &#B57BFF▍ &#E9DDFF&l토큰 쓰기"
+    balances: " &#FFC83D▍ &#FFE7A8&l잔액"
+    events: " &#FFC83D▍ &#FFE7A8&l부스터, 할인, 코드"
+    visuals: " &#FFC83D▍ &#FFE7A8&l순위와 비주얼"
+    server: " &#FFC83D▍ &#FFE7A8&l서버"
+  staff: " &#5F5A70━━━━━━━━ &#FFC83D&l스태프 &#5F5A70━━━━━━━━"
+  lines:
+    leaderboard: " <click:suggest_command:'/{label} leaderboard '><hover:show_text:'&7클릭해서 입력하기'>&#b57bff/{label} leaderboard &7<create|move|ranking|size|columns|style|delete|list> <name></hover></click> &7- 떠 있는 순위판"
+    podium: " <click:suggest_command:'/{label} podium '><hover:show_text:'&7클릭해서 입력하기'>&#b57bff/{label} podium &7<create|place|unplace|tool|title|delete> <name></hover></click> &7- 동상이 있는 시상대"
+    toast: " <click:suggest_command:'/{label} toast '><hover:show_text:'&7클릭해서 입력하기'>&#b57bff/{label} toast &7<player> [ITEM] <text></hover></click> &7- 토스트 시험해 보기"
+    pack: " <click:suggest_command:'/{label} pack '><hover:show_text:'&7클릭해서 입력하기'>&#b57bff/{label} pack</hover></click> &7- 리소스팩 파일과 SHA-1"
+    balance: " <click:suggest_command:'/{label} balance '><hover:show_text:'&7클릭해서 입력하기'>&#b57bff/{label} balance &7[player]</hover></click> &7- 잔액 보기"
+    pay: " <click:suggest_command:'/{label} pay '><hover:show_text:'&7클릭해서 입력하기'>&#b57bff/{label} pay &7<player> <amount></hover></click> &7- 토큰 보내기"
+    daily: " <click:run_command:'/{label} daily'><hover:show_text:'&7클릭해서 받기'>&#b57bff/{label} daily</hover></click> &7- 일일 보상"
+    exchange: " <click:run_command:'/{label} exchange'><hover:show_text:'&7클릭해서 가격 보기'>&#b57bff/{label} exchange &7<buy|sell> <amount></hover></click> &7- 돈 또는 레벨 <-> 토큰"
+    booster-status: " <click:run_command:'/{label} booster'><hover:show_text:'&7클릭해서 보기'>&#b57bff/{label} booster</hover></click> &7- 진행 중인 토큰 부스터"
+    booster: " <click:suggest_command:'/{label} booster '><hover:show_text:'&7클릭해서 입력하기'>&#b57bff/{label} booster &7<multiplier> <time> [player|*] | stop</hover></click> &7- 토큰 부스터"
+    paytoggle: " <click:run_command:'/{label} paytoggle'><hover:show_text:'&7클릭해서 전환하기'>&#b57bff/{label} paytoggle</hover></click> &7- 송금 받기 켜기/끄기"
+    withdraw: " <click:suggest_command:'/{label} withdraw '><hover:show_text:'&7클릭해서 입력하기'>&#b57bff/{label} withdraw &7<amount></hover></click> &7- 토큰을 수표로 바꾸기"
+    menu: " <click:run_command:'/{label} menu'><hover:show_text:'&7클릭해서 열기'>&#b57bff/{label} menu</hover></click> &7- 내 토큰 메뉴"
+    quests: " <click:run_command:'/{label} quests'><hover:show_text:'&7클릭해서 열기'>&#b57bff/{label} quests</hover></click> &7- 토큰을 주는 미션"
+    season: " <click:run_command:'/{label} season'><hover:show_text:'&7클릭해서 보기'>&#b57bff/{label} season</hover></click> &7- 현재 시즌과 우승자"
+    shop: " <click:run_command:'/{label} shop'><hover:show_text:'&7클릭해서 열기'>&#b57bff/{label} shop &7[shop]</hover></click> &7- 상점 열기"
+    top: " <click:run_command:'/{label} top'><hover:show_text:'&7클릭해서 열기'>&#b57bff/{label} top &7[ranking]</hover></click> &7- 토큰 부자 순위"
+    vote: " <click:run_command:'/{label} vote'><hover:show_text:'&7클릭해서 보기'>&#b57bff/{label} vote</hover></click> &7- 투표 링크"
+    redeem: " <click:suggest_command:'/{label} redeem '><hover:show_text:'&7클릭해서 입력하기'>&#b57bff/{label} redeem &7<code></hover></click> &7- 코드로 토큰 받기"
+    request: " <click:suggest_command:'/{label} request '><hover:show_text:'&7클릭해서 입력하기'>&#b57bff/{label} request &7<player> <amount></hover></click> &7- 플레이어에게 토큰 요청하기"
+    bounty: " <click:suggest_command:'/{label} bounty '><hover:show_text:'&7클릭해서 입력하기'>&#b57bff/{label} bounty &7[player] [amount]</hover></click> &7- 플레이어 현상금"
+    lottery: " <click:run_command:'/{label} lottery'><hover:show_text:'&7클릭해서 열기'>&#b57bff/{label} lottery &7[buy <tickets>]</hover></click> &7- 복권"
+    code: " <click:suggest_command:'/{label} code '><hover:show_text:'&7클릭해서 입력하기'>&#b57bff/{label} code &7<create|delete|list></hover></click> &7- 교환 코드"
+    history: " <click:run_command:'/{label} history'><hover:show_text:'&7클릭해서 열기'>&#b57bff/{label} history &7[player]</hover></click> &7- 토큰 획득 및 사용 기록"
+    give: " <click:suggest_command:'/{label} give '><hover:show_text:'&7클릭해서 입력하기'>&#b57bff/{label} give &7<player|*> <amount> [-s]</hover></click> &7- 토큰 지급"
+    remove: " <click:suggest_command:'/{label} remove '><hover:show_text:'&7클릭해서 입력하기'>&#b57bff/{label} remove &7<player|*> <amount> [-s]</hover></click> &7- 토큰 회수"
+    set: " <click:suggest_command:'/{label} set '><hover:show_text:'&7클릭해서 입력하기'>&#b57bff/{label} set &7<player> <amount> [-s]</hover></click> &7- 잔액 설정"
+    sale: " <click:suggest_command:'/{label} sale '><hover:show_text:'&7클릭해서 입력하기'>&#b57bff/{label} sale &7<percent> <time> [shop] | stop</hover></click> &7- 기간 한정 세일"
+    settings: " <click:run_command:'/{label} settings'><hover:show_text:'&7클릭해서 열기'>&#b57bff/{label} settings</hover></click> &7- 모든 옵션을 한 메뉴에서"
+    editor: " <click:run_command:'/{label} editor'><hover:show_text:'&7클릭해서 열기'>&#b57bff/{label} editor &7[menu]</hover></click> &7- 게임 안에서 메뉴와 상점 편집 &8(/{label} layout도 가능)"
+    web: " <click:run_command:'/{label} web'><hover:show_text:'&7클릭해서 웹 에디터 열기'>&#b57bff/{label} web</hover></click> &7- 사이트에서 메뉴와 상점 편집"
+    reload: " <click:run_command:'/{label} reload'><hover:show_text:'&7클릭해서 다시 불러오기'>&#b57bff/{label} reload</hover></click> &7- 파일 다시 불러오기"
+    import: " <click:suggest_command:'/{label} import '><hover:show_text:'&7클릭해서 입력하기'>&#b57bff/{label} import &7<plugin|file></hover></click> &7- 다른 플러그인의 잔액 가져오기"
+    migrate: " <click:suggest_command:'/{label} migrate '><hover:show_text:'&7클릭해서 입력하기'>&#b57bff/{label} migrate &7<yaml|sqlite|mysql></hover></click> &7- 모든 잔액 복사"
+    version: " <click:run_command:'/{label} about'><hover:show_text:'&7클릭해서 열기'>&#b57bff/{label} about</hover></click> &7- 플러그인 정보와 업데이트"
+  footer:
+    - " &7-s = 조용히 실행 (플레이어에게 메시지를 보내지 않아요)"
+    - ""
+
+usage:
+  import: "{prefix}&7사용법: &#b57bff/{label} import <tokenmanager|playerpoints|coinsengine|beasttokens|tokenenchant|gemseconomy|file <file>>"
+  balance: "{prefix}&7사용법: &#b57bff/{label} balance [player]"
+  pay: "{prefix}&7사용법: &#b57bff/{label} pay <player> <amount>"
+  withdraw: "{prefix}&7사용법: &#b57bff/{label} withdraw <amount>"
+  give: "{prefix}&7사용법: &#b57bff/{label} give <player|*> <amount> [-s]"
+  remove: "{prefix}&7사용법: &#b57bff/{label} remove <player|*> <amount> [-s]"
+  set: "{prefix}&7사용법: &#b57bff/{label} set <player> <amount> [-s]"
+  migrate: "{prefix}&7사용법: &#b57bff/{label} migrate <yaml|sqlite|mysql>"
+  history: "{prefix}&7사용법: &#b57bff/{label} history <player> [page]"
+
+admin:
+  give: "{prefix}&7&f{target}&7님에게 토큰 &#b57bff{amount_commas}&7개를 지급했어요. &8({tokens_after})"
+  give-all: "{prefix}&7접속 중인 &f{count}&7명에게 토큰 &#b57bff{amount_commas}&7개를 지급했어요."
+  remove: "{prefix}&7&f{target}&7님의 토큰 &#b57bff{amount_commas}&7개를 회수했어요. &8({tokens_after})"
+  remove-all: "{prefix}&7접속 중인 &f{count}&7명의 토큰 &#b57bff{amount_commas}&7개를 회수했어요."
+  set: "{prefix}&7&f{target}&7님의 잔액을 &#b57bff{amount_commas}&7개로 설정했어요."
+  migrate-start: "{prefix}&7저장소 &f{target}&7에 모든 잔액을 복사하는 중이에요..."
+  migrate-done: "{prefix}&7계정 &#b57bff{count}&7개를 &f{target}&7 저장소에 복사했어요. 사용하려면 storage.type을 다음 값으로 설정하고 서버를 다시 시작해 주세요: &f{target}&7"
+  migrate-same: "{prefix}&7이미 &f{target}&7 저장소를 사용 중이에요."
+  migrate-error: "{prefix}&c잔액을 복사하지 못했어요: &7{error}"
+
+# Messages to the player whose balance changed
+received:
+  give: "{prefix}&7토큰 &#b57bff{amount_commas}&7개를 받았어요."
+  remove: "{prefix}잔액에서 토큰 &#b57bff{amount_commas}&7개가 차감되었어요."
+  set: "{prefix}&7이제 잔액은 &#b57bff{amount_commas}&7개예요."
+  # At the join: payments and votes that arrived while the player was offline
+  offline: "{prefix}&7자리를 비운 동안 토큰 &#b57bff{amount_commas}&7개를 받았어요 &8(&7{count}회&8)&7."
+
+pay:
+  disabled: "{prefix}&7송금이 꺼져 있어요."
+  sent: "{prefix}&7&f{target}&7님에게 토큰 &#b57bff{amount_commas}&7개를 보냈어요."
+  received: "{prefix}&f{player}&7님이 토큰 &#b57bff{amount_commas}&7개를 보냈어요."
+  self: "{prefix}&7자기 자신에게는 보낼 수 없어요."
+  not-enough: "{prefix}&7토큰 &#b57bff{amount_commas}&7개가 부족해요 &8(&7보유: {tokens_commas}&8)&7."
+  min: "{prefix}&7토큰은 최소 &#b57bff{min}&7개부터 보낼 수 있어요."
+  offline: "{prefix}&f{target}&7님은 접속 중이 아니에요."
+  cooldown: "{prefix}&7다시 송금하려면 &f{seconds}초 &7기다려 주세요."
+  # Shown to the sender when pay.tax-percent is above 0
+  tax: "{prefix}&7세금: 토큰 &#b57bff{tax_commas}&7개 &8({percent}%)&7, &f{target}&7님은 &#b57bff{received_commas}&7개를 받았어요."
+  blocked: "{prefix}&f{target}&7님은 지금 송금을 받지 않아요."
+
+# /tokens daily
+daily:
+  claimed: "{prefix}&7일일 보상: 토큰 &#b57bff+{amount_commas}개 &8(&7&f{streak}일째&8)&7. 내일: &#b57bff{next}&7."
+  boosted: "{prefix}&7부스터 &f{multiplier}x &7적용 &8(&7적용 전 {base}&8)&7."
+  already: "{prefix}&7오늘은 이미 받았어요. 다음 보상까지 &f{time}&7."
+  reminder: "{prefix}&7일일 보상을 받을 수 있어요 &8(&f{day}&7일째&8)&7: <click:run_command:'/{label} daily'><hover:show_text:'&7클릭해서 받기'>&#b57bff/{label} daily</hover></click>"
+  disabled: "{prefix}&7이 서버에서는 일일 보상이 꺼져 있어요."
+  # config.yml daily.milestones.<day>.broadcast
+  milestone-broadcast: "{prefix}&f{player}&7님이 일일 보상을 &#b57bff{day}일 연속&7으로 받았어요!"
+  error: "{prefix}&7지금은 보상을 확인할 수 없어요. 잠시 후 다시 시도해 주세요."
+  # %flaretokens_daily_ready%
+  placeholder-ready: "수령 가능"
+  placeholder-claimed: "수령 완료"
+
+# Tokens for time played ({prefix} is left out in the action bar)
+playtime:
+  reward: "{prefix}&#b57bff+{amount_commas}개 &7(플레이 {minutes}분)"
+
+# /tokens exchange
+exchange:
+  info-buy: "{prefix}&7토큰 구매: 개당 &f{price}&7. <click:suggest_command:'/{label} exchange buy '><hover:show_text:'&7클릭해서 입력하기'>&#b57bff/{label} exchange buy <amount></hover></click>"
+  info-sell: "{prefix}&7토큰 판매: 개당 &f{price}&7. <click:suggest_command:'/{label} exchange sell '><hover:show_text:'&7클릭해서 입력하기'>&#b57bff/{label} exchange sell <amount|all></hover></click>"
+  bought: "{prefix}&7토큰 &#b57bff{amount_commas}&7개를 구매했어요. 지불한 금액: &f{money}&7."
+  sold: "{prefix}&7토큰 &#b57bff{amount_commas}&7개를 판매했어요. 받은 금액: &f{money}&7."
+  not-enough-money: "{prefix}&7토큰 &#b57bff{amount_commas}&7개를 구매하려면 &f{money}&7이 필요해요."
+  min: "{prefix}&7토큰은 최소 &#b57bff{min}&7개부터 교환할 수 있어요."
+  buy-off: "{prefix}&7토큰 구매가 꺼져 있어요."
+  sell-off: "{prefix}&7토큰 판매가 꺼져 있어요."
+  usage: "{prefix}&7사용법: &#b57bff/{label} exchange <buy|sell> <amount> &7또는 &#b57bff/{label} exchange <xp|levels> <levels>"
+  disabled: "{prefix}&7이 서버에서는 교환이 꺼져 있어요."
+  no-economy: "{prefix}&7교환 기능에는 Vault와 경제 플러그인이 필요해요."
+  failed: "{prefix}&7경제 플러그인이 결제를 받지 않아 토큰을 돌려줬어요."
+  info-xp: "{prefix}&7레벨 판매: 레벨당 토큰 &#b57bff{tokens}&7개. <click:suggest_command:'/{label} exchange xp '><hover:show_text:'&7클릭해서 입력하기'>&#b57bff/{label} exchange xp <levels|all></hover></click>"
+  info-levels: "{prefix}&7레벨 구매: 레벨당 토큰 &#b57bff{tokens}&7개. <click:suggest_command:'/{label} exchange levels '><hover:show_text:'&7클릭해서 입력하기'>&#b57bff/{label} exchange levels <levels></hover></click>"
+  sold-xp: "{prefix}&7&f{levels}레벨&7을 판매하고 토큰 &#b57bff{amount_commas}&7개를 받았어요."
+  bought-xp: "{prefix}&7토큰 &#b57bff{amount_commas}&7개로 &f{levels}레벨&7을 구매했어요."
+  not-enough-xp: "{prefix}&7&f{levels}레벨&7이 부족해요."
+  xp-off: "{prefix}&7레벨 판매가 꺼져 있어요."
+  levels-off: "{prefix}&7레벨 구매가 꺼져 있어요."
+
+# Token boosters
+booster:
+  started: "{prefix}&a&l부스터! &f{multiplier}x 토큰 &7혜택이 모두에게 &f{time} &7동안 적용돼요!"
+  ended: "{prefix}&7토큰 부스터가 끝났어요."
+  personal: "{prefix}&7토큰 &f{multiplier}x &7부스터를 &f{time} &7동안 받았어요!"
+  personal-ended: "{prefix}&7내 토큰 부스터가 끝났어요."
+  status-global: "{prefix}&7전체 부스터: &f{multiplier}x&7, &f{time} &7후 종료."
+  status-personal: "{prefix}&7내 부스터: &f{multiplier}x&7, &f{time} &7후 종료."
+  none: "{prefix}&7지금 진행 중인 부스터가 없어요."
+  given: "{prefix}&7&f{target}&7님에게 &f{multiplier}x &7부스터를 &f{time} &7동안 지급했어요."
+  cleared: "{prefix}&7&f{target}&7님의 부스터를 해제했어요."
+  usage: "{prefix}&7사용법: &#b57bff/{label} booster <multiplier> <time> [player|*] &7(최대 {max}x, 시간: 30m, 1h, 1d) 또는 &#b57bff/{label} booster stop [player|*]"
+  disabled: "{prefix}&7이 서버에서는 부스터가 꺼져 있어요."
+  # Boss bar while a booster is active (config.yml booster.bossbar)
+  bossbar-global: "&#b57bff&l{multiplier}x 토큰 &7전체 &8· &f{time}"
+  bossbar-personal: "&#b57bff&l{multiplier}x 토큰 &8· &f{time}"
+  ask: "{prefix}&7모두에게 적용할 부스터의 &f배수&7와 &f시간&7을 입력해 주세요 (예: &f2 1h&7)."
+  stronger-active: "{prefix}&7더 강한 부스터가 이미 적용 중이에요 (&f{multiplier}x&7, &f{time} &7후 종료). 먼저 중지해 주세요: &#b57bff/{label} booster stop"
+
+# Tokens for votes (config.yml votes)
+votes:
+  thanks: "{prefix}&7투표해 주셔서 고마워요! &#b57bff+{amount_commas}개&7."
+  bonus: "{prefix}&7오늘 {votes}번 투표했어요: 보너스 &#b57bff+{amount_commas}개&7!"
+  broadcast: "{prefix}&f{player}&7님이 투표하고 토큰 &#b57bff{amount_commas}&7개를 받았어요. &8(/tokens vote)"
+  links-header: "{prefix}&7서버에 투표하고 토큰을 받아 가세요:"
+  no-links: "{prefix}&7아직 투표 링크가 없어요."
+
+# Shop signs (config.yml signs). {shop} = shop name
+signs:
+  line-1: "&#8E2DE2&l[Tokens]"
+  line-2: "{shop}"
+  line-3: "&7우클릭하면"
+  line-4: "&7열려요"
+  created: "{prefix}&7&f{shop}&7 상점 표지판을 만들었어요."
+  unknown-shop: "{prefix}&7&f{shop}&7 상점이 없어요."
+
+# /tokens import <plugin>|file <file>
+import:
+  reading: "{prefix}&7잔액을 읽는 중이에요..."
+  found: "{prefix}&7&f{source}&7에서 잔액 &f{count}&7개를 찾았어요 (토큰 &#b57bff{total}&7개). 해당 플레이어의 FlareTokens 잔액을 덮어써요. 적용하려면 다음을 입력해 주세요: <click:suggest_command:'{command}'><hover:show_text:'&7클릭해서 입력하기'>&#b57bff{command}</hover></click>"
+  start: "{prefix}&7잔액 &f{count}&7개를 가져오는 중이에요..."
+  done: "{prefix}&a&f{source}&a에서 잔액 &f{count}&a개(토큰 &#b57bff{total}&a개)를 가져왔어요."
+  empty: "{prefix}&7&f{source}&7에서 잔액을 찾지 못했어요."
+  unknown-names: "{prefix}&7이름만 알려져 있고 이 서버에 접속한 적이 없는 플레이어 {count}명은 건너뛰어요: &f{names}"
+  error: "{prefix}&c가져오지 못했어요: &f{error}"
+  usage: "{prefix}&7사용법: &#b57bff/{label} import <tokenmanager|playerpoints|coinsengine|beasttokens|tokenenchant|gemseconomy> &7또는 &#b57bff/{label} import file <OtherPlugin/file.yml>"
+
+# Discord messages (config.yml discord). **bold** works, colors are removed.
+discord:
+  sale: "토큰 상점 전 상품 **{percent}% 할인**, **{time}** 동안 진행해요!"
+  sale-shop: "**{shop}** 상점 **{percent}% 할인**, **{time}** 동안 진행해요!"
+  booster: "모두에게 **{multiplier}x 토큰**, **{time}** 동안!"
+  purchase: "**{player}**님이 **{product}** 상품을 토큰 **{price}개**에 구매했어요."
+
+# /tokens paytoggle (only when pay.allow-toggle is true in config.yml)
+paytoggle:
+  refused: "{prefix}&7이제 송금을 받지 않아요. &8(/{label} paytoggle로 다시 켤 수 있어요)"
+  accepted: "{prefix}&7다시 송금을 받아요."
+  disabled: "{prefix}&7이 서버에서는 이 옵션이 꺼져 있어요."
+  error: "{prefix}&7지금은 변경할 수 없어요. 잠시 후 다시 시도해 주세요."
+
+withdraw:
+  disabled: "{prefix}&7수표가 꺼져 있어요."
+  done: "{prefix}&7토큰 &#b57bff{amount_commas}&7개를 수표로 바꿨어요."
+  not-enough: "{prefix}&7토큰 &#b57bff{amount_commas}&7개가 없어요."
+  min: "{prefix}&7수표는 최소 &#b57bff{min}&7개부터 만들 수 있어요."
+  inventory-full: "{prefix}&7인벤토리에 빈 칸이 필요해요."
+  redeemed: "{prefix}&7수표를 사용해 토큰 &#b57bff{amount_commas}&7개를 받았어요."
+  creative: "{prefix}&7크리에이티브 모드에서는 수표를 사용할 수 없어요."
+  used: "{prefix}&7이미 사용된 수표예요."
+  invalid: "{prefix}&7유효하지 않은 수표예요."
+  error: "{prefix}&7지금은 수표를 확인할 수 없어요. 잠시 후 다시 시도해 주세요."
+
+# /tokens top in chat. PlaceholderAPI placeholders in "line" are of the player of that line,
+# e.g. a rank before the name: " &#b57bff#{position} %luckperms_prefix%&f{name} &7- {amount_commas}"
+# Titles in the middle of the screen (config.yml "titles"). Leave title and subtitle empty ("") to hide one of them.
+titles:
+  quest:
+    title: "&#b57bff+{tokens} 토큰"
+    subtitle: "&7미션 완료: &f{quest}"
+  daily:
+    title: "&#b57bff+{amount_commas} 토큰"
+    subtitle: "&7일일 보상 &8· &7연속 &f{streak}"
+  vote:
+    title: "&#b57bff+{amount_commas} 토큰"
+    subtitle: "&7투표해 주셔서 감사해요!"
+  season:
+    title: "&#b57bff+{reward} 토큰"
+    subtitle: "&f{season} &7시즌 &f{place}&7위"
+  playtime:
+    title: "&#b57bff+{amount_commas} 토큰"
+    subtitle: "&7서버에서 함께한 시간 보상"
+quests:
+  not-enabled: "{prefix}&7미션이 꺼져 있습니다. 관리자가 &f/{label} settings&7 > 보상 > 미션 에서 켤 수 있습니다."
+  none: "{prefix}&7오늘은 미션이 없어요. 나중에 다시 와 주세요!"
+  header:
+    - ""
+    - " <gradient:#8e2de2:#c471f5><bold>미션</bold></gradient>"
+  line: " &7▪ &f{quest} &8- &7{progress}/{amount} &8(&#b57bff+{tokens}&8) &8· &7{time}"
+  line-ready: " <click:run_command:'/{label} quests claim {id}'><hover:show_text:'&7클릭해서 받기'>&a✔ &f{quest} &8- &a클릭해서 받기 &8(&#b57bff+{tokens}&8)</hover></click>"
+  line-claimed: " &8✔ &7{quest} &8- 완료"
+  ready: "{prefix}&7미션 &f{quest}&7을(를) 완료했어요! &f/tokens quests&7로 보상을 받으세요."
+  done: "{prefix}&7미션 &f{quest}&7 완료: &#b57bff+{tokens} &7토큰!"
+  cannot-claim: "{prefix}&7지금은 그 미션의 보상을 받을 수 없어요."
+seasons:
+  not-enabled: "{prefix}&7시즌이 꺼져 있어요. 관리자가 &f/{label} settings&7에서 켤 수 있어요."
+  info:
+    - ""
+    - " <gradient:#8e2de2:#c471f5><bold>{season}</bold></gradient> &7종료까지 &f{time}"
+    - " &7내 순위: &f{place} &7(획득 &f{amount} &7토큰)"
+    - " <click:run_command:'/{label} season top'><hover:show_text:'&7클릭해서 열기'>&#b57bff/{label} season top</hover></click> &7- 순위표"
+    - " <click:run_command:'/{label} season history'><hover:show_text:'&7클릭해서 보기'>&#b57bff/{label} season history</hover></click> &7- 지난 우승자"
+    - ""
+  ended:
+    - ""
+    - " <gradient:#8e2de2:#c471f5><bold>{season}</bold></gradient> &7이(가) 끝났어요! 지금부터 &f{next} &7시작!"
+  winner: " &#b57bff#{place} &f{player} &7- {amount} 토큰"
+  reward: "{prefix}&7순위 &f#{place} &7(&f{season}&7): &f{reward} &7토큰을 받았어요."
+  history-header: "{prefix}&f{season} &7우승자"
+  history-line: " &#b57bff#{place} &f{player} &7- {amount}"
+  history-none: "{prefix}&7보관된 시즌이 아직 없어요."
+  ending: "{prefix}&7시즌을 종료하는 중..."
+
+top:
+  period-alltime: " &7&f지금까지&7 번 토큰"
+  period-last-year: " &7&f작년&7 번 토큰"
+  period-yearly: " &7&f올해&7 번 토큰"
+  period-last-month: " &7&f지난달&7 번 토큰"
+  period-last-week: " &7&f지난주&7 번 토큰"
+  period-yesterday: " &7&f어제&7 번 토큰"
+  header:
+    - ""
+    - " <gradient:#8e2de2:#c471f5><bold>토큰 순위</bold></gradient>"
+    - ""
+  line: " &#b57bff#{position} &f{name} &7- {amount_commas}"
+  empty: " &7아직 토큰을 가진 사람이 없어요."
+  footer: ""
+  # /tokens top daily | weekly | monthly (tokens earned in that time), shown above the list
+  period-season: " &f{season} &7획득량"
+  period-daily: " &f오늘 &7획득한 토큰"
+  period-weekly: " &f이번 주 &7획득한 토큰"
+  period-monthly: " &f이번 달 &7획득한 토큰"
+
+shop:
+  disabled: "{prefix}&7상점이 꺼져 있어요."
+  not-found: "{prefix}&7&f{shop}&7 상점이 없어요."
+  requirements: "{prefix}&7지금은 이 상점을 열 수 없어요."
+  not-enough: "{prefix}&7토큰 &#b57bff{price}&7개가 필요해요 &8(&7{missing}개 부족&8)&7."
+  not-enough-money: "{prefix}&7이 구매에 필요한 금액: &#b57bff{price}&7."
+  opened-for: "{prefix}&7&f{target}&7님에게 &f{shop}&7 상점을 열어 줬어요."
+  bought: "{prefix}&7{product} &7상품을 토큰 &#b57bff{price}&7개에 구매했어요."
+  no-permission-item: "{prefix}&7{product} &7상품은 구매할 수 없어요."
+  limit-reached: "{prefix}&7{product} &7상품은 당분간 다시 구매할 수 없어요."
+  sold-out: "{prefix}{product} &7상품은 품절이에요."
+  price-changed: "{prefix}&7{product} &7상품의 가격이 바뀌었어요. 다시 확인해 주세요."
+  error: "{prefix}&c문제가 발생했어요. 잠시 후 다시 시도해 주세요."
+
+# /tokens about (also /tokens version): plugin info for admins
+about:
+  header:
+    - ""
+    - " <gradient:#8e2de2:#c471f5>FLARE TOKENS</gradient>"
+  checking: " &7업데이트를 확인하는 중이에요..."
+  # first line, depends on the update check
+  latest: " &7플러그인 버전: &a{version} &8- &a최신 버전이에요!"
+  outdated: " &7플러그인 버전: &c{version} &8- &c&l업데이트가 필요해요! &7최신 버전: &#b57bff{latest} <click:open_url:'{url}'><hover:show_text:'&7클릭해서 다운로드 페이지 열기'>&#b57bff&n[다운로드]</hover></click>"
+  failed: " &7플러그인 버전: &f{version} &8- &7지금은 업데이트를 확인할 수 없어요"
+  check-off: " &7플러그인 버전: &f{version} &8- &7업데이트 확인이 꺼져 있어요"
+  info:
+    - " &7서버 버전: &f{minecraft} &8({server})"
+    - " &7Java: &f{java} &8| &7저장소: &f{storage}"
+    - " &7업데이트 알림: {notifier}"
+    - " &7연동 플러그인: {hooks}"
+    - " &7권한: <click:run_command:'/{label} about permissions'><hover:show_text:'&7클릭해서 모든 권한 보기'>&#b57bff&n[목록 보기]</hover></click>"
+  notifier-on: "&a켜짐"
+  notifier-off: "&c꺼짐"
+  # {hook} = name of the plugin; hooked = installed and in use, missing = not installed
+  hooked: "&a{hook}"
+  missing: "&8{hook}"
+  separator: "&7, "
+  permissions:
+    header:
+      - ""
+      - " <gradient:#8e2de2:#c471f5>FLARE TOKENS</gradient> &7권한"
+    line: " <click:copy_to_clipboard:'{permission}'><hover:show_text:'&7클릭해서 복사하기'>&#b57bff{permission}</hover></click> &8- &7{description} &8({default})"
+    # who has it without a permissions plugin
+    everyone: "모두"
+    op: "OP"
+    not-op: "OP 아님"
+    nobody: "아무도 없음"
+
+# Sent to admins (flaretokens.admin) when they join and a new version is out
+update:
+  available: "{prefix}&7FlareTokens &#b57bff{latest} &7버전이 나왔어요 &8(&7현재 {version}&8)&7. <click:open_url:'{url}'><hover:show_text:'&7클릭해서 다운로드 페이지 열기'>&#b57bff&n[다운로드]</hover></click>"
+
+drops:
+  # Default message of drops.yml (when a mob has no "actions")
+  received: "&#b57bff+{amount}개"
+
+history:
+  header:
+    - ""
+    - " <gradient:#8e2de2:#c471f5><bold>기록</bold></gradient> &7- &f{target} &8(&7{page}페이지&8)"
+  line: " &8{date} &#b57bff{sign}{amount} &7→ &f{balance} &8· &7{cause} &8({server})"
+  empty: " &7여기에는 아직 아무것도 없어요."
+
+# Timed sales (/tokens sale). {percent} {time} {shop}
+sale:
+  started: "{prefix}&a&l세일! &f-{percent}% &7{shop} &7&f{time}&7 동안!"
+  ended: "{prefix}&7세일이 끝났어요."
+  every-shop: "모든 상점"
+  status: "{prefix}&7세일: &f-{percent}% &7{shop}&7, &f{time} &7후 종료."
+  none: "{prefix}&7지금 진행 중인 세일이 없어요."
+  usage: "{prefix}&7사용법: &#b57bff/{label} sale <percent> <time> [shop] &7(시간: 30m, 2h, 1d) 또는 &#b57bff/{label} sale stop"
+  ask: "{prefix}&7채팅에 &f<percent> <time> [shop] &7을 입력해 주세요. 예: &f20 2h&7."
+
+# "Write it in chat" of the admin menus
+input:
+  hint: "{prefix}<click:suggest_command:'{current}'><hover:show_text:'&7클릭해서 입력하기'>&8[&7현재: &f{current}&8]</hover></click> &7돌아가려면 <click:run_command:'/flaretokens input cancel'><hover:show_text:'&7클릭해서 취소'>&f&ncancel</hover></click>&7을 입력해 주세요."
+  hint-empty: "{prefix}&7돌아가려면 <click:run_command:'/flaretokens input cancel'><hover:show_text:'&7클릭해서 취소'>&f&ncancel</hover></click>&7을 입력해 주세요."
+  cancelled: "{prefix}&7취소했어요."
+
+editor:
+  editing: "{prefix}&7&f{menu}&7 편집 중이에요: 아이템을 옮기고, 칸을 &fShift + 우클릭&7하면 팔레트가, 아이템을 &fShift + 좌클릭&7하면 상품 설정이 열려요. 저장하려면 메뉴를 닫아 주세요."
+  saved: "{prefix}&7&f{menu}&7을 저장했어요."
+  admin-only-on: "{prefix}&7이제 관리자에게만 보여요."
+  admin-only-off: "{prefix}&7이제 모두에게 보여요."
+  ask-price: "{prefix}&7토큰 &f가격&7을 입력해 주세요."
+  ask-dynamic-range: "{prefix}&7보통 가격 대비 &f최저 가격과 최고 가격&7을 %로 입력하세요 (예: &f50 200&7)."
+  ask-dynamic-demand: "{prefix}&7&f구매당 +%&7와 &f10분당 -%&7를 입력하세요 (예: &f3 2&7)."
+  ask-dynamic-swing: "{prefix}&7가격이 오르내릴 수 있는 폭을 %로 입력하세요 (예: &f20&7)."
+  ask-limit: "{prefix}&7&f플레이어 한 명&7이 구매할 수 있는 횟수를 입력해 주세요 (0 = 제한 없음)."
+  ask-stock: "{prefix}&7&f서버 전체&7의 재고 수량을 입력해 주세요 (0 = 재고 없음)."
+  ask-permission: "{prefix}&7구매에 필요한 &f권한&7을 입력해 주세요 (none = 모두)."
+  ask-name: "{prefix}&7아이템의 &f이름&7을 입력해 주세요 (색상과 그라데이션을 쓸 수 있어요)."
+  ask-command: "{prefix}&7구매할 때 실행할 &f콘솔 명령어&7를 입력해 주세요 ({player} {uuid})."
+  ask-new-menu: "{prefix}&7새 메뉴의 &f이름&7을 입력해 주세요 (영문자, 숫자, - 및 _)."
+  new-menu: "{prefix}&7&fshops/{menu}.yml&7을 만들었어요. &#b57bff/tokens shop {menu}&7로 열거나 다른 메뉴에 연결해 보세요."
+  new-menu-taken: "{prefix}&f{menu}&7: 올바르지 않은 이름이거나 이미 사용 중이에요."
+  product-created: "{prefix}&7토큰 &#b57bff{price}&7개짜리 상품을 만들었어요. 구매한 사람은 이 아이템을 그대로 받아요."
+  empty-hand: "{prefix}&7먼저 손에 아이템을 들어 주세요."
+  delete-shift: "{prefix}&7삭제하려면 Shift + 클릭해 주세요."
+  deleted: "{prefix}&7삭제 완료: &f{item}&7."
+  broken: "{prefix}&cmenus/{menu}.yml에 오류가 있어요 &7(콘솔을 확인해 주세요): 파일을 고치고 /tokens reload를 입력한 뒤 편집해 주세요."
+  editing-tools: "{prefix}&f{menu} &7편집 중. 아이템은 안전하며 편집기를 닫으면 돌아옵니다. &f왼쪽 클릭&7은 아이템 이동, &f오른쪽 클릭&7은 아이템이나 빈 칸 선택: 할 수 있는 것이 인벤토리에 나타납니다."
+  toolbar-failed: "{prefix}&c인벤토리를 안전하게 보관할 수 없어 도구 없이 에디터를 엽니다 &7(콘솔 확인)."
+  inventory-back: "{prefix}&7메뉴 에디터를 열기 전에 가지고 있던 아이템이 인벤토리로 돌아왔습니다."
+  tools-help: "{prefix}&f왼쪽 클릭&7으로 메뉴 아이템을 집어 옮깁니다. &f아이템 오른쪽 클릭&7: 인벤토리의 도구로 바꾸기, 복사, 삭제. &f빈 칸 오른쪽 클릭&7: 버튼, 텍스트, 유리, 내 아이템 추가. &f실행 취소&7는 한 단계 되돌리고, &f저장하고 닫기&7로 끝냅니다."
+  ask-lore: "{prefix}&7&f설명&7을 쓰세요: 줄은 &f| &7로 나누고, 없으면 &f- &7."
+  ask-material: "{prefix}&7&f재료&7를 쓰세요 (예: &fDIAMOND&7 또는 &fhead:Notch&7)."
+  bad-material: "{prefix}&f{input}&7은(는) 이 서버의 재료가 아닙니다."
+  ask-action: "{prefix}&7추가할 &f동작&7을 쓰세요 (예: &f[console] say hi&7), 모두 빼려면 &f- &7."
+  bad-action: "{prefix}&7동작은 대괄호 안의 종류로 시작합니다. 예: &f[player] spawn&7."
+  ask-button-command: "{prefix}&7플레이어가 실행할 &f명령어&7를 쓰세요 (예: &fspawn&7)."
+  ask-button-message: "{prefix}&7버튼이 보낼 &f메시지&7를 쓰세요."
+
+settings:
+  ask-player: "{prefix}&7플레이어의 &f이름&7을 입력하세요."
+  ask-player-give: "{prefix}&f{player}&7에게 &f줄 &7토큰 수를 입력하세요."
+  ask-player-remove: "{prefix}&f{player}&7에게서 &f뺄 &7토큰 수를 입력하세요."
+  ask-player-set: "{prefix}&f{player}&7의 새 &f잔액&7을 입력하세요."
+  ask-booster: "{prefix}&f{player}&7의 부스터 &f배율&7과 &f시간&7을 입력하세요 (예: 2 1h)."
+  ask-quest: "{prefix}&7새 미션의 짧은 &fid&7를 입력하세요 (영문, 숫자, - 와 _)."
+  ask-mob: "{prefix}&f몹&7을 입력하세요 (예: ZOMBIE, BLAZE, WARDEN)."
+  ask-block: "{prefix}&f블록&7을 입력하세요 (예: COAL_ORE, DIAMOND_ORE)."
+  ask-crop: "{prefix}&f작물&7을 입력하세요 (예: WHEAT, CARROTS, MELON)."
+  ask-season-place: "{prefix}&7전용 보상을 받을 &f순위&7를 입력하세요 (4, 5...)."
+  ask-map: "{prefix}&f{option}&7 입력: {hint}. 없으면 &f-&7."
+  pack-setup-step: " &8› &7{step}"
+  pack-setup-start: "{prefix}&7그린 메뉴의 팩을 설정하는 중..."
+  ask-day: "{prefix}&7연속 일수를 입력해 주세요 (7, 14, 30...)."
+  ask-option: "{prefix}&f{option}&7의 새 값을 입력해 주세요 ({hint})."
+  option-invalid: "{prefix}&c“{input}”은(는) 여기서 쓸 수 없어요: &7{hint}."
+  ask-style-name: "{prefix}&7새 스타일의 이름을 입력해 주세요 (영문, 숫자, - 와 _)."
+  ask-board-name: "{prefix}&7새 순위판의 이름을 입력해 주세요 (영문, 숫자, - 와 _). 서 있는 곳에 만들어져요."
+  ask-podium-name: "{prefix}&7새 시상대의 이름을 입력해 주세요 (영문, 숫자, - 와 _). 1등 자리는 서 있는 곳이 돼요."
+  ask-place: "{prefix}&7순위 번호를 입력해 주세요 (1, 2, 3...). 서 있는 곳에 놓여요."
+  ask-code: "{prefix}&7코드를 입력해 주세요: &fCODE amount [uses] [days]&7 (예: SUMMER 500 100 7)."
+  name-bad: "{prefix}&c“{input}”은(는) 쓸 수 없는 이름이에요: 영문, 숫자, - 와 _ 만 가능해요."
+  dialog-off: "{prefix}&7이 서버에서는 대화 창을 열 수 없거나 꺼져 있어요."
+  skins-help:
+    head: "{prefix}&f메뉴 스킨 &7- 필요한 것:"
+    core-missing: "&8 • &fFlareCore.jar&7를 &fplugins &7폴더에 넣고 재시작하세요. 무료이며 모든 Flare 플러그인이 함께 써요."
+    core-disabled: "&8 • &fFlareCore&7가 설치됐지만 꺼져 있어요: 이유는 콘솔에서 확인하세요."
+    core-old: "&8 • &fFlareCore.jar&7를 업데이트하세요: 이 FlareTokens 버전에는 더 새 버전이 필요해요."
+    core-error: "&8 • &fFlareCore&7가 응답하지 않았어요: 서버 시작 때 콘솔을 확인하세요."
+    switch-off: "&8 • &f메뉴 스킨&7을 켜세요 (이 버튼을 클릭)."
+    pack-problem: "&8 • &fplugins/FlareCore/config.yml&7: {problem}"
+    all-set: "&8 • &a모두 준비됐어요. &7클라이언트가 팩을 불러오면 그림 메뉴가 보여요."
+    player: "&8 • &7플레이어마다 &f/flare skin on&7, &foff &7또는 &fauto&7로 골라요. &8(\"on\"은 플레이어 본인의 말이에요: 서버는 자기가 보내지 않은 팩을 확인할 수 없어요.)"
+  # settings > Resource pack > Guide and editor
+  pack-guide: "{prefix}&7가이드: <click:open_url:'https://tmstudio.dev/wiki/flaretokens/menu-skins'><hover:show_text:'&7클릭해서 열기'>&#b57bff&ntmstudio.dev/wiki/flaretokens/menu-skins</hover></click> &8| &7편집기: <click:run_command:'/tokens web'><hover:show_text:'&7클릭해서 링크 받기'>&#b57bff/tokens web</hover></click>"
+  changed: "{prefix}&f{option} &7설정이 변경되었어요: {value}&7."
+  ask-first-join: "{prefix}&7&f첫 접속&7 때 지급할 토큰 수를 입력해 주세요."
+  ask-sound: "{prefix}&7&f소리 이름&7을 입력하세요 (예: &fENTITY_PLAYER_LEVELUP&7). 소리를 끄려면 &f-&7를 입력하세요."
+  ask-aliases: "{prefix}&7&f추가 명령어 이름&7을 공백으로 구분해 입력하세요 (예: &fcoins gems&7)."
+  ask-currency: "{prefix}&7&f화폐 이름&7을 입력하세요 (예: &fCoins&7)."
+  ask-currency-one: "{prefix}&7&f단수형 이름&7을 입력하세요 (예: &fCoin&7)."
+  ask-prefix: "{prefix}&7채팅 메시지의 새 &f접두사&7를 입력하세요. 색상 코드를 쓸 수 있어요."
+  ask-title: "{prefix}&7도움말에 표시할 새 &f제목&7을 입력하세요."
+  ask-import: "{prefix}&7가져올 대상을 입력하세요: &ftokenmanager&7, &fplayerpoints &7또는 &f파일 이름&7."
+  ask-migrate: "{prefix}&7옮길 저장소를 입력하세요: &fyaml&7, &fsqlite &7또는 &fmysql&7."
+  ask-reset: "{prefix}&7기본 메뉴와 상점이 교체돼요 (먼저 기존 파일을 저장해요). 계속하려면 &fconfirm&7을 입력하세요."
+  aliases-bad: "{prefix}&c명령어 이름에는 영문자, 숫자, - 및 _ 만 쓸 수 있어요."
+  ask-pay-min: "{prefix}&7/tokens pay의 &f최소&7 금액을 입력해 주세요."
+  ask-max-balance: "{prefix}&f최대 잔액&7을 입력해 주세요 (0 = 제한 없음)."
+  ask-earn-limit: "{prefix}&7하루에 &f벌 수 있는&7 토큰 수를 입력해 주세요 (0 = 제한 없음)."
+  ask-pay-limit: "{prefix}&7하루에 &f보낼 수 있는&7 토큰 수를 입력해 주세요 (0 = 제한 없음)."
+  ask-interest: "{prefix}&7하루 &f이자&7를 퍼센트로 입력해 주세요 (예: 1 또는 0.5)."
+  ask-wealth-percent: "{prefix}&7하루 &f부유세&7를 퍼센트로 입력해 주세요 (예: 1)."
+  ask-wealth-above: "{prefix}&7부유세를 걷는 &f기준 잔액&7을 입력해 주세요."
+  ask-ticket-price: "{prefix}&7복권 한 장의 &f가격&7을 입력해 주세요."
+  ask-pay-cooldown: "{prefix}&7두 번의 송금 사이 &f대기 시간(초)&7을 입력해 주세요."
+  ask-confirm-above: "{prefix}&7가격이 이 금액 &f이상&7인 상품은 구매 전에 확인을 거쳐요 (0 = confirm: true인 상품만)."
+  ask-history-days: "{prefix}&7기록을 보관할 &f일 수&7를 입력해 주세요 (0 = 영구 보관)."
+  ask-main-shop: "{prefix}&7/tokens shop으로 열 &f상점&7을 입력해 주세요."
+  ask-playtime-minutes: "{prefix}&7접속 중인 플레이어가 플레이 시간 보상을 받는 간격(&f분&7)을 입력해 주세요."
+  ask-exchange-buy: "{prefix}&7토큰 1개를 사는 데 드는 &f금액&7을 입력해 주세요 (0 = 구매 꺼짐)."
+  ask-discord-min: "{prefix}&7이 &f토큰&7 수 이상의 상점 구매를 Discord로 보내요 (0 = 꺼짐)."
+  core-install:
+    # settings > Menu skins, shift click: FlareCore downloaded from tmstudio.dev and started
+    confirm: "{prefix}&ftmstudio.dev&7에서 &fFlareCore&7를 plugins 폴더에 내려받아 실행해요. 계속하려면 15초 안에 &f다시 시프트+클릭&7하세요."
+    confirm-update: "{prefix}&ftmstudio.dev&7에서 새 &fFlareCore&7를 내려받아요. 다음 재시작부터 사용돼요. 계속하려면 15초 안에 &f다시 시프트+클릭&7하세요."
+    starting: "{prefix}&7FlareCore 다운로드 중..."
+    started: "{prefix}&aFlareCore {version}이(가) 설치되어 실행 중이에요. &7재시작은 필요 없어요."
+    restart: "{prefix}&aFlareCore {version}을(를) 내려받았어요. &7사용하려면 서버를 재시작하세요."
+    not-available: "{prefix}&7지금 사이트에 내려받을 FlareCore가 없어요. &ftmstudio.dev&7에서 받아 plugins 폴더에 넣으세요."
+    failed: "{prefix}&cFlareCore를 내려받지 못했어요. &7바뀐 것은 없고, 이유는 콘솔에 있어요."
+    busy: "{prefix}&7FlareCore를 이미 내려받는 중이에요."
+
+skin:
+  # /tokens skin: sends the player to /flare skin (FlareCore), where he turns drawn menus on or off for himself
+  no-core: "{prefix}&7이 서버에서는 그림 메뉴를 쓸 수 없어요."
+
+web:
+  skins-turned-on: "{prefix}&7그린 메뉴가 꺼져 있었어요. 이제 켜졌어요."
+  pictures-no-core: "{prefix}&7메뉴는 저장됐지만, 그림이 플레이어에게 전달되려면 &fFlareCore 1.2 &7이상이 필요해요."
+  pictures-sent: "{prefix}&7그림이 팩에 들어갔어요. 접속 중인 플레이어는 지금 받아요."
+  change-pictures: "&8 + &f{file} &7그린 메뉴의 그림"
+  change-pictures-too-big: "&8 ! &c{file}&7개 그림 제외: 너무 큼 (한 개 2 MB, 전체 16 MB까지)"
+  # /tokens web: the menus and shops in Menucraft, the menu editor on editor.tmstudio.dev
+  disabled: "{prefix}&7웹 에디터가 꺼져 있어요 &8(config.yml의 web-editor.enabled)&7."
+  usage: "{prefix}&7사용법: &#b57bff/{label} web &8| &#b57bff/{label} web apply <코드> &8| &#b57bff/{label} web close"
+  usage-apply: "{prefix}&7&fSave to server&7의 코드로 &#b57bff/{label} web apply <코드>&7를 사용하세요. 링크 이후 서버에서 바뀐 파일도 바꾸려면 &#b57bff force&7를 붙이세요."
+  opening: "{prefix}&7웹 에디터를 여는 중..."
+  link: "{prefix}&7에디터가 &f{time}&7 동안 준비됐어요: <click:open_url:'{link}'><hover:show_text:'&7클릭해서 열기'>&#b57bff&n{link}</hover></click>"
+  link-console: "{prefix}&7에디터가 &f{time}&7 동안 준비됐어요: &f{link}"
+  no-session: "{prefix}&7열린 에디터가 없어요. 먼저 &#b57bff/{label} web&7을 사용하세요."
+  fetching: "{prefix}&7변경 사항을 가져오는 중..."
+  bad-code: "{prefix}&7이 코드는 올바르지 않거나 다른 에디터의 코드예요. &fSave to server&7를 다시 사용하세요."
+  changes-header: "{prefix}&7에디터에서 온 변경 &8(&f{count}&8)&7:"
+  change-new: "  &a+ &f{file} &8새 파일"
+  change-changed: "  &e~ &f{file} &8변경됨"
+  change-bad: "  &c✖ &f{file} &8사용 안 함: &7{reason}"
+  change-conflict: "  &6! &f{file} &8링크 이후 서버에서 변경됨: &7사용 안 함"
+  change-glyph: "  &e~ &f{file} &8그림을 다른 메뉴가 쓰고 있었어요: &7빈 그림을 받았어요. 팩을 다시 다운로드하세요."
+  conflicts: "{prefix}&6링크를 만든 뒤 서버에서 &f{count} &6파일이 바뀌었어요 &8(게임 안, 직접 수정, 또는 다른 관리자)&7. 그대로 두었으니 잃은 것은 없어요. &#b57bff/{label} web&7으로 새 링크를 만들거나, 그래도 바꾸려면: &#b57bff/{label} web apply {code} force"
+  changes-same: "{prefix}&7서버의 파일과 다른 점이 없어요."
+  nothing-good: "{prefix}&7적용할 것이 없어요."
+  confirm: "{prefix}&f{count} &7파일을 적용할까요? <click:run_command:'/{label} web confirm'><hover:show_text:'&7먼저 백업을 만들어요'>&a[적용]</hover></click> <click:run_command:'/{label} web cancel'><hover:show_text:'&7아무것도 바뀌지 않아요'>&c[취소]</hover></click>"
+  nothing-pending: "{prefix}&7적용을 기다리는 것이 없어요."
+  try-hint: "{prefix}&7먼저 볼래? <click:run_command:'/{label} web try'><hover:show_text:'&7너만 보이고, 아무것도 저장되지 않아'>&e[미리보기]</hover></click>"
+  try-player: "{prefix}&7게임 안의 플레이어만 미리 볼 수 있어."
+  try-sending: "{prefix}&7새 그림으로 너만을 위한 팩을 만드는 중..."
+  try-no-pack: "{prefix}&7새 그림을 보여줄 수 없어 ({reason}): 메뉴는 예전 그림으로 열려."
+  trying: "{prefix}&7지금은 너만 보여. <click:run_command:'/{label} web confirm'><hover:show_text:'&7먼저 백업을 만들어요'>&a[적용]</hover></click> <click:run_command:'/{label} web cancel'><hover:show_text:'&7아무것도 바뀌지 않아요'>&c[취소]</hover></click>"
+  try-failed: "{prefix}&c이 메뉴는 미리보기로 열 수 없어. 적용하면 볼 수 있어."
+  cancelled: "{prefix}&7취소했어요. 바뀐 것은 없어요."
+  applied: "{prefix}&a적용했어요 &8(&f{count} &7파일, 백업 &f{backup}&8)&7. 되돌리기: &#b57bff/tokens web undo&7."
+  failed: "{prefix}&c실패했어요: &7{error}"
+  undone: "{prefix}&7마지막 적용을 되돌렸어요."
+  nothing-undo: "{prefix}&7되돌릴 것이 없어요."
+  error-network: "{prefix}&c사이트가 응답하지 않았어요. 잠시 후 다시 시도하세요."
+  error-busy: "{prefix}&c열린 에디터가 너무 많아요. 나중에 다시 시도하세요."
+  error-large: "{prefix}&c메뉴가 에디터에 비해 너무 커요."
+  error-refused: "{prefix}&c사이트가 파일을 받지 않았어요."
+  closed: "{prefix}&7에디터 링크를 닫았어요."
+  nothing-close: "{prefix}&7열린 에디터 링크가 없어요."
+  cooldown: "{prefix}&7다시 열려면 &f{time}초 &7기다리세요."
+
+# Maximum balance, daily limits, interest and wealth tax (config.yml economy)
+economy:
+  alert: "{prefix}&c⚠ &f{player}&7님이 오늘 &f{amount} 토큰&7을 벌었어요 ({line} 이상). 기록을 확인해 주세요."
+  max-reached: "{prefix}&7최대 잔액 &f{max} 토큰&7에 도달했어요."
+  earn-limit: "{prefix}&7오늘 벌 수 있는 토큰을 다 벌었어요 (&f{limit}&7). 내일 또 벌 수 있어요!"
+  pay-limit: "{prefix}&7하루에 최대 &f{limit} 토큰&7까지 보낼 수 있어요. 오늘 남은 양: &f{left}&7."
+  receiver-full: "{prefix}&f{target}&7님은 그만큼 받을 수 없어요: 최대 잔액은 &f{max} 토큰&7이에요."
+  cheque-full: "{prefix}&7이 수표는 쓸 수 없어요: 최대 잔액은 &f{max} 토큰&7이에요."
+  interest: "{prefix}&a오늘의 이자: &f+{amount} 토큰 &a({percent}%)."
+  wealth-tax: "{prefix}&7오늘의 부유세: &f-{amount} 토큰 &7({above} 넘는 부분의 {percent}%)."
+
+# Undo a history line (admins, history menu)
+undo:
+  hint: "&#7D7893[<sc>shift + 우클릭 – 취소</sc>]"
+  confirm: "{prefix}&f{line}&7을(를) 취소할까요? 10초 안에 한 번 더 Shift + 우클릭해 주세요."
+  done: "{prefix}&f{target}&a님 몫을 취소했어요: &f{line}"
+  already: "{prefix}&7이 줄은 이미 취소됐어요."
+  error: "{prefix}&c취소하지 못했어요: 다시 시도해 주세요."
+  other: "{prefix}&7&f{target}&7님도: &f{amount}"
+  other-missing: "{prefix}&7상대 플레이어(&f{target}&7)를 찾을 수 없어요: 이쪽만 취소했어요."
+
+codes:
+  exists: "{prefix}&c코드 &f{code}&c은(는) 이미 있어요: &7먼저 지우거나 (&f/{label} code delete {code}&7) 다른 이름을 골라 주세요."
+  redeem-usage: "{prefix}&7사용법: &#b57bff/{label} redeem <code>"
+  slow: "{prefix}&7잠시 기다린 뒤 다른 코드를 입력해 주세요."
+  unknown: "{prefix}&7없는 코드예요."
+  expired: "{prefix}&7이 코드는 기간이 지났어요."
+  already: "{prefix}&7이미 사용한 코드예요."
+  used-up: "{prefix}&7이 코드는 너무 많은 플레이어가 이미 사용했어요."
+  redeemed: "{prefix}&a코드 &f{code}&a을(를) 사용했어요: &f+{amount} 토큰&a!"
+  usage: "{prefix}&7사용법: &#b57bff/{label} code create <CODE> <amount> [uses] [days]&7, &#b57bff/{label} code delete <CODE> &7또는 &#b57bff/{label} code list"
+  created: "{prefix}&a코드 &f{code}&a을(를) 만들었어요: &f{amount} 토큰&a, 사용 횟수 &f{uses}&a, 일수 &f{days}&a."
+  deleted: "{prefix}&7코드 &f{code}&7을(를) 지웠어요."
+  none: "{prefix}&7코드가 없어요."
+  list-header: " &#b57bff&l코드"
+  list-line: " &f{code} &8· &#b57bff{amount} 토큰 &8· &7사용 {uses}회 &8· &7남은 일수 {days}"
+
+
+requests:
+  disabled: "{prefix}&7송금 요청이 꺼져 있어요."
+  usage: "{prefix}&7사용법: &#b57bff/{label} request <player> <amount>"
+  self: "{prefix}&7자기 자신에게는 요청할 수 없어요."
+  pending: "{prefix}&7이미 &f{target}&7님에게 요청했어요: 답을 기다려 주세요."
+  busy: "{prefix}&f{target}&7님에게 지금 요청이 너무 많아요."
+  sent: "{prefix}&f{target}&7님에게 &f{amount} 토큰&7을 요청했어요."
+  received: "{prefix}&f{player}&7님이 &f{amount} 토큰&7을 요청했어요. <click:run_command:'/{label} request accept {player}'><hover:show_text:'&a{amount} 토큰 보내기'>&a&l[보내기]</hover></click> <click:run_command:'/{label} request deny {player}'><hover:show_text:'&c거절하기'>&c&l[거절]</hover></click> &8({seconds}초)"
+  none: "{prefix}&f{player}&7님의 요청이 없어요 (또는 시간이 지났어요)."
+  denied: "{prefix}&f{player}&7님의 요청을 거절했어요."
+  denied-you: "{prefix}&f{target}&7님이 &f{amount} 토큰 &7요청을 거절했어요."
+
+
+bounty:
+  disabled: "{prefix}&7현상금이 꺼져 있어요."
+  on-player: "{prefix}&f{target}&7님의 현상금: &#b57bff{amount} 토큰"
+  min: "{prefix}&7최소 현상금은 &f{min} 토큰&7이에요."
+  self: "{prefix}&7자기 자신에게는 현상금을 걸 수 없어요."
+  placed: "{prefix}&f{player}&7님이 &f{target}&7님에게 &#b57bff{amount} 토큰&7을 걸었어요! 합계: &#b57bff{total} 토큰"
+  claimed: "{prefix}&f{player}&7님이 &f{target}&7님을 처치하고 현상금 &#b57bff{amount} 토큰&7을 받았어요!"
+  none: "{prefix}&7현상금이 없어요."
+  list-header: " &#b57bff&l현상금"
+  list-line: " &7#{place} &f{target} &8· &#b57bff{amount} 토큰"
+  max: "{prefix}&7가장 큰 현상금은 &f{max} 토큰&7이에요."
+  max-total: "{prefix}&f{target}&7님에게는 더 걸 수 없어요: 최대 &f{max} 토큰&7까지 추가할 수 있어요."
+  max-active: "{prefix}&7동시에 걸 수 있는 현상금 수가 최대예요 (&f{max}&7)."
+  cooldown: "{prefix}&7다음 현상금까지 &f{time} &7기다려 주세요."
+  busy: "{prefix}&7잠시만요, 지난 현상금을 아직 거는 중이에요."
+  offline: "{prefix}&f{target}&7님은 오프라인이에요: 현상금은 온라인 플레이어에게만 걸 수 있어요."
+  exempt: "{prefix}&f{target}&7님에게는 현상금을 걸 수 없어요."
+  placed-you: "{prefix}&f{target}&7님에게 &#b57bff{amount} 토큰&7을 걸었어요. 합계: &#b57bff{total} 토큰"
+  expired: "{prefix}&f{target}&7님에게 건 현상금이 만료되어 &#b57bff{amount} 토큰&7이 돌아왔어요."
+
+
+lottery:
+  disabled: "{prefix}&7복권이 꺼져 있어요."
+  info: "{prefix}&7복권: 상금 &#b57bff{pot} 토큰&7, 한 장 &f{price} 토큰&7, 가진 복권 &f{have}&7장, 추첨까지 &f{time}&7. <click:suggest_command:'/{label} lottery buy 1'><hover:show_text:'&7클릭해서 입력하기'>&a&l[구매]</hover></click>"
+  max: "{prefix}&7한 번의 추첨에 최대 &f{max}&7장까지 살 수 있어요 (지금 &f{have}&7장)."
+  bought: "{prefix}&a복권 &f{tickets}&a장을 &f{cost} 토큰&a에 샀어요. 가진 복권 &f{have}&a장, 상금 &#b57bff{pot} 토큰&a, 추첨까지 &f{time}&a."
+  postponed: "{prefix}&7복권 참가자가 부족해요 (최소 {min}명): 복권은 다음 추첨으로 넘어가요."
+  winner: "{prefix}&f{player}&a님이 복권에 당첨됐어요: &#b57bff{amount} 토큰&a! &8({total}장 중 {tickets}장)"
+
+
+# visuals.yml: leaderboards, podiums, toasts, resource pack files
+visuals:
+  bad-item: "{prefix}&c\"{input}\"은(는) 아이템이 아닙니다: &7DIAMOND나 GOLD_INGOT 같은 이름을 쓰세요."
+  bad-columns: "{prefix}&c\"{input}\"은(는) 그룹 수가 아닙니다: &7auto 또는 1~4를 쓰세요."
+  bad-ranking: "{prefix}&c“{input}”은(는) 순위가 아니에요. &7하나를 골라 주세요: &f{list}"
+  bad-style: "{prefix}&c“{input}”은(는) 스타일이 아니에요. &7스타일: &f{list}"
+  bad-size: "{prefix}&c“{input}”은(는) 순위 개수가 아니에요: &71부터 100까지 입력해 주세요."
+  podium-title-auto: "{prefix}&a&f{id}&a의 제목이 다시 1등 위에 있어요."
+  no-place: "{prefix}&f{id}&7에는 &f{place}&7등 자리가 없어요."
+  place-taken: "{prefix}&c&f{place}&c등 자리가 이미 이 블록에 있어요: &7다른 블록에 서 주세요."
+  tool-name: "&#FFC83D시상대 도구 &7({id})"
+  tool-given: "{prefix}&a&f{id}&a 시상대 도구: 블록을 우클릭하면 다음 순위를 놓아요 (동상이 나를 바라봐요). 웅크리고 허공을 우클릭하면 도구를 넣어요."
+  tool-done: "{prefix}&f{id}&7 시상대 도구를 넣었어요."
+  pay-none: "{prefix}&7보낼 토큰이 없어요 (최소 &f{min}&7 필요)."
+  pay-no-player: "{prefix}&7창에 플레이어 이름을 입력해 주세요."
+  pay-no-amount: "{prefix}&7보낼 토큰 수를 골라 주세요."
+  tooltips-off: "{prefix}&7툴팁 스타일이 꺼져 있어요: 설정 → 비주얼 → 툴팁 스타일에서 켜 주세요."
+  tool-lore:
+    - "&7블록 우클릭: 다음 순위."
+    - "&7웅크리고 허공 우클릭: 넣기."
+  toast-off: "{prefix}&7토스트가 꺼져 있어요: 설정 → 비주얼 → 토스트에서 켜 주세요."
+  turned-on: "{prefix}&7{kind}이(가) 꺼져 있었어요: 이제 켜졌어요 (끄려면 설정 → 비주얼)."
+  ranking:
+    yesterday: "어제의 수익 순위"
+    last-week: "지난주의 수익 순위"
+    last-month: "지난달의 수익 순위"
+    yearly: "올해의 수익 순위"
+    last-year: "작년의 수익 순위"
+    alltime: "역대 수익 순위"
+    balance: "가장 부자인 플레이어"
+    daily: "오늘의 수익 순위"
+    weekly: "이번 주의 수익 순위"
+    monthly: "이번 달의 수익 순위"
+    season: "시즌 순위"
+  minutes: "{n}분"
+  seconds: "{n}초"
+  board-list: "{prefix}&7{kind}: &f{list}"
+  board-old: "{prefix}&7이 서버는 &f{version}&7보다 오래됐어요: 순위판이 테두리 없이 떠 있는 글자로 표시돼요."
+  podium-old: "{prefix}&7이 서버는 &f{version}&7보다 오래됐어요: 동상은 플레이어 머리를 쓴 갑옷 거치대예요."
+  board-usage: "{prefix}&7사용법: &#b57bff/{label} leaderboard create|move|delete|ranking|size|columns|style <name>&7 또는 &#b57bff/{label} leaderboard list"
+  podium-usage: "{prefix}&7사용법: &#b57bff/{label} podium create <name> [ranking]&7, &#b57bff/{label} podium place <name> <place>&7, &#b57bff/{label} podium unplace <name> <place>&7, &#b57bff/{label} podium tool <name>&7, &#b57bff/{label} podium title <name>&7 또는 &#b57bff/{label} podium delete <name>"
+  board-exists: "{prefix}&7&f{id}&7(이)라는 이름이 이미 있어요."
+  board-missing: "{prefix}&7&f{id}&7(이)라는 이름은 없어요."
+  board-created: "{prefix}&a순위판 &f{id}&a을(를) 여기에 만들었어요 (&f{ranking}&a). 바라보는 방향을 향해요."
+  board-moved: "{prefix}&a순위판 &f{id}&a을(를) 여기로 옮겼어요."
+  board-deleted: "{prefix}&f{id}&7을(를) 지웠어요."
+  board-changed: "{prefix}&a&f{id}&a을(를) 바꿨어요."
+  podium-created: "{prefix}&a시상대 &f{id}&a을(를) 만들었어요: 1등 자리는 여기예요. 이제 2등 자리에 서서 &f/{label} podium place {id} 2&a를 입력해 주세요."
+  podium-placed: "{prefix}&a&f{id}&a의 &f{place}&a등 자리가 여기예요."
+  podium-title: "{prefix}&a&f{id}&a의 제목이 여기에 떠 있어요."
+  toast-usage: "{prefix}&7사용법: &#b57bff/{label} toast <player> [ITEM] <text>"
+  toast-sent: "{prefix}&f{player}&7님에게 토스트를 보여 줬어요."
+  pack-written: "{prefix}&7리소스팩 파일을 만들었어요: &f{folder}&7, &f{zip}&7. server.properties용 SHA-1: &f<click:copy_to_clipboard:'{sha1}'><hover:show_text:'&7클릭해서 복사하기'>{sha1}</hover></click>"
+
+drawn:
+  failed: "{prefix}&c실패했어요: &7{error}"
+  copied: "{prefix}&7&f{from} &7의 그림이 이제 &f{menu} &7에 있어요. 버튼에 맞추도록 에디터가 열려요."
+  restored: "{prefix}&7메뉴 &f{menu} &7이(가) 원래대로 돌아왔어요 (이전 버전도 남아 있어요)."
+
+# Reasons shown with an error (an import, a change from the web editor...)
+reasons:
+  import-unknown: "알 수 없는 소스"
+  import-inside: "파일은 plugins 폴더 안에 있어야 해"
+  import-not-found: "파일을 찾을 수 없어: {0}"
+  import-yml: ".yml 파일만"
+  import-write-file: "파일을 적어줘, 예: OtherPlugin/data.yml"
+  import-tm-table: "TokenManager 설정의 테이블 이름이 이상해"
+  import-pp-table: "PlayerPoints 데이터베이스에 포인트 테이블이 없어"
+  import-pp-none: "PlayerPoints 데이터를 찾지 못했어. MySQL이면 먼저 /points export를 실행하고 다시 가져와"
+  import-missing: "{0}이(가) 이 서버에 없어 (플러그인도 plugins/{1} 폴더도 없음)"
+  import-no-data: "{0}에 물어볼 수 없고 plugins/{1}에 데이터가 없어"
+  import-no-balances: "plugins/{0}에서 잔액을 찾지 못했어 (MySQL을 쓰면 플러그인을 켜서 API를 쓰게 해)"
+  web-not-text: "텍스트가 아니야"
+  web-too-large: "너무 커"
+  web-bad-yaml: "올바르지 않은 YAML"
+  web-button-missing: "버튼 '{0}'이(가) 없어"
+  web-slot-out: "슬롯이 메뉴 밖이야"
+  web-negative: "음수야"
+  web-rows: "줄 수는 1-6이어야 해"
+  web-name: "허용되지 않는 이름"
+  core-too-old: "FlareCore가 너무 오래됐어"
+  core-needed: "FlareCore 1.2 이상이 필요해"
+  no-skin: "{0}에 그림이 없어"
+# Texts of visuals.yml that players see: a text still equal to the English one of visuals.yml is shown with these.
+visual-texts:
+  exact:
+    milestone: "&#FFC83D{milestone} 토큰 달성"
+    milestone-big: "&#FFC83D&l{milestone} 토큰!"
+    daily: "&#FFC83D{day}일 연속!"
+    pay-title: "&#FFC83D&l토큰 보내기"
+    pay-body1: "&#D9B8FF다른 플레이어에게 토큰 보내기"
+    pay-body2: "&7잔액: &#FFC83D{balance} 토큰"
+    pay-player: "&#D9B8FF플레이어"
+    pay-amount: "&#FFC83D수량"
+    pay-send: "&a보내기"
+    pay-send-tip: "&7토큰 보내기"
+    cancel: "&c취소"
+    buy-title: "&#FFC83D&l구매 확인"
+    buy-price: "&7가격: &#FFC83D{price} 토큰"
+    buy-body: "&f{product}&f을(를) &#FFC83D{price} 토큰&f에 살까?"
+    confirm-yes: "&a예"
+    confirm-no: "&c아니요"
+  parts:
+    top: "토큰 TOP"
+    updated: "{refresh}마다 갱신"
+
+# Settings > Players > Manage a player
+players:
+  no-bounty: "{prefix}&f{target}&7에게는 현상금이 없습니다."
+  bounty-removed: "{prefix}&f{target}&7의 현상금을 없앴습니다: &#b57bff{amount} 토큰&7이 건 사람에게 돌아갔습니다."
+  daily-reset: "{prefix}&f{target}&7의 일일 연속이 1일차로 돌아갔습니다."
+  limits-reset: "{prefix}&f{target}&7의 구매 제한을 초기화했습니다 (&f{count}&7)."
+  quests-reset: "{prefix}&f{target}&7의 미션이 0부터 다시 시작됩니다."
+
+# Showcase mode (TMDevelopment showcase server only)
+showcase:
+  inactive: "{prefix}&7쇼케이스 모드가 꺼져 있습니다."
+  not-unlocked: "{prefix}&c잠금 해제되지 않았습니다."
+  wait: "{prefix}&7시도 횟수가 너무 많습니다. {minutes}분 기다리세요."
+  checking: "{prefix}&7확인 중..."
+  unlocked: "{prefix}&a이 서버의 쇼케이스 모드가 켜져 있습니다."
+  locked: "{prefix}&7쇼케이스 모드를 끄고 키를 삭제했습니다."
+  no-connection: "{prefix}&ctmstudio.dev에 연결할 수 없습니다. 나중에 다시 시도하세요."
+  state-on: "&a켜짐"
+  state-off: "&c꺼짐"
+  status:
+    - "{prefix}&7쇼케이스 모드: {state}"
+    - "&7서버 ID: &f{server}"
+    - "&7잠금 해제: &f{when}"
+    - "&7현재 세션: &f{sessions}"
+  usage: "{prefix}&7사용법: /{label} showcase <unlock|lock|status|start <플레이어>|end <플레이어>>"
+  ask-password: "{prefix}&7채팅에 비밀번호를 입력하세요 (다른 사람은 볼 수 없습니다). 취소하려면 &fcancel&7 입력."
+  no-password-in-command: "{prefix}&c명령어에 비밀번호를 쓰지 마세요: 서버가 명령어를 로그에 저장합니다. &f/{label} showcase unlock&c 을 쓰고 채팅에 입력하세요."
+  console-only: "{prefix}&7세션은 콘솔만 시작하거나 끝낼 수 있습니다."
+  op-only: "{prefix}&7콘솔이나 관리자만 할 수 있습니다."
+  not-online: "{prefix}&7{player}님은 온라인이 아닙니다."
+  started: "{prefix}&7{player}님이 쇼케이스 세션에 들어왔습니다."
+  ended: "{prefix}&7{player}님의 쇼케이스 세션이 끝났습니다."
+  already: "{prefix}&7{player}님은 이미 세션 중입니다."
+  not-in: "{prefix}&7{player}님은 세션 중이 아닙니다."
+  bye: "{prefix}&7쇼케이스가 끝났습니다: 데모 토큰은 사라지고 아무것도 저장되지 않았습니다."
+  disabled: "{prefix}&c쇼케이스에서는 사용할 수 없습니다."
+  actions-skipped: "{prefix}&8쇼케이스에서는 보상과 메뉴의 서버 명령어가 실행되지 않습니다."
+  daily-day: "{prefix}&8쇼케이스: 받을 때마다 새로운 날로 계산되어 연속 기록과 단계를 볼 수 있습니다."
+  welcome:
+    - "&8&m                                        "
+    - "&d&lFlareTokens &7쇼케이스"
+    - "&7관리자처럼 플러그인을 볼 수 있고, 이번 방문에만 쓰는 데모 토큰 &f{balance}&7개가 있습니다."
+    - "&7&f/{label} shop&7, &f/{label} daily&7, &f/{label} settings&7 를 사용해 보세요."
+    - "&7여기서 하는 일은 저장되지 않고 다른 플레이어도 볼 수 없습니다."
+    - "&8&m                                        "

@@ -1,0 +1,790 @@
+#  Flare Tokens · lang/nl.yml · chat messages (menu texts are in menus/ and shops/)
+#  One line or a list of lines   ·   "" or [] = off   ·   {prefix} = the prefix below
+#
+#  ── Format ──────────────────────────────────────────────
+#  Colors    &a &c &e &f &7 ...   &l bold  &o italic  &n underline
+#  Hex       "&#b57bffText"   Gradient "<gradient:#8e2de2:#c471f5>Text</gradient>"
+#  Click     "<click:run_command:'/tokens'>Text</click>"   Hover "<hover:show_text:'Text'>Text</hover>"
+#  Every message also understands PlaceholderAPI placeholders.
+
+prefix: "<gradient:#8e2de2:#c471f5><bold>TOKENS</bold></gradient> &7» &7"
+
+general:
+  player-offline: "{prefix}&f{target} &7is niet online."
+  no-permission: "{prefix}&cJe hebt geen toestemming om dat te doen."
+  players-only: "{prefix}&cDit kan alleen door spelers gebruikt worden."
+  player-not-found: "{prefix}&f{target} &7is nog nooit op de server geweest."
+  invalid-amount: "{prefix}&f{input} &7is geen geldig aantal."
+  unknown-command: "{prefix}&7Onbekend commando. <click:run_command:'/{label} help'><hover:show_text:'&7Klik om de commandolijst te zien'>&#b57bff/{label} help</hover></click>"
+  reloaded: "{prefix}&7Bestanden opnieuw geladen &8(&7{shops} winkels&8)&7."
+  config-broken: "{prefix}&cconfig.yml bevat een fout &7(zie de console): er is niets herladen. Herstel het bestand en gebruik /tokens reload."
+  menus-reset-warn: "{prefix}&7Dit vervangt de standaardmenu's (&ftokens, top, history, confirm&7) en winkels (&fmain, ranks, items&7) door de nieuwe look. Je huidige bestanden worden eerst opgeslagen. Typ &f/tokens menus reset confirm &7om door te gaan."
+  menus-reset-done: "{prefix}&7Menu's gereset. Je oude bestanden staan in &f{folder}&7."
+  menus-reset-failed: "{prefix}&cDe menu's resetten is mislukt: &7{error}"
+  everyone: "iedereen"
+  cancelled: "{prefix}&7Een andere plugin heeft deze wijziging geblokkeerd."
+  wait: "{prefix}&7Wacht even voordat je dit opnieuw doet."
+
+# Shown when a player writes /tokens
+balance:
+  self: "{prefix}&7Je hebt &#b57bff{tokens_commas} &7tokens."
+  other: "{prefix}&f{target} &7heeft &#b57bff{amount_commas} &7tokens."
+  hint: "{prefix}<click:run_command:'/{label} help'><hover:show_text:'&7Klik om de commandolijst te zien'>&7Commando's: &#b57bff/{label} help</hover></click>"
+
+first-join: "{prefix}&7Welkom! Je hebt &#b57bff{amount_commas} &7tokens gekregen."
+
+help:
+  # Only the commands the player can use are shown. Lines are clickable.
+  header:
+    - ""
+    - " <gradient:#8e2de2:#c471f5>FLARE TOKENS</gradient> &7v{version}"
+    - ""
+  # only for the staff (who has a staff command): a short note with the link to the wiki
+  admin:
+    - " &7De token-economie van je server: beloningen, shop, ranglijsten en meer."
+    - " &7Alles stel je in met &f/{label} settings&7, elke optie wordt uitgelegd in de <click:open_url:'https://tmstudio.dev/wiki/flaretokens'><hover:show_text:'&7Klik om de wiki te openen'>&#b57bff&nwiki</hover></click>&7."
+    - ""
+  sections:
+    mine: " &#B57BFF▍ &#E9DDFF&lJouw tokens"
+    earn: " &#B57BFF▍ &#E9DDFF&lTokens verdienen"
+    use: " &#B57BFF▍ &#E9DDFF&lTokens gebruiken"
+    balances: " &#FFC83D▍ &#FFE7A8&lSaldo's"
+    events: " &#FFC83D▍ &#FFE7A8&lBoosters, acties en codes"
+    visuals: " &#FFC83D▍ &#FFE7A8&lRanglijsten en visuals"
+    server: " &#FFC83D▍ &#FFE7A8&lServer"
+  staff: " &#5F5A70━━━━━━━━ &#FFC83D&lStaff &#5F5A70━━━━━━━━"
+  lines:
+    leaderboard: " <click:suggest_command:'/{label} leaderboard '><hover:show_text:'&7Klik om te typen'>&#b57bff/{label} leaderboard &7<create|move|ranking|size|columns|style|delete|list> <name></hover></click> &7- zwevende ranglijsten"
+    podium: " <click:suggest_command:'/{label} podium '><hover:show_text:'&7Klik om te typen'>&#b57bff/{label} podium &7<create|place|unplace|tool|title|delete> <name></hover></click> &7- podia met standbeelden"
+    toast: " <click:suggest_command:'/{label} toast '><hover:show_text:'&7Klik om te typen'>&#b57bff/{label} toast &7<player> [ITEM] <text></hover></click> &7- een toast proberen"
+    pack: " <click:suggest_command:'/{label} pack '><hover:show_text:'&7Klik om te typen'>&#b57bff/{label} pack</hover></click> &7- bestanden van de resourcepack en SHA-1"
+    balance: " <click:suggest_command:'/{label} balance '><hover:show_text:'&7Klik om het te typen'>&#b57bff/{label} balance &7[player]</hover></click> &7- saldo bekijken"
+    pay: " <click:suggest_command:'/{label} pay '><hover:show_text:'&7Klik om het te typen'>&#b57bff/{label} pay &7<player> <amount></hover></click> &7- tokens versturen"
+    daily: " <click:run_command:'/{label} daily'><hover:show_text:'&7Klik om op te halen'>&#b57bff/{label} daily</hover></click> &7- dagelijkse beloning"
+    exchange: " <click:run_command:'/{label} exchange'><hover:show_text:'&7Klik om de prijzen te zien'>&#b57bff/{label} exchange &7<buy|sell> <amount></hover></click> &7- geld of levels <-> tokens"
+    booster-status: " <click:run_command:'/{label} booster'><hover:show_text:'&7Klik om ze te bekijken'>&#b57bff/{label} booster</hover></click> &7- actieve tokenbooster"
+    booster: " <click:suggest_command:'/{label} booster '><hover:show_text:'&7Klik om het te typen'>&#b57bff/{label} booster &7<multiplier> <time> [player|*] | stop</hover></click> &7- tokenboosters"
+    paytoggle: " <click:run_command:'/{label} paytoggle'><hover:show_text:'&7Klik om te wisselen'>&#b57bff/{label} paytoggle</hover></click> &7- betalingen accepteren of weigeren"
+    withdraw: " <click:suggest_command:'/{label} withdraw '><hover:show_text:'&7Klik om het te typen'>&#b57bff/{label} withdraw &7<amount></hover></click> &7- tokens omzetten in een cheque"
+    menu: " <click:run_command:'/{label} menu'><hover:show_text:'&7Klik om te openen'>&#b57bff/{label} menu</hover></click> &7- je tokenmenu"
+    quests: " <click:run_command:'/{label} quests'><hover:show_text:'&7Klik om te openen'>&#b57bff/{label} quests</hover></click> &7- missies die tokens opleveren"
+    season: " <click:run_command:'/{label} season'><hover:show_text:'&7Klik om te bekijken'>&#b57bff/{label} season</hover></click> &7- het huidige seizoen en de winnaars"
+    shop: " <click:run_command:'/{label} shop'><hover:show_text:'&7Klik om te openen'>&#b57bff/{label} shop &7[shop]</hover></click> &7- de winkel openen"
+    top: " <click:run_command:'/{label} top'><hover:show_text:'&7Klik om te openen'>&#b57bff/{label} top &7[ranking]</hover></click> &7- de rijkste spelers"
+    vote: " <click:run_command:'/{label} vote'><hover:show_text:'&7Klik om ze te bekijken'>&#b57bff/{label} vote</hover></click> &7- stemlinks"
+    redeem: " <click:suggest_command:'/{label} redeem '><hover:show_text:'&7Klik om te typen'>&#b57bff/{label} redeem &7<code></hover></click> &7- tokens met een code"
+    request: " <click:suggest_command:'/{label} request '><hover:show_text:'&7Klik om te typen'>&#b57bff/{label} request &7<player> <amount></hover></click> &7- tokens vragen aan een speler"
+    bounty: " <click:suggest_command:'/{label} bounty '><hover:show_text:'&7Klik om te typen'>&#b57bff/{label} bounty &7[player] [amount]</hover></click> &7- kopgeld op spelers"
+    lottery: " <click:run_command:'/{label} lottery'><hover:show_text:'&7Klik om te openen'>&#b57bff/{label} lottery &7[buy <tickets>]</hover></click> &7- de loterij"
+    code: " <click:suggest_command:'/{label} code '><hover:show_text:'&7Klik om te typen'>&#b57bff/{label} code &7<create|delete|list></hover></click> &7- inwisselcodes"
+    history: " <click:run_command:'/{label} history'><hover:show_text:'&7Klik om te openen'>&#b57bff/{label} history &7[player]</hover></click> &7- verdiende en uitgegeven tokens"
+    give: " <click:suggest_command:'/{label} give '><hover:show_text:'&7Klik om het te typen'>&#b57bff/{label} give &7<player|*> <amount> [-s]</hover></click> &7- tokens geven"
+    remove: " <click:suggest_command:'/{label} remove '><hover:show_text:'&7Klik om het te typen'>&#b57bff/{label} remove &7<player|*> <amount> [-s]</hover></click> &7- tokens afnemen"
+    set: " <click:suggest_command:'/{label} set '><hover:show_text:'&7Klik om het te typen'>&#b57bff/{label} set &7<player> <amount> [-s]</hover></click> &7- saldo instellen"
+    sale: " <click:suggest_command:'/{label} sale '><hover:show_text:'&7Klik om het te typen'>&#b57bff/{label} sale &7<percent> <time> [shop] | stop</hover></click> &7- tijdelijke uitverkoop"
+    settings: " <click:run_command:'/{label} settings'><hover:show_text:'&7Klik om te openen'>&#b57bff/{label} settings</hover></click> &7- alle opties in één menu"
+    editor: " <click:run_command:'/{label} editor'><hover:show_text:'&7Klik om te openen'>&#b57bff/{label} editor &7[menu]</hover></click> &7- menu's en winkels in het spel bewerken &8(ook /{label} layout)"
+    web: " <click:run_command:'/{label} web'><hover:show_text:'&7Klik om de webeditor te openen'>&#b57bff/{label} web</hover></click> &7- menu's en winkels op de website bewerken"
+    reload: " <click:run_command:'/{label} reload'><hover:show_text:'&7Klik om te herladen'>&#b57bff/{label} reload</hover></click> &7- de bestanden herladen"
+    import: " <click:suggest_command:'/{label} import '><hover:show_text:'&7Klik om het te typen'>&#b57bff/{label} import &7<plugin|file></hover></click> &7- saldi uit een andere plugin"
+    migrate: " <click:suggest_command:'/{label} migrate '><hover:show_text:'&7Klik om het te typen'>&#b57bff/{label} migrate &7<yaml|sqlite|mysql></hover></click> &7- alle saldi kopiëren"
+    version: " <click:run_command:'/{label} about'><hover:show_text:'&7Klik om te openen'>&#b57bff/{label} about</hover></click> &7- plugin-info en updates"
+  footer:
+    - " &7-s = stil (de speler krijgt geen bericht)"
+    - ""
+
+usage:
+  import: "{prefix}&7Gebruik &#b57bff/{label} import <tokenmanager|playerpoints|coinsengine|beasttokens|tokenenchant|gemseconomy|file <file>>"
+  balance: "{prefix}&7Gebruik &#b57bff/{label} balance [player]"
+  pay: "{prefix}&7Gebruik &#b57bff/{label} pay <player> <amount>"
+  withdraw: "{prefix}&7Gebruik &#b57bff/{label} withdraw <amount>"
+  give: "{prefix}&7Gebruik &#b57bff/{label} give <player|*> <amount> [-s]"
+  remove: "{prefix}&7Gebruik &#b57bff/{label} remove <player|*> <amount> [-s]"
+  set: "{prefix}&7Gebruik &#b57bff/{label} set <player> <amount> [-s]"
+  migrate: "{prefix}&7Gebruik &#b57bff/{label} migrate <yaml|sqlite|mysql>"
+  history: "{prefix}&7Gebruik &#b57bff/{label} history <player> [page]"
+
+admin:
+  give: "{prefix}&7Je gaf &#b57bff{amount_commas} &7tokens aan &f{target}&7. &8({tokens_after})"
+  give-all: "{prefix}&7Je gaf &#b57bff{amount_commas} &7tokens aan &f{count} &7online spelers."
+  remove: "{prefix}&7Je nam &#b57bff{amount_commas} &7tokens af van &f{target}&7. &8({tokens_after})"
+  remove-all: "{prefix}&7Je nam &#b57bff{amount_commas} &7tokens af van &f{count} &7online spelers."
+  set: "{prefix}&7Saldo van &f{target} &7ingesteld op &#b57bff{amount_commas}&7."
+  migrate-start: "{prefix}&7Alle saldo's worden gekopieerd naar &f{target}&7..."
+  migrate-done: "{prefix}&7&#b57bff{count} &7accounts gekopieerd naar &f{target}&7. Zet storage.type op &f{target} &7en herstart om het te gebruiken."
+  migrate-same: "{prefix}&7De opslag is al &f{target}&7."
+  migrate-error: "{prefix}&cDe saldo's kopiëren is mislukt: &7{error}"
+
+# Messages to the player whose balance changed
+received:
+  give: "{prefix}&7Je hebt &#b57bff{amount_commas} &7tokens gekregen."
+  remove: "{prefix}&#b57bff{amount_commas} &7tokens zijn van je saldo afgenomen."
+  set: "{prefix}&7Je saldo is nu &#b57bff{amount_commas} &7tokens."
+  # At the join: payments and votes that arrived while the player was offline
+  offline: "{prefix}&7Terwijl je weg was, kreeg je &#b57bff{amount_commas} &7tokens &8(&7{count} keer&8)&7."
+
+pay:
+  disabled: "{prefix}&7Betalingen staan uit."
+  sent: "{prefix}&7Je hebt &#b57bff{amount_commas} &7tokens naar &f{target} &7gestuurd."
+  received: "{prefix}&f{player} &7heeft je &#b57bff{amount_commas} &7tokens gestuurd."
+  self: "{prefix}&7Je kunt jezelf niet betalen."
+  not-enough: "{prefix}&7Je hebt geen &#b57bff{amount_commas} &7tokens &8(&7je hebt er {tokens_commas}&8)&7."
+  min: "{prefix}&7Je kunt minimaal &#b57bff{min} &7tokens versturen."
+  offline: "{prefix}&f{target} &7is niet online."
+  cooldown: "{prefix}&7Wacht &f{seconds}s &7voordat je opnieuw betaalt."
+  # Shown to the sender when pay.tax-percent is above 0
+  tax: "{prefix}&7Belasting: &#b57bff{tax_commas} &7tokens &8({percent}%)&7, &f{target} &7kreeg &#b57bff{received_commas}&7."
+  blocked: "{prefix}&f{target} &7accepteert momenteel geen betalingen."
+
+# /tokens daily
+daily:
+  claimed: "{prefix}&7Dagelijkse beloning: &#b57bff+{amount_commas} tokens &8(&7dag &f{streak}&8)&7. Morgen: &#b57bff{next}&7."
+  boosted: "{prefix}&7Booster &f{multiplier}x &7toegepast &8(&7{base} zonder&8)&7."
+  already: "{prefix}&7Je hebt je beloning vandaag al opgehaald. Volgende beloning over &f{time}&7."
+  reminder: "{prefix}&7Je dagelijkse beloning staat klaar &8(&7dag &f{day}&8)&7: <click:run_command:'/{label} daily'><hover:show_text:'&7Klik om op te halen'>&#b57bff/{label} daily</hover></click>"
+  disabled: "{prefix}&7Dagelijkse beloningen staan uit op deze server."
+  # config.yml daily.milestones.<day>.broadcast
+  milestone-broadcast: "{prefix}&f{player} &7heeft de dagelijkse beloning &#b57bff{day} dagen achter elkaar &7opgehaald!"
+  error: "{prefix}&7Je beloning kon nu niet gelezen worden, probeer het zo opnieuw."
+  # %flaretokens_daily_ready%
+  placeholder-ready: "Klaar"
+  placeholder-claimed: "Opgehaald"
+
+# Tokens for time played ({prefix} is left out in the action bar)
+playtime:
+  reward: "{prefix}&#b57bff+{amount_commas} tokens &7voor {minutes} minuten speeltijd"
+
+# /tokens exchange
+exchange:
+  info-buy: "{prefix}&7Tokens kopen: &f{price} &7per stuk. <click:suggest_command:'/{label} exchange buy '><hover:show_text:'&7Klik om het te typen'>&#b57bff/{label} exchange buy <amount></hover></click>"
+  info-sell: "{prefix}&7Tokens verkopen: &f{price} &7per stuk. <click:suggest_command:'/{label} exchange sell '><hover:show_text:'&7Klik om het te typen'>&#b57bff/{label} exchange sell <amount|all></hover></click>"
+  bought: "{prefix}&7Je hebt &#b57bff{amount_commas} tokens &7gekocht voor &f{money}&7."
+  sold: "{prefix}&7Je hebt &#b57bff{amount_commas} tokens &7verkocht voor &f{money}&7."
+  not-enough-money: "{prefix}&7Je hebt &f{money} &7nodig voor &#b57bff{amount_commas} tokens&7."
+  min: "{prefix}&7Je kunt minimaal &#b57bff{min} &7tokens ruilen."
+  buy-off: "{prefix}&7Tokens kopen staat uit."
+  sell-off: "{prefix}&7Tokens verkopen staat uit."
+  usage: "{prefix}&7Gebruik &#b57bff/{label} exchange <buy|sell> <amount> &7of &#b57bff/{label} exchange <xp|levels> <levels>"
+  disabled: "{prefix}&7Ruilen staat uit op deze server."
+  no-economy: "{prefix}&7Ruilen vereist Vault en een economieplugin."
+  failed: "{prefix}&7De economieplugin accepteerde de betaling niet, je tokens zijn teruggegeven."
+  info-xp: "{prefix}&7Levels verkopen: &#b57bff{tokens} tokens &7per level. <click:suggest_command:'/{label} exchange xp '><hover:show_text:'&7Klik om het te typen'>&#b57bff/{label} exchange xp <levels|all></hover></click>"
+  info-levels: "{prefix}&7Levels kopen: &#b57bff{tokens} tokens &7per level. <click:suggest_command:'/{label} exchange levels '><hover:show_text:'&7Klik om het te typen'>&#b57bff/{label} exchange levels <levels></hover></click>"
+  sold-xp: "{prefix}&7Je hebt &f{levels} levels &7verkocht voor &#b57bff{amount_commas} tokens&7."
+  bought-xp: "{prefix}&7Je hebt &f{levels} levels &7gekocht voor &#b57bff{amount_commas} tokens&7."
+  not-enough-xp: "{prefix}&7Je hebt geen &f{levels} levels&7."
+  xp-off: "{prefix}&7Levels verkopen staat uit."
+  levels-off: "{prefix}&7Levels kopen staat uit."
+
+# Token boosters
+booster:
+  started: "{prefix}&a&lBOOSTER! &f{multiplier}x tokens &7voor iedereen gedurende &f{time}&7!"
+  ended: "{prefix}&7De tokenbooster is afgelopen."
+  personal: "{prefix}&7Je hebt een &f{multiplier}x &7tokenbooster gekregen voor &f{time}&7!"
+  personal-ended: "{prefix}&7Je tokenbooster is afgelopen."
+  status-global: "{prefix}&7Booster voor iedereen: &f{multiplier}x&7, eindigt over &f{time}&7."
+  status-personal: "{prefix}&7Jouw booster: &f{multiplier}x&7, eindigt over &f{time}&7."
+  none: "{prefix}&7Er is nu geen booster actief."
+  given: "{prefix}&7Je gaf een &f{multiplier}x &7booster van &f{time} &7aan &f{target}&7."
+  cleared: "{prefix}&7De boosters van &f{target} &7zijn verwijderd."
+  usage: "{prefix}&7Gebruik &#b57bff/{label} booster <multiplier> <time> [player|*] &7(max {max}x, tijd: 30m, 1h, 1d) of &#b57bff/{label} booster stop [player|*]"
+  disabled: "{prefix}&7Boosters staan uit op deze server."
+  # Boss bar while a booster is active (config.yml booster.bossbar)
+  bossbar-global: "&#b57bff&l{multiplier}x TOKENS &7voor iedereen &8· &f{time}"
+  bossbar-personal: "&#b57bff&l{multiplier}x TOKENS &8· &f{time}"
+  ask: "{prefix}&7Typ de &fmultiplier &7en de &ftijd &7van de booster voor iedereen (bijv. &f2 1h&7)."
+  stronger-active: "{prefix}&7Er is al een sterkere booster actief (&f{multiplier}x&7, eindigt over &f{time}&7). Stop die eerst: &#b57bff/{label} booster stop"
+
+# Tokens for votes (config.yml votes)
+votes:
+  thanks: "{prefix}&7Bedankt voor je stem! &#b57bff+{amount_commas} tokens&7."
+  bonus: "{prefix}&7{votes} stemmen vandaag: &#b57bff+{amount_commas} tokens &7extra!"
+  broadcast: "{prefix}&f{player} &7heeft gestemd en kreeg &#b57bff{amount_commas} &7tokens. &8(/tokens vote)"
+  links-header: "{prefix}&7Stem op de server en verdien tokens:"
+  no-links: "{prefix}&7Er zijn nog geen stemlinks."
+
+# Shop signs (config.yml signs). {shop} = shop name
+signs:
+  line-1: "&#8E2DE2&l[Tokens]"
+  line-2: "{shop}"
+  line-3: "&7Rechtermuisklik"
+  line-4: "&7om te openen"
+  created: "{prefix}&7Winkelbordje voor &f{shop} &7aangemaakt."
+  unknown-shop: "{prefix}&7Er is geen winkel met de naam &f{shop}&7."
+
+# /tokens import <plugin>|file <file>
+import:
+  reading: "{prefix}&7Saldo's worden gelezen..."
+  found: "{prefix}&7&f{count} &7saldo's gevonden (&#b57bff{total} tokens&7) in &f{source}&7. Ze vervangen het FlareTokens-saldo van die spelers. Om ze te schrijven: <click:suggest_command:'{command}'><hover:show_text:'&7Klik om het te typen'>&#b57bff{command}</hover></click>"
+  start: "{prefix}&7&f{count} &7saldo's worden geïmporteerd..."
+  done: "{prefix}&aGeïmporteerd: &f{count} &asaldo's (&#b57bff{total} tokens&a) uit &f{source}&a."
+  empty: "{prefix}&7Geen saldo's gevonden in &f{source}&7."
+  unknown-names: "{prefix}&7{count} spelers zijn alleen bij naam bekend en hebben nooit op deze server gespeeld, dus ze worden overgeslagen: &f{names}"
+  error: "{prefix}&cImporteren is mislukt: &f{error}"
+  usage: "{prefix}&7Gebruik &#b57bff/{label} import <tokenmanager|playerpoints|coinsengine|beasttokens|tokenenchant|gemseconomy> &7of &#b57bff/{label} import file <OtherPlugin/file.yml>"
+
+# Discord messages (config.yml discord). **bold** works, colors are removed.
+discord:
+  sale: "**{percent}% korting** op alle prijzen in de tokenwinkel gedurende **{time}**!"
+  sale-shop: "**{percent}% korting** in de winkel **{shop}** gedurende **{time}**!"
+  booster: "**{multiplier}x tokens** voor iedereen gedurende **{time}**!"
+  purchase: "**{player}** heeft **{product}** gekocht voor **{price} tokens**."
+
+# /tokens paytoggle (only when pay.allow-toggle is true in config.yml)
+paytoggle:
+  refused: "{prefix}&7Je accepteert geen betalingen meer. &8(/{label} paytoggle om ze weer aan te zetten)"
+  accepted: "{prefix}&7Je accepteert weer betalingen."
+  disabled: "{prefix}&7Deze optie staat uit op deze server."
+  error: "{prefix}&7Dit kon nu niet gewijzigd worden, probeer het zo opnieuw."
+
+withdraw:
+  disabled: "{prefix}&7Cheques staan uit."
+  done: "{prefix}&7Je hebt &#b57bff{amount_commas} &7tokens omgezet in een cheque."
+  not-enough: "{prefix}&7Je hebt geen &#b57bff{amount_commas} &7tokens."
+  min: "{prefix}&7Je kunt minimaal &#b57bff{min} &7tokens opnemen."
+  inventory-full: "{prefix}&7Je hebt een vrij vak in je inventaris nodig."
+  redeemed: "{prefix}&7Je hebt &#b57bff{amount_commas} &7tokens verzilverd."
+  creative: "{prefix}&7Cheques kunnen niet in creatieve modus gebruikt worden."
+  used: "{prefix}&7Deze cheque is al verzilverd."
+  invalid: "{prefix}&7Deze cheque is ongeldig."
+  error: "{prefix}&7De cheque kon nu niet gecontroleerd worden, probeer het zo opnieuw."
+
+# /tokens top in chat. PlaceholderAPI placeholders in "line" are of the player of that line,
+# e.g. a rank before the name: " &#b57bff#{position} %luckperms_prefix%&f{name} &7- {amount_commas}"
+# Titles in the middle of the screen (config.yml "titles"). Leave title and subtitle empty ("") to hide one of them.
+titles:
+  quest:
+    title: "&#b57bff+{tokens} tokens"
+    subtitle: "&7Missie voltooid: &f{quest}"
+  daily:
+    title: "&#b57bff+{amount_commas} tokens"
+    subtitle: "&7Dagelijkse beloning &8· &7dag &f{streak}"
+  vote:
+    title: "&#b57bff+{amount_commas} tokens"
+    subtitle: "&7Bedankt voor je stem!"
+  season:
+    title: "&#b57bff+{reward} tokens"
+    subtitle: "&7Plaats &f#{place} &7in &f{season}"
+  playtime:
+    title: "&#b57bff+{amount_commas} tokens"
+    subtitle: "&7Voor je tijd op de server"
+quests:
+  not-enabled: "{prefix}&7Missies staan uit. Een admin kan ze aanzetten in &f/{label} settings&7 > Beloningen > Missies."
+  none: "{prefix}&7Vandaag geen missies. Kom later terug!"
+  header:
+    - ""
+    - " <gradient:#8e2de2:#c471f5><bold>MISSIES</bold></gradient>"
+  line: " &7▪ &f{quest} &8- &7{progress}/{amount} &8(&#b57bff+{tokens}&8) &8· &7{time}"
+  line-ready: " <click:run_command:'/{label} quests claim {id}'><hover:show_text:'&7Klik om op te halen'>&a✔ &f{quest} &8- &aklik om op te halen &8(&#b57bff+{tokens}&8)</hover></click>"
+  line-claimed: " &8✔ &7{quest} &8- klaar"
+  ready: "{prefix}&7Missie &f{quest} &7is voltooid! Haal je beloning op met &f/tokens quests&7."
+  done: "{prefix}&7Missie &f{quest} &7voltooid: &#b57bff+{tokens} &7tokens!"
+  cannot-claim: "{prefix}&7Je kunt die missie nu niet ophalen."
+seasons:
+  not-enabled: "{prefix}&7Seizoenen staan uit. Een admin kan ze aanzetten in &f/{label} settings&7."
+  info:
+    - ""
+    - " <gradient:#8e2de2:#c471f5><bold>{season}</bold></gradient> &7eindigt over &f{time}"
+    - " &7Jouw plaats: &f{place} &7met &f{amount} &7verdiende tokens"
+    - " <click:run_command:'/{label} season top'><hover:show_text:'&7Klik om te openen'>&#b57bff/{label} season top</hover></click> &7- de ranglijst"
+    - " <click:run_command:'/{label} season history'><hover:show_text:'&7Klik om te bekijken'>&#b57bff/{label} season history</hover></click> &7- laatste winnaars"
+    - ""
+  ended:
+    - ""
+    - " <gradient:#8e2de2:#c471f5><bold>{season}</bold></gradient> &7is voorbij! &f{next} &7begint nu."
+  winner: " &#b57bff#{place} &f{player} &7- {amount} tokens"
+  reward: "{prefix}&7Je werd &f#{place} &7in &f{season}&7: &f{reward} tokens&7."
+  history-header: "{prefix}&7Winnaars van &f{season}"
+  history-line: " &#b57bff#{place} &f{player} &7- {amount}"
+  history-none: "{prefix}&7Nog geen seizoen in het archief."
+  ending: "{prefix}&7Het seizoen wordt afgesloten..."
+
+top:
+  period-alltime: " &7Verdiend &faltijd"
+  period-last-year: " &7Verdiend &fvorig jaar"
+  period-yearly: " &7Verdiend &fdit jaar"
+  period-last-month: " &7Verdiend &fvorige maand"
+  period-last-week: " &7Verdiend &fvorige week"
+  period-yesterday: " &7Verdiend &fgisteren"
+  header:
+    - ""
+    - " <gradient:#8e2de2:#c471f5><bold>TOP TOKENS</bold></gradient>"
+    - ""
+  line: " &#b57bff#{position} &f{name} &7- {amount_commas}"
+  empty: " &7Niemand heeft nog tokens."
+  footer: ""
+  # /tokens top daily | weekly | monthly (tokens earned in that time), shown above the list
+  period-season: " &7Verdiend in &f{season}"
+  period-daily: " &7Verdiend &fvandaag"
+  period-weekly: " &7Verdiend &fdeze week"
+  period-monthly: " &7Verdiend &fdeze maand"
+
+shop:
+  disabled: "{prefix}&7De winkel staat uit."
+  not-found: "{prefix}&7Er is geen winkel met de naam &f{shop}&7."
+  requirements: "{prefix}&7Je kunt deze winkel nu niet openen."
+  not-enough: "{prefix}&7Je hebt &#b57bff{price} &7tokens nodig &8(&7je mist er {missing}&8)&7."
+  not-enough-money: "{prefix}&7Je hebt hiervoor &#b57bff{price} &7nodig."
+  opened-for: "{prefix}&7Geopend: &f{shop} &7voor &f{target}&7."
+  bought: "{prefix}&7Je hebt {product} &7gekocht voor &#b57bff{price} &7tokens."
+  no-permission-item: "{prefix}&7Je kunt {product} &7niet kopen."
+  limit-reached: "{prefix}&7Je kunt {product} &7voorlopig niet opnieuw kopen."
+  sold-out: "{prefix}{product} &7is uitverkocht."
+  price-changed: "{prefix}&7De prijs van {product} &7is veranderd: controleer hem opnieuw."
+  error: "{prefix}&cEr ging iets mis, probeer het zo opnieuw."
+
+# /tokens about (also /tokens version): plugin info for admins
+about:
+  header:
+    - ""
+    - " <gradient:#8e2de2:#c471f5>FLARE TOKENS</gradient>"
+  checking: " &7Er wordt naar updates gezocht..."
+  # first line, depends on the update check
+  latest: " &7Pluginversie: &a{version} &8- &ade nieuwste versie!"
+  outdated: " &7Pluginversie: &c{version} &8- &c&lVEROUDERD! &7Update naar &#b57bff{latest} <click:open_url:'{url}'><hover:show_text:'&7Klik om de downloadpagina te openen'>&#b57bff&n[Download]</hover></click>"
+  failed: " &7Pluginversie: &f{version} &8- &7updates controleren lukt nu niet"
+  check-off: " &7Pluginversie: &f{version} &8- &7updatecontrole staat uit"
+  info:
+    - " &7Serverversie: &f{minecraft} &8({server})"
+    - " &7Java: &f{java} &8| &7Opslag: &f{storage}"
+    - " &7Updatemelding: {notifier}"
+    - " &7Plugin-koppelingen: {hooks}"
+    - " &7Permissies: <click:run_command:'/{label} about permissions'><hover:show_text:'&7Klik om alle permissies te zien'>&#b57bff&n[Toon lijst]</hover></click>"
+  notifier-on: "&atrue"
+  notifier-off: "&cfalse"
+  # {hook} = name of the plugin; hooked = installed and in use, missing = not installed
+  hooked: "&a{hook}"
+  missing: "&8{hook}"
+  separator: "&7, "
+  permissions:
+    header:
+      - ""
+      - " <gradient:#8e2de2:#c471f5>FLARE TOKENS</gradient> &7permissies"
+    line: " <click:copy_to_clipboard:'{permission}'><hover:show_text:'&7Klik om te kopiëren'>&#b57bff{permission}</hover></click> &8- &7{description} &8({default})"
+    # who has it without a permissions plugin
+    everyone: "iedereen"
+    op: "op"
+    not-op: "geen op"
+    nobody: "niemand"
+
+# Sent to admins (flaretokens.admin) when they join and a new version is out
+update:
+  available: "{prefix}&7FlareTokens &#b57bff{latest} &7is uit &8(&7je hebt {version}&8)&7. <click:open_url:'{url}'><hover:show_text:'&7Klik om de downloadpagina te openen'>&#b57bff&n[Download]</hover></click>"
+
+drops:
+  # Default message of drops.yml (when a mob has no "actions")
+  received: "&#b57bff+{amount} tokens"
+
+history:
+  header:
+    - ""
+    - " <gradient:#8e2de2:#c471f5><bold>GESCHIEDENIS</bold></gradient> &7van &f{target} &8(&7pagina {page}&8)"
+  line: " &8{date} &#b57bff{sign}{amount} &7→ &f{balance} &8· &7{cause} &8({server})"
+  empty: " &7Hier is niets."
+
+# Timed sales (/tokens sale). {percent} {time} {shop}
+sale:
+  started: "{prefix}&a&lUITVERKOOP! &f-{percent}% &7op {shop} &7gedurende &f{time}&7!"
+  ended: "{prefix}&7De uitverkoop is afgelopen."
+  every-shop: "alle winkels"
+  status: "{prefix}&7Uitverkoop: &f-{percent}% &7op {shop}&7, eindigt over &f{time}&7."
+  none: "{prefix}&7Er is nu geen uitverkoop."
+  usage: "{prefix}&7Gebruik &#b57bff/{label} sale <percent> <time> [shop] &7(tijd: 30m, 2h, 1d) of &#b57bff/{label} sale stop"
+  ask: "{prefix}&7Typ &f<percent> <time> [shop] &7in de chat, bijv. &f20 2h&7."
+
+# "Write it in chat" of the admin menus
+input:
+  hint: "{prefix}<click:suggest_command:'{current}'><hover:show_text:'&7Klik om het te typen'>&8[&7nu: &f{current}&8]</hover></click> &7Typ <click:run_command:'/flaretokens input cancel'><hover:show_text:'&7Klik om te annuleren'>&f&ncancel</hover></click> &7om terug te gaan."
+  hint-empty: "{prefix}&7Typ <click:run_command:'/flaretokens input cancel'><hover:show_text:'&7Klik om te annuleren'>&f&ncancel</hover></click> &7om terug te gaan."
+  cancelled: "{prefix}&7Geannuleerd."
+
+editor:
+  editing: "{prefix}&7Je bewerkt &f{menu}&7: verplaats de items, &fshift + rechtsklik &7op een slot voor het palet, &fshift + linksklik &7op een item voor de productinstellingen. Sluit het menu om op te slaan."
+  saved: "{prefix}&7Opgeslagen: &f{menu}&7."
+  admin-only-on: "{prefix}&7Nu zien alleen admins het."
+  admin-only-off: "{prefix}&7Nu ziet iedereen het."
+  ask-price: "{prefix}&7Typ de &fprijs &7in tokens."
+  ask-dynamic-range: "{prefix}&7Typ de &flaagste en hoogste prijs&7 als % van de normale prijs (bijvoorbeeld &f50 200&7)."
+  ask-dynamic-demand: "{prefix}&7Typ &f+% per aankoop&7 en &f-% per 10 minuten&7 (bijvoorbeeld &f3 2&7)."
+  ask-dynamic-swing: "{prefix}&7Typ hoeveel % de prijs omhoog of omlaag mag gaan (bijvoorbeeld &f20&7)."
+  ask-limit: "{prefix}&7Typ hoe vaak &felke speler &7het mag kopen (0 = geen limiet)."
+  ask-stock: "{prefix}&7Typ hoeveel stuks er zijn voor &fde hele server &7(0 = geen voorraad)."
+  ask-permission: "{prefix}&7Typ de &fpermissie &7die nodig is om het te kopen (none = iedereen)."
+  ask-name: "{prefix}&7Typ de &fnaam &7van het item (kleuren en gradients werken)."
+  ask-command: "{prefix}&7Typ het &fconsolecommando &7dat bij de aankoop wordt uitgevoerd ({player} {uuid})."
+  ask-new-menu: "{prefix}&7Typ de &fnaam &7van het nieuwe menu (letters, cijfers, - en _)."
+  new-menu: "{prefix}&7Aangemaakt: &fshops/{menu}.yml&7. Open het met &#b57bff/tokens shop {menu}&7 of link ernaar vanuit een ander menu."
+  new-menu-taken: "{prefix}&f{menu} &7is geen geldige naam of al in gebruik."
+  product-created: "{prefix}&7Product aangemaakt voor &#b57bff{price} &7tokens: kopers krijgen precies dat item."
+  empty-hand: "{prefix}&7Houd eerst het item in je hand."
+  delete-shift: "{prefix}&7Shift + klik om te verwijderen."
+  deleted: "{prefix}&7Verwijderd: &f{item}&7."
+  broken: "{prefix}&cmenus/{menu}.yml bevat een fout &7(zie de console): herstel het bestand en gebruik /tokens reload, bewerk het daarna."
+  editing-tools: "{prefix}&7Je bewerkt &f{menu}&7. Je items zijn veilig en komen terug als je de editor sluit. &fLinksklik &7verplaatst een item, &frechtsklik &7kiest een item of lege plek: wat je kunt doen verschijnt in je inventaris."
+  toolbar-failed: "{prefix}&cJe inventaris kon niet veilig bewaard worden, dus de editor opent zonder gereedschap &7(zie de console)."
+  inventory-back: "{prefix}&7De items die je had voor je de menu-editor opende, zijn terug in je inventaris."
+  tools-help: "{prefix}&fLinksklik &7pakt een item van het menu en verplaatst het. &fRechtsklik &7op een item: wijzig, kopieer of verwijder het met de items in je inventaris. &fRechtsklik &7op een lege plek: voeg een knop, tekst, glas of een van je items toe. &fOngedaan maken &7draait een wijziging terug, &fOpslaan en sluiten &7stopt."
+  ask-lore: "{prefix}&7Typ de &fbeschrijving&7: regels gescheiden door &f|&7, of &f- &7voor geen."
+  ask-material: "{prefix}&7Typ het &fmateriaal &7(bijvoorbeeld &fDIAMOND&7 of &fhead:Notch&7)."
+  bad-material: "{prefix}&f{input} &7is geen materiaal van deze server."
+  ask-action: "{prefix}&7Typ een &factie &7om toe te voegen (bijvoorbeeld &f[console] say hoi&7), of &f- &7om ze allemaal weg te halen."
+  bad-action: "{prefix}&7Een actie begint met haar type tussen haken, bijvoorbeeld &f[player] spawn&7."
+  ask-button-command: "{prefix}&7Typ het &fcommando &7dat de speler uitvoert (bijvoorbeeld &fspawn&7)."
+  ask-button-message: "{prefix}&7Typ het &fbericht &7dat de knop stuurt."
+
+settings:
+  ask-player: "{prefix}&7Schrijf de &fnaam &7van de speler."
+  ask-player-give: "{prefix}&7Schrijf hoeveel tokens je &f{player} &fgeeft&7."
+  ask-player-remove: "{prefix}&7Schrijf hoeveel tokens je van &f{player} &fafneemt&7."
+  ask-player-set: "{prefix}&7Schrijf het nieuwe &fsaldo &7van &f{player}&7."
+  ask-booster: "{prefix}&7Schrijf de &fvermenigvuldiger &7en de &ftijd &7van de booster van &f{player}&7 (bv. 2 1h)."
+  ask-quest: "{prefix}&7Schrijf een korte &fid &7voor de nieuwe missie (letters, cijfers, - en _)."
+  ask-mob: "{prefix}&7Schrijf de &fmob &7(bv. ZOMBIE, BLAZE, WARDEN)."
+  ask-block: "{prefix}&7Schrijf het &fblok &7(bv. COAL_ORE, DIAMOND_ORE)."
+  ask-crop: "{prefix}&7Schrijf het &fgewas &7(bv. WHEAT, CARROTS, MELON)."
+  ask-season-place: "{prefix}&7Schrijf de &fplaats &7die een eigen beloning krijgt (4, 5...)."
+  ask-map: "{prefix}&7Schrijf &f{option}&7: {hint}. &f- &7voor geen."
+  pack-setup-step: " &8› &7{step}"
+  pack-setup-start: "{prefix}&7Het pakket van de getekende menu's wordt ingesteld..."
+  ask-day: "{prefix}&7Typ de dag van de reeks (7, 14, 30...)."
+  ask-option: "{prefix}&7Typ de nieuwe waarde van &f{option}&7 ({hint})."
+  option-invalid: "{prefix}&c\"{input}\" is hier niet geldig: &7{hint}."
+  ask-style-name: "{prefix}&7Typ de naam van de nieuwe stijl (letters, cijfers, - en _)."
+  ask-board-name: "{prefix}&7Typ de naam van de nieuwe ranglijst (letters, cijfers, - en _). Hij wordt gemaakt waar je staat."
+  ask-podium-name: "{prefix}&7Typ de naam van het nieuwe podium (letters, cijfers, - en _). De eerste plaats is waar je staat."
+  ask-place: "{prefix}&7Typ het nummer van de plaats (1, 2, 3...). Hij wordt gezet waar je staat."
+  ask-code: "{prefix}&7Typ de code: &fCODE aantal [gebruiken] [dagen]&7 (bijv. SUMMER 500 100 7)."
+  name-bad: "{prefix}&c\"{input}\" is geen geldige naam: alleen letters, cijfers, - en _."
+  dialog-off: "{prefix}&7Dialoogvensters kunnen op deze server niet openen, of ze staan uit."
+  skins-help:
+    head: "{prefix}&fMenu-skins &7- wat er nodig is:"
+    core-missing: "&8 • &7Zet &fFlareCore.jar &7in de map &fplugins &7en herstart. Het is gratis en wordt gedeeld door alle Flare-plugins."
+    core-disabled: "&8 • &fFlareCore &7is geïnstalleerd maar uitgeschakeld: kijk in de console waarom."
+    core-old: "&8 • &7Werk &fFlareCore.jar &7bij: deze versie van FlareTokens heeft een nieuwere nodig."
+    core-error: "&8 • &fFlareCore &7gaf geen antwoord: kijk in de console bij het starten van de server."
+    switch-off: "&8 • &7Zet &fMenu-skins &7aan (klik op deze knop)."
+    pack-problem: "&8 • &7In &fplugins/FlareCore/config.yml&7: {problem}"
+    all-set: "&8 • &aAlles is klaar. &7Spelers zien getekende menu's zodra hun client het pack heeft geladen."
+    player: "&8 • &7Elke speler kiest met &f/flare skin on&7, &foff &7of &fauto&7. &8(\"on\" is het woord van de speler: de server kan een pack dat hij niet stuurde niet controleren.)"
+  # settings > Resource pack > Guide and editor
+  pack-guide: "{prefix}&7Gids: <click:open_url:'https://tmstudio.dev/wiki/flaretokens/menu-skins'><hover:show_text:'&7Klik om te openen'>&#b57bff&ntmstudio.dev/wiki/flaretokens/menu-skins</hover></click> &8| &7Editor: <click:run_command:'/tokens web'><hover:show_text:'&7Klik voor je link'>&#b57bff/tokens web</hover></click>"
+  changed: "{prefix}&f{option} &7is nu {value}&7."
+  ask-first-join: "{prefix}&7Typ de tokens die je krijgt bij de &feerste keer joinen&7."
+  ask-sound: "{prefix}&7Typ de &fnaam van het geluid&7 (bijvoorbeeld &fENTITY_PLAYER_LEVELUP&7), of &f-&7 voor geen geluid."
+  ask-aliases: "{prefix}&7Typ de &fextra commandonamen&7, gescheiden door spaties (bijvoorbeeld &fcoins gems&7)."
+  ask-currency: "{prefix}&7Typ de &fnaam van de valuta &7(bijvoorbeeld &fCoins&7)."
+  ask-currency-one: "{prefix}&7Typ de naam voor &féén &7(bijvoorbeeld &fCoin&7)."
+  ask-prefix: "{prefix}&7Typ de nieuwe &fprefix &7van de chatberichten. Kleurcodes werken."
+  ask-title: "{prefix}&7Typ de nieuwe &ftitel &7die in de help staat."
+  ask-import: "{prefix}&7Typ wat je wilt importeren: &ftokenmanager&7, &fplayerpoints &7of een &fbestandsnaam&7."
+  ask-migrate: "{prefix}&7Typ de opslag waarnaar je wilt overstappen: &fyaml&7, &fsqlite &7of &fmysql&7."
+  ask-reset: "{prefix}&7Dit vervangt de standaardmenu's en winkels (je bestanden worden eerst bewaard). Typ &fconfirm &7om door te gaan."
+  aliases-bad: "{prefix}&cIn een commandonaam mogen alleen letters, cijfers, - en _ staan."
+  ask-pay-min: "{prefix}&7Typ het &fminimumbedrag &7van /tokens pay."
+  ask-max-balance: "{prefix}&7Typ het &fhoogste saldo &7(0 = geen maximum)."
+  ask-earn-limit: "{prefix}&7Typ hoeveel tokens een speler &fper dag mag verdienen &7(0 = geen limiet)."
+  ask-pay-limit: "{prefix}&7Typ hoeveel tokens een speler &fper dag mag sturen &7(0 = geen limiet)."
+  ask-interest: "{prefix}&7Typ de &frente &7van een dag in procenten (bijv. 1 of 0.5)."
+  ask-wealth-percent: "{prefix}&7Typ de &fvermogensbelasting &7van een dag in procenten (bijv. 1)."
+  ask-wealth-above: "{prefix}&7Typ het saldo &fvanaf waar &7vermogensbelasting wordt afgehouden."
+  ask-ticket-price: "{prefix}&7Typ de &fprijs &7van een loterijlot."
+  ask-pay-cooldown: "{prefix}&7Typ de &fseconden &7tussen twee betalingen."
+  ask-confirm-above: "{prefix}&7Producten die &fminstens &7zoveel kosten vragen om bevestiging (0 = alleen confirm: true)."
+  ask-history-days: "{prefix}&7Typ het aantal &fdagen &7dat de geschiedenis bewaard blijft (0 = altijd)."
+  ask-main-shop: "{prefix}&7Typ de &fwinkel &7die /tokens shop opent."
+  ask-playtime-minutes: "{prefix}&7Typ om de hoeveel &fminuten &7online spelers de speeltijdbeloning krijgen."
+  ask-exchange-buy: "{prefix}&7Typ het &fgeld &7dat je betaalt voor 1 token (0 = kopen staat uit)."
+  ask-discord-min: "{prefix}&7Winkelaankopen van minstens zoveel &ftokens &7worden naar Discord gestuurd (0 = uit)."
+  core-install:
+    # settings > Menu skins, shift click: FlareCore downloaded from tmstudio.dev and started
+    confirm: "{prefix}&7Dit downloadt &fFlareCore &7van &ftmstudio.dev &7naar de map plugins en start het. &fNog een keer shift-klik &7binnen 15 seconden om door te gaan."
+    confirm-update: "{prefix}&7Dit downloadt de nieuwe &fFlareCore &7van &ftmstudio.dev&7. Het wordt gebruikt vanaf de volgende herstart. &fNog een keer shift-klik &7binnen 15 seconden om door te gaan."
+    starting: "{prefix}&7FlareCore wordt gedownload..."
+    started: "{prefix}&aFlareCore {version} is geïnstalleerd en draait. &7Geen herstart nodig."
+    restart: "{prefix}&aFlareCore {version} is gedownload. &7Herstart de server om het te gebruiken."
+    not-available: "{prefix}&7De website heeft nu geen FlareCore om te downloaden. Haal het van &ftmstudio.dev &7en zet het in de map plugins."
+    failed: "{prefix}&cFlareCore kon niet worden gedownload. &7Er is niets veranderd; de reden staat in de console."
+    busy: "{prefix}&7FlareCore wordt al gedownload."
+
+skin:
+  # /tokens skin: sends the player to /flare skin (FlareCore), where he turns drawn menus on or off for himself
+  no-core: "{prefix}&7Getekende menu's zijn niet beschikbaar op deze server."
+
+web:
+  skins-turned-on: "{prefix}&7Getekende menu's stonden uit: nu staan ze aan."
+  pictures-no-core: "{prefix}&7De menu's zijn opgeslagen, maar hun plaatjes hebben &fFlareCore 1.2 &7of nieuwer nodig om bij de spelers te komen."
+  pictures-sent: "{prefix}&7De plaatjes zitten in het pakket: spelers die online zijn krijgen het nu."
+  change-pictures: "&8 + &f{file} &7plaatjes van de getekende menu's"
+  change-pictures-too-big: "&8 ! &c{file} &7plaatjes weggelaten: te groot (max. 2 MB per stuk, 16 MB in totaal)"
+  # /tokens web: the menus and shops in Menucraft, the menu editor on editor.tmstudio.dev
+  disabled: "{prefix}&7De webeditor staat uit &8(web-editor.enabled in config.yml)&7."
+  usage: "{prefix}&7Gebruik &#b57bff/{label} web &8| &#b57bff/{label} web apply <code> &8| &#b57bff/{label} web close"
+  usage-apply: "{prefix}&7Gebruik &#b57bff/{label} web apply <code> &7met de code van &fSave to server&7. Voeg &#b57bff force &7toe om bestanden te vervangen die na je link op de server zijn gewijzigd."
+  opening: "{prefix}&7De webeditor wordt geopend..."
+  link: "{prefix}&7Je editor is klaar voor &f{time}&7: <click:open_url:'{link}'><hover:show_text:'&7Klik om te openen'>&#b57bff&n{link}</hover></click>"
+  link-console: "{prefix}&7Je editor is klaar voor &f{time}&7: &f{link}"
+  no-session: "{prefix}&7Geen editor open. Gebruik eerst &#b57bff/{label} web&7."
+  fetching: "{prefix}&7Je wijzigingen worden opgehaald..."
+  bad-code: "{prefix}&7Die code is ongeldig of komt van een andere editor. Gebruik opnieuw &fSave to server&7."
+  changes-header: "{prefix}&7Wijzigingen uit de editor &8(&f{count}&8)&7:"
+  change-new: "  &a+ &f{file} &8nieuw"
+  change-changed: "  &e~ &f{file} &8gewijzigd"
+  change-bad: "  &c✖ &f{file} &8niet gebruikt: &7{reason}"
+  change-conflict: "  &6! &f{file} &8gewijzigd op de server na je link: &7niet gebruikt"
+  change-glyph: "  &e~ &f{file} &8de afbeelding werd al door een ander menu gebruikt: &7het kreeg een vrije. Download het pack opnieuw."
+  conflicts: "{prefix}&6{count} bestand(en) zijn op de server gewijzigd nadat je de link maakte &8(in het spel, met de hand of door een andere admin)&7. Ze zijn gebleven zoals ze waren, dus er gaat niets verloren. Maak een nieuwe link met &#b57bff/{label} web&7 of vervang ze toch: &#b57bff/{label} web apply {code} force"
+  changes-same: "{prefix}&7Niets is anders dan de bestanden op de server."
+  nothing-good: "{prefix}&7Er is niets om toe te passen."
+  confirm: "{prefix}&7&f{count} &7bestand(en) toepassen? <click:run_command:'/{label} web confirm'><hover:show_text:'&7Eerst wordt er een back-up gemaakt'>&a[Toepassen]</hover></click> <click:run_command:'/{label} web cancel'><hover:show_text:'&7Er verandert niets'>&c[Annuleren]</hover></click>"
+  nothing-pending: "{prefix}&7Er wacht niets om toegepast te worden."
+  try-hint: "{prefix}&7Wil je het eerst zien? <click:run_command:'/{label} web try'><hover:show_text:'&7Alleen jij ziet het, er wordt niets opgeslagen'>&e[Probeer]</hover></click>"
+  try-player: "{prefix}&7Alleen een speler in het spel kan het proberen."
+  try-sending: "{prefix}&7Ik maak een pack met de nieuwe plaatjes, alleen voor jou..."
+  try-no-pack: "{prefix}&7De nieuwe plaatjes kunnen niet getoond worden ({reason}): het menu opent met de oude."
+  trying: "{prefix}&7Alleen jij ziet het nu. <click:run_command:'/{label} web confirm'><hover:show_text:'&7Eerst wordt er een back-up gemaakt'>&a[Toepassen]</hover></click> <click:run_command:'/{label} web cancel'><hover:show_text:'&7Er verandert niets'>&c[Annuleren]</hover></click>"
+  try-failed: "{prefix}&cDit menu kan niet als test geopend worden. Pas het toe om het te zien."
+  cancelled: "{prefix}&7Geannuleerd. Er is niets veranderd."
+  applied: "{prefix}&aToegepast &8(&f{count} &7bestand(en), back-up &f{backup}&8)&7. Ongedaan maken met &#b57bff/tokens web undo&7."
+  failed: "{prefix}&cHet is niet gelukt: &7{error}"
+  undone: "{prefix}&7De laatste toepassing is teruggezet."
+  nothing-undo: "{prefix}&7Er is niets om ongedaan te maken."
+  error-network: "{prefix}&cDe website gaf geen antwoord. Probeer het zo opnieuw."
+  error-busy: "{prefix}&cTe veel editors geopend. Probeer het later opnieuw."
+  error-large: "{prefix}&cDe menu's zijn te groot voor de editor."
+  error-refused: "{prefix}&cDe website heeft de bestanden niet aangenomen."
+  closed: "{prefix}&7De editorlink is gesloten."
+  nothing-close: "{prefix}&7Er is geen editorlink open."
+  cooldown: "{prefix}&7Wacht &f{time} s &7voordat je hem weer opent."
+
+# Maximum balance, daily limits, interest and wealth tax (config.yml economy)
+economy:
+  alert: "{prefix}&c⚠ &f{player} &7heeft vandaag &f{amount} tokens &7verdiend (meer dan {line}). Bekijk de geschiedenis."
+  max-reached: "{prefix}&7Je hebt het hoogste saldo van &f{max} tokens &7bereikt."
+  earn-limit: "{prefix}&7Je hebt het maximum aan tokens voor vandaag verdiend (&f{limit}&7). Morgen meer!"
+  pay-limit: "{prefix}&7Je mag per dag maximaal &f{limit} tokens &7sturen. Vandaag over: &f{left}&7."
+  receiver-full: "{prefix}&f{target} &7kan niet zoveel ontvangen: het hoogste saldo is &f{max} tokens&7."
+  cheque-full: "{prefix}&7Deze cheque past niet: het hoogste saldo is &f{max} tokens&7."
+  interest: "{prefix}&aRente van de dag: &f+{amount} tokens &a({percent}%)."
+  wealth-tax: "{prefix}&7Vermogensbelasting van de dag: &f-{amount} tokens &7({percent}% van het deel boven {above})."
+
+# Undo a history line (admins, history menu)
+undo:
+  hint: "&#7D7893[<sc>shift + rechtsklik – ongedaan maken</sc>]"
+  confirm: "{prefix}&7&f{line} &7ongedaan maken? Shift + rechtsklik er binnen 10 seconden nog een keer op."
+  done: "{prefix}&aOngedaan gemaakt voor &f{target}&a: &f{line}"
+  already: "{prefix}&7Deze regel is al ongedaan gemaakt."
+  error: "{prefix}&cOngedaan maken lukte niet: probeer het nog eens."
+  other: "{prefix}&7En voor &f{target}&7: &f{amount}"
+  other-missing: "{prefix}&7De andere speler (&f{target}&7) is niet gevonden: alleen deze kant is ongedaan gemaakt."
+
+codes:
+  exists: "{prefix}&cDe code &f{code} &cbestaat al: &7verwijder hem eerst (&f/{label} code delete {code}&7) of kies een andere naam."
+  redeem-usage: "{prefix}&7Gebruik &#b57bff/{label} redeem <code>"
+  slow: "{prefix}&7Wacht even voordat je nog een code probeert."
+  unknown: "{prefix}&7Deze code bestaat niet."
+  expired: "{prefix}&7Deze code is verlopen."
+  already: "{prefix}&7Je hebt deze code al gebruikt."
+  used-up: "{prefix}&7Deze code is al door te veel spelers gebruikt."
+  redeemed: "{prefix}&aCode &f{code} &aingewisseld: &f+{amount} tokens&a!"
+  usage: "{prefix}&7Gebruik &#b57bff/{label} code create <CODE> <amount> [uses] [days]&7, &#b57bff/{label} code delete <CODE> &7of &#b57bff/{label} code list"
+  created: "{prefix}&aCode &f{code} &agemaakt: &f{amount} tokens&a, gebruiken &f{uses}&a, dagen &f{days}&a."
+  deleted: "{prefix}&7Code &f{code} &7verwijderd."
+  none: "{prefix}&7Er zijn geen codes."
+  list-header: " &#b57bff&lCODES"
+  list-line: " &f{code} &8· &#b57bff{amount} tokens &8· &7gebruiken {uses} &8· &7dagen over {days}"
+
+
+requests:
+  disabled: "{prefix}&7Betaalverzoeken staan uit."
+  usage: "{prefix}&7Gebruik &#b57bff/{label} request <player> <amount>"
+  self: "{prefix}&7Je kunt jezelf niets vragen."
+  pending: "{prefix}&7Je hebt &f{target} &7al gevraagd: wacht op het antwoord."
+  busy: "{prefix}&f{target} &7heeft nu te veel verzoeken."
+  sent: "{prefix}&7Je hebt &f{target} &7om &f{amount} tokens &7gevraagd."
+  received: "{prefix}&f{player} &7vraagt je om &f{amount} tokens&7. <click:run_command:'/{label} request accept {player}'><hover:show_text:'&a{amount} tokens betalen'>&a&l[BETAAL]</hover></click> <click:run_command:'/{label} request deny {player}'><hover:show_text:'&cWeigeren'>&c&l[WEIGER]</hover></click> &8({seconds}s)"
+  none: "{prefix}&7Geen verzoek van &f{player}&7 (of het is verlopen)."
+  denied: "{prefix}&7Je hebt het verzoek van &f{player} &7geweigerd."
+  denied-you: "{prefix}&f{target} &7heeft je verzoek van &f{amount} tokens &7geweigerd."
+
+
+bounty:
+  disabled: "{prefix}&7Kopgeld staat uit."
+  on-player: "{prefix}&7Kopgeld op &f{target}&7: &#b57bff{amount} tokens"
+  min: "{prefix}&7Het kleinste kopgeld is &f{min} tokens&7."
+  self: "{prefix}&7Je kunt geen kopgeld op jezelf zetten."
+  placed: "{prefix}&f{player} &7zette &#b57bff{amount} tokens &7op &f{target}&7! Totaal: &#b57bff{total} tokens"
+  claimed: "{prefix}&f{player} &7versloeg &f{target} &7en nam het kopgeld van &#b57bff{amount} tokens &7mee!"
+  none: "{prefix}&7Er is geen kopgeld."
+  list-header: " &#b57bff&lKOPGELD"
+  list-line: " &7#{place} &f{target} &8· &#b57bff{amount} tokens"
+  max: "{prefix}&7Het hoogste kopgeld is &f{max} tokens&7."
+  max-total: "{prefix}&f{target} &7kan niet meer hebben: je kunt hoogstens &f{max} tokens &7toevoegen."
+  max-active: "{prefix}&7Je hebt al het maximum aan actieve kopgelden (&f{max}&7)."
+  cooldown: "{prefix}&7Wacht &f{time} &7voor je volgende kopgeld."
+  busy: "{prefix}&7Wacht, je laatste kopgeld wordt nog gezet."
+  offline: "{prefix}&f{target} &7is offline: kopgeld alleen op spelers die online zijn."
+  exempt: "{prefix}&7Je kunt geen kopgeld op &f{target} &7zetten."
+  placed-you: "{prefix}&7Je zette &#b57bff{amount} tokens &7op &f{target}&7. Totaal: &#b57bff{total} tokens"
+  expired: "{prefix}&7Je kopgeld op &f{target} &7is verlopen: &#b57bff{amount} tokens &7zijn terug."
+
+
+lottery:
+  disabled: "{prefix}&7De loterij staat uit."
+  info: "{prefix}&7Loterij: pot &#b57bff{pot} tokens&7, lot &f{price} tokens&7, je hebt &f{have} &7loten, trekking over &f{time}&7. <click:suggest_command:'/{label} lottery buy 1'><hover:show_text:'&7Klik om te typen'>&a&l[KOOP]</hover></click>"
+  max: "{prefix}&7Maximaal &f{max} &7loten per trekking (je hebt &f{have}&7)."
+  bought: "{prefix}&a&f{tickets} &alot(en) gekocht voor &f{cost} tokens&a. Je hebt &f{have}&a, pot &#b57bff{pot} tokens&a, trekking over &f{time}&a."
+  postponed: "{prefix}&7Te weinig spelers in de loterij (minstens {min}): de loten blijven voor de volgende trekking."
+  winner: "{prefix}&f{player} &aheeft de loterij gewonnen: &#b57bff{amount} tokens&a! &8({tickets} van {total} loten)"
+
+
+# visuals.yml: leaderboards, podiums, toasts, resource pack files
+visuals:
+  bad-item: "{prefix}&c\"{input}\" is geen item: &7schrijf een naam zoals DIAMOND of GOLD_INGOT."
+  bad-columns: "{prefix}&c\"{input}\" is geen aantal groepen: &7schrijf auto of 1 tot 4."
+  bad-ranking: "{prefix}&c\"{input}\" is geen ranglijst. &7Kies er een: &f{list}"
+  bad-style: "{prefix}&c\"{input}\" is geen stijl. &7Stijlen: &f{list}"
+  bad-size: "{prefix}&c\"{input}\" is geen aantal plaatsen: &7typ 1 tot 100."
+  podium-title-auto: "{prefix}&aDe titel van &f{id} &astaat weer boven de eerste plaats."
+  no-place: "{prefix}&f{id} &7heeft geen plaats &f{place}&7."
+  place-taken: "{prefix}&cPlaats &f{place} &cis al op dit blok: &7ga op een ander blok staan."
+  tool-name: "&#FFC83DPodium-gereedschap &7({id})"
+  tool-given: "{prefix}&aPodium-gereedschap voor &f{id}&a: rechtsklik op een blok om de volgende plaats erop te zetten (het standbeeld kijkt naar jou). Sneak + rechtsklik in de lucht om het weg te leggen."
+  tool-done: "{prefix}&7Podium-gereedschap van &f{id} &7weggelegd."
+  pay-none: "{prefix}&7Je hebt geen tokens om te sturen (minstens &f{min}&7)."
+  pay-no-player: "{prefix}&7Typ de naam van de speler in het venster."
+  pay-no-amount: "{prefix}&7Kies hoeveel tokens je wilt sturen."
+  tooltips-off: "{prefix}&7Tooltip-stijlen staan uit: zet ze aan in Instellingen → Visueel → Tooltip-stijlen."
+  tool-lore:
+    - "&7Rechtsklik op een blok: volgende plaats."
+    - "&7Sneak + rechtsklik in de lucht: weglegen."
+  toast-off: "{prefix}&7Toasts staan uit: zet ze aan in Instellingen → Visueel → Toasts."
+  turned-on: "{prefix}&7{kind} stonden uit: nu staan ze aan (Instellingen → Visueel om ze uit te zetten)."
+  ranking:
+    yesterday: "Topverdieners van gisteren"
+    last-week: "Topverdieners van vorige week"
+    last-month: "Topverdieners van vorige maand"
+    yearly: "Topverdieners van dit jaar"
+    last-year: "Topverdieners van vorig jaar"
+    alltime: "Topverdieners aller tijden"
+    balance: "Rijkste spelers"
+    daily: "Topverdieners van vandaag"
+    weekly: "Topverdieners van deze week"
+    monthly: "Topverdieners van deze maand"
+    season: "Top van het seizoen"
+  minutes: "{n} min"
+  seconds: "{n} s"
+  board-list: "{prefix}&7{kind}: &f{list}"
+  board-old: "{prefix}&7Deze server is ouder dan &f{version}&7: de ranglijst wordt getekend als zwevende regels, zonder kader."
+  podium-old: "{prefix}&7Deze server is ouder dan &f{version}&7: de standbeelden zijn armor stands met het hoofd van de speler."
+  board-usage: "{prefix}&7Gebruik &#b57bff/{label} leaderboard create|move|delete|ranking|size|columns|style <name>&7 of &#b57bff/{label} leaderboard list"
+  podium-usage: "{prefix}&7Gebruik &#b57bff/{label} podium create <name> [ranking]&7, &#b57bff/{label} podium place <name> <place>&7, &#b57bff/{label} podium unplace <name> <place>&7, &#b57bff/{label} podium tool <name>&7, &#b57bff/{label} podium title <name>&7 of &#b57bff/{label} podium delete <name>"
+  board-exists: "{prefix}&7Er is er al een met de naam &f{id}&7."
+  board-missing: "{prefix}&7Er is er geen met de naam &f{id}&7."
+  board-created: "{prefix}&aRanglijst &f{id} &ahier gemaakt (&f{ranking}&a). Hij kijkt waar jij kijkt."
+  board-moved: "{prefix}&aRanglijst &f{id} &ahierheen verplaatst."
+  board-deleted: "{prefix}&f{id} &7verwijderd."
+  board-changed: "{prefix}&f{id} &agewijzigd."
+  podium-created: "{prefix}&aPodium &f{id} &agemaakt: de eerste plaats is hier. Ga nu op de tweede staan en typ &f/{label} podium place {id} 2&a."
+  podium-placed: "{prefix}&aPlaats &f{place} &avan &f{id} &ais hier."
+  podium-title: "{prefix}&aDe titel van &f{id} &azweeft hier."
+  toast-usage: "{prefix}&7Gebruik &#b57bff/{label} toast <player> [ITEM] <text>"
+  toast-sent: "{prefix}&7Toast getoond aan &f{player}&7."
+  pack-written: "{prefix}&7Bestanden van de resourcepack geschreven: &f{folder} &7en &f{zip}&7. SHA-1 voor server.properties: &f<click:copy_to_clipboard:'{sha1}'><hover:show_text:'&7Klik om te kopiëren'>{sha1}</hover></click>"
+
+drawn:
+  failed: "{prefix}&cHet lukte niet: &7{error}"
+  copied: "{prefix}&7De tekening van &f{from} &7staat nu op &f{menu}&7: de editor opent om hem bij de knoppen te passen."
+  restored: "{prefix}&7Het menu &f{menu} &7is terug zoals het was (de versie ervoor wordt ook bewaard)."
+
+# Reasons shown with an error (an import, a change from the web editor...)
+reasons:
+  import-unknown: "onbekende bron"
+  import-inside: "het bestand moet in de map plugins staan"
+  import-not-found: "bestand niet gevonden: {0}"
+  import-yml: "alleen .yml-bestanden"
+  import-write-file: "schrijf het bestand, bijv. AnderePlugin/data.yml"
+  import-tm-table: "vreemde tabelnaam in de config van TokenManager"
+  import-pp-table: "geen puntentabel in de database van PlayerPoints"
+  import-pp-none: "geen PlayerPoints-gegevens gevonden. Met MySQL eerst /points export uitvoeren, dan opnieuw importeren"
+  import-missing: "{0} staat niet op deze server (geen plugin en geen map plugins/{1})"
+  import-no-data: "kon {0} niet vragen en plugins/{1} heeft geen gegevens"
+  import-no-balances: "geen saldi gevonden in plugins/{0} (gebruikt het MySQL, zet de plugin dan aan zodat zijn API gevraagd wordt)"
+  web-not-text: "geen tekst"
+  web-too-large: "te groot"
+  web-bad-yaml: "geen geldige YAML"
+  web-button-missing: "knop '{0}' ontbreekt"
+  web-slot-out: "slot buiten het menu"
+  web-negative: "negatief getal"
+  web-rows: "rijen moeten 1-6 zijn"
+  web-name: "naam niet toegestaan"
+  core-too-old: "FlareCore is te oud"
+  core-needed: "FlareCore 1.2 of nieuwer is nodig"
+  no-skin: "geen tekening in {0}"
+# Texts of visuals.yml that players see: a text still equal to the English one of visuals.yml is shown with these.
+visual-texts:
+  exact:
+    milestone: "&#FFC83DJe hebt {milestone} tokens"
+    milestone-big: "&#FFC83D&l{milestone} tokens!"
+    daily: "&#FFC83D{day} dagen op rij!"
+    pay-title: "&#FFC83D&lTokens betalen"
+    pay-body1: "&#D9B8FFStuur tokens naar een andere speler"
+    pay-body2: "&7Je saldo: &#FFC83D{balance} tokens"
+    pay-player: "&#D9B8FFSpeler"
+    pay-amount: "&#FFC83DAantal"
+    pay-send: "&aVersturen"
+    pay-send-tip: "&7De tokens versturen"
+    cancel: "&cAnnuleren"
+    buy-title: "&#FFC83D&lAankoop bevestigen"
+    buy-price: "&7Prijs: &#FFC83D{price} tokens"
+    buy-body: "&f{product} &fkopen voor &#FFC83D{price} tokens&f?"
+    confirm-yes: "&aJa"
+    confirm-no: "&cNee"
+  parts:
+    top: "TOP TOKENS"
+    updated: "Elke {refresh} bijgewerkt"
+
+# Settings > Players > Manage a player
+players:
+  no-bounty: "{prefix}&7Er staat geen kopgeld op &f{target}&7."
+  bounty-removed: "{prefix}&7Kopgeld op &f{target} &7weggehaald: &#b57bff{amount} tokens &7gingen terug naar wie het zette."
+  daily-reset: "{prefix}&7De dagreeks van &f{target} &7begint weer bij dag 1."
+  limits-reset: "{prefix}&7Aankooplimieten van &f{target} &7gereset (&f{count}&7)."
+  quests-reset: "{prefix}&7De missies van &f{target} &7beginnen weer bij nul."
+
+# Showcase mode (TMDevelopment showcase server only)
+showcase:
+  inactive: "{prefix}&7De showcase-modus staat uit."
+  not-unlocked: "{prefix}&cNiet ontgrendeld."
+  wait: "{prefix}&7Te veel pogingen. Wacht {minutes} min."
+  checking: "{prefix}&7Controleren..."
+  unlocked: "{prefix}&aDe showcase-modus staat AAN op deze server."
+  locked: "{prefix}&7De showcase-modus staat uit en de sleutel is verwijderd."
+  no-connection: "{prefix}&cKan tmstudio.dev niet bereiken. Probeer het later."
+  state-on: "&aAAN"
+  state-off: "&cUIT"
+  status:
+    - "{prefix}&7Showcase-modus: {state}"
+    - "&7Server-id: &f{server}"
+    - "&7Ontgrendeld: &f{when}"
+    - "&7Sessies nu: &f{sessions}"
+  usage: "{prefix}&7Gebruik: /{label} showcase <unlock|lock|status|start <speler>|end <speler>>"
+  ask-password: "{prefix}&7Typ het wachtwoord in de chat (niemand anders ziet het). Typ &fcancel&7 om te stoppen."
+  no-password-in-command: "{prefix}&cZet het wachtwoord niet in het commando: de server bewaart commando's in zijn log. Gebruik &f/{label} showcase unlock&c en typ het in de chat."
+  console-only: "{prefix}&7Alleen de console kan een sessie starten of beëindigen."
+  op-only: "{prefix}&7Alleen de console of een operator kan dit."
+  not-online: "{prefix}&7{player} is niet online."
+  started: "{prefix}&7{player} zit nu in een showcase-sessie."
+  ended: "{prefix}&7De showcase-sessie van {player} is voorbij."
+  already: "{prefix}&7{player} zit al in een sessie."
+  not-in: "{prefix}&7{player} zit niet in een sessie."
+  bye: "{prefix}&7De showcase is voorbij: de demotokens zijn weg en er is niets opgeslagen."
+  disabled: "{prefix}&cUitgeschakeld in de showcase."
+  actions-skipped: "{prefix}&8In de showcase draaien servercommando's van beloningen en menu's niet."
+  daily-day: "{prefix}&8Showcase: elke claim telt als een nieuwe dag, zo zie je de reeks en de mijlpalen."
+  welcome:
+    - "&8&m                                        "
+    - "&d&lFlareTokens &7showcase"
+    - "&7Je ziet de plugin als admin en hebt &f{balance} &7demotokens, alleen voor dit bezoek."
+    - "&7Probeer &f/{label} shop&7, &f/{label} daily &7en &f/{label} settings&7."
+    - "&7Niets wat je hier doet wordt opgeslagen of gezien door andere spelers."
+    - "&8&m                                        "

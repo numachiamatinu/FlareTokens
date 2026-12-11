@@ -1,0 +1,3571 @@
+#  Flare Tokens · lang/gui/ja.yml · texts of the admin menus (/tokens settings, language, editor)
+#  They are bundled per language (lang/gui/<code>.yml) and follow "language" in config.yml.
+#  Placeholders {value} {menu} ... are filled by the plugin, keep them.
+#  <sc>text</sc> = small capitals (only a-z), &#rrggbb = colour, &l = bold.
+
+common:
+  "on": "&#3DDC97有効"
+  "off": "&#FF6B8B無効"
+  back:
+    name: "&#FF6B8B&l← 戻る"
+    lore: []
+  close:
+    name: "&#FF6B8B&l閉じる"
+    lore: []
+  previous:
+    name: "{color}← 前のページ"
+    lore: []
+  next:
+    name: "{color}次のページ →"
+    lore: []
+settings:
+  players-manage:
+    name: "{color}プレイヤーを管理"
+    lore:
+    - "&#CFCADF1人のプレイヤーの残高、履歴、ブースター、"
+    - "&#CFCADF懸賞金、デイリー連続日数、上限、"
+    - "&#CFCADFミッション。"
+    - ""
+    - "&#9A95B0<sc>オンライン</sc> &#F4F1FF{online}"
+    - "&#7D7893[<sc>クリック – 開く</sc>]"
+  title: "<sc>設定</sc> &#8C8C8C({page}/{pages})"
+  titles:
+    name: "{color}タイトル表示"
+    lore:
+    - "&#CFCADFトークン獲得時に画面中央へ表示(ミッション、"
+    - "&#CFCADFデイリー報酬、投票、シーズン賞品)。"
+    - "&#CFCADF対象: config.yml の"
+    - "&#CFCADFtitles.show で選べます。"
+    - ""
+    - "&#9A95B0<sc>状態</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>クリック – 切り替え</sc>]"
+  seasons:
+    name: "{color}シーズン"
+    lore:
+    - "&#CFCADFランキングはシーズンごとにリセットされ、上位のプレイヤーに"
+    - "&#CFCADF賞品が贈られます。"
+    - "&#CFCADF期間と賞品: config.yml の seasons"
+    - ""
+    - "&#9A95B0<sc>状態</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>クリック – 切り替え</sc>]"
+  quests:
+    name: "{color}ミッション"
+    lore:
+    - "&#CFCADFトークンがもらえるデイリー、ウィークリー、シーズンミッション"
+    - "&#CFCADF(/tokens quests)。"
+    - "&#CFCADFquests.yml で編集できます。"
+    - ""
+    - "&#9A95B0<sc>ミッション数</sc> &#F4F1FF{count}"
+    - "&#9A95B0<sc>状態</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>クリック – 切り替え</sc>]"
+  sound:
+    name: "{color}{sound}"
+    lore:
+    - "&#CFCADF{info}"
+    - ""
+    - "&#9A95B0<sc>サウンド</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>クリック – 変更</sc>]"
+    - "&#7D7893[<sc>右クリック – 試聴</sc>]"
+  sound-names:
+    receive: "トークン受け取り"
+    pay: "支払い送信"
+    redeem: "小切手の換金"
+    open-shop: "ショップを開く"
+    buy: "購入"
+    click: "メニューのクリック"
+    error: "エラー"
+  sound-info:
+    receive: "トークンを受け取ったプレイヤーに聞こえます。"
+    pay: "支払いを送ったプレイヤーに聞こえます。"
+    redeem: "小切手を換金したときに鳴ります。"
+    open-shop: "ショップのメニューを開いたときに鳴ります。"
+    buy: "ショップで購入した後に鳴ります。"
+    click: "メニューをクリックするたびに鳴ります。"
+    error: "失敗したときに鳴ります（トークン不足など）。"
+  language:
+    name: "{color}言語"
+    lore:
+    - "&#CFCADFチャットメッセージの言語です。"
+    - "&#CFCADFメニューのテキストは menus/ で編集します。"
+    - ""
+    - "&#9A95B0<sc>現在</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>クリック – 選択</sc>]"
+  info-hook-on: "&#5EE08E✔ &#F4F1FF{hook}"
+  info-hook-off: "&#5F5A70✘ {hook}"
+  info-network: "&#7D7893（ネットワーク）"
+  info-update-latest: "&#5EE08E最新版"
+  info-update-new: "&#FFC83D{latest} が利用可能"
+  info-update-off: "&#7D7893確認オフ"
+  info-update-unknown: "&#7D7893未確認"
+  info:
+    name: "<gradient:#B388FF:#E07BFF><bold>FlareTokens</bold></gradient> &#9A95B0v{version}"
+    lore:
+    - "&#9A95B0Minecraft &#F4F1FF{minecraft} &#7D7893({software})"
+    - "&#9A95B0Java &#F4F1FF{java}"
+    - ""
+    - "&#9A95B0保存先 &#F4F1FF{storage}"
+    - "&#9A95B0アカウント &#F4F1FF{accounts}"
+    - "&#9A95B0ショップ &#F4F1FF{shops}"
+    - "&#9A95B0言語 &#F4F1FF{language}"
+    - "&#9A95B0このサーバー &#F4F1FF{server}"
+    - ""
+    - "&#9A95B0プラグイン {hooks}"
+    - "&#9A95B0アップデート {update}"
+    - ""
+    - "&#7D7893[クリック – Wiki を開く]"
+  pay:
+    name: "{color}支払い"
+    lore:
+    - "&#CFCADFプレイヤー同士が /tokens pay で"
+    - "&#CFCADFトークンを送れるようにします。"
+    - "&#CFCADF無効：コマンドがブロックされます。"
+    - ""
+    - "&#9A95B0<sc>状態</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>クリック – 切り替え</sc>]"
+  pay-offline:
+    name: "{color}オフラインへの支払い"
+    lore:
+    - "&#CFCADF/tokens pay をオンラインでない"
+    - "&#CFCADFプレイヤーにも使えるようにします。"
+    - "&#CFCADF無効：両方がオンラインである必要があります。"
+    - ""
+    - "&#9A95B0<sc>状態</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>クリック – 切り替え</sc>]"
+  cheques:
+    name: "{color}小切手"
+    lore:
+    - "&#CFCADF/tokens withdraw でトークンを小切手"
+    - "&#CFCADFアイテムにして、他の人に渡せます。"
+    - "&#CFCADF換金した人がトークンを受け取ります。"
+    - ""
+    - "&#9A95B0<sc>状態</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>クリック – 切り替え</sc>]"
+  shop:
+    name: "{color}ショップ"
+    lore:
+    - "&#CFCADFshops/ フォルダのショップを"
+    - "&#CFCADFプレイヤーが開けるようにします (管理者は常に可)。"
+    - "&#CFCADF無効：プレイヤーにはショップが閉じます。"
+    - ""
+    - "&#9A95B0<sc>状態</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>クリック – 切り替え</sc>]"
+  drops:
+    name: "{color}モブのドロップ"
+    lore:
+    - "&#CFCADFモブを倒すとトークンを獲得できます。"
+    - "&#CFCADF対象のモブと量は drops.yml で設定します。"
+    - ""
+    - "&#9A95B0<sc>状態</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>クリック – 切り替え</sc>]"
+  sounds:
+    name: "{color}サウンド"
+    lore:
+    - "&#CFCADFメニューのクリック、支払い、"
+    - "&#CFCADF購入時に音を鳴らします。"
+    - ""
+    - "&#9A95B0<sc>状態</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>クリック – 切り替え</sc>]"
+  update-check:
+    name: "{color}アップデート確認"
+    lore:
+    - "&#CFCADF新しいバージョンが公開されたら"
+    - "&#CFCADF管理者の参加時に知らせます。"
+    - ""
+    - "&#9A95B0<sc>状態</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>クリック – 切り替え</sc>]"
+  first-join:
+    name: "{color}初参加のトークン"
+    lore:
+    - "&#CFCADF新しいプレイヤーが初めて参加した"
+    - "&#CFCADFときに受け取るトークンです。0 = なし。"
+    - ""
+    - "&#9A95B0<sc>現在</sc> &#F4F1FF{value} 個"
+    - "&#7D7893[<sc>クリック – 変更</sc>]"
+  look-aliases:
+    name: "{color}コマンド名"
+    lore:
+    - "&#CFCADFコマンドの追加名です。"
+    - "&#CFCADF例: coins や gems。"
+    - "&#CFCADFいつもの /tokens もそのまま使えます。"
+    - ""
+    - "&#9A95B0<sc>現在</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>クリック – 変更</sc>]"
+    - "&#7D7893[<sc>右クリック – すべて削除</sc>]"
+  look-currency:
+    name: "{color}通貨名"
+    lore:
+    - "&#CFCADFすべてのメッセージとメニューで"
+    - "&#CFCADF通貨として表示される言葉です。"
+    - "&#CFCADF例: Coins。空欄 = デフォルト。"
+    - ""
+    - "&#9A95B0<sc>現在</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>クリック – 変更</sc>]"
+    - "&#7D7893[<sc>右クリック – デフォルト</sc>]"
+  look-currency-one:
+    name: "{color}単数形の名前"
+    lore:
+    - "&#CFCADF1個を表す言葉です。"
+    - "&#CFCADF例: Coin。空欄 = 通貨名の"
+    - "&#CFCADF最後の s を除いたもの。"
+    - ""
+    - "&#9A95B0<sc>現在</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>クリック – 変更</sc>]"
+    - "&#7D7893[<sc>右クリック – 自動</sc>]"
+  look-prefix:
+    name: "{color}チャットのプレフィックス"
+    lore:
+    - "&#CFCADFすべてのチャットメッセージの先頭です。"
+    - "&#CFCADF& と &#hex のカラーコードが使えます。"
+    - ""
+    - "&#9A95B0<sc>現在</sc> {value}"
+    - "&#7D7893[<sc>クリック – 変更</sc>]"
+  look-title:
+    name: "{color}プラグインのタイトル"
+    lore:
+    - "&#CFCADFヘルプと情報ページの"
+    - "&#CFCADFプラグイン名を置き換えます。"
+    - "&#CFCADF空欄 = そのまま。"
+    - ""
+    - "&#9A95B0<sc>現在</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>クリック – 変更</sc>]"
+    - "&#7D7893[<sc>右クリック – デフォルト</sc>]"
+  look-import:
+    name: "&#5BC8FF残高のインポート"
+    lore:
+    - "&#CFCADF他のプラグインやファイルの残高を"
+    - "&#CFCADFこのプラグインにコピーします。"
+    - "&#CFCADFTokenManager, PlayerPoints, CoinsEngine,"
+    - "&#CFCADFBeastTokens, TokenEnchant, Vault..."
+    - ""
+    - "&#7D7893[<sc>クリック – 開始</sc>]"
+  look-migrate:
+    name: "&#5BC8FFストレージの移行"
+    lore:
+    - "&#CFCADFすべての残高を別の種類のストレージへコピーします:"
+    - "&#CFCADFyaml、sqlite、mysql。"
+    - "&#CFCADF移行後、config.yml で新しい種類を設定。"
+    - ""
+    - "&#9A95B0<sc>現在</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>クリック – 開始</sc>]"
+  look-reset:
+    name: "&#FF6B8Bメニューのリセット"
+    lore:
+    - "&#CFCADFデフォルトのメニューとショップを"
+    - "&#CFCADFこのバージョンのものに置き換えます。"
+    - "&#CFCADF先にファイルがバックアップ"
+    - "&#CFCADFフォルダへ保存されます。"
+    - ""
+    - "&#7D7893[<sc>クリック – 確認を求めます</sc>]"
+  look-info:
+    name: "{color}外観とツール"
+    lore:
+    - "&#CFCADFプラグインの名前、プレフィックス、"
+    - "&#CFCADFタイトルと、たまにしか使わない"
+    - "&#CFCADFツールです。"
+  requests:
+    name: "{color}支払いリクエスト"
+    lore:
+    - "&#CFCADFプレイヤー同士が /tokens request で"
+    - "&#CFCADFトークンをお願いし合い、相手は"
+    - "&#CFCADF1クリックで支払えます。"
+    - ""
+    - "&#9A95B0<sc>状態</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>クリック – 切り替え</sc>]"
+  max-balance:
+    name: "{color}最大残高"
+    lore:
+    - "&#CFCADFプレイヤーが持てるトークンの最大数。"
+    - "&#CFCADFこれを超える支払いや小切手は"
+    - "&#CFCADF受け付けられません。"
+    - ""
+    - "&#9A95B0<sc>現在</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>クリック – 変更、0 = オフ</sc>]"
+  earn-limit:
+    name: "{color}1日の獲得上限"
+    lore:
+    - "&#CFCADFドロップ、プレイ時間、ミッション、投票で"
+    - "&#CFCADF1日に稼げるトークンの数。"
+    - "&#CFCADF購入や支払いは数えません。"
+    - ""
+    - "&#9A95B0<sc>現在</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>クリック – 変更、0 = オフ</sc>]"
+  pay-limit:
+    name: "{color}1日の送金上限"
+    lore:
+    - "&#CFCADF/tokens pay で1日に送れる"
+    - "&#CFCADFトークンの数。"
+    - ""
+    - "&#9A95B0<sc>現在</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>クリック – 変更、0 = オフ</sc>]"
+  bounty:
+    name: "{color}懸賞金"
+    lore:
+    - "&#CFCADF/tokens bounty でプレイヤーにかける"
+    - "&#CFCADFトークン。倒した人が"
+    - "&#CFCADF受け取ります。"
+    - ""
+    - "&#9A95B0<sc>状態</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>クリック – 切り替え</sc>]"
+  economy-today:
+    name: "{color}今日の経済"
+    lore:
+    - "&#CFCADF今日いちばん稼いだ人と、"
+    - "&#CFCADF気になる動きを見ます。"
+    - ""
+    - "&#7D7893[<sc>クリック – 開く</sc>]"
+  interest:
+    name: "{color}利息"
+    lore:
+    - "&#CFCADF1日1回、残高の {percent} をプレゼント"
+    - "&#CFCADF(最大 {max} トークン)。"
+    - ""
+    - "&#9A95B0<sc>状態</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>左クリック – 切り替え</sc>]"
+    - "&#7D7893[<sc>右クリック – パーセント</sc>]"
+  wealth-tax:
+    name: "{color}富裕税"
+    lore:
+    - "&#CFCADF1日1回、残高のうち {above} を"
+    - "&#CFCADF超えた分の {percent} を徴収します。"
+    - ""
+    - "&#9A95B0<sc>状態</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>左クリック – 切り替え</sc>]"
+    - "&#7D7893[<sc>右クリック – パーセント</sc>]"
+    - "&#7D7893[<sc>shift + 右クリック – 基準額</sc>]"
+  lottery:
+    name: "{color}宝くじ"
+    lore:
+    - "&#CFCADFプレイヤーは1枚 {price} トークンで購入。"
+    - "&#CFCADF抽選ごとに1枚が賞金を獲得します。"
+    - ""
+    - "&#9A95B0<sc>状態</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>左クリック – 切り替え</sc>]"
+    - "&#7D7893[<sc>右クリック – チケット価格</sc>]"
+  pay-min:
+    name: "{color}最低支払い額"
+    lore:
+    - "&#CFCADF/tokens pay で送れる"
+    - "&#CFCADF最小の金額です。"
+    - ""
+    - "&#9A95B0<sc>現在</sc> &#F4F1FF{value} 個"
+    - "&#7D7893[<sc>クリック – 変更</sc>]"
+  pay-cooldown:
+    name: "{color}支払いの間隔"
+    lore:
+    - "&#CFCADF次の支払いまでに待つ秒数です。"
+    - "&#CFCADF0 = 待ち時間なし。"
+    - ""
+    - "&#9A95B0<sc>現在</sc> &#F4F1FF{value} 秒"
+    - "&#7D7893[<sc>クリック – 変更</sc>]"
+  confirm-above:
+    name: "{color}確認を求める金額"
+    lore:
+    - "&#CFCADFこの金額以上の購入では、先に"
+    - "&#CFCADF確認メニューが開きます。"
+    - "&#CFCADF0 = 確認ありに設定した商品のみ。"
+    - ""
+    - "&#9A95B0<sc>現在</sc> &#F4F1FF{value} 個"
+    - "&#7D7893[<sc>クリック – 変更</sc>]"
+  history:
+    name: "{color}履歴"
+    lore:
+    - "&#CFCADF残高の変動をすべて保存し、"
+    - "&#CFCADFプレイヤーが /tokens history で見られます。"
+    - "&#CFCADF右クリックで保存期間を設定します。"
+    - ""
+    - "&#9A95B0<sc>状態</sc> &#F4F1FF{value}"
+    - "&#9A95B0<sc>保存期間</sc> &#F4F1FF{days} 日"
+    - "&#7D7893[<sc>左クリック – 切り替え</sc>]"
+    - "&#7D7893[<sc>右クリック – 日数</sc>]"
+  sale:
+    name: "{color}フラッシュセール"
+    lore:
+    - "&#CFCADF期間限定でショップの価格を下げます。"
+    - "&#CFCADF例：2時間 20% オフ。"
+    - "&#CFCADFクリック後に 20 2h と入力 (割合、時間)。"
+    - ""
+    - "&#9A95B0<sc>現在</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>左クリック – 開始</sc>]"
+    - "&#7D7893[<sc>右クリック – 今すぐ終了</sc>]"
+  main-shop:
+    name: "{color}メインショップ"
+    lore:
+    - "&#CFCADF/tokens shop で開くショップです。"
+    - "&#CFCADF.yml を除いたファイル名を入力します。"
+    - ""
+    - "&#9A95B0<sc>現在</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>クリック – 変更</sc>]"
+  menus:
+    name: "{color}メニューとショップ"
+    lore:
+    - "&#CFCADFドラッグ＆ドロップですべてのメニューを編集:"
+    - "&#CFCADFアイコン、スロット、価格、テキスト。"
+    - "&#CFCADFショップ {shops} 件 + プラグインのメニュー。"
+    - ""
+    - "&#7D7893[<sc>クリック – 開く</sc>]"
+  access:
+    name: "{color}プレイヤーの権限"
+    lore:
+    - "&#CFCADF一般プレイヤーが使えるコマンドを選びます:"
+    - "&#CFCADFmenu、shop、top、history、"
+    - "&#CFCADFpay、withdraw。"
+    - ""
+    - "&#7D7893[<sc>クリック – 開く</sc>]"
+  top:
+    name: "{color}ランキング"
+    lore:
+    - "&#CFCADFプレイヤーに表示されるのと"
+    - "&#CFCADF同じランキングを開きます。"
+    - ""
+    - "&#7D7893[<sc>クリック – 開く</sc>]"
+  extras:
+    name: "{color}報酬とその他"
+    lore:
+    - "&#CFCADFデイリー報酬、プレイ時間トークン、"
+    - "&#CFCADF交換、ブースター、Discord。"
+    - ""
+    - "&#7D7893[<sc>クリック – 開く</sc>]"
+  menu-skins:
+    name: "{color}メニュースキン"
+    lore:
+    - "&#CFCADFeditor.tmstudio.devで作る絵付きメニュー："
+    - "&#CFCADFメニューの背景に画像を表示し、"
+    - "&#CFCADFリソースパックで届けます。"
+    - "&#CFCADFパックのないプレイヤーは通常のメニューです。"
+    - ""
+    - "&#9A95B0<sc>状態</sc> &#F4F1FF{value}"
+    - "&#9A95B0<sc>flarecore</sc> {core}"
+    - "&#9A95B0<sc>パック</sc> {pack}"
+    - "&#9A95B0<sc>あなたの表示</sc> {you}"
+    - "&#9A95B0<sc>スキン付きメニュー</sc> &#F4F1FF{count}"
+    - ""
+    - "&#7D7893[<sc>クリック – 切り替え</sc>] [<sc>右クリック – 足りないもの</sc>]"
+    core-ready: "&#3DDC97導入済み &#7D7893{version}"
+    core-missing: "&#FF6B8B未導入 &#7D7893(FlareCore.jar)"
+    core-disabled: "&#FF6B8B導入済み、でも無効"
+    core-too-old: "&#FFB86B更新が必要 &#7D7893{version}"
+    core-error: "&#FF6B8B動いていません &#7D7893(コンソールを確認)"
+    pack-external: "&#F4F1FFサーバーが送信"
+    pack-managed: "&#F4F1FFFlareCoreが送信"
+    pack-problem: "&#FFB86B設定が必要 &#7D7893(右クリック)"
+    pack-none: "&#7D7893-"
+    you-drawn: "&#3DDC97絵付きメニュー"
+    you-plain: "&#F4F1FF通常のメニュー &#7D7893(パック: {state})"
+    pack-state:
+      unknown: "クライアントの応答なし"
+      accepted: "承認、ダウンロード中"
+      downloaded: "ダウンロード済み"
+      successfully_loaded: "読み込み済み"
+      declined: "拒否"
+      failed_download: "ダウンロード失敗"
+      failed_reload: "読み込み失敗"
+      invalid_url: "リンクが無効"
+      discarded: "削除済み"
+    core-update: "&#FFB86B更新あり &#7D7893{version}"
+    core-restart: "&#FFB86B{version} ダウンロード済み &#7D7893(サーバーを再起動)"
+    install-hint:
+    - "&#7D7893[<sc>シフト+クリック – FlareCoreを導入</sc>]"
+    update-hint:
+    - "&#7D7893[<sc>シフト+クリック – FlareCoreを更新</sc>]"
+  reload:
+    name: "{color!}ファイルの再読み込み"
+    lore:
+    - "&#CFCADFconfig、lang、メニュー、ショップを"
+    - "&#CFCADFすべて読み込み直します。"
+    - "&#CFCADFファイルを手で編集した後に使います。"
+    - ""
+    - "&#7D7893[<sc>クリック – 再読み込み</sc>]"
+  # one word per page, shown in the title after the page number (keep it short: it must fit the menu)
+  sections:
+    visuals:
+      name: "{color!}見た目"
+      lore:
+      - "&#CFCADFトースト、ツールチップスタイル、"
+      - "&#CFCADFダイアログ、ランキングボード、表彰台。"
+      - ""
+      - "&#7D7893[<sc>クリック – 開く</sc>]"
+    events:
+      name: "{color!}イベント"
+      lore:
+      - "&#CFCADFシーズン、懸賞金、宝くじ、"
+      - "&#CFCADF引き換えコード。"
+      - ""
+      - "&#7D7893[<sc>クリック – 開く</sc>]"
+    payments:
+      name: "{color!}支払い"
+      lore:
+      - "&#CFCADFプレイヤー間の支払い、小切手、"
+      - "&#CFCADFリクエスト、両替、ショップ看板。"
+      - ""
+      - "&#7D7893[<sc>クリック – 開く</sc>]"
+    economy:
+      name: "{color!}経済"
+      lore:
+      - "&#CFCADFプレイヤー間の支払い、小切手、"
+      - "&#CFCADF初参加時のトークン。"
+      - ""
+      - "&#7D7893[<sc>クリック – 開く</sc>]"
+    shops:
+      name: "{color!}ショップとメニュー"
+      lore:
+      - "&#CFCADFショップ、メインショップ、セール、"
+      - "&#CFCADFメニューとWebエディター。"
+      - ""
+      - "&#7D7893[<sc>クリック – 開く</sc>]"
+    pack:
+      name: "{color!}リソースパック"
+      lore:
+      - "&#CFCADFリソースパックで届く絵付きメニューと、"
+      - "&#CFCADFそれを送るFlareCore。"
+      - ""
+      - "&#7D7893[<sc>クリック – 開く</sc>]"
+    rewards:
+      name: "{color!}報酬"
+      lore:
+      - "&#CFCADFミッション、シーズン、称号、モブドロップ、"
+      - "&#CFCADFデイリー報酬、プレイ時間、ブースター。"
+      - ""
+      - "&#7D7893[<sc>クリック – 開く</sc>]"
+    players:
+      name: "{color!}プレイヤー"
+      lore:
+      - "&#CFCADFプレイヤーが使える機能、"
+      - "&#CFCADFランキングと履歴。"
+      - ""
+      - "&#7D7893[<sc>クリック – 開く</sc>]"
+    look:
+      name: "{color!}見た目とテキスト"
+      lore:
+      - "&#CFCADFコマンド名、通貨、チャットの"
+      - "&#CFCADF接頭辞、タイトルと言語。"
+      - ""
+      - "&#7D7893[<sc>クリック – 開く</sc>]"
+    sounds:
+      name: "{color!}サウンド"
+      lore:
+      - "&#CFCADF各イベントのサウンド："
+      - "&#CFCADF支払い、購入、クリック..."
+      - ""
+      - "&#7D7893[<sc>クリック – 開く</sc>]"
+    system:
+      name: "{color!}システム"
+      lore:
+      - "&#CFCADF更新確認、残高のインポート、"
+      - "&#CFCADF保存先の移行、メニューのリセット。"
+      - ""
+      - "&#7D7893[<sc>クリック – 開く</sc>]"
+    adminlog:
+      name: "{color!}管理ログ"
+      lore:
+      - "&#CFCADFトークンの付与・没収・設定、"
+      - "&#CFCADFコード作成や設定変更をした人。"
+      - ""
+      - "&#7D7893[<sc>クリック – 開く</sc>]"
+  pack:
+    auto:
+      name: "{color}自動で設定"
+      lore:
+        - "&#CFCADFFlareCoreがパックをプレイヤーに"
+        - "&#CFCADF届ける方法を自分で見つけて送ります。"
+        - ""
+        - "&#9A95B0<sc>現在</sc> &#F4F1FF{pack}"
+        - "&#7D7893[<sc>クリック – 設定</sc>]"
+        - "&#7D7893[<sc>右クリック – ヘルプ</sc>]"
+    mode-itemsadder: "ItemsAdderのパック内"
+    mode-nexo: "Nexoのパック内"
+    mode-shared: "tmstudio.devの用意済みコピー"
+    mode-self: "このサーバーが配布"
+    mode-upload: "tmstudio.devにアップロード済み"
+    mode-none: "プレイヤーに届いていません"
+    mode-empty: "まだ送るものがありません"
+    mode-managed: "自分のリンク"
+    mode-external: "サーバーのパック"
+    toggle:
+      name: "{color}メニュースキン"
+      lore:
+      - "&#CFCADFeditor.tmstudio.devで作る絵付きメニュー："
+      - "&#CFCADFメニューの背景に画像を表示し、"
+      - "&#CFCADFリソースパックで届けます。"
+      - "&#CFCADFパックのないプレイヤーは通常のメニューです。"
+      - ""
+      - "&#9A95B0<sc>状態</sc> &#F4F1FF{value}"
+      - "&#7D7893[<sc>クリック – 切り替え</sc>]"
+    core:
+      name: "{color}FlareCore"
+      lore:
+      - "&#CFCADFパックを送り、メニューに画像を"
+      - "&#CFCADF付ける無料プラグイン。"
+      - ""
+      - "&#9A95B0<sc>flarecore</sc> {core}"
+    help-hint:
+    - "&#7D7893[<sc>クリック – 足りないもの</sc>]"
+    state:
+      name: "{color}リソースパック"
+      lore:
+      - "&#CFCADFパックがプレイヤーに届く方法。"
+      - ""
+      - "&#9A95B0<sc>パック</sc> {pack}"
+      - "&#7D7893[<sc>クリック – 足りないもの</sc>]"
+    you:
+      name: "{color}あなたの表示"
+      lore:
+      - "&#CFCADF今のあなたのメニュー：絵付きと"
+      - "&#CFCADF通常のメニューを比べられます。"
+      - ""
+      - "&#9A95B0<sc>あなたの表示</sc> {you}"
+      - "&#7D7893[<sc>クリック – 絵付き / 通常</sc>]"
+    menus:
+      name: "{color}スキン付きメニュー"
+      lore:
+      - "&#CFCADF背景に画像があるメニュー。"
+      - "&#CFCADF開いてスキンを変更できます。"
+      - ""
+      - "&#9A95B0<sc>スキン付きメニュー</sc> &#F4F1FF{count}"
+      - "&#7D7893[<sc>クリック – 開く</sc>]"
+    guide:
+      name: "{color}ガイドとエディター"
+      lore:
+      - "&#CFCADFメニューの描き方とパックの"
+      - "&#CFCADF送り方を順番に説明。"
+      - ""
+      - "&#7D7893[<sc>クリック – チャットにリンク</sc>]"
+  web:
+    name: "{color}Webエディター"
+    lore:
+    - "&#CFCADFメニューとショップをブラウザで"
+    - "&#CFCADF編集：editor.tmstudio.dev。"
+    - ""
+    - "&#7D7893[<sc>クリック – リンクを受け取る</sc>]"
+  page-names:
+    p1: "機能"
+    p2: "数値"
+    p3: "見た目"
+    p4: "サウンド"
+extras:
+  title: "<sc>報酬とその他</sc>"
+  webhook-set: "&#3DDC97設定済み"
+  webhook-missing: "&#FF6B8B未設定 (config.yml discord.webhook-url)"
+  daily:
+    name: "{color}デイリー報酬"
+    lore:
+    - "&#CFCADF/tokens daily。連続日数が増えるほど"
+    - "&#CFCADF報酬が増えます (&#F4F1FF{days} &#CFCADF日)。"
+    - ""
+    - "&#9A95B0<sc>状態</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>クリック – 切り替え</sc>]"
+  playtime:
+    name: "{color}プレイ時間トークン"
+    lore:
+    - "&#CFCADFオンライン &#F4F1FF{minutes} &#CFCADF分ごとに &#F4F1FF{amount} &#CFCADF個"
+    - "&#CFCADF(AFK のプレイヤーは対象外)。"
+    - ""
+    - "&#9A95B0<sc>状態</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>左クリック – 切り替え</sc>]"
+    - "&#7D7893[<sc>右クリック – 分数</sc>]"
+  exchange:
+    name: "{color}交換"
+    lore:
+    - "&#CFCADF/tokens exchange：お金 <-> トークン。"
+    - "&#9A95B0<sc>購入</sc> &#F4F1FF{buy} &#CFCADF· 売却：&#F4F1FF{sell}"
+    - ""
+    - "&#9A95B0<sc>状態</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>左クリック – 切り替え</sc>]"
+    - "&#7D7893[<sc>右クリック – 購入価格</sc>]"
+  paytoggle:
+    name: "{color}支払いの拒否"
+    lore:
+    - "&#CFCADFプレイヤーが /tokens paytoggle で"
+    - "&#CFCADF受け取りをオフにできます。"
+    - ""
+    - "&#9A95B0<sc>状態</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>クリック – 切り替え</sc>]"
+  boosters:
+    name: "{color}ブースター"
+    lore:
+    - "&#CFCADFドロップ、デイリー、プレイ時間の"
+    - "&#CFCADFトークンを一定時間増やします。"
+    - "&#9A95B0<sc>全員に有効</sc> &#F4F1FF{active}"
+    - ""
+    - "&#9A95B0<sc>状態</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>左クリック – 切り替え</sc>]"
+    - "&#7D7893[<sc>右クリック – 開始 / 停止</sc>]"
+  bossbar:
+    name: "{color}ブースターのボスバー"
+    lore:
+    - "&#CFCADF有効なブースターと残り時間を"
+    - "&#CFCADF表示します (1.9以上)。色：&#F4F1FF{color}"
+    - ""
+    - "&#9A95B0<sc>状態</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>クリック – 切り替え</sc>]"
+  discord:
+    name: "{color}Discord メッセージ"
+    lore:
+    - "&#CFCADFセール、ブースター、購入を Discord に"
+    - "&#CFCADF送ります (購入は &#F4F1FF{min} &#CFCADF個以上)。"
+    - "&#9A95B0<sc>webhook</sc> &#F4F1FF{webhook}"
+    - ""
+    - "&#9A95B0<sc>状態</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>左クリック – 切り替え</sc>]"
+    - "&#7D7893[<sc>右クリック – 購入の下限</sc>]"
+
+access:
+  title: "<sc>プレイヤーの権限</sc>"
+  menu:
+    name: "{color}/tokens menu"
+    lore:
+    - "&#CFCADFトークンメニューです。"
+    - ""
+    - "&#9A95B0<sc>状態</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>クリック – 切り替え</sc>]"
+  shop:
+    name: "{color}ショップ"
+    lore:
+    - "&#CFCADF/tokens shop、/tokenshop、"
+    - "&#CFCADFおよび各ショップのコマンドです。"
+    - ""
+    - "&#9A95B0<sc>状態</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>クリック – 切り替え</sc>]"
+  top:
+    name: "{color}ランキング"
+    lore:
+    - "&#CFCADF/tokens top とランキングメニューです。"
+    - ""
+    - "&#9A95B0<sc>状態</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>クリック – 切り替え</sc>]"
+  history:
+    name: "{color}自分の履歴"
+    lore:
+    - "&#CFCADF/tokens history です。"
+    - ""
+    - "&#9A95B0<sc>状態</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>クリック – 切り替え</sc>]"
+  pay:
+    name: "{color}支払い"
+    lore:
+    - "&#CFCADF/tokens pay です。"
+    - ""
+    - "&#9A95B0<sc>状態</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>クリック – 切り替え</sc>]"
+  withdraw:
+    name: "{color}小切手"
+    lore:
+    - "&#CFCADF/tokens withdraw です。"
+    - ""
+    - "&#9A95B0<sc>状態</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>クリック – 切り替え</sc>]"
+language:
+  title: "<sc>言語</sc>"
+  help:
+    name: "{color}チャットの言語"
+    lore:
+    - "&#CFCADFプラグインのチャットメッセージを変更します。"
+    - "&#CFCADFメニューのテキストは menus/ と shops/ で編集します。"
+    - ""
+    - "&#9A95B0<sc>現在</sc> &#F4F1FF{value}"
+  entry:
+    name: "{color}{name}"
+    lore:
+    - "&#9A95B0<sc>ファイル</sc> &#F4F1FFlang/{code}.yml"
+    - ""
+    - "&#7D7893[<sc>クリック – 使用する</sc>]"
+    current:
+    - "&#9A95B0<sc>ファイル</sc> &#F4F1FFlang/{code}.yml"
+    - ""
+    - "&#3DDC97✔ &#3DDC97<sc>使用中</sc>"
+menus:
+  title: "<sc>メニューとショップ</sc>"
+  help:
+    name: "{color}使い方"
+    lore:
+    - "&#9A95B0<sc>上部</sc> &#F4F1FFプラグインのメニュー。"
+    - "&#9A95B0<sc>下部</sc> &#F4F1FFあなたのショップ (shops/*.yml)。"
+    - ""
+    - "&#7D7893[<sc>左クリック – ドラッグ＆ドロップで編集</sc>]"
+    - "&#7D7893[<sc>右クリック – プレイヤーとして開く</sc>]"
+  builtin:
+    name: "{color}{menu}"
+    lore:
+    - "&#CFCADF{description}"
+    - "&#9A95B0<sc>状態</sc> &#F4F1FF{state}"
+    - ""
+    - "&#7D7893[<sc>左クリック – 編集</sc>]"
+    - "&#7D7893[<sc>右クリック – 開く</sc>]"
+  shop:
+    name: "{color}{menu}"
+    lore:
+    - "&#9A95B0<sc>アイテム</sc> &#F4F1FF{items} &#7D7893· &#9A95B0<sc>商品</sc> &#F4F1FF{products}"
+    - "&#9A95B0<sc>コマンド</sc> &#F4F1FF{commands}"
+    - "&#9A95B0<sc>状態</sc> &#F4F1FF{state}"
+    - ""
+    - "&#7D7893[<sc>左クリック – 編集</sc>]"
+    - "&#7D7893[<sc>右クリック – 開く</sc>]"
+  new:
+    name: "{color}+ 新しいメニュー"
+    lore:
+    - "&#CFCADF空の新しいショップまたはカテゴリです。"
+    - ""
+    - "&#7D7893[<sc>クリック – 名前を入力</sc>]"
+  descriptions:
+    tokens: "/tokens menu：残高、ショップ、ランキング、履歴"
+    top: "トークンが最も多いプレイヤー"
+    history: "獲得・使用したトークン"
+    confirm: "購入の前に開きます"
+    quests: "トークンがもらえるミッション"
+editor:
+  title: "<sc>編集中</sc> &#8C8C8C({menu})"
+  page: "&#8C8C8C· <sc>ページ</sc> {page}/{pages}"
+  example:
+  - "&#7D7893表示は例です。実際の値は"
+  - "&#7D7893プレイヤーが開いたときに入ります。"
+  admin-only-tag:
+  - "&#FF6B8B● 管理者のみ"
+  actions-tag:
+  - "&#7D7893» {actions}"
+  more-tag:
+  - "&#7D7893このスロットにあと {count} 個のアイテム"
+  product-tag:
+  - "&#7D7893» 価格 {price}"
+  list-slot:
+    name: "{color}リストのスロット #{number}"
+    lore:
+    - "&#CFCADFここにリストの項目が入ります。"
+    - "&#CFCADF移動するか、外すとスロットが削除されます。"
+  product-slot:
+    name: "{color}購入される商品"
+    lore:
+    - "&#CFCADF購入する商品が"
+    - "&#CFCADFここに表示されます。"
+  # the tools that sit in your inventory while you edit a menu in game (/tokens editor)
+  tools:
+    selected: "&#B388FFツール：&#F4F1FF{tool} &#7D7893· メニューのスロットをクリック"
+    click-an-item: "&#FF6B8Bメニューのアイテムをクリックしてください。"
+    not-here: "&#FF6B8Bこのツールはこのアイテムには使えません。"
+    copied: "&#3DDC97コピーしました。&#CFCADF置くスロットをクリック（右クリック = 別のものをコピー）。"
+    nothing-to-undo: "&#CFCADF元に戻す操作はありません。"
+    undone: "&#3DDC97元に戻しました。&#7D7893（あと {count}）"
+    rows-now: "&#3DDC97メニューは {rows} 行になりました。"
+    rows-max: "&#CFCADFメニューは最大 6 行です。"
+    rows-min: "&#CFCADFメニューは最低 1 行です。"
+    amount-now: "&#3DDC97個数：{amount}"
+    glow-on: "&#3DDC97光るようになりました。"
+    glow-off: "&#CFCADF光らなくなりました。"
+    admin-only-on: "&#3DDC97管理者だけに表示されます。"
+    admin-only-off: "&#CFCADF全員に表示されます。"
+    move:
+      name: "{color}移動"
+      lore:
+      - "&#CFCADFメニューのアイテムを取って"
+      - "&#CFCADF好きな場所に置きます。"
+      - ""
+      - "&#7D7893[<sc>クリック – 使う</sc>]"
+    copy:
+      name: "{color}コピー"
+      lore:
+      - "&#CFCADFクリックしてから、コピーを"
+      - "&#CFCADF置くスロットをクリック。"
+      - ""
+      - "&#7D7893[<sc>クリック – コピー</sc>]"
+    delete:
+      name: "&#FF6B8B削除"
+      lore:
+      - "&#CFCADFメニューから外します。"
+      - "&#CFCADF元に戻すで戻せます。"
+      - ""
+      - "&#7D7893[<sc>クリック – 削除</sc>]"
+    undo:
+      name: "{color}元に戻す"
+      lore:
+      - "&#CFCADF変更を一つ戻します。"
+      - "&#7D7893元に戻せる変更：{count}"
+      - ""
+      - "&#7D7893[<sc>クリック – 元に戻す</sc>]"
+    preview:
+      name: "{color}プレビュー"
+      lore:
+      - "&#CFCADFプレイヤーが見るとおりにメニューを開きます。"
+      - "&#CFCADF閉じるとここに戻ります。"
+      - ""
+      - "&#7D7893[<sc>クリック – プレビュー</sc>]"
+    rows:
+      name: "{color}行数：{rows}"
+      lore:
+      - "&#CFCADFメニューの高さ。"
+      - ""
+      - "&#7D7893[<sc>左クリック – 一行増やす</sc>]"
+      - "&#7D7893[<sc>右クリック – 一行減らす</sc>]"
+    page:
+      name: "{color}ページ {page}/{pages}"
+      lore:
+      - ""
+      - "&#7D7893[<sc>左クリック – 次のページ</sc>]"
+      - "&#7D7893[<sc>右クリック – 前のページ</sc>]"
+    help:
+      name: "{color}使い方"
+      lore:
+      - "&#CFCADF左クリック：アイテムを取って移動。"
+      - "&#CFCADFアイテムを右クリック：下で変更。"
+      - "&#CFCADF空きスロットを右クリック：何かを追加。"
+      - ""
+      - "&#CFCADF自分のアイテムは安全に保管され、"
+      - "&#CFCADFエディターを閉じると戻ってきます。"
+    exit:
+      name: "&#3DDC97&l保存して閉じる"
+      lore:
+      - "&#CFCADF&#F4F1FF{menu}&#CFCADF のエディターを閉じます。"
+      - "&#CFCADFアイテムが戻ってきます。"
+      - ""
+      - "&#7D7893[<sc>クリック – 閉じる</sc>]"
+    tab-add:
+      name: "{color}追加"
+      lore:
+      - "&#CFCADFボタン：閉じる、戻る、ページ、"
+      - "&#CFCADF他のメニュー、コマンド、テキスト。"
+      - ""
+      - "&#7D7893[<sc>クリック – 表示</sc>]"
+    tab-edit:
+      name: "{color}編集"
+      lore:
+      - "&#CFCADF名前、説明、素材、"
+      - "&#CFCADF個数、光、アクション、価格。"
+      - ""
+      - "&#7D7893[<sc>クリック – 表示</sc>]"
+    tab-fill:
+      name: "{color}色"
+      lore:
+      - "&#CFCADF色付きガラス板で空きスロットか"
+      - "&#CFCADF縁だけを埋めます。"
+      - ""
+      - "&#7D7893[<sc>クリック – 表示</sc>]"
+    tab-items:
+      name: "{color}自分のアイテム"
+      lore:
+      - "&#CFCADF自分のアイテム：メニューにコピーを"
+      - "&#CFCADF置くか、ショップで売ります。"
+      - ""
+      - "&#7D7893[<sc>クリック – 表示</sc>]"
+    items-previous:
+      name: "{color}← 自分のアイテム {page}/{pages}"
+      lore: []
+    items-next:
+      name: "{color}自分のアイテム {page}/{pages} →"
+      lore: []
+    items-empty:
+      name: "&#CFCADFインベントリは空です"
+      lore:
+      - "&#7D7893エディターを閉じて、使いたいアイテムを"
+      - "&#7D7893持ってからもう一度開いてください。"
+    item:
+      lore:
+      - ""
+      - "&#7D7893[<sc>クリック – コピーをここに</sc>]"
+      - "&#7D7893[<sc>shift + クリック – ここで売る</sc>]"
+      lore-menu:
+      - ""
+      - "&#7D7893[<sc>クリック – コピーをここに</sc>]"
+    add-close:
+      name: "{color}閉じるボタン"
+      lore:
+      - "&#CFCADFメニューを閉じます。"
+      - ""
+      - "&#7D7893[<sc>クリック – ここに置く</sc>]"
+    add-back:
+      name: "{color}戻るボタン"
+      lore:
+      - "&#CFCADF前に開いていたメニューに戻ります。"
+      - ""
+      - "&#7D7893[<sc>クリック – ここに置く</sc>]"
+    add-previous:
+      name: "{color}前のページボタン"
+      item: "&#F4F1FF&l← 前のページ"
+      lore:
+      - ""
+      - "&#7D7893[<sc>クリック – ここに置く</sc>]"
+    add-next:
+      name: "{color}次のページボタン"
+      item: "&#F4F1FF&l次のページ →"
+      lore:
+      - ""
+      - "&#7D7893[<sc>クリック – ここに置く</sc>]"
+    add-link:
+      name: "{color}別のメニューへのボタン"
+      lore:
+      - "&#CFCADFショップかメニューを開きます。"
+      - ""
+      - "&#7D7893[<sc>クリック – ここに置く</sc>]"
+    add-command:
+      name: "{color}コマンドボタン"
+      item-lore:
+      - "&#7D7893[<sc>クリック</sc>]"
+      lore:
+      - "&#CFCADFプレイヤーがコマンドを実行します"
+      - "&#CFCADF（チャットで入力します）。"
+      - ""
+      - "&#7D7893[<sc>クリック – ここに置く</sc>]"
+    add-message:
+      name: "{color}メッセージボタン"
+      item: "&#F4F1FF&l情報"
+      lore:
+      - "&#CFCADFチャットにメッセージを送ります"
+      - "&#CFCADF（チャットで入力します）。"
+      - ""
+      - "&#7D7893[<sc>クリック – ここに置く</sc>]"
+    add-head:
+      name: "{color}残高つきプレイヤーの頭"
+      lore:
+      - "&#CFCADFメニューを開いた人の頭。"
+      - ""
+      - "&#7D7893[<sc>クリック – ここに置く</sc>]"
+    add-text:
+      name: "{color}テキスト"
+      lore:
+      - "&#CFCADF文字の書かれた看板。クリックしても"
+      - "&#CFCADF何も起きません（チャットで入力）。"
+      - ""
+      - "&#7D7893[<sc>クリック – ここに置く</sc>]"
+    add-element:
+      name: "{color}{element}"
+      lore:
+      - "&#CFCADFこのメニューの一部。"
+      - ""
+      - "&#7D7893[<sc>クリック – ここに置く</sc>]"
+    edit-name:
+      name: "{color}名前"
+      lore:
+      - "&#CFCADF新しい名前をチャットに入力。"
+      - ""
+      - "&#7D7893[<sc>クリック – 変更</sc>]"
+    edit-lore:
+      name: "{color}説明"
+      lore:
+      - "&#CFCADF各行をチャットに入力。"
+      - ""
+      - "&#7D7893[<sc>クリック – 変更</sc>]"
+    edit-material:
+      name: "{color}素材"
+      lore:
+      - "&#CFCADF素材をチャットに入力"
+      - "&#CFCADF（DIAMOND、head:Notch...）。"
+      - ""
+      - "&#7D7893[<sc>クリック – 変更</sc>]"
+    edit-amount:
+      name: "{color}個数"
+      lore:
+      - "&#7D7893[<sc>左クリック – 一行増やす</sc>]"
+      - "&#7D7893[<sc>右クリック – 一行減らす</sc>]"
+      - "&#7D7893[<sc>shift – 10 ずつ</sc>]"
+    edit-glow:
+      name: "{color}光"
+      lore:
+      - "&#CFCADF光をオン・オフします。"
+      - ""
+      - "&#7D7893[<sc>クリック – 切り替え</sc>]"
+    edit-admin:
+      name: "{color}管理者のみ"
+      lore:
+      - "&#CFCADF管理者だけがアイテムを見られます。"
+      - ""
+      - "&#7D7893[<sc>クリック – 切り替え</sc>]"
+    edit-actions:
+      name: "{color}アクション"
+      lore:
+      - "&#CFCADFクリック時の動作を追加します。"
+      - "&#CFCADF例：[console] say hi"
+      - ""
+      - "&#7D7893[<sc>クリック – 変更</sc>]"
+    edit-sell:
+      name: "&#3DDC97価格"
+      lore:
+      - "&#CFCADFアイテムを商品にするか、"
+      - "&#CFCADF商品の設定を開きます。"
+      - ""
+      - "&#7D7893[<sc>クリック – 変更</sc>]"
+    fill-color:
+      name: "{color}色付きガラス板"
+      lore:
+      - "&#7D7893[<sc>クリック – この色を選ぶ</sc>]"
+    fill-empty:
+      name: "{color}空きスロットを埋める"
+      lore:
+      - "&#CFCADF最後に選んだ色で。"
+      - ""
+      - "&#7D7893[<sc>クリック – 埋める</sc>]"
+    fill-border:
+      name: "{color}縁"
+      lore:
+      - "&#CFCADF縁の空きスロットを最後に"
+      - "&#CFCADF選んだ色で埋めます。"
+      - ""
+      - "&#7D7893[<sc>クリック – 埋める</sc>]"
+    fill-clear:
+      name: "&#FF6B8Bガラスを外す"
+      lore:
+      - "&#CFCADF名前のない色付きガラス板を"
+      - "&#CFCADFすべて外します。"
+      - ""
+      - "&#7D7893[<sc>クリック – 外す</sc>]"
+    start:
+      name: "{color}メニューのスロットを右クリック"
+      lore:
+      - "&#CFCADFアイテム：変更、コピー、削除。"
+      - "&#CFCADF空きスロット：ボタン、テキスト、"
+      - "&#CFCADFガラス、自分のアイテムを追加。"
+      - ""
+      - "&#CFCADF下：メニュー全体のガラス。"
+    slot-header:
+      name: "{color}空きスロット {slot}"
+      lore:
+      - "&#CFCADFここに置くものを下で選んでください。"
+      - ""
+      - "&#7D7893[<sc>クリック – 選択解除</sc>]"
+    item-header:
+      lore:
+      - "&#3DDC97選択中 · スロット {slot}"
+      - "&#7D7893[<sc>クリック – 選択解除</sc>]"
+      - ""
+    part-info:
+      name: "{color}このメニューの一部"
+      lore:
+      - "&#CFCADF移動、コピー、削除ができます。"
+      - "&#CFCADFテキストはメニューのファイルにあります。"
+    view-items:
+      name: "{color}自分のアイテム"
+      lore:
+      - "&#CFCADF自分のアイテムのコピー。"
+      - ""
+      - "&#7D7893[<sc>クリック – 表示</sc>]"
+    view-parts:
+      name: "{color}このメニューの部品 ({count})"
+      lore:
+      - "&#CFCADF外した部品を戻します。"
+      - ""
+      - "&#7D7893[<sc>クリック – 表示</sc>]"
+    view-back:
+      name: "&#FF6B8B← 戻る"
+      lore: []
+    add-glass:
+      name: "{color}色付きガラス板"
+      lore:
+      - "&#CFCADF最後に選んだ色。"
+      - ""
+      - "&#7D7893[<sc>クリック – ここに置く</sc>]"
+      - "&#7D7893[<sc>右クリック – 次の色</sc>]"
+    unselected: "&#CFCADF何も選択されていません。"
+    picked-slot: "&#F4F1FFスロット {slot} を選択 &#7D7893· 置くものを下で選択"
+    picked-item: "&#F4F1FF{name} を選択 &#7D7893· 変えるものを下で選択"
+    copy-where: "&#CFCADFコピーを置くスロットをクリック。"
+    deleted: "&#CFCADF削除しました。元に戻すで戻せます。"
+palette:
+  title: "<sc>スロット {slot} に追加</sc>"
+  page-previous:
+    name: "{color}← 前のページ"
+    lore:
+    - "&#CFCADF編集中: &#F4F1FF{page}&#CFCADF / &#F4F1FF{pages}&#CFCADF ページ"
+    - ""
+    - "&#7D7893[<sc>クリック – 前のページへ</sc>]"
+  page-next:
+    name: "{color}次のページ →"
+    lore:
+    - "&#CFCADF編集中: &#F4F1FF{page}&#CFCADF / &#F4F1FF{pages}&#CFCADF ページ"
+    - ""
+    - "&#7D7893[<sc>クリック – 次のページへ</sc>]"
+  help:
+    name: "{color}パレット"
+    lore:
+    - "&#CFCADFスロットに置くものを選びます。"
+    - "&#CFCADFインベントリのアイテムも、直接"
+    - "&#CFCADFエディタにドラッグできます。"
+  element:
+    lore:
+    - "&#CFCADF&#F4F1FF{amount} &#CFCADF個のスロットで使用中"
+    - ""
+    - "&#7D7893[<sc>クリック – ここに置く</sc>]"
+  glass:
+    name: "{color}ガラス板"
+    lore:
+    - "&#7D7893[<sc>クリック – ここに置く</sc>]"
+  link:
+    name: "{color}他のメニューへのボタン"
+    lore:
+    - "&#CFCADFショップまたはメニューを開きます"
+    - "&#CFCADF(移動先の [back] でここに戻ります)。"
+    - ""
+    - "&#7D7893[<sc>クリック – 開く</sc>]"
+  back-button:
+    name: "{color}戻るボタン"
+    lore:
+    - "&#CFCADF前のメニューに戻ります。"
+    item: "&#F4F1FF&l← 戻る"
+  close-button:
+    name: "{color}閉じるボタン"
+    lore:
+    - "&#CFCADFメニューを閉じます。"
+    item: "&#FF6B8B&l閉じる"
+  balance:
+    name: "{color}残高ヘッド"
+    lore:
+    - "&#CFCADFプレイヤーの頭と"
+    - "&#CFCADFトークン残高を表示します。"
+    item: "&#F4F1FF&l{player}"
+    item-lore:
+    - "&#9A95B0<sc>残高</sc> &#B388FF{tokens_commas} 個"
+  sell-hand:
+    name: "{color}+ 手に持ったアイテムを販売"
+    lore:
+    - "&#CFCADFそのアイテムそのものを売ります"
+    - "&#CFCADF(エンチャントや名前もすべて)。"
+    - ""
+    - "&#7D7893[<sc>クリック – 価格を入力</sc>]"
+picker:
+  title: "<sc>どのメニューへのボタン？</sc>"
+  entry:
+    lore:
+    - "&#CFCADF{title}"
+    - ""
+    - "&#7D7893[<sc>クリック – 選択</sc>]"
+  button-lore:
+  - ""
+  - "&#7D7893[<sc>クリック – 開く</sc>]"
+product:
+  title: "<sc>編集 » {item}</sc>"
+  for-sale: "&#3DDC97販売中"
+  not-for-sale: "&#9A95B0非売品 (ボタンのみ)"
+  info:
+    name: "{color}{item}"
+    lore:
+    - "&#CFCADF{state}"
+    - "&#9A95B0<sc>名前</sc> &#F4F1FF{name}"
+  price:
+    name: "{color}価格"
+    lore:
+    - "&#CFCADFかかるトークンの数です。"
+    - ""
+    - "&#9A95B0<sc>現在</sc> &#B388FF{value}"
+    - "&#7D7893[<sc>左クリック – 変更</sc>]"
+    - "&#7D7893[<sc>右クリック – 非売品にする</sc>]"
+  confirm:
+    name: "{color}確認メニュー"
+    lore:
+    - "&#CFCADF先に確認メニューが開きます。"
+    - ""
+    - "&#9A95B0<sc>状態</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>クリック – 切り替え</sc>]"
+  limit:
+    name: "{color}プレイヤーごとの上限"
+    lore:
+    - "&#CFCADF1人のプレイヤーが買える回数です。"
+    - ""
+    - "&#9A95B0<sc>現在</sc> &#F4F1FF{value} &#7D7893· &#9A95B0<sc>リセット</sc> &#F4F1FF{reset}"
+    - "&#7D7893[<sc>左クリック – 変更</sc>]"
+    - "&#7D7893[<sc>右クリック – リセット時間</sc>]"
+  stock:
+    name: "{color}在庫"
+    lore:
+    - "&#CFCADFサーバー全体の個数です"
+    - "&#CFCADF(MySQL を使う全サーバー共通)。"
+    - ""
+    - "&#9A95B0<sc>現在</sc> &#F4F1FF{value} &#7D7893· &#9A95B0<sc>リセット</sc> &#F4F1FF{reset}"
+    - "&#7D7893[<sc>左クリック – 変更</sc>]"
+    - "&#7D7893[<sc>右クリック – リセット時間</sc>]"
+  permission:
+    name: "{color}購入に必要な権限"
+    lore:
+    - ""
+    - "&#9A95B0<sc>現在</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>左クリック – 変更</sc>]"
+    - "&#7D7893[<sc>右クリック – 削除</sc>]"
+  dynamic:
+    name: "{color}変動価格"
+    lore:
+    - "&#CFCADF価格が自動的に変わります:"
+    - "&#CFCADF需要 = 購入で上がり、徐々に戻る"
+    - "&#CFCADFランダム = 1時間ごとに新価格"
+    - "&#CFCADFスケジュール = ファイルの曜日と時間"
+    - ""
+    - "&#9A95B0<sc>モード</sc> &#F4F1FF{value}"
+    - "&#9A95B0<sc>範囲</sc> &#F4F1FF{min}% &#7D7893– &#F4F1FF{max}%"
+    - "&#7D7893[<sc>左クリック – 次のモード</sc>]"
+    - "&#7D7893[<sc>右クリック – 最低と最高</sc>]"
+    - "&#7D7893[<sc>シフトクリック – 速度</sc>]"
+  sale:
+    name: "{color}期間限定セール対象"
+    lore:
+    - "&#CFCADF/tokens sale で価格が下がります。"
+    - ""
+    - "&#9A95B0<sc>状態</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>クリック – 切り替え</sc>]"
+  admin-only:
+    name: "{color}管理者のみ"
+    lore:
+    - "&#CFCADF一般プレイヤーには表示されません。"
+    - ""
+    - "&#9A95B0<sc>状態</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>クリック – 切り替え</sc>]"
+  name:
+    name: "{color}名前"
+    lore:
+    - "&#CFCADF色とグラデーションが使えます。"
+    - ""
+    - "&#9A95B0<sc>現在</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>クリック – 変更</sc>]"
+  commands:
+    name: "{color}コマンド"
+    lore:
+    - "&#CFCADF購入時にコンソールコマンドを実行します。"
+    - ""
+    - "&#9A95B0<sc>コマンド</sc> &#F4F1FF{value}"
+    - "&#9A95B0<sc>最後</sc> &#F4F1FF{last}"
+    - "&#7D7893[<sc>左クリック – 追加</sc>]"
+    - "&#7D7893[<sc>右クリック – 最後を削除</sc>]"
+  give:
+    name: "{color}付与するアイテム"
+    lore:
+    - ""
+    - "&#9A95B0<sc>アイテム</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>左クリック – 手持ちのアイテムを追加</sc>]"
+    - "&#7D7893[<sc>右クリック – 最後を削除</sc>]"
+  delete:
+    name: "&#FF6B8B削除"
+    lore:
+    - "&#CFCADFアイテムをメニューから削除します。"
+    - ""
+    - "&#7D7893[<sc>Shift クリック – 削除</sc>]"
+  resets:
+    never: "なし"
+    daily: "毎日"
+    weekly: "毎週"
+    monthly: "毎月"
+sound-menu:
+  # settings, page 4: pick the sound of an event by ear ({event} and {where} can be used in the title too)
+  title: "<sc>サウンド</sc> &#8C8C8C({page}/{pages})"
+  help:
+    name: "{color}{event}"
+    lore:
+    - "&#CFCADFこのイベントの音を選びます。"
+    - ""
+    - "&#9A95B0<sc>現在</sc> &#F4F1FF{value}"
+    - ""
+    - "&#7D7893[<sc>左クリック – 試聴</sc>]"
+    - "&#7D7893[<sc>右クリック – 使う</sc>]"
+  category:
+    name: "{color}{name}"
+    lore:
+    - "&#9A95B0<sc>音の数</sc> &#F4F1FF{count}"
+    - ""
+    - "&#7D7893[<sc>クリック – 開く</sc>]"
+  categories:
+    suggested: "おすすめ"
+    entity: "モブとプレイヤー"
+    block: "ブロック"
+    item: "アイテム"
+    ui: "画面"
+    ambient: "環境音"
+    music: "音楽"
+    other: "その他"
+  sound:
+    name: "&#B388FF{name}"
+    lore:
+    - "&#7D7893{key}"
+    used:
+    - "&#3DDC97✔ <sc>使用中</sc>"
+    - ""
+  none:
+    name: "&#FF6B8B音なし"
+    lore:
+    - "&#CFCADFこのイベントは無音になります。"
+    - ""
+    - "&#7D7893[<sc>クリック – 使う</sc>]"
+  type:
+    name: "{color}名前を入力"
+    lore:
+    - "&#CFCADFチャットに音の名前を入力します。"
+    - ""
+    - "&#7D7893[<sc>クリック – 入力</sc>]"
+
+import:
+  title: "<sc>残高のインポート</sc>"
+  running: "プラグインを検出"
+  files: "データあり、プラグインはオフ"
+  missing: "このサーバーにはありません"
+  missing-message: "{plugin} はこのサーバーにありません：インポートするものがありません。"
+  info:
+    name: "{color}インポートのしくみ"
+    lore:
+    - "&#CFCADF他のプラグインの残高が、全員分の"
+    - "&#CFCADFここの残高に置き換わります。"
+    - "&#CFCADF他のプラグインには何も書き込みません。"
+  file:
+    name: "{color}ファイルから"
+    lore:
+    - "&#CFCADFplugins/ にある、プレイヤーと金額が入った"
+    - "&#CFCADF.yml ファイルならどれでも。"
+    - ""
+    - "&#7D7893[<sc>クリック – ファイル名を入力</sc>]"
+  tokenmanager:
+    name: "{color}{plugin}"
+    lore:
+    - "&#CFCADFTokenManager のトークン (ファイルまたは"
+    - "&#CFCADFMySQL から)。"
+    - ""
+    - "&#9A95B0<sc>状態</sc> {value}"
+    - "&#7D7893[<sc>{hint}</sc>]"
+  playerpoints:
+    name: "{color}{plugin}"
+    lore:
+    - "&#CFCADFPlayerPoints のポイント。"
+    - ""
+    - "&#9A95B0<sc>状態</sc> {value}"
+    - "&#7D7893[<sc>{hint}</sc>]"
+  coinsengine:
+    name: "{color}{plugin}"
+    lore:
+    - "&#CFCADFCoinsEngine のトークン、コイン、"
+    - "&#CFCADFジェムの通貨。"
+    - ""
+    - "&#9A95B0<sc>状態</sc> {value}"
+    - "&#7D7893[<sc>{hint}</sc>]"
+  beasttokens:
+    name: "{color}{plugin}"
+    lore:
+    - "&#CFCADFBeastTokens のトークン (データベースまたは"
+    - "&#CFCADFファイルから)。"
+    - ""
+    - "&#9A95B0<sc>状態</sc> {value}"
+    - "&#7D7893[<sc>{hint}</sc>]"
+  tokenenchant:
+    name: "{color}{plugin}"
+    lore:
+    - "&#CFCADFTokenEnchant のトークン。"
+    - ""
+    - "&#9A95B0<sc>状態</sc> {value}"
+    - "&#7D7893[<sc>{hint}</sc>]"
+  gemseconomy:
+    name: "{color}{plugin}"
+    lore:
+    - "&#CFCADFGemsEconomy のジェム。"
+    - ""
+    - "&#9A95B0<sc>状態</sc> {value}"
+    - "&#7D7893[<sc>{hint}</sc>]"
+  hint-ok: "クリック – 読み込んで確認"
+  hint-no: "このサーバーにはありません"
+
+economy:
+  title: "<sc>今日の経済</sc>"
+  today: "今日"
+  week: "今週"
+  info:
+    name: "{color!}{period}の獲得"
+    lore:
+    - "&#CFCADFサーバーがプレイヤーのために作ったトークン："
+    - "&#CFCADFドロップ、プレイ時間、ミッション、投票など。"
+    - "&#CFCADF購入、支払い、管理者コマンドは"
+    - "&#CFCADF獲得に含まれません。"
+    - ""
+    - "&#9A95B0<sc>獲得</sc> &#F4F1FF{total} トークン"
+    - "&#9A95B0<sc>プレイヤー</sc> &#F4F1FF{players}"
+    - "&#9A95B0<sc>不審</sc> &#F4F1FF{strange}"
+  player:
+    name: "{color}#{place} {player}"
+    lore:
+    - ""
+    - "&#9A95B0<sc>獲得</sc> &#F4F1FF{amount} トークン"
+    - "&#7D7893[<sc>クリック – 履歴</sc>]"
+  player-odd:
+    name: "&#FF6B6B#{place} {player} ⚠"
+    lore:
+    - ""
+    - "&#CFCADF他の人よりずっと多いです。"
+    - "&#CFCADF履歴を確認してください。"
+    - ""
+    - "&#9A95B0<sc>獲得</sc> &#FF6B6B{amount} トークン"
+    - "&#7D7893[<sc>クリック – 履歴</sc>]"
+  empty:
+    name: "{color}まだ獲得なし"
+    lore: []
+  show-week:
+    name: "{color}今週"
+    lore:
+    - "&#7D7893[<sc>クリック – 変更</sc>]"
+  show-today:
+    name: "{color}今日"
+    lore:
+    - "&#7D7893[<sc>クリック – 変更</sc>]"
+need:
+  pack-lang: "&#FFB86B⚠ &#CFCADFリソースパック (その言語ファイル) が必要です"
+  version: "&#FF6B6B✖ &#CFCADFMinecraft &f{version}+ が必要です &#9A95B0(このサーバー：{server})"
+  paper: "&#FF6B6B✖ &#CFCADFPaper &f{version}+ が必要です &#9A95B0(このサーバー：{software} {server})"
+  pack: "&#FFB86B⚠ &#CFCADFリソースパックの画像が必要です"
+  fallback-toast:
+  - "&#9A95B0それまでは：アクションバーの文字で表示します。"
+  fallback-display:
+  - "&#9A95B0それまでは：枠なしの浮かぶ文字で表示します。"
+  fallback-tooltip:
+  - "&#9A95B0それまでは：ふつうのツールチップです。"
+  fallback-mannequin:
+  - "&#9A95B0それまでは：頭つきのアーマースタンドです。"
+  fallback-dialog:
+  - "&#9A95B0それまでは：チェストメニューとチャットコマンドです。"
+undo-confirm:
+  title: "<sc>この行を取り消しますか？</sc>"
+  item:
+    name: "&f{line}"
+    lore:
+    - "&#9A95B0<sc>プレイヤー</sc> &#F4F1FF{target}"
+    - "&#9A95B0<sc>日付</sc> &#F4F1FF{date}"
+    - ""
+    - "&#CFCADF支払いは両方のプレイヤーで取り消されます。"
+    - "&#FF6B6B1つの行は1回だけ取り消せます。"
+  confirm:
+    name: "<gradient:#FF6B6B:#FF8A65><bold>取り消す</bold></gradient>"
+    lore:
+    - "&#CFCADFこのトークンを返すか、取り戻します。"
+    - ""
+    - "&#7D7893[<sc>クリック – 取り消し</sc>]"
+  cancel:
+    name: "<gradient:#3DDC97:#7EE787><bold>やめる</bold></gradient>"
+    lore:
+    - "&#CFCADF何も変わりません。履歴に戻ります。"
+    - ""
+    - "&#7D7893[<sc>クリック – 戻る</sc>]"
+
+# ---- generated: settings options
+opt-common:
+  all: "すべて"
+  status: "状態"
+  current: "現在"
+  hidden: "非表示"
+  lines: "{n}行"
+  restart: "&#FFB86B⟳ &#CFCADF再起動後に反映されます"
+  click-toggle: "クリック – 切り替え"
+  click-change: "クリック – 変更"
+  right-reset: "右クリック – 初期値"
+  click-next: "クリック – 次へ"
+  right-previous: "右クリック – 前へ"
+  click-open: "クリック – 開く"
+  click-do: "クリック – 実行"
+  hint-number: "{min} から {max} までの整数"
+  hint-percent: "0 から 100 までのパーセント (例：1.5)"
+  hint-decimal: "小数点はドットの数値 (例：1.5)"
+  hint-list: "スペースで区切った単語、なしは -"
+  hint-lines: "| で区切った行、なしは -"
+  hint-text: "新しいテキスト、空にするには -"
+  line: "{n}行"
+  day: "{n}日目"
+  toasts-off: "&#FFB86B⚠ &#CFCADFトーストはオフです：トーストでオンにしてください"
+  hint-color: "#FFC83D のような色"
+  hint-color-list: "スペースで区切った色：#FFC83D #E4E4EE"
+  hint-item: "DIAMOND のようなアイテム"
+  hint-item-list: "スペースで区切ったアイテム：DIAMOND GOLD_INGOT"
+  hint-date: "2026-12-31 のような日付"
+  hint-duration: "30d、2w、12h のような時間"
+  hint-or-none: "、なしは -"
+  gone:
+    name: "{color}見つかりません"
+    lore:
+    - "&#CFCADFこのメニューはもうありません。"
+  unit:
+    quests: "{n} 件"
+    tokens: "{n} トークン"
+    seconds: "{n}秒"
+    minutes: "{n}分"
+    days: "{n}日"
+    ticks: "{n} ティック"
+    ms: "{n} ms"
+    pixels: "{n} px"
+    percent: "{n}%"
+    places: "{n} 位"
+    times: "{n}x"
+    blocks: "{n} ブロック"
+    xp: "{n} xp"
+    money: "{n} マネー"
+    votes: "{n} 票"
+    tickets: "{n} 枚"
+    players: "{n} 人"
+    players-one: "{n} 人"
+    seasons: "{n} シーズン"
+    tokens-one: "{n} トークン"
+  choice:
+    "auto": "自動"
+    "none": "なし"
+    "space": "スペース"
+    "before": "前"
+    "after": "後"
+    "true": "常に"
+    "false": "しない"
+    "strict": "厳密"
+    "simple": "シンプル"
+    "actionbar": "アクションバー"
+    "chat": "チャット"
+    "length": "一定時間後"
+    "weekly": "今週"
+    "monthly": "今月"
+    "date": "指定日"
+    "earned": "獲得"
+    "balance": "残高"
+    "balances": "最初に戻す"
+    "percent": "一部を残す"
+    "task": "タスク"
+    "goal": "ゴール"
+    "challenge": "チャレンジ"
+    "columns": "列"
+    "lines": "行"
+    "fixed": "固定"
+    "vertical": "縦"
+    "center": "常にこちらを向く"
+    "full": "フル"
+    "short": "短縮"
+    "slider": "スライダー"
+    "box": "入力欄"
+    "hide": "非表示"
+    "steve": "デフォルトスキン"
+    "armor-stand": "アーマースタンド"
+    "daily": "今日"
+    "season": "シーズン"
+    "yesterday": "昨日"
+    "last-week": "先週"
+    "last-month": "先月"
+    "yearly": "今年"
+    "last-year": "昨年"
+    "alltime": "全期間"
+    "always": "常に"
+opt:
+  "quests":
+    name: "ミッション"
+    info:
+    - "トークンがもらえるデイリー・ウィークリー・"
+    - "シーズンのミッション（/tokens quests）。"
+  "q-rotation-daily":
+    name: "同時に出るデイリー数"
+    info:
+    - "毎日いくつのデイリーミッションを"
+    - "出すか。ランダムに選ばれます。"
+  "q-rotation-weekly":
+    name: "同時に出るウィークリー数"
+    info:
+    - "毎週いくつのウィークリーミッションを"
+    - "出すか。ランダムに選ばれます。"
+  "q-rotation-monthly":
+    name: "同時に出るマンスリー数"
+    info:
+    - "毎月いくつのマンスリーミッションを"
+    - "出すか。ランダムに選ばれます。"
+  "quest-list":
+    name: "すべてのミッション"
+    info:
+    - "ミッションを開いて変更するか、"
+    - "新しく作成します。"
+  "q-new":
+    name: "新しいミッション"
+    info:
+    - "短いID（英数字、- と _）を"
+    - "聞いてミッションを作ります。"
+  "q-one":
+    name: "ミッション"
+    info:
+    - "プレイヤーがすること、回数、"
+    - "もらえるもの。"
+  "q-name":
+    name: "名前"
+    info:
+    - "メニューとチャットに表示されます。"
+  "q-description":
+    name: "説明"
+    info:
+    - "名前の下の行。"
+  "q-icon":
+    name: "アイコン"
+    info:
+    - "アイテム（DIAMOND_SWORD）、head:名前"
+    - "または texture:<値>。"
+  "q-type":
+    name: "内容"
+    info:
+    - "倒す、壊す、置く、釣る、"
+    - "クラフト、プレイ、投票、稼ぐ…"
+    choice:
+      kill: "モブを倒す"
+      break: "ブロックを壊す"
+      place: "ブロックを置く"
+      fish: "釣る"
+      craft: "アイテムをクラフト"
+      play: "プレイ（分）"
+      vote: "投票"
+      earn: "トークンを稼ぐ"
+      spend: "トークンを使う"
+      buy: "ショップで買う"
+      login: "サーバーに参加"
+      chat: "チャットに書く"
+      command: "コマンドを使う"
+  "q-targets":
+    name: "対象"
+    info:
+    - "数えるモブ・ブロック・アイテム"
+    - "（ZOMBIE STONE）。- = なんでも。"
+  "q-amount":
+    name: "回数"
+    info:
+    - "達成に必要な回数。"
+  "q-cycle":
+    name: "くり返し"
+    info:
+    - "いつリセットされるか。"
+    choice:
+      daily: "毎日"
+      weekly: "毎週"
+      monthly: "毎月"
+      season: "毎シーズン"
+      once: "一度だけ"
+  "q-tokens":
+    name: "トークン"
+    info:
+    - "もらえるトークン。"
+  "q-commands":
+    name: "コマンド"
+    info:
+    - "達成時のコンソールコマンド。"
+    - "{player} {quest} {tokens}"
+  "q-message":
+    name: "メッセージ"
+    info:
+    - "達成時のチャットメッセージ。"
+    - "空 = 標準のもの。"
+  "q-claim":
+    name: "報酬"
+    info:
+    - "すぐ支払い、またはメニューで"
+    - "クリックして受け取り。"
+    choice:
+      auto: "すぐ支払い"
+      click: "クリックで受け取り"
+  "q-worlds":
+    name: "ワールド"
+    info:
+    - "このワールドだけ。"
+    - "- = どこでも。"
+  "q-permission":
+    name: "権限"
+    info:
+    - "この権限を持つプレイヤーだけ"
+    - "見えます。空 = 全員。"
+  "q-delete":
+    name: "ミッションを削除"
+    info:
+    - "プレイヤーの進行状況が消えます。"
+  "drops":
+    name: "モブからのトークン"
+    info:
+    - "モブ討伐・採掘・農業・釣りで"
+    - "もらえるトークン（drops.yml）。"
+  "drop-mobs":
+    name: "モブ"
+    info:
+    - "トークンを落とすモブ、"
+    - "確率と量。"
+  "drop-blocks":
+    name: "ブロック"
+    info:
+    - "鉱石などのブロックを"
+    - "掘るともらえるトークン。"
+  "drop-farming":
+    name: "作物"
+    info:
+    - "育ちきった作物を収穫すると"
+    - "もらえるトークン。"
+  "drop-fishing":
+    name: "釣り"
+    info:
+    - "何かを釣るともらえるトークン。"
+  "drop-one":
+    name: "ドロップ"
+    info:
+    - "確率とトークンの量。"
+  "drop-chance":
+    name: "確率"
+    info:
+    - "トークンが出る割合"
+    - "（100 = 毎回）。"
+  "drop-amount":
+    name: "トークン"
+    info:
+    - "量（5、またはランダムで 2-8）。"
+  "drop-actions":
+    name: "アクション"
+    info:
+    - "トークンが出たときに実行"
+    - "（[ACTIONBAR] +{amount} トークン）。"
+  "drop-delete":
+    name: "削除"
+    info:
+    - "もうトークンを出しません。"
+  "drop-multipliers":
+    name: "権限ごとの倍率"
+    info:
+    - "権限でトークンを増やす"
+    - "（vip 1.5 = flaretokens.multiplier.vip）。"
+    hint: "名前と数値、ペアはカンマ区切り: vip 1.5, mvp 2"
+  "drop-worlds":
+    name: "ドロップなしのワールド"
+    info:
+    - "このワールドではトークンなし。"
+  "drop-spawners":
+    name: "スポナーのモブを無視"
+    info:
+    - "スポナーや卵のモブは"
+    - "何も落としません。"
+  "drop-reasons":
+    name: "無視する出現理由"
+    info:
+    - "こうして出たモブは何も落とさない"
+    - "（SPAWNER SPAWNER_EGG…）。"
+  "drop-silk":
+    name: "シルクタッチを無視"
+    info:
+    - "シルクタッチで掘ったブロックは"
+    - "何も出しません。"
+  "de-new":
+    name: "モブを追加"
+    info:
+    - "モブを聞きます（ZOMBIE、BLAZE…）。"
+    hint: "ZOMBIE のようなモブ"
+  "db-new":
+    name: "ブロックを追加"
+    info:
+    - "ブロックを聞きます（COAL_ORE…）。"
+  "df-new":
+    name: "作物を追加"
+    info:
+    - "作物を聞きます（WHEAT、CARROTS…）。"
+  "sr-new":
+    name: "順位を追加"
+    info:
+    - "順位（4、5…）を聞いて"
+    - "専用の報酬を付けます。"
+  "sr-place":
+    name: "シーズン報酬"
+    info:
+    - "この順位がシーズン終了時に"
+    - "もらえるもの。"
+    place: "{n} 位"
+    default: "ほかの全員"
+  "sr-tokens":
+    name: "トークン"
+    info:
+    - "この順位のトークン。"
+  "sr-commands":
+    name: "コマンド"
+    info:
+    - "勝者へのコンソールコマンド"
+    - "（ランク、クレート…）。{player} {place}"
+  "sr-message":
+    name: "メッセージ"
+    info:
+    - "勝者へのチャットメッセージ。"
+    - "{season} {place} {reward}"
+  "sr-delete":
+    name: "順位を削除"
+    info:
+    - "この順位はほかの全員と"
+    - "同じ報酬になります。"
+  "cheque-material":
+    name: "小切手のアイテム"
+    info:
+    - "アイテム（PAPER）、head:名前 または"
+    - "[head] <テクスチャ値>。"
+    head: "カスタム頭"
+  "cheque-lore":
+    name: "小切手の説明"
+    info:
+    - "名前の下の行。"
+    - "{amount_commas} {player}"
+  "playtime-ranks":
+    name: "ランクごとのトークン"
+    info:
+    - "権限 flaretokens.playtime.<ランク>"
+    - "でトークンが増えます。"
+    hint: "ランクとトークン、ペアはカンマ区切り: vip 15, mvp 25"
+  "admin-log":
+    name: "管理者ログ"
+    info:
+    - "管理者の操作を記録します。"
+  "interest":
+    name: "利息"
+    info:
+    - "1日1回、プレイヤーは残高の一部を"
+    - "プレゼントとして受け取ります。"
+  "wealth-tax":
+    name: "富裕税"
+    info:
+    - "1日1回、基準額を超えた残高の"
+    - "一部を徴収します。"
+  "format":
+    name: "数字の形式"
+    info:
+    - "金額の書き方："
+    - "1,000 · 1.000 · 1k · 100 ⛃"
+  "pay":
+    name: "支払い"
+    info:
+    - "/tokens pay でプレイヤー同士が"
+    - "トークンを送れます。"
+  "cheques":
+    name: "小切手"
+    info:
+    - "トークンをアイテムにして、"
+    - "渡したり交換したりできます。"
+  "requests":
+    name: "支払いリクエスト"
+    info:
+    - "プレイヤーが他の人にトークンをお願いし、"
+    - "相手がクリックして支払います。"
+  "exchange":
+    name: "両替"
+    info:
+    - "トークンをお金 (Vault) や"
+    - "経験値で売り買いします。"
+  "signs":
+    name: "ショップ看板"
+    info:
+    - "1行目に見出しを書いた看板で"
+    - "ショップが開きます。"
+  "shop-more":
+    name: "ショップのその他の設定"
+    info:
+    - "コマンド、メニューの速度、"
+    - "エディタ。"
+  "daily":
+    name: "デイリー報酬"
+    info:
+    - "1日1回トークンがもらえて、"
+    - "連続するほど増えます。"
+  "playtime":
+    name: "プレイ時間"
+    info:
+    - "プレイした時間に応じたトークン。"
+    - "放置 (AFK) は対象外です。"
+  "votes":
+    name: "投票"
+    info:
+    - "サーバーリスト (Votifier) での"
+    - "投票ごとにトークンがもらえます。"
+  "boosters":
+    name: "ブースター"
+    info:
+    - "しばらくの間、報酬が何倍にもなります。"
+    - "ボスバーで表示します。"
+  "titles":
+    name: "タイトル表示"
+    info:
+    - "報酬のあと、画面の中央に"
+    - "大きな文字を表示します。"
+  "seasons":
+    name: "シーズン"
+    info:
+    - "一定期間ごとにリセットされるランキング。"
+    - "上位の人に報酬があります。"
+  "season-rewards":
+    name: "シーズン報酬"
+    info:
+    - "上位の順位と、参加した全員への"
+    - "トークン。"
+  "bounty":
+    name: "懸賞金"
+    info:
+    - "プレイヤーにかけるトークン："
+    - "倒した人が受け取ります。"
+  "lottery":
+    name: "宝くじ"
+    info:
+    - "プレイヤーがチケットを買い、"
+    - "抽選ごとに1枚が賞金を獲得します。"
+  "codes":
+    name: "引き換えコード"
+    info:
+    - "プレイヤーが /tokens redeem で入力する"
+    - "コード。クリックで削除します。"
+  "top":
+    name: "ランキング"
+    info:
+    - "お金持ちランキングのメニューと、"
+    - "集計する間隔。"
+  "history":
+    name: "履歴"
+    info:
+    - "残高のすべての変化を"
+    - "/tokens history で見られます。"
+  "toasts":
+    name: "トースト"
+    info:
+    - "右上に出る小さなウィンドウ："
+    - "達成やイベントのお知らせ。"
+  "tooltips":
+    name: "ツールチップスタイル"
+    info:
+    - "小切手など、アイテムの名前と"
+    - "説明のまわりの枠。"
+  "tip-style":
+    name: "ツールチップスタイル"
+    info:
+    - "枠の色。画像はこの色から"
+    - "作られます。"
+  "dialogs":
+    name: "ダイアログ"
+    info:
+    - "チャットやチェストの代わりに、"
+    - "入力欄やスライダー、ボタンのウィンドウ。"
+  "dialog-pay":
+    name: "支払いウィンドウ"
+    info:
+    - "金額なしの /tokens pay で"
+    - "開きます。"
+  "dialog-buy":
+    name: "購入ウィンドウ"
+    info:
+    - "ショップで購入の確認を"
+    - "求めます。"
+  "leaderboards":
+    name: "ランキングボード"
+    info:
+    - "お金持ちのボードを"
+    - "ワールドに浮かべます。"
+  "podiums":
+    name: "表彰台"
+    info:
+    - "上位プレイヤーの像"
+    - "(スキンつき)。"
+  "lb-board":
+    name: "ランキングボード"
+    info:
+    - "ボード1つ：場所、集計する内容、"
+    - "表示する順位の数。"
+  "pd-board":
+    name: "表彰台"
+    info:
+    - "表彰台1つ：順位、タイトル、"
+    - "集計する内容。"
+  "lbs-look":
+    name: "ボードの見た目"
+    info:
+    - "枠、大きさ、ボードの"
+    - "向き。"
+  "lbs-text":
+    name: "ボードのテキスト"
+    info:
+    - "見出し、フッター、"
+    - "各順位の書き方。"
+  "lbs-color":
+    name: "色と間隔"
+    info:
+    - "順位と名前の色、"
+    - "列のあいだの間隔。"
+  "pds-look":
+    name: "表彰台の見た目"
+    info:
+    - "像、タイトル、ラベルと"
+    - "その大きさ。"
+  "pds-text":
+    name: "表彰台のテキスト"
+    info:
+    - "像の上のラベルと"
+    - "その色。"
+  "auto-install":
+    name: "プラグインの導入"
+    info:
+    - "起動時に、足りないプラグインを"
+    - "ダウンロードします。"
+  "storage":
+    name: "ストレージ設定"
+    info:
+    - "テーブルと MySQL。データを移すには"
+    - "「ストレージの移行」を使います。"
+  "network":
+    name: "ネットワーク"
+    info:
+    - "同じ MySQL を使う複数のサーバー："
+    - "名前と同期。"
+  "discord":
+    name: "Discord"
+    info:
+    - "Discord チャンネルへのメッセージ："
+    - "セール、ブースター、購入。"
+  "on":
+    name: "状態"
+    info:
+    - "オン：動きます。オフ："
+    - "全員で止まります。"
+  "alert-earned":
+    name: "スタッフへの通知"
+    info:
+    - "プレイヤーが1日に稼ぎすぎたら"
+    - "スタッフにお知らせします。"
+  "interest-percent":
+    name: "パーセント"
+    info:
+    - "毎日与える残高の"
+    - "割合。"
+  "interest-max":
+    name: "1日の上限"
+    info:
+    - "1日の利息はこれを超えません。"
+    - "0 = 上限なし。"
+  "interest-min":
+    name: "最低残高"
+    info:
+    - "この残高より少ないと"
+    - "利息はつきません。"
+  "wealth-above":
+    name: "基準額"
+    info:
+    - "残高のうち、この金額を超えた分"
+    - "だけに税がかかります。"
+  "wealth-percent":
+    name: "パーセント"
+    info:
+    - "毎日徴収する割合。"
+  "format-thousands":
+    name: "千の区切り"
+    info:
+    - "千ごとの区切り記号。"
+    - "auto：言語に合わせます。"
+  "format-symbol":
+    name: "記号"
+    info:
+    - "金額の横に単語の代わりに"
+    - "置く記号 (⛃)。空：単語。"
+  "format-position":
+    name: "記号の位置"
+    info:
+    - "数字の前 (⛃ 100) か後ろ"
+    - "(100 ⛃)。"
+  "format-suffixes":
+    name: "短い金額表示"
+    info:
+    - "1k、1M、1B... の文字。"
+  "format-small-caps":
+    name: "スモールキャップ"
+    info:
+    - "<sc>text</sc> と書いた文字を"
+    - "ꜱᴍᴀʟʟ ᴄᴀᴘɪᴛᴀʟꜱ で表示します。"
+  "pay-offline":
+    name: "オフラインのプレイヤー"
+    info:
+    - "ログインしていない人にも"
+    - "トークンを送れます。"
+  "pay-min":
+    name: "最低支払い額"
+    info:
+    - "1回の支払いの"
+    - "最低額。"
+  "pay-cooldown":
+    name: "支払いの間隔"
+    info:
+    - "同じプレイヤーの支払いの"
+    - "間隔 (秒)。0 = なし。"
+  "pay-tax":
+    name: "手数料"
+    info:
+    - "支払いごとに差し引かれる"
+    - "割合。"
+  "pay-toggle":
+    name: "支払いを拒否"
+    info:
+    - "プレイヤーが受け取る支払いを"
+    - "オフにできます。"
+  "cheque-min":
+    name: "最低小切手額"
+    info:
+    - "小切手の"
+    - "最低額。"
+  "cheque-name":
+    name: "小切手の名前"
+    info:
+    - "アイテムの名前。"
+  "cheque-glow":
+    name: "光る"
+    info:
+    - "小切手がエンチャント済みの"
+    - "アイテムのように光ります。"
+  "cheque-style":
+    name: "ツールチップスタイル"
+    info:
+    - "小切手の枠：ツールチップスタイルの"
+    - "スタイル。空：ふつう。"
+  "request-expire":
+    name: "有効期限"
+    info:
+    - "リクエストが消えるまでの"
+    - "秒数。"
+  "exchange-buy":
+    name: "購入価格"
+    info:
+    - "トークン1つあたりの金額。"
+  "exchange-sell":
+    name: "売却価格"
+    info:
+    - "トークン1つを売ったときの金額。"
+    - "0 = トークンは売れません。"
+  "exchange-min":
+    name: "最低両替額"
+    info:
+    - "1回の両替の"
+    - "最低額。"
+  "xp-to-tokens":
+    name: "トークン1つの経験値"
+    info:
+    - "トークン1つに必要な"
+    - "経験値。0 = オフ。"
+  "tokens-to-xp":
+    name: "トークンの経験値"
+    info:
+    - "トークン1つで"
+    - "もらえる経験値。0 = オフ。"
+  "sign-header":
+    name: "見出し"
+    info:
+    - "ショップ看板の1行目。"
+  "shop-commands":
+    name: "ショップのコマンド"
+    info:
+    - "メインショップを開く"
+    - "コマンド (tokenshop)。"
+  "shop-update":
+    name: "メニューの更新"
+    info:
+    - "開いているメニューを更新する"
+    - "間隔 (ティック)。20 = 1秒。"
+  "shop-click":
+    name: "クリックの間隔"
+    info:
+    - "ショップでの2回のクリックの"
+    - "間隔 (ミリ秒)。"
+  "editor-toolbar":
+    name: "エディタツール"
+    info:
+    - "ゲーム内でメニューを編集する間、"
+    - "インベントリに出るツール。"
+  "web-editor":
+    name: "Web エディタ"
+    info:
+    - "/tokens web でメニューを"
+    - "ブラウザで編集するリンクが出ます。"
+  "web-minutes":
+    name: "リンクの有効時間"
+    info:
+    - "Web エディタのリンクが"
+    - "使える時間 (分)。"
+  "daily-rewards":
+    name: "報酬"
+    info:
+    - "各日のトークンを順番に"
+    - "(10 15 20、または 10-20 でランダム)。"
+  "daily-repeat":
+    name: "最後を繰り返す"
+    info:
+    - "最後の日のあとも、最初に戻らず"
+    - "最後の報酬のままにします。"
+  "daily-remind":
+    name: "参加時にお知らせ"
+    info:
+    - "プレイヤーが参加したとき、報酬が"
+    - "受け取れる状態ならお知らせします。"
+  "daily-timezone":
+    name: "タイムゾーン"
+    info:
+    - "新しい日が始まる時刻 (Europe/Rome)。"
+    - "空：サーバーの設定。"
+  "playtime-every":
+    name: "間隔"
+    info:
+    - "報酬1回分のプレイ時間 (分)。"
+  "playtime-amount":
+    name: "トークン"
+    info:
+    - "報酬1回分のトークン (10、または"
+    - "5-15 でランダム)。"
+  "playtime-afk":
+    name: "放置と判定するまで"
+    info:
+    - "動かない時間 (分)。この時間で"
+    - "AFK になります。0 = オフ。"
+  "playtime-afk-check":
+    name: "AFK の判定方法"
+    info:
+    - "strict：水中やトロッコでの移動は"
+    - "数えません。simple：数えます。"
+  "playtime-message":
+    name: "メッセージ"
+    info:
+    - "報酬を表示する場所。"
+  "votes-tokens":
+    name: "1票あたりのトークン"
+    info:
+    - "1票ごとのトークン (5、または"
+    - "3-8 でランダム)。"
+  "votes-bonus-votes":
+    name: "ボーナスに必要な票数"
+    info:
+    - "ボーナスがもらえる1日の票数。"
+    - "0 = ボーナスなし。"
+  "votes-bonus-tokens":
+    name: "ボーナス"
+    info:
+    - "1日のボーナスのトークン。"
+  "votes-broadcast":
+    name: "全員に知らせる"
+    info:
+    - "誰かが投票したとき、"
+    - "全員にお知らせします。"
+  "votes-links":
+    name: "投票リンク"
+    info:
+    - "/tokens vote で表示するリンク。"
+  "booster-applies":
+    name: "対象"
+    info:
+    - "ブースターが何を増やすか："
+    - "ドロップ、デイリー、プレイ時間。"
+  "booster-max":
+    name: "最大倍率"
+    info:
+    - "ブースターにできる"
+    - "いちばん大きな倍率。"
+  "booster-bar":
+    name: "ボスバー"
+    info:
+    - "ブースターが動いている間、"
+    - "画面の上に出るバー。"
+  "booster-color":
+    name: "バーの色"
+    info:
+    - "ボスバーの色。"
+  "booster-style":
+    name: "バーの形"
+    info:
+    - "ひとつながり、または区切り。"
+  "title-quest":
+    name: "ミッション達成後"
+    info:
+    - "ミッションを達成したときのタイトル。"
+  "title-daily":
+    name: "デイリー報酬のあと"
+    info:
+    - "デイリー報酬を受け取ったときの"
+    - "タイトル。"
+  "title-vote":
+    name: "投票のあと"
+    info:
+    - "投票したあとのタイトル。"
+  "title-season":
+    name: "シーズンのあと"
+    info:
+    - "シーズン報酬のタイトル。"
+  "title-playtime":
+    name: "プレイ時間のあと"
+    info:
+    - "プレイ時間の報酬ごとのタイトル。"
+  "title-fade-in":
+    name: "フェードイン"
+    info:
+    - "表示されるまでのティック (20 = 1秒)。"
+  "title-stay":
+    name: "表示時間"
+    info:
+    - "画面に残るティック。"
+  "title-fade-out":
+    name: "フェードアウト"
+    info:
+    - "消えるまでのティック。"
+  "season-name":
+    name: "名前"
+    info:
+    - "シーズンの名前 ({number})。"
+  "season-mode":
+    name: "終わり方"
+    info:
+    - "length：一定時間後 · weekly ·"
+    - "monthly · date：指定した日。"
+  "season-length":
+    name: "期間"
+    info:
+    - "シーズンの長さ"
+    - "(30d, 2w, 12h)。"
+  "season-start":
+    name: "最初の開始日"
+    info:
+    - "最初のシーズンが始まる日"
+    - "(2026-12-01)。空：今。"
+  "season-end":
+    name: "最終日"
+    info:
+    - "date モードのとき：終わる日"
+    - "(2026-12-31)。"
+  "season-ranking":
+    name: "ランキング"
+    info:
+    - "earned：シーズン中に稼いだトークン"
+    - "· balance：最後にいちばんお金持ち。"
+  "season-top":
+    name: "保存する順位"
+    info:
+    - "アーカイブに残す順位の数。"
+  "season-announce":
+    name: "全員に知らせる"
+    info:
+    - "終わりに全員へお知らせします。"
+  "season-history":
+    name: "保存するシーズン"
+    info:
+    - "アーカイブに残す"
+    - "シーズンの数。"
+  "season-reset":
+    name: "終了時"
+    info:
+    - "none：残高はそのまま · balances："
+    - "最初に戻す · percent：一部を残す。"
+  "season-keep":
+    name: "残す割合"
+    info:
+    - "percent のとき：各残高の"
+    - "残る割合。"
+  "reward-1":
+    name: "1位"
+    info:
+    - "1位のトークン。"
+  "reward-2":
+    name: "2位"
+    info:
+    - "2位のトークン。"
+  "reward-3":
+    name: "3位"
+    info:
+    - "3位のトークン。"
+  "reward-default":
+    name: "その他の順位"
+    info:
+    - "保存する順位までの、"
+    - "その他の順位のトークン。"
+  "participation-min":
+    name: "参加の条件"
+    info:
+    - "参加賞をもらうために"
+    - "シーズン中に稼ぐトークン。"
+  "participation-tokens":
+    name: "参加賞"
+    info:
+    - "参加した全員へのトークン。"
+    - "0 = なし。"
+  "bounty-min":
+    name: "最低懸賞金"
+    info:
+    - "懸賞金の最低額。"
+  "bounty-ip":
+    name: "同じアドレス"
+    info:
+    - "倒した人が同じアドレス (2アカウント) の"
+    - "ときは報酬なし。"
+  "bounty-max":
+    name: "懸賞金の最高額"
+    info:
+    - "1回の懸賞金の最高額。"
+    - "0 = 制限なし。"
+  "bounty-max-total":
+    name: "1人への上限"
+    info:
+    - "1人にかけられる合計。"
+    - "0 = 制限なし。"
+  "bounty-max-active":
+    name: "1人がかけられる人数"
+    info:
+    - "同時に懸賞金をかけられる"
+    - "人数。0 = 制限なし。"
+  "bounty-cooldown":
+    name: "懸賞金の間隔"
+    info:
+    - "同じプレイヤーが次を"
+    - "かけるまでの時間。"
+  "bounty-expire":
+    name: "懸賞金の期限"
+    info:
+    - "この日数が過ぎるとトークンは"
+    - "かけた人に戻ります。0 = なし。"
+  "bounty-tax":
+    name: "サーバーの取り分"
+    info:
+    - "懸賞金ごとにサーバーが"
+    - "取る割合。0 = なし。"
+  "bounty-online":
+    name: "オンラインのみ"
+    info:
+    - "サーバーにいるプレイヤー"
+    - "だけにかけられます。"
+  "bounty-announce":
+    name: "全員に知らせる"
+    info:
+    - "新しい懸賞金ごとにサーバー"
+    - "全体へチャットで知らせます。"
+  "bounty-tag":
+    name: "名前の横のテキスト"
+    info:
+    - "%flaretokens_bounty_tag% の"
+    - "テキスト（TAB用）：{amount} = 1.2k"
+  "lottery-price":
+    name: "チケット価格"
+    info:
+    - "チケット1枚のトークン。"
+  "lottery-max":
+    name: "1人あたりの枚数"
+    info:
+    - "1回の抽選で1人が買える"
+    - "最大枚数。"
+  "lottery-times":
+    name: "抽選時刻"
+    info:
+    - "抽選を行う時刻 (20:00 08:00)。"
+  "lottery-players":
+    name: "最低人数"
+    info:
+    - "抽選に必要な、チケットを"
+    - "持つプレイヤーの数。"
+  "lottery-pot":
+    name: "初期の賞金"
+    info:
+    - "最初に賞金に入っているトークン。"
+  "lottery-cut":
+    name: "運営の取り分"
+    info:
+    - "勝者に渡さない賞金の"
+    - "割合。"
+  "lottery-draw":
+    name: "今すぐ抽選"
+    info:
+    - "すぐに宝くじの抽選をします。"
+  "top-open":
+    name: "ランキングを開く"
+    info:
+    - "お金持ちランキングのメニュー。"
+  "top-size":
+    name: "順位の数"
+    info:
+    - "ランキングの順位の数。"
+  "top-refresh":
+    name: "集計の間隔"
+    info:
+    - "ランキングを集計する"
+    - "間隔 (秒)。"
+  "history-days":
+    name: "保存期間"
+    info:
+    - "履歴の1行を残しておく日数。"
+  "history-logs":
+    name: "ログファイル"
+    info:
+    - "すべての変化は logs/ にも"
+    - "書かれます (1日1ファイル)。"
+  "toast-milestones":
+    name: "マイルストーン"
+    info:
+    - "残高がある金額を超えたときの"
+    - "トースト。"
+  "toast-amounts":
+    name: "金額"
+    info:
+    - "マイルストーンの金額"
+    - "(1000 10000 100000)。"
+  "toast-icon":
+    name: "アイコン"
+    info:
+    - "トーストに表示するアイテム。"
+  "toast-frame":
+    name: "フレーム"
+    info:
+    - "task と goal：黄色の線 ·"
+    - "challenge：紫の線。"
+  "toast-text":
+    name: "テキスト"
+    info:
+    - "マイルストーンの文章"
+    - "({milestone} {balance})。"
+  "toast-header":
+    name: "上の線"
+    info:
+    - "パック内の、文字の上の線。同じ"
+    - "フレームのトースト全部が変わります。"
+  "toast-header-frame":
+    name: "線を変えるフレーム"
+    info:
+    - "線を変えるフレーム"
+    - "(ふつうのトーストにも)。"
+  "toast-test":
+    name: "試す"
+    info:
+    - "マイルストーンのトーストを表示します。"
+  "tip-new":
+    name: "新しいスタイル"
+    info:
+    - "cheque をコピーして新しい名前にします。"
+  "tip-bg-top":
+    name: "背景 (上)"
+    info:
+    - "上側の背景の色。"
+  "tip-bg-bottom":
+    name: "背景 (下)"
+    info:
+    - "下側の背景の色。"
+  "tip-opacity":
+    name: "背景の不透明度"
+    info:
+    - "100 = 不透明、0 = 透明。"
+  "tip-border-top":
+    name: "枠 (上)"
+    info:
+    - "上側の枠の色。"
+  "tip-border-bottom":
+    name: "枠 (下)"
+    info:
+    - "下側の枠の色。"
+  "tip-border-width":
+    name: "枠の太さ"
+    info:
+    - "1〜3 ピクセル。"
+  "tip-inner":
+    name: "内側の線"
+    info:
+    - "枠の内側の細い線。"
+    - "空：なし。"
+  "tip-inner-opacity":
+    name: "内側の線の不透明度"
+    info:
+    - "100 = 不透明、0 = 透明。"
+  "tip-corners":
+    name: "角"
+    info:
+    - "各角の点。"
+    - "空：なし。"
+  "tip-delete":
+    name: "スタイルを削除"
+    info:
+    - "このスタイルを使うアイテムは"
+    - "ふつうの枠に戻ります。"
+  "pack-files":
+    name: "リソースパックのファイル"
+    info:
+    - "画像と zip をもう一度書き出し、"
+    - "場所をお知らせします。"
+  "dialog-try":
+    name: "試す"
+    info:
+    - "支払いウィンドウを開きます。"
+  "d-title":
+    name: "タイトル"
+    info:
+    - "ウィンドウの上のタイトル。"
+  "d-show-item":
+    name: "アイテムを表示"
+    info:
+    - "ツールチップつきのアイテムを"
+    - "ウィンドウに表示します。"
+  "d-item-text":
+    name: "アイテムの文章"
+    info:
+    - "アイテムの横の行。"
+  "d-body":
+    name: "テキスト"
+    info:
+    - "ウィンドウの文章の行。"
+  "d-width":
+    name: "幅"
+    info:
+    - "文章と入力欄の幅 (ピクセル)。"
+  "d-player-label":
+    name: "プレイヤー入力欄"
+    info:
+    - "プレイヤー入力欄のラベル。"
+  "d-amount-label":
+    name: "金額"
+    info:
+    - "金額のラベル。"
+  "d-amount-input":
+    name: "金額の選び方"
+    info:
+    - "slider · box：入力 · auto："
+    - "上限まではスライダー、それ以上は入力欄。"
+  "d-slider-max":
+    name: "スライダーの上限"
+    info:
+    - "balance：プレイヤーの全トークン、"
+    - "または数字。"
+  "d-slider-step":
+    name: "スライダーの刻み"
+    info:
+    - "スライダー1目盛りで動く"
+    - "量。"
+  "d-start":
+    name: "スライダーの開始位置"
+    info:
+    - "数字、または最大値に対する"
+    - "パーセント (10%)。"
+  "d-yes":
+    name: "「はい」ボタン"
+    info:
+    - "決定するボタンの"
+    - "文字。"
+  "d-yes-tooltip":
+    name: "「はい」ボタンのヒント"
+    info:
+    - "マウスを乗せたときに出る文字。"
+    - "空：なし。"
+  "d-no":
+    name: "「いいえ」ボタン"
+    info:
+    - "戻るボタンの"
+    - "文字。"
+  "d-no-tooltip":
+    name: "「いいえ」ボタンのヒント"
+    info:
+    - "マウスを乗せたときに出る文字。"
+    - "空：なし。"
+  "d-button-width":
+    name: "ボタンの幅"
+    info:
+    - "ボタンの幅 (ピクセル)。"
+  "d-escape":
+    name: "Esc で閉じる"
+    info:
+    - "Esc キーで"
+    - "ウィンドウを閉じられます。"
+  "lb-refresh":
+    name: "更新の間隔"
+    info:
+    - "ボードがランキングを読み込む"
+    - "間隔 (秒)。"
+  "lb-new":
+    name: "ここに新しいボード"
+    info:
+    - "今いる場所に、見ている方向に"
+    - "向けて置きます。"
+  "board-ranking":
+    name: "ランキング"
+    info:
+    - "集計する内容：残高、今日、"
+    - "今週、今月、シーズン。"
+  "board-size":
+    name: "順位の数"
+    info:
+    - "表示する順位の数。"
+  "board-style":
+    name: "スタイル"
+    info:
+    - "使うスタイル。"
+  "board-move":
+    name: "ここに移動"
+    info:
+    - "今いる場所に移します。"
+  "board-tp":
+    name: "そこへ行く"
+    info:
+    - "そこにテレポートします。"
+  "board-delete":
+    name: "削除"
+    info:
+    - "完全に消します。"
+  "lb-layout":
+    name: "レイアウト"
+    info:
+    - "columns：まっすぐな列 ·"
+    - "lines：順位ごとに中央そろえの1行。"
+  "lb-scale":
+    name: "大きさ"
+    info:
+    - "文字の大きさ。"
+  "lb-billboard":
+    name: "向き"
+    info:
+    - "fixed：看板のように平ら · vertical："
+    - "左右 · center：常に。"
+  "lb-background":
+    name: "背景の色"
+    info:
+    - "背景の色。"
+  "lb-opacity":
+    name: "背景の不透明度"
+    info:
+    - "100 = 不透明、0 = 透明。"
+  "lb-border":
+    name: "枠の色"
+    info:
+    - "枠の色。"
+    - "空：枠なし。"
+  "lb-border-size":
+    name: "枠の太さ"
+    info:
+    - "枠のピクセル数。"
+  "lb-separator":
+    name: "区切り線"
+    info:
+    - "見出しの下とフッターの上の線。"
+    - "空：なし。"
+  "lb-shadow":
+    name: "文字の影"
+    info:
+    - "文字の下の影。"
+  "lb-through":
+    name: "ブロック越しに見える"
+    info:
+    - "壁越しにボードが"
+    - "見えます。"
+  "lb-range":
+    name: "見える距離"
+    info:
+    - "1.0 ≈ 64 ブロック。"
+  "lb-padding":
+    name: "内側の余白"
+    info:
+    - "文字と背景の端の"
+    - "あいだのピクセル。"
+  "lb-header":
+    name: "見出し"
+    info:
+    - "上の行 ({ranking}"
+    - "{size} {refresh})。"
+  "lb-footer":
+    name: "フッター"
+    info:
+    - "下の行。"
+  "lb-rank":
+    name: "順位"
+    info:
+    - "順位の書き方 (#{rank})。"
+  "lb-name":
+    name: "名前"
+    info:
+    - "名前の書き方 ({name})。"
+  "lb-amount":
+    name: "金額"
+    info:
+    - "金額の書き方"
+    - "({amount} {currency})。"
+  "lb-amount-format":
+    name: "金額の形式"
+    info:
+    - "full：12,500 · short：12.5k"
+  "lb-empty":
+    name: "空いている順位"
+    info:
+    - "プレイヤーがいない順位に"
+    - "表示する内容。"
+  "lb-line":
+    name: "行"
+    info:
+    - "レイアウトが lines のとき：順位の"
+    - "書き方。"
+  "lb-bold":
+    name: "順位を太字に"
+    info:
+    - "上位の順位を太字にします。"
+  "lb-rank-colors":
+    name: "順位の色"
+    info:
+    - "1位、2位、3位... の色。"
+  "lb-other-rank":
+    name: "その他の順位の色"
+    info:
+    - "それ以降の順位の色。"
+  "lb-name-colors":
+    name: "名前の色"
+    info:
+    - "1位、2位、3位... の"
+    - "名前の色。"
+  "lb-other-name":
+    name: "その他の名前の色"
+    info:
+    - "それ以降の名前の色。"
+  "lb-gap-name":
+    name: "名前の前の間隔"
+    info:
+    - "順位と名前のあいだのピクセル。"
+  "lb-gap-amount":
+    name: "金額の前の間隔"
+    info:
+    - "名前と金額のあいだのピクセル。"
+  "pd-new":
+    name: "ここに新しい表彰台"
+    info:
+    - "1位は今いる場所、見ている方向に"
+    - "向けて置きます。"
+  "pd-place":
+    name: "ここに順位を置く"
+    info:
+    - "順位の番号を聞いて、"
+    - "今いる場所に置きます。"
+  "pd-title-here":
+    name: "ここにタイトル"
+    info:
+    - "今いる場所にタイトルが浮かびます。"
+  "pd-title-auto":
+    name: "1位の上にタイトル"
+    info:
+    - "タイトルを1位の上に"
+    - "戻します。"
+  "pd-statue":
+    name: "像"
+    info:
+    - "auto：1.21.9+ ではマネキン ·"
+    - "armor-stand：常にアーマースタンド。"
+  "pd-title":
+    name: "タイトル"
+    info:
+    - "表彰台の上の文字。"
+    - "空：タイトルなし。"
+  "pd-title-height":
+    name: "タイトルの高さ"
+    info:
+    - "1位の上のブロック数。"
+  "pd-title-scale":
+    name: "タイトルの大きさ"
+    info:
+    - "タイトルの大きさ。"
+  "pd-label-height":
+    name: "ラベルの高さ"
+    info:
+    - "像の足元からの"
+    - "ブロック数。"
+  "pd-label-scale":
+    name: "ラベルの大きさ"
+    info:
+    - "ラベルの大きさ。"
+  "pd-label-background":
+    name: "ラベルの背景"
+    info:
+    - "ラベルの背景の"
+    - "色。"
+  "pd-label-opacity":
+    name: "ラベル背景の不透明度"
+    info:
+    - "100 = 不透明、0 = 透明。"
+  "pd-label-shadow":
+    name: "ラベルの影"
+    info:
+    - "文字の下の影。"
+  "pd-empty":
+    name: "空いている順位"
+    info:
+    - "hide：像なし · steve："
+    - "デフォルトスキンの像。"
+  "pd-armor":
+    name: "防具の色"
+    info:
+    - "1位、2位、3位のアーマースタンドの"
+    - "革の防具の色。"
+  "pd-hands":
+    name: "手に持つアイテム"
+    info:
+    - "1位、2位、3位が手に持つ"
+    - "アイテム (GOLDEN_SWORD)。"
+  "pd-label-lines":
+    name: "ラベル"
+    info:
+    - "各像の上の行"
+    - "({rank} {name} {amount})。"
+  "pd-empty-label":
+    name: "空いている順位のラベル"
+    info:
+    - "プレイヤーがいない順位の上の"
+    - "行。"
+  "pd-rank-colors":
+    name: "順位の色"
+    info:
+    - "1位、2位、3位... の色。"
+  "pd-other-rank":
+    name: "その他の順位の色"
+    info:
+    - "それ以降の順位の色。"
+  "install-papi":
+    name: "PlaceholderAPI"
+    info:
+    - "PlaceholderAPI がないとき"
+    - "ダウンロードします。"
+  "install-vault":
+    name: "Vault"
+    info:
+    - "Vault がないときダウンロードします"
+    - "(両替とお金の価格用)。"
+  "storage-table":
+    name: "テーブル名"
+    info:
+    - "残高のテーブルの"
+    - "名前。"
+  "storage-refresh":
+    name: "再読み込みの間隔"
+    info:
+    - "MySQL：オンラインのプレイヤーを読み込む"
+    - "間隔 (秒)。0 = オフ。"
+  "mysql-host":
+    name: "MySQL のアドレス"
+    info:
+    - "データベースのアドレス。"
+  "mysql-port":
+    name: "MySQL のポート"
+    info:
+    - "ふつうは 3306。"
+  "mysql-database":
+    name: "データベース"
+    info:
+    - "データベースの名前。"
+  "mysql-user":
+    name: "ユーザー"
+    info:
+    - "データベースのユーザー。"
+  "mysql-password":
+    name: "パスワード"
+    info:
+    - "表示されません。チャットに書いたものは"
+    - "他の人には見えません。"
+  "mysql-flags":
+    name: "接続オプション"
+    info:
+    - "接続に追加するオプション。"
+  "server-name":
+    name: "サーバー名"
+    info:
+    - "ネットワークでのこのサーバーの"
+    - "名前。空：自動。"
+  "network-sync":
+    name: "同期の間隔"
+    info:
+    - "他のサーバーの変更を"
+    - "確認する間隔 (秒)。"
+  "network-notify":
+    name: "プレイヤーに知らせる"
+    info:
+    - "他のサーバーで残高が変わったとき"
+    - "メッセージを送ります。"
+  "discord-webhook":
+    name: "Webhook"
+    info:
+    - "Discord Webhook のリンク。"
+    - "表示されません。"
+  "discord-name":
+    name: "送信者名"
+    info:
+    - "Discord での送信者の名前。"
+  "discord-color":
+    name: "色"
+    info:
+    - "メッセージの横の線の"
+    - "色。"
+  "discord-sale":
+    name: "セール"
+    info:
+    - "セールが始まったときのメッセージ。"
+  "discord-booster":
+    name: "ブースター"
+    info:
+    - "ブースターが始まったときのメッセージ。"
+  "discord-min":
+    name: "購入の下限"
+    info:
+    - "この金額以上の購入を送ります。"
+    - "0 = なし。"
+  "stats":
+    name: "匿名統計"
+    info:
+    - "プラグイン改善のため、匿名の数字 (バージョン、"
+    - "プレイヤー数) を送ります。"
+  "daily-milestones":
+    name: "マイルストーン"
+    info:
+    - "連続日数の特定の日にもらえる"
+    - "追加報酬 (7日目、30日目...)。"
+  "toast-daily":
+    name: "デイリーのマイルストーン"
+    info:
+    - "デイリー報酬のどのマイルストーンの日に"
+    - "トーストを出すか。"
+  "dm-day":
+    name: "マイルストーン"
+    info:
+    - "連続日数のこの日の"
+    - "報酬。"
+  "dm-actions":
+    name: "報酬"
+    info:
+    - "その日のアクション ([tokens_give] 500、"
+    - "[booster] 2 1h、[message] ...)。"
+  "dm-broadcast":
+    name: "全員に知らせる"
+    info:
+    - "誰かがこの日に到達したとき"
+    - "全員にお知らせします。"
+  "dm-toast":
+    name: "トースト"
+    info:
+    - "この日に隅に出る小さなウィンドウ。"
+    - "オン・オフはトーストと共通。"
+  "dm-toast-text":
+    name: "トーストの文章"
+    info:
+    - "この日だけのトーストの文章。"
+    - "空：共通の文章。"
+  "dm-delete":
+    name: "マイルストーンを削除"
+    info:
+    - "この日は追加報酬が"
+    - "もらえなくなります。"
+  "dm-new":
+    name: "新しいマイルストーン"
+    info:
+    - "連続日数の日を聞いて"
+    - "作ります。"
+  "toast-daily-icon":
+    name: "アイコン"
+    info:
+    - "デイリーのマイルストーンの"
+    - "トーストのアイテム。"
+  "toast-daily-frame":
+    name: "フレーム"
+    info:
+    - "task と goal：黄色の線 ·"
+    - "challenge：紫の線。"
+  "toast-daily-text":
+    name: "共通の文章"
+    info:
+    - "トーストの文章 ({day})。"
+    - "日ごとに別の文章も作れます。"
+  "board-columns":
+    name: "順位のグループ"
+    info:
+    - "長いボードを横に並べたグループにします。"
+    - "auto：15位まで1、40位まで2、それ以上は3。"
+  "lb-gap-groups":
+    name: "グループの間隔"
+    info:
+    - "2つの順位グループのあいだのピクセル。"
+  "lbs-new":
+    name: "新しいスタイル"
+    info:
+    - "default をコピーして新しい名前にします。"
+  "pds-new":
+    name: "新しいスタイル"
+    info:
+    - "default をコピーして新しい名前にします。"
+  "lb-style":
+    name: "スタイル"
+    info:
+    - "これを使うボードの見た目、"
+    - "文章、色。"
+  "pd-style":
+    name: "スタイル"
+    info:
+    - "これを使う表彰台の見た目と"
+    - "文章。"
+  "style-copy":
+    name: "コピー"
+    info:
+    - "これと同じ内容で始まる新しいスタイル。"
+  "style-delete":
+    name: "スタイルを削除"
+    info:
+    - "これを使うボードは default に戻ります。"
+  "tip-players":
+    name: "見える人"
+    info:
+    - "auto：サーバーのパックを読み込んだ"
+    - "プレイヤー · always：全員 (プロキシ)。"
+  "pd-tool":
+    name: "表彰台ツール"
+    info:
+    - "ブロックを右クリック：次の順位が"
+    - "そこに、あなたの方を向いて置かれます。"
+  "pd-unplace":
+    name: "順位を外す"
+    info:
+    - "番号を聞いて外します。"
+  "top-hide-zero":
+    name: "0 トークンを隠す"
+    info:
+    - "0 トークンのプレイヤーは"
+    - "どのランキングにも出ません。"
+  "top-count-commands":
+    name: "/tokens give を数える"
+    info:
+    - "/tokens give で渡したトークン（スタッフ、"
+    - "クレート、投票など）も獲得として数えます。"
+  tip-try:
+    name: "試す"
+    info:
+    - "このスタイルの紙を渡します。"
+    sample: "&#FFC83Dツールチップスタイル：{style}"
+    sample-lore:
+    - "&7スタイルのサンプルです。"
+    - "&7リソースパックのファイルが必要です。"
+codes:
+  code:
+    name: "{color}{code}"
+    lore:
+    - "&#9A95B0<sc>トークン</sc> &#F4F1FF{amount}"
+    - "&#9A95B0<sc>使用回数</sc> &#F4F1FF{uses}"
+    - "&#9A95B0<sc>残り日数</sc> &#F4F1FF{days}"
+    - "&#9A95B0<sc>作成者</sc> &#F4F1FF{by}"
+    - "&#7D7893[<sc>クリック – 削除</sc>]"
+  new:
+    name: "{color}新しいコード"
+    lore:
+    - "&#CFCADFチャットに入力：CODE amount [uses] [days]"
+    - "&#7D7893[<sc>クリック – 作成</sc>]"
+delete-confirm:
+  title: "<sc>{name} を削除しますか？</sc>"
+  confirm:
+    name: "<gradient:#FF6B6B:#FF8A65><bold>削除</bold></gradient>"
+    lore:
+    - "&#CFCADF{name} は完全に消えます。"
+    - ""
+    - "&#7D7893[<sc>クリック – 削除</sc>]"
+  cancel:
+    name: "<gradient:#3DDC97:#7EE787><bold>やめる</bold></gradient>"
+    lore:
+    - "&#CFCADF何も変わりません。"
+    - ""
+    - "&#7D7893[<sc>クリック – 戻る</sc>]"
+# ---- end of settings options
+
+# Settings → Resource pack → Drawn menus
+drawn:
+  title: "<sc>描いたメニュー</sc>"
+  versions-title: "<sc>バージョン</sc> &8({menu})"
+  copy-title: "<sc>絵の選択</sc> &8{menu}"
+  help:
+    name: "{color}描いたメニュー"
+    lore:
+      - "&#CFCADFすべてのメニューと、その絵（なしも可）。"
+      - ""
+      - "&#CFCADFクリック: そのメニューでエディターが開きます。"
+      - "&#CFCADF絵を描くか選んで Save to server、"
+      - "&#CFCADFそのあとチャットで [Apply]。"
+      - "&#CFCADF右クリック: 古いバージョン。"
+      - "&#CFCADFShift + クリック: 別のメニューの絵。"
+  menu:
+    name: "{color}{menu}"
+    lore:
+      - "&#9A95B0<sc>絵</sc> {state}"
+      - "&#9A95B0<sc>行数</sc> &#F4F1FF{rows}"
+      - ""
+      - "&#7D7893[<sc>クリック – オンラインで編集</sc>]"
+      - "&#7D7893[<sc>右クリック – バージョン</sc>]"
+      - "&#7D7893[<sc>shift + クリック – 別のメニューの絵</sc>]"
+  source:
+    name: "{color}{menu}"
+    lore:
+      - "&#9A95B0<sc>行数</sc> &#F4F1FF{rows}"
+      - ""
+      - "&#7D7893[<sc>クリック – この絵を使う</sc>]"
+  version:
+    name: "{color}{when}"
+    lore:
+      - "&#9A95B0<sc>絵</sc> {state}"
+      - "&#7D7893{name}"
+      - ""
+      - "&#7D7893[<sc>クリック – 元に戻す</sc>]"
+  state-drawn: "&#5EE08E絵あり"
+  state-plain: "&#9A95B0なし"
+  state-newer: "&#FFB86B新しいFlareCoreが必要"
+  copy-none:
+    name: "{color}コピーできる絵がありません"
+    lore:
+      - "&#CFCADFまだ絵のある他のメニューはありません。"
+  versions-none:
+    name: "{color}古いバージョンなし"
+    lore:
+      - "&#CFCADFエディターでメニューが変わるたびに"
+      - "&#CFCADFコピーが保存されます。"
+
+adminlog:
+  title: "<sc>管理ログ</sc>"
+  entry:
+    name: "{color}{admin} &#7D7893· &#F4F1FF{action}"
+    lore:
+      - "&#9A95B0<sc>プレイヤー</sc> &#F4F1FF{target}"
+      - "&#9A95B0<sc>数</sc> &#F4F1FF{amount}"
+      - "&#9A95B0<sc>詳細</sc> &#CFCADF{detail}"
+      - "&#9A95B0<sc>日時</sc> &#F4F1FF{time}"
+      - "&#9A95B0<sc>サーバー</sc> &#F4F1FF{server}"
+      - ""
+      - "&#7D7893[<sc>クリック – この管理者のみ</sc>]"
+  empty:
+    name: "{color}まだありません"
+    lore:
+      - "&#CFCADF管理者の操作がここに表示されます:"
+      - "&#CFCADF付与・没収したトークン、コード、設定。"
+  filter:
+    name: "{color}フィルター"
+    lore:
+      - "&#9A95B0<sc>表示</sc> &#F4F1FF{filter}"
+      - "&#9A95B0<sc>管理者</sc> &#F4F1FF{admin}"
+      - "&#9A95B0<sc>件</sc> &#F4F1FF{count}"
+      - ""
+      - "&#7D7893[<sc>クリック – 次のフィルター</sc>]"
+      - "&#7D7893[<sc>右クリック – 全管理者</sc>]"
+  filters:
+    all: "すべて"
+    tokens: "トークン"
+    settings: "設定とエディター"
+    codes: "コード"
+  everyone: "全員"
+  act:
+    give: "トークンを付与"
+    remove: "トークンを没収"
+    set: "残高を設定"
+    give-all: "全員にトークンを付与"
+    remove-all: "全員からトークンを没収"
+    undo: "履歴を取り消し"
+    code-create: "コードを作成"
+    code-delete: "コードを削除"
+    import: "残高をインポート"
+    migrate: "保存先を移動"
+    web-apply: "エディターの変更を適用"
+    web-undo: "エディターの変更を取り消し"
+    setting: "設定を変更"
+
+help:
+  players: "プレイヤー向け"
+  admins: "スタッフ向け"
+  placeholders: "プレースホルダー"
+  click: "クリック – チャットに表示してコピー"
+  chat-title: "コマンドとプレースホルダー"
+  hover-write: "クリックで入力"
+  hover-copy: "クリックでコピー"
+  args:
+    player: "プレイヤー"
+    amount: "金額"
+    tickets: "枚数"
+    levels: "レベル"
+    shop: "ショップ"
+    multiplier: "倍率"
+    time: "時間"
+    name: "名前"
+  d:
+    pay: "プレイヤーにトークンを送る"
+    paytoggle: "支払いを受け取る／拒否する"
+    withdraw:
+    - "トークンを小切手に。右クリック"
+    - "で換金"
+    request:
+    - "プレイヤーにトークンを請求、"
+    - "相手はワンクリックで支払い"
+    exchange-buy: "お金をトークンに"
+    exchange-sell: "トークンをお金に"
+    exchange-levels: "トークンをレベルに"
+    sign:
+    - "看板の1行目にヘッダー、2行目に"
+    - "ショップ名：右クリックで開く"
+    shop: "ショップを開く"
+    daily: "毎日の報酬を受け取る"
+    playtime:
+    - "数分プレイするごとにトークン、"
+    - "AFK中はなし"
+    vote: "投票リンク、投票ごとにトークン"
+    booster-see: "有効なブースターを見る"
+    booster-give:
+    - "プレイヤーか全員（*）に"
+    - "ブースターを開始"
+    season: "今のシーズンと勝者"
+    bounty-place:
+    - "プレイヤーの首にトークンをかける："
+    - "倒した人がもらう"
+    bounty-list: "高額な懸賞金"
+    bounty-show: "1人の懸賞金"
+    lottery-open: "賞金と自分のチケット"
+    lottery-buy: "チケットを買う"
+    top: "一番のお金持ち"
+    history: "受け取った／使ったトークン"
+    lb-create: "ここに浮かぶランキング"
+  p:
+    daily_streak: "連続日数"
+    daily_ready: "受け取れる／受け取り済み"
+    daily_time: "次の報酬までの時間"
+    playtime_next: "次のトークンまでの分数"
+    booster: "プレイヤーの倍率"
+    booster_time: "ブースターの残り時間"
+    booster_global: "全員の倍率"
+    booster_global_time: "全員の残り時間"
+    bounty_tag:
+    - "TABや名前用：☠ 1.2k、"
+    - "懸賞金がなければ空"
+    bounty: "プレイヤーの懸賞金"
+    bounty_formatted: "同じ、短く（1.2k）"
+    bounties: "懸賞金のあるプレイヤー数"
+    bounty_top_1_name: "最高の懸賞金：名前（1, 2, 3...）"
+    bounty_top_1_amount: "最高の懸賞金：トークン"
+    position: "ランキングの順位"
+    top_1_name: "一番のお金持ち（1, 2, 3...）"
+    top_1_tokens: "その人のトークン"
+    top_weekly_1_name:
+    - "週の1位（daily、"
+    - "monthlyも可）"
+    tokens: "残高"
+    tokens_formatted: "残高・短く（1.2k）"
+    tokens_commas: "区切り付きの残高"
+
+# Settings > Players > Manage a player
+players:
+  title: "<sc>プレイヤー</sc> &#8C8C8C{player}"
+  online: "&#5EE08Eオンライン &#7D7893· {server}"
+  offline: "&#9A95B0オフライン"
+  booster-hint: "倍率と時間、例: 2 1h"
+  head:
+    name: "{color}{player}"
+    lore:
+    - "&#9A95B0<sc>トークン</sc> &#F4F1FF{tokens}"
+    - "&#9A95B0<sc>状態</sc> {state}"
+    - "&#9A95B0<sc>履歴</sc> &#F4F1FF{history}"
+    - "&#9A95B0<sc>デイリー連続</sc> &#F4F1FF{streak}"
+    - "&#9A95B0<sc>懸賞金</sc> &#F4F1FF{bounty}"
+    - "&#9A95B0<sc>ブースター</sc> &#F4F1FF{booster}"
+  give:
+    name: "{color}トークンを渡す"
+    lore:
+    - "&#CFCADF{player} にトークンを追加します。"
+    - ""
+    - "&#7D7893[<sc>クリック – 数を書く</sc>]"
+  take:
+    name: "{color}トークンを取る"
+    lore:
+    - "&#CFCADF{player} からトークンを取ります。"
+    - ""
+    - "&#7D7893[<sc>クリック – 数を書く</sc>]"
+  set:
+    name: "{color}残高を設定"
+    lore:
+    - "&#CFCADF残高を書いた数に"
+    - "&#CFCADFちょうど合わせます。"
+    - ""
+    - "&#9A95B0<sc>現在</sc> &#F4F1FF{tokens}"
+    - "&#7D7893[<sc>クリック – 数を書く</sc>]"
+  history:
+    name: "{color}履歴"
+    lore:
+    - "&#CFCADFもらった・使ったすべてのトークン。"
+    - ""
+    - "&#9A95B0<sc>件数</sc> &#F4F1FF{history}"
+    - "&#7D7893[<sc>クリック – 開く</sc>]"
+  booster:
+    name: "{color}個人ブースター"
+    lore:
+    - "&#CFCADF{player} だけトークンが増えます。"
+    - ""
+    - "&#9A95B0<sc>現在</sc> &#F4F1FF{booster}"
+    - "&#7D7893[<sc>クリック – 渡す</sc>] [<sc>右クリック – 止める</sc>]"
+  bounty:
+    name: "{color}懸賞金"
+    lore:
+    - "&#CFCADF{player} の懸賞金を外します:"
+    - "&#CFCADFトークンはかけた人に戻ります。"
+    - ""
+    - "&#9A95B0<sc>かかっている額</sc> &#F4F1FF{bounty}"
+    - "&#7D7893[<sc>クリック – 外す</sc>]"
+  daily:
+    name: "{color}デイリー連続"
+    lore:
+    - "&#CFCADF連続日数が1日目に戻り、"
+    - "&#CFCADF今日の報酬をもう一度受け取れます。"
+    - ""
+    - "&#9A95B0<sc>現在</sc> &#F4F1FF{streak}"
+    - "&#7D7893[<sc>クリック – リセット</sc>]"
+  limits:
+    name: "{color}購入上限"
+    lore:
+    - "&#CFCADF{player} はプレイヤーごとの上限が"
+    - "&#CFCADFある商品をまた買えます。"
+    - ""
+    - "&#7D7893[<sc>クリック – リセット</sc>]"
+  quests:
+    name: "{color}ミッション"
+    lore:
+    - "&#CFCADF{player} のすべてのミッションが"
+    - "&#CFCADF0からになります。"
+    - ""
+    - "&#7D7893[<sc>クリック – リセット</sc>]"
+  refresh:
+    name: "{color}更新"
+    lore:
+    - "&#CFCADFデータを読み直します。"
+    - ""
+    - "&#7D7893[<sc>クリック – 更新</sc>]"
+  bounty-confirm:
+    title: "<sc>よろしいですか？</sc>"
+    confirm:
+      name: "<gradient:#FF6B6B:#FF8A65><bold>確定</bold></gradient>"
+      lore:
+      - "&#CFCADF{player} の懸賞金が消え、"
+      - "&#CFCADFトークンが返されます。"
+      - ""
+      - "&#7D7893[<sc>クリック – 確定</sc>]"
+    cancel:
+      name: "<gradient:#3DDC97:#7EE787><bold>キャンセル</bold></gradient>"
+      lore:
+      - "&#CFCADF何も変わりません。"
+      - ""
+      - "&#7D7893[<sc>クリック – 戻る</sc>]"
+  daily-confirm:
+    title: "<sc>よろしいですか？</sc>"
+    confirm:
+      name: "<gradient:#FF6B6B:#FF8A65><bold>確定</bold></gradient>"
+      lore:
+      - "&#CFCADF{player} のデイリー連続が"
+      - "&#CFCADF1日目に戻ります。"
+      - ""
+      - "&#7D7893[<sc>クリック – 確定</sc>]"
+    cancel:
+      name: "<gradient:#3DDC97:#7EE787><bold>キャンセル</bold></gradient>"
+      lore:
+      - "&#CFCADF何も変わりません。"
+      - ""
+      - "&#7D7893[<sc>クリック – 戻る</sc>]"
+  limits-confirm:
+    title: "<sc>よろしいですか？</sc>"
+    confirm:
+      name: "<gradient:#FF6B6B:#FF8A65><bold>確定</bold></gradient>"
+      lore:
+      - "&#CFCADF{player} の購入上限が"
+      - "&#CFCADFリセットされます。"
+      - ""
+      - "&#7D7893[<sc>クリック – 確定</sc>]"
+    cancel:
+      name: "<gradient:#3DDC97:#7EE787><bold>キャンセル</bold></gradient>"
+      lore:
+      - "&#CFCADF何も変わりません。"
+      - ""
+      - "&#7D7893[<sc>クリック – 戻る</sc>]"
+  quests-confirm:
+    title: "<sc>よろしいですか？</sc>"
+    confirm:
+      name: "<gradient:#FF6B6B:#FF8A65><bold>確定</bold></gradient>"
+      lore:
+      - "&#CFCADF{player} のミッションが"
+      - "&#CFCADF0からになります。"
+      - ""
+      - "&#7D7893[<sc>クリック – 確定</sc>]"
+    cancel:
+      name: "<gradient:#3DDC97:#7EE787><bold>キャンセル</bold></gradient>"
+      lore:
+      - "&#CFCADF何も変わりません。"
+      - ""
+      - "&#7D7893[<sc>クリック – 戻る</sc>]"
+  pick:
+    name: "プレイヤーを管理"
+    info:
+    - "オンラインのプレイヤーをクリックするか、"
+    - "参加したことのある人を検索します。"
+    player:
+      name: "{color}{player}"
+      lore:
+      - "&#9A95B0<sc>トークン</sc> &#F4F1FF{tokens}"
+      - ""
+      - "&#7D7893[<sc>クリック – 開く</sc>]"
+    nobody:
+      name: "{color}オンラインの人はいません"
+      lore:
+      - "&#CFCADF名前でプレイヤーを検索します。"
+    search:
+      name: "{color}プレイヤーを検索"
+      lore:
+      - "&#CFCADF参加したことのある人なら誰でも。"
+      - ""
+      - "&#7D7893[<sc>クリック – 名前を書く</sc>]"

@@ -1,5 +1,5 @@
-#  Flare Tokens · drops.yml · tokens for killing mobs
-#  After editing: /tokens reload
+#  Flare Tokens · drops.yml · tokens for killing mobs, mining, farming and fishing
+#  After editing: /tokens reload (or change everything in game: /tokens settings > Rewards > Tokens from mobs)
 #
 #  Only kills made by a player count (also with bows, tridents...).
 #
@@ -10,11 +10,17 @@
 #             from lang/en.yml > drops.received. Same actions as the shops ([MESSAGE], [TITLE], [SOUND]...)
 #    give     false = don't give the tokens automatically (only run the actions)
 #  Add a "DEFAULT:" entry to give tokens for every mob that is not in the list.
+#
+#  blocks / farming / fishing (further down) work the same way, each with its own "enabled".
+#  Players in creative mode and the disabled-worlds get nothing. Multipliers and boosters count everywhere.
 
 enabled: false
 
-# Mobs from spawners give nothing
+# Mobs from spawners give nothing (also after a restart on 1.14+)
 ignore-spawner-mobs: true
+# Which mobs count as "from a spawner": how they were spawned. Add BREEDING, BUILD_IRONGOLEM, VILLAGE_DEFENSE,
+# RAID... to stop those farms too (names: SpawnReason of your Minecraft version)
+ignored-spawn-reasons: ["SPAWNER", "SPAWNER_EGG", "DISPENSE_EGG", "TRIAL_SPAWNER"]
 # Worlds where mobs give nothing
 disabled-worlds:
   - "world_example"
@@ -46,3 +52,85 @@ entity:
     amount: "100-200"
     actions:
       - "[BROADCAST] {prefix}&f{player} &7killed a wither and got &#b57bff{amount} &7tokens!"
+
+# Tokens for mining. Blocks placed by players never give tokens (they stay marked after a restart on 1.16.3+).
+# Names of this Minecraft version: the ones that do not exist are skipped.
+blocks:
+  enabled: false
+  # Breaking with silk touch gives nothing (the ore could be placed and mined again)
+  ignore-silk-touch: true
+  list:
+    COAL_ORE:
+      chance: 10
+      amount: "1"
+    IRON_ORE:
+      chance: 20
+      amount: "1"
+    GOLD_ORE:
+      chance: 30
+      amount: "1-2"
+    REDSTONE_ORE:
+      chance: 15
+      amount: "1"
+    LAPIS_ORE:
+      chance: 25
+      amount: "1-2"
+    DIAMOND_ORE:
+      chance: 100
+      amount: "3-5"
+    EMERALD_ORE:
+      chance: 100
+      amount: "5-8"
+    DEEPSLATE_IRON_ORE:
+      chance: 20
+      amount: "1"
+    DEEPSLATE_GOLD_ORE:
+      chance: 30
+      amount: "1-2"
+    DEEPSLATE_DIAMOND_ORE:
+      chance: 100
+      amount: "3-5"
+    ANCIENT_DEBRIS:
+      chance: 100
+      amount: "10-15"
+      actions:
+        - "[ACTIONBAR] &#b57bff+{amount} tokens &7from ancient debris"
+
+# Tokens for harvesting crops: only when fully grown. Old names (1.8-1.12): CROPS, CARROT, POTATO, NETHER_WARTS.
+# Crops without growth (MELON, PUMPKIN...) can be added too: they give tokens only when a player did not place them.
+farming:
+  enabled: false
+  list:
+    WHEAT:
+      chance: 10
+      amount: "1"
+    CARROTS:
+      chance: 10
+      amount: "1"
+    POTATOES:
+      chance: 10
+      amount: "1"
+    BEETROOTS:
+      chance: 10
+      amount: "1"
+    NETHER_WART:
+      chance: 15
+      amount: "1"
+    CROPS:
+      chance: 10
+      amount: "1"
+    CARROT:
+      chance: 10
+      amount: "1"
+    POTATO:
+      chance: 10
+      amount: "1"
+    NETHER_WARTS:
+      chance: 15
+      amount: "1"
+
+# Tokens for every fish (or item) caught with a fishing rod
+fishing:
+  enabled: false
+  chance: 30
+  amount: "1-3"

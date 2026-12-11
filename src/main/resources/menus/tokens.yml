@@ -1,5 +1,5 @@
 #  Flare Tokens · menu 'tokens' (/tokens menu)
-#  In-game: /tokens editor tokens   (drag & drop · close = save)
+#  In-game: /tokens editor tokens   (the tools sit in your inventory · close = save)
 #
 #  enabled         false = menu off for everyone
 #  rows            size of the menu: 1-6 rows (9-54 slots)
@@ -16,77 +16,111 @@
 #  Tip       always write texts between "quotes"
 
 enabled: true
-title: "<gradient:#8e2de2:#c471f5><bold>TOKENS</bold></gradient>"
-rows: 3
+title: "<sc>flaretokens</sc>"
+rows: 4
 open-commands: []
 open-permission: ""
 elements:
   balance:
-    slots: "10"
-    admin-only: false
-    material: "head:{player}"
-    name: "&f{player}"
-    lore:
-      - "&7Balance: &#b57bff{tokens_commas} tokens"
-      - ""
-      - "&7Spend them in the shop!"
-    update: true
-  shop:
-    slots: "12"
-    admin-only: false
-    material: "EMERALD"
-    name: "&#b57bffShop"
-    lore:
-      - "&7Ranks, items and more"
-      - ""
-      - "&#b57bffClick to open"
-  top:
-    slots: "14"
-    admin-only: false
-    material: "KNOWLEDGE_BOOK"
-    name: "&#b57bffTop players"
-    lore:
-      - "&7Who has the most tokens"
-      - ""
-      - "&#b57bffClick to open"
-  history:
-    slots: "16"
-    admin-only: false
-    material: "WRITABLE_BOOK"
-    name: "&#b57bffHistory"
-    lore:
-      - "&7Every token you got and spent"
-      - ""
-      - "&#b57bffClick to open"
-  daily:
     slots: "4"
     admin-only: false
-    # only when daily rewards are on (config.yml daily.enabled)
+    material: "head:{player}"
+    name: "<gradient:#B388FF:#E07BFF><bold>YOUR WALLET</bold></gradient>"
+    lore:
+      - "&#7D7893{player}"
+      - ""
+      - "&#B388FF✦ &#9A95B0<sc>balance</sc>: &#B388FF&l{tokens_commas} &r&#F4F1FFtokens"
+      - "&#B388FF⚡ &#9A95B0<sc>streak</sc>: &#F4F1FF{daily_streak}"
+      - "&#B388FF⌛ &#9A95B0<sc>daily reward</sc>: &#F4F1FF{daily_status}"
+    update: true
+  shop:
+    slots: "19"
+    admin-only: false
+    material: "EMERALD"
+    name: "<gradient:#3DDC97:#7EE787><bold>TOKEN SHOP</bold></gradient>"
+    lore:
+      - "&#7D7893<sc>shop</sc>"
+      - ""
+      - "&#3DDC97✦ &#7D7893│ &#CFCADFTurn your tokens into ranks,"
+      - "      &#CFCADFperks and items."
+      - ""
+      - "&#3DDC97✦ &#9A95B0<sc>you have</sc>: &#3DDC97&l{tokens_commas} &r&#F4F1FFtokens"
+      - ""
+      - "&#7D7893[<sc>click</sc> – <sc>open shop</sc>]"
+  daily:
+    slots: "21"
+    admin-only: false
+    material: "CLOCK"
+    name: "<gradient:#FFC145:#FFD966><bold>DAILY REWARD</bold></gradient>"
+    lore:
+      - "&#7D7893<sc>reward</sc>"
+      - ""
+      - "&#FFC145⌛ &#7D7893│ &#CFCADFClaim once a day and keep"
+      - "      &#CFCADFyour streak alive."
+      - ""
+      - "&#FFC145⚡ &#9A95B0<sc>streak</sc>: &#F4F1FF{daily_streak}"
+      - "&#FFC145⌛ &#9A95B0<sc>status</sc>: &#FFC145&l{daily_status}"
+      - ""
+      - "&#7D7893[<sc>click</sc> – <sc>claim</sc>]"
+    priority: 0
     show-if:
       - "[enabled] daily"
-    material: "CLOCK"
-    name: "&#b57bffDaily reward"
-    lore:
-      - "&7Days in a row: &f{daily_streak}"
-      - "&7{daily_status}"
-      - ""
-      - "&#b57bffClick to claim"
     update: true
     actions:
       - "[player] tokens daily"
       - "[delay] 10"
       - "[refresh]"
+  top:
+    slots: "23"
+    admin-only: false
+    material: "BEACON"
+    name: "<gradient:#5BC8FF:#8FE3FF><bold>TOP PLAYERS</bold></gradient>"
+    lore:
+      - "&#7D7893<sc>leaderboard</sc>"
+      - ""
+      - "&#5BC8FF★ &#7D7893│ &#CFCADFSee who holds the most"
+      - "      &#CFCADFtokens on the server."
+      - ""
+      - "&#7D7893[<sc>click</sc> – <sc>view ranking</sc>]"
+  history:
+    slots: "25"
+    admin-only: false
+    material: "WRITABLE_BOOK"
+    name: "<gradient:#B388FF:#E07BFF><bold>HISTORY</bold></gradient>"
+    lore:
+      - "&#7D7893<sc>ledger</sc>"
+      - ""
+      - "&#B388FF♦ &#7D7893│ &#CFCADFYour latest earnings and"
+      - "      &#CFCADFspending, newest first."
+      - ""
+      - "&#7D7893[<sc>click</sc> – <sc>open history</sc>]"
+  quests:
+    slots: "29"
+    admin-only: false
+    material: "WRITTEN_BOOK"
+    name: "<gradient:#FFC145:#FF8A65><bold>MISSIONS</bold></gradient>"
+    lore:
+      - "&#7D7893<sc>missions</sc>"
+      - ""
+      - "&#FFC145★ &#7D7893│ &#CFCADFDo tasks, earn tokens."
+      - "      &#CFCADFNew ones every day."
+      - ""
+      - "&#7D7893[<sc>click</sc> – <sc>open missions</sc>]"
+    show-if:
+      - "[enabled] quests"
   close:
-    slots: "22"
+    slots: "31"
     admin-only: false
     material: "BARRIER"
-    name: "&cClose"
-    lore: []
+    name: "<gradient:#FF6B8B:#FF8A65><bold>CLOSE</bold></gradient>"
+    lore:
+      - "&#7D7893[<sc>click</sc> – <sc>close menu</sc>]"
 decorations:
-  - slots: "0-9,17-21,23-26"
-    material: "PURPLE_STAINED_GLASS_PANE"
+  - slots: "9-17"
+    material: "GRAY_STAINED_GLASS_PANE"
     name: " "
     lore: []
     glow: false
     admin-only: false
     actions: []
+

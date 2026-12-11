@@ -1,0 +1,123 @@
+#  Flare Tokens · menu 'quests' (/tokens quests)
+#  The missions themselves (what they ask, rewards, cycles) are in quests.yml
+#  In-game: /tokens editor quests   (the tools sit in your inventory · close = save)
+#
+#  enabled         false = menu off for everyone
+#  rows            size of the menu: 1-6 rows (9-54 slots)
+#  open-commands   [missions] → /missions opens it   ·   open-permission: "" = everyone
+#  slots           "4"  "19-25"  "0-8,45-53"   (row 1 = 0-8, row 2 = 9-17 ...)
+#  entries         one slot per mission. The icon, the name and the description come from quests.yml;
+#                  "lore" here is the template. A line with only {description} is replaced by the
+#                  description of the mission. A line with {tokens} is hidden for missions without tokens.
+#  Placeholders    {quest} {progress} {amount} {percent} {bar} {state} {tokens} {cycle} {time} {type} {id}
+#  claim-all       collects every finished mission that waits for a click
+#
+#  ── Format ──────────────────────────────────────────────
+#  Colors    &a &c &e &f &7 ...   &l bold  &o italic  &n underline
+#  Hex       "&#b57bffText"   Gradient "<gradient:#8e2de2:#c471f5>Text</gradient>"   Rainbow "<rainbow>Text</rainbow>"
+#  Tip       always write texts between "quotes"
+
+enabled: true
+title: "<sc>missions</sc>"
+rows: 5
+open-commands: []
+open-permission: ""
+elements:
+  entries:
+    slots: "10-16,19-25"
+    admin-only: false
+    material: "PAPER"
+    name: "&#F4F1FF&l{quest}"
+    lore:
+      - "&#7D7893<sc>{cycle}</sc>"
+      - ""
+      - "{description}"
+      - ""
+      - "&#B388FF✦ &#9A95B0<sc>progress</sc>: &#F4F1FF{progress}&#7D7893/&#F4F1FF{amount} &#7D7893({percent}%)"
+      - "      {bar}"
+      - "&#FFC145★ &#9A95B0<sc>reward</sc>: &#FFC145&l{tokens} &r&#F4F1FFtokens"
+      - "&#5BC8FF⌛ &#9A95B0<sc>time left</sc>: &#F4F1FF{time}"
+      - ""
+      - "{state}"
+    update: true
+  claim-all:
+    slots: "40"
+    admin-only: false
+    material: "CHEST_MINECART"
+    name: "<gradient:#3DDC97:#7EE787><bold>COLLECT ALL</bold></gradient>"
+    lore:
+      - "&#7D7893<sc>rewards</sc>"
+      - ""
+      - "&#3DDC97✦ &#7D7893│ &#CFCADFCollect every finished"
+      - "      &#CFCADFmission at once."
+      - ""
+      - "&#7D7893[<sc>click</sc> – <sc>collect</sc>]"
+    actions:
+      - "[claimall]"
+  back:
+    slots: "36"
+    admin-only: false
+    material: "DARK_OAK_DOOR"
+    name: "&#F4F1FF&lBACK"
+    lore:
+      - "&#7D7893[<sc>click</sc> – <sc>go back</sc>]"
+  home:
+    slots: "43"
+    admin-only: false
+    material: "NETHER_STAR"
+    name: "<gradient:#B388FF:#E07BFF><bold>MAIN MENU</bold></gradient>"
+    lore:
+      - "&#7D7893<sc>tokens</sc>"
+      - ""
+      - "&#B388FF✦ &#7D7893│ &#CFCADFYour wallet and"
+      - "      &#CFCADFdaily reward."
+      - ""
+      - "&#7D7893[<sc>click</sc> – <sc>open menu</sc>]"
+    actions:
+      - "[open] tokens"
+  close:
+    slots: "44"
+    admin-only: false
+    material: "BARRIER"
+    name: "<gradient:#FF6B8B:#FF8A65><bold>CLOSE</bold></gradient>"
+    lore:
+      - "&#7D7893[<sc>click</sc> – <sc>close menu</sc>]"
+decorations:
+  - slots: "0-8"
+    material: "GRAY_STAINED_GLASS_PANE"
+    name: " "
+    lore: []
+    glow: false
+    admin-only: false
+    actions: []
+  - slots: "27-35"
+    material: "GRAY_STAINED_GLASS_PANE"
+    name: " "
+    lore: []
+    glow: false
+    admin-only: false
+    actions: []
+
+# ── Texts of this menu ──
+texts:
+  state:
+    progress: "&#7D7893[<sc>in progress</sc>]"
+    ready: "&#3DDC97[<sc>click</sc> – <sc>collect reward</sc>]"
+    done: "&#3DDC97<sc>finished</sc> ✔"
+    claimed: "&#7D7893<sc>collected</sc> ✔"
+  bar:
+    full: "&#B388FF▌"
+    empty: "&#3A3650▌"
+  cycles:
+    daily: "daily mission"
+    weekly: "weekly mission"
+    monthly: "monthly mission"
+    season: "season mission"
+    once: "one-time mission"
+    never: "no limit"
+  empty:
+    material: "head:MHF_Question"
+    name: "&#F4F1FF&l<sc>no missions</sc>"
+    lore:
+      - "&#CFCADFThere are no missions on"
+      - "&#CFCADFright now. Come back later!"

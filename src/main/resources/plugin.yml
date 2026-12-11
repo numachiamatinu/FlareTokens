@@ -4,12 +4,13 @@ main: dev.tmdevelopment.flaretokens.FlareTokens
 api-version: '1.13'
 author: TMDevelopment
 description: Tokens currency with shops, cheques, mob drops and PlaceholderAPI support.
-softdepend: [PlaceholderAPI, Vault, LuckPerms, ItemsAdder, ExecutableItems]
+softdepend: [FlareCore, PlaceholderAPI, Vault, LuckPerms, ItemsAdder, ExecutableItems, Votifier, NuVotifier]
+folia-supported: true
 
 commands:
   flaretokens:
     description: FlareTokens main command
-    aliases: [tokens, token, ftokens, ftoken, ft, tmtokens, coins]
+    aliases: [tokens]
     usage: /tokens help
 
 permissions:
@@ -22,11 +23,18 @@ permissions:
       flaretokens.command.pay: true
       flaretokens.command.paytoggle: true
       flaretokens.command.daily: true
+      flaretokens.signs.use: true
       flaretokens.command.exchange: true
       flaretokens.command.withdraw: true
+      flaretokens.command.redeem: true
+      flaretokens.command.request: true
+      flaretokens.command.bounty: true
+      flaretokens.command.lottery: true
       flaretokens.command.menu: true
       flaretokens.command.shop: true
       flaretokens.command.top: true
+      flaretokens.command.season: true
+      flaretokens.command.quests: true
       flaretokens.command.history: true
       flaretokens.redeem: true
   flaretokens.admin:
@@ -47,6 +55,14 @@ permissions:
       flaretokens.command.settings: true
       flaretokens.command.editor: true
       flaretokens.command.booster: true
+      flaretokens.admin.signs: true
+      flaretokens.admin.web: true
+      flaretokens.command.import: true
+      flaretokens.command.seasonadmin: true
+      flaretokens.command.code: true
+      flaretokens.command.undo: true
+      flaretokens.command.visuals: true
+      flaretokens.command.lottery.draw: true
       flaretokens.bypass.cooldown: true
   flaretokens.command.help:
     description: /tokens help
@@ -60,6 +76,18 @@ permissions:
   flaretokens.command.paytoggle:
     description: "/tokens paytoggle: accept or refuse payments (when pay.allow-toggle is on)"
     default: true
+  flaretokens.command.import:
+    description: "/tokens import: balances from another tokens plugin"
+    default: op
+  flaretokens.admin.web:
+    description: /tokens web, edit the menus and shops in the web editor (editor.tmstudio.dev)
+    default: op
+  flaretokens.admin.signs:
+    description: Create shop signs ([Tokens] + shop name)
+    default: op
+  flaretokens.signs.use:
+    description: Open shops with a shop sign
+    default: true
   flaretokens.command.daily:
     description: "/tokens daily: daily reward (when daily.enabled is on)"
     default: true
@@ -72,9 +100,45 @@ permissions:
   flaretokens.command.withdraw:
     description: "/tokens withdraw: turn tokens into a cheque"
     default: true
+  flaretokens.command.redeem:
+    description: "/tokens redeem <code>: tokens from a code"
+    default: true
+  flaretokens.command.request:
+    description: "/tokens request <player> <amount>: ask a player for tokens"
+    default: true
+  flaretokens.command.bounty:
+    description: "/tokens bounty <player> <amount>: a bounty on a player (when bounty.enabled is on)"
+    default: true
+  flaretokens.bounty.exempt:
+    description: "Nobody can put a bounty on this player"
+    default: false
+  flaretokens.command.lottery:
+    description: "/tokens lottery: tickets of the lottery (when lottery.enabled is on)"
+    default: true
+  flaretokens.command.code:
+    description: "/tokens code create|delete|list: redeem codes"
+    default: op
+  flaretokens.command.undo:
+    description: Undo lines of the history of a player (history menu, shift + right click)
+    default: op
+  flaretokens.command.visuals:
+    description: "/tokens leaderboard | podium | toast | pack: floating leaderboards, podiums, toasts and the resource pack files"
+    default: op
+  flaretokens.command.lottery.draw:
+    description: "/tokens lottery draw: draw the lottery now"
+    default: op
   flaretokens.command.shop:
     description: "/tokens shop: open the shops"
     default: true
+  flaretokens.command.season:
+    description: "/tokens season: the season now, its winners"
+    default: true
+  flaretokens.command.quests:
+    description: "/tokens quests: daily, weekly and season missions"
+    default: true
+  flaretokens.command.seasonadmin:
+    description: "/tokens season end: ends the season now"
+    default: op
   flaretokens.command.top:
     description: "/tokens top: richest players"
     default: true
@@ -127,8 +191,20 @@ permissions:
     description: "/tokens editor: edit menus and shops in game"
     default: op
   flaretokens.bypass.cooldown:
-    description: No wait between two clicks in the shops
+    description: No wait between two /tokens pay (pay.cooldown-seconds)
     default: op
   flaretokens.bypass.tax:
     description: No tax on /tokens pay
+    default: false
+  flaretokens.bypass.max-balance:
+    description: No maximum balance (economy.max-balance)
+    default: false
+  flaretokens.bypass.earn-limit:
+    description: No daily limit of earned tokens (economy.daily-earn-limit)
+    default: false
+  flaretokens.bypass.pay-limit:
+    description: No daily limit of sent tokens (economy.daily-pay-limit)
+    default: false
+  flaretokens.bypass.wealth-tax:
+    description: Never pays the wealth tax (economy.wealth-tax)
     default: false

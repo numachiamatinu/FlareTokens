@@ -2,10 +2,10 @@
 
 # FlareTokens
 
-**The coin of your server (or of your whole network): in-game store, shops made with drag and drop, cheques, mob drops and PlaceholderAPI.**
+**The coin of your server (or of your whole network): in-game store, eight ways to earn, seasons, floating leaderboards, a player economy and 16 languages.**
 
 ![Minecraft](https://img.shields.io/badge/Minecraft-1.8.8%20→%2026.x-8e2de2)
-![Platforms](https://img.shields.io/badge/Spigot%20|%20Paper%20|%20Purpur-supported-b57bff)
+![Platforms](https://img.shields.io/badge/Spigot%20|%20Paper%20|%20Purpur%20|%20Folia-supported-b57bff)
 ![Java](https://img.shields.io/badge/Java-8%2B-orange)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
@@ -39,15 +39,26 @@
 - **`/tokens about`**: version (green = latest, red = outdated), server, update notifier, plugin hooks and every
   permission in one place, plus a message to admins when a new version is out
 - **Safe updates**: new options and messages are added to your files, your edits are never touched
+- **Ways to earn**: daily reward, play time, votes (Votifier / NuVotifier), drops (mobs, blocks, crops, fishing),
+  missions (`quests.yml`), boosters, redeem codes and daily interest
+- **Seasons**: a ranking for a time you choose, rewards per place, an archive and an optional reset
+- **Rankings** for today, yesterday, this and last week or month, this year and all time
+- **Floating leaderboards and podiums** (`visuals.yml`), toasts, tooltip styles and dialog windows, each with a fallback
+  for older servers
+- **Player economy**: requests, bounties, lottery, exchange (Vault money or XP levels), limits and a wealth tax
+- **Web editor** (`/tokens web`, editor.tmstudio.dev) and **drawn menus** with the free FlareCore plugin
+- **16 languages** (`language` in `config.yml`), your own command names and currency word
+- **Admin tools**: manage a player from Settings, admin log, undo of history lines, `/tokens import` from other
+  tokens plugins
 
 ## Compatibility
 
 | | |
 |---|---|
-| Server | Spigot, Paper, Purpur and other forks |
+| Server | Spigot, Paper, Purpur, Folia and other forks |
 | Versions | 1.8.8 → 26.x (one jar for all) |
 | Java | 8 or newer (the plugin; 26.x servers themselves need Java 25) |
-| Optional | PlaceholderAPI, Vault + an economy plugin (for `[buy(money)]`), LuckPerms (ranks in the top), ItemsAdder, ExecutableItems |
+| Optional | PlaceholderAPI, Vault + an economy plugin (for `[buy(money)]`), LuckPerms (ranks in the top), Votifier / NuVotifier, ItemsAdder, ExecutableItems, FlareCore (drawn menus) |
 
 ## Installation
 
@@ -88,8 +99,23 @@ Messages moved to `lang/en.yml`: if you edited the old `locale/en.yml`, copy you
 | `/tokens migrate <yaml\|sqlite\|mysql>` | `flaretokens.command.migrate` | copy all balances to another storage |
 | `/tokens reload` | `flaretokens.command.reload` | reload the files |
 | `/tokens about` | `flaretokens.command.version` | version, update check, server, hooks and permissions (also `/tokens version`) |
+| `/tokens daily` | `flaretokens.command.daily` | daily reward |
+| `/tokens exchange buy\|sell\|xp <amount>` | `flaretokens.command.exchange` | money or XP levels into tokens and back |
+| `/tokens quests` | `flaretokens.command.quests` | missions |
+| `/tokens season [history]` | `flaretokens.command.season` | the season now and its winners |
+| `/tokens vote` | | your vote links |
+| `/tokens redeem <code>` | `flaretokens.command.redeem` | tokens from a code |
+| `/tokens request <player> <amount>` | `flaretokens.command.request` | ask a player for tokens |
+| `/tokens bounty <player> <amount>` | `flaretokens.command.bounty` | a bounty on a player |
+| `/tokens lottery` | `flaretokens.command.lottery` | lottery tickets |
+| `/tokens booster <multiplier> <time> [player]` | `flaretokens.command.booster` | token boosters |
+| `/tokens code create\|delete\|list` | `flaretokens.command.code` | redeem codes |
+| `/tokens leaderboard \| podium \| toast \| pack` | `flaretokens.command.visuals` | floating leaderboards, podiums, toasts, resource pack |
+| `/tokens web` | `flaretokens.admin.web` | edit menus and shops on editor.tmstudio.dev |
+| `/tokens import <plugin>` | `flaretokens.command.import` | balances from another tokens plugin |
+| `/tokens menus reset confirm` | `flaretokens.command.settings` | the default menus and shops with the new look |
 
-Aliases: `/flaretokens`, `/token`, `/ftokens`, `/ftoken`, `/ft`, `/tmtokens`, `/coins`. `-s` = the player gets no message.
+Also `/flaretokens`; add your own names (like `/coins`) with `command.aliases` in `config.yml`. `-s` = the player gets no message.
 Amounts accept `1k`, `2.5m`. `<player>` can also be a UUID (web stores). `flaretokens.admin` gives every permission,
 `flaretokens.player` every player command, `flaretokens.redeem` redeems cheques.
 `player-access` in `config.yml` (or `/tokens settings`) turns player features off for everyone but admins.
@@ -178,7 +204,7 @@ plugin version, Minecraft version, server software, Java version, CPU core count
 online player count, online/offline mode and a random server id generated on your server.
 The country of the server is derived from its IP address (only the country code is kept).
 Each plugin can also send a few anonymous settings of its own
-(FlareTokens: storage type, number of shops and whether drops are on).
+(FlareTokens: storage type, number of shops and whether drops, daily reward, play time and exchange are on).
 No player names or UUIDs, no IP addresses (they are never stored), no chat, world or config data.
 Data of a server is deleted 30 days after its last report; only anonymous totals are kept.
 We use it to know which versions to support.
@@ -195,7 +221,8 @@ Turn it off with `update-check: false` in `config.yml`.
 mvn package
 ```
 
-The jar is in `target/`.
+The jar is in `target/`. The build also needs FlareCore 1.2.0 and the Paper 1.21.11 API (with Adventure 4.26.1)
+in your local Maven repository, with the coordinates written in `pom.xml`.
 
 ## Credits
 

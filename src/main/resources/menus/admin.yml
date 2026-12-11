@@ -163,12 +163,82 @@ settings:
     - "&7Players with the most tokens."
     - ""
     - "&#b57bffClick to open"
+  extras:
+    name: "&fRewards and extras"
+    lore:
+    - "&7Daily reward, playtime tokens,"
+    - "&7exchange, boosters and Discord."
+    - ""
+    - "&#b57bffClick to open"
   reload:
     name: "&aReload files"
     lore:
     - "&7Reads every file again."
     - ""
     - "&#b57bffClick to reload"
+extras:
+  title: "&8Rewards and extras"
+  webhook-set: "&aset"
+  webhook-missing: "&cmissing (config.yml discord.webhook-url)"
+  daily:
+    name: "&fDaily reward"
+    lore:
+    - "&7/tokens daily, more for every"
+    - "&7day in a row (&f{days} &7days)."
+    - ""
+    - "&7Status: {value}"
+    - "&#b57bffClick to toggle"
+  playtime:
+    name: "&fTokens for time played"
+    lore:
+    - "&f{amount} &7tokens every &f{minutes} &7minutes"
+    - "&7online (AFK players get nothing)."
+    - ""
+    - "&7Status: {value}"
+    - "&#b57bffLeft-click &7toggle  &#b57bffRight-click &7minutes"
+  exchange:
+    name: "&fExchange"
+    lore:
+    - "&7/tokens exchange: money <-> tokens."
+    - "&7Buy: &f{buy} &7· Sell: &f{sell}"
+    - ""
+    - "&7Status: {value}"
+    - "&#b57bffLeft-click &7toggle  &#b57bffRight-click &7buy price"
+  paytoggle:
+    name: "&fRefuse payments"
+    lore:
+    - "&7Players can turn off incoming"
+    - "&7payments with /tokens paytoggle."
+    - ""
+    - "&7Status: {value}"
+    - "&#b57bffClick to toggle"
+  boosters:
+    name: "&fBoosters"
+    lore:
+    - "&7Multiply drops, daily and"
+    - "&7playtime tokens for a while."
+    - "&7For everyone now: &f{active}"
+    - ""
+    - "&7Status: {value}"
+    - "&#b57bffLeft-click &7toggle  &#b57bffRight-click &7start / stop"
+  bossbar:
+    name: "&fBooster boss bar"
+    lore:
+    - "&7Shows the active booster and"
+    - "&7the time left (1.9+). Color: &f{color}"
+    - ""
+    - "&7Status: {value}"
+    - "&#b57bffClick to toggle"
+  discord:
+    name: "&fDiscord messages"
+    lore:
+    - "&7Sales, boosters and purchases"
+    - "&7from &f{min} &7tokens in Discord."
+    - "&7Webhook: {webhook}"
+    - ""
+    - "&7Status: {value}"
+    - "&#b57bffLeft-click &7toggle  &#b57bffRight-click &7purchase limit"
+
 access:
   title: "&7Player access"
   menu:

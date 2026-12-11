@@ -1,5 +1,5 @@
 #  Flare Tokens · menu 'confirm' (opens before a purchase with confirm: true)
-#  In-game: /tokens editor confirm   (drag & drop · close = save)
+#  In-game: /tokens editor confirm   (the tools sit in your inventory · close = save)
 #
 #  enabled         false = menu off for everyone
 #  rows            size of the menu: 1-6 rows (9-54 slots)
@@ -17,7 +17,7 @@
 #  Tip       always write texts between "quotes"
 
 enabled: true
-title: "<gradient:#8e2de2:#c471f5><bold>CONFIRM</bold></gradient>"
+title: "<sc>confirm purchase</sc>"
 rows: 3
 open-commands: []
 open-permission: ""
@@ -30,22 +30,23 @@ elements:
     slots: "10-12"
     admin-only: false
     material: "LIME_STAINED_GLASS_PANE"
-    name: "&a&lConfirm"
+    name: "<gradient:#3DDC97:#7EE787><bold>CONFIRM</bold></gradient>"
     lore:
-      - "&7Buy {product}"
-      - "&7for &#b57bff{price} tokens"
+      - "&#7D7893<sc>purchase</sc>"
+      - ""
+      - "&#3DDC97✦ &#9A95B0<sc>item</sc>: &#F4F1FF{product}"
+      - "&#3DDC97✦ &#9A95B0<sc>price</sc>: &#3DDC97&l{price} &r&#F4F1FFtokens"
+      - ""
+      - "&#7D7893[<sc>click</sc> – <sc>confirm</sc>]"
   cancel:
     slots: "14-16"
     admin-only: false
     material: "RED_STAINED_GLASS_PANE"
-    name: "&c&lCancel"
+    name: "<gradient:#FF6B8B:#FF8A65><bold>CANCEL</bold></gradient>"
     lore:
-      - "&7Back to the shop"
-decorations:
-  - slots: "0-9,17-26"
-    material: "PURPLE_STAINED_GLASS_PANE"
-    name: " "
-    lore: []
-    glow: false
-    admin-only: false
-    actions: []
+      - "&#FF6B8B✖ &#7D7893│ &#CFCADFNothing is charged. You"
+      - "      &#CFCADFgo back to the shop."
+      - ""
+      - "&#7D7893[<sc>click</sc> – <sc>cancel</sc>]"
+decorations: []
+

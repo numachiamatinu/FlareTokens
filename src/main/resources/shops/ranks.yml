@@ -1,5 +1,5 @@
 #  Flare Tokens · shops/ · every .yml file here is a menu (a shop, a category, a hub ...)
-#  In-game: /tokens editor <name>   (drag & drop · close = save · shift + left click on an item = product settings)
+#  In-game: /tokens editor <name>   (the tools sit in your inventory: move, copy, buttons, colours, prices · close = save)
 #  Open it: /tokens shop <name>, its open-commands, or [open] <name> from another menu ([back] goes back)
 #
 #  ── Menu ────────────────────────────────────────────────
@@ -25,6 +25,8 @@
 #  limit            times each player can buy it, limit-reset: never / daily / weekly / monthly
 #  stock            pieces for the whole server (all servers with MySQL), stock-reset like limit-reset
 #  permission       needed to buy it
+#  rotating         true = an offer of the day: only some of them are shown, in rotation > slots, and they change
+#                   by themselves (rotation: {slots: "11,13,15", reset: daily}; reset: daily / weekly / 12h ...)
 #  Texts: {price} {original_price} {sale} {limit} {bought} {left} {stock} {stock_left} {missing} {tokens}
 #  The lines added under every product (price, click to buy ...) are in "texts" at the end of the file.
 #
@@ -35,28 +37,33 @@
 #  FlareTokens 3.x shops (menu_title, size, click_commands, [buy(tokens)] ...) work as they are.
 
 enabled: true
-title: "<gradient:#8e2de2:#c471f5><bold>RANKS</bold></gradient>"
-rows: 3
+title: "<sc>ranks</sc>"
+rows: 4
 open-commands: []
 open-permission: ""
 items:
   # shown instead of the product when the player already has the rank (lower priority wins)
   vip-owned:
     slots: "11"
+    material: "EMERALD"
+    name: "<gradient:#3DDC97:#7EE787><bold>VIP</bold></gradient>"
+    lore:
+      - "&#7D7893<sc>rank</sc>"
+      - ""
+      - "&#3DDC97✔ &#3DDC97<sc>you already have it</sc>"
     priority: 0
     show-if:
       - "[has_permission] group.vip"
-    material: "EMERALD"
-    name: "&a&lVIP"
-    lore:
-      - "&7You already have it"
   vip:
     slots: "11"
-    priority: 1
     material: "EMERALD"
-    name: "&a&lVIP"
+    name: "<gradient:#3DDC97:#7EE787><bold>VIP</bold></gradient>"
     lore:
-      - "&7Colored name, /hat and /kit vip"
+      - "&#7D7893<sc>rank</sc>"
+      - ""
+      - "&#B388FF★ &#7D7893│ &#CFCADFColoured name, /hat and"
+      - "      &#CFCADF/kit vip."
+    priority: 1
     price: 1500
     confirm: true
     limit: 1
@@ -64,20 +71,25 @@ items:
       - "lp user {player} parent add vip"
   mvp-owned:
     slots: "15"
+    material: "DIAMOND"
+    name: "<gradient:#5BC8FF:#8FE3FF><bold>MVP</bold></gradient>"
+    lore:
+      - "&#7D7893<sc>rank</sc>"
+      - ""
+      - "&#3DDC97✔ &#3DDC97<sc>you already have it</sc>"
     priority: 0
     show-if:
       - "[has_permission] group.mvp"
-    material: "DIAMOND"
-    name: "&b&lMVP"
-    lore:
-      - "&7You already have it"
   mvp:
     slots: "15"
-    priority: 1
     material: "DIAMOND"
-    name: "&b&lMVP"
+    name: "<gradient:#5BC8FF:#8FE3FF><bold>MVP</bold></gradient>"
     lore:
-      - "&7Everything of VIP, /fly and /kit mvp"
+      - "&#7D7893<sc>rank</sc>"
+      - ""
+      - "&#B388FF★ &#7D7893│ &#CFCADFEverything in VIP, plus"
+      - "      &#CFCADF/fly and /kit mvp."
+    priority: 1
     price: 4000
     confirm: true
     limit: 1
@@ -85,14 +97,83 @@ items:
     commands:
       - "lp user {player} parent add mvp"
   back:
-    slots: "22"
-    material: "ARROW"
-    name: "&c← Back"
+    slots: "27"
+    material: "DARK_OAK_DOOR"
+    name: "&#F4F1FF&lBACK"
+    lore:
+      - "&#7D7893[<sc>click</sc> – <sc>go back</sc>]"
     actions:
       - "[back]"
+  top:
+    slots: "29"
+    material: "BEACON"
+    name: "<gradient:#5BC8FF:#8FE3FF><bold>TOP PLAYERS</bold></gradient>"
+    lore:
+      - "&#7D7893<sc>leaderboard</sc>"
+      - ""
+      - "&#5BC8FF★ &#7D7893│ &#CFCADFWho holds the most"
+      - "      &#CFCADFtokens."
+      - ""
+      - "&#7D7893[<sc>click</sc> – <sc>view ranking</sc>]"
+    actions:
+      - "[open] top"
+  history:
+    slots: "33"
+    material: "WRITABLE_BOOK"
+    name: "<gradient:#B388FF:#E07BFF><bold>HISTORY</bold></gradient>"
+    lore:
+      - "&#7D7893<sc>ledger</sc>"
+      - ""
+      - "&#B388FF♦ &#7D7893│ &#CFCADFYour latest earnings"
+      - "      &#CFCADFand spending."
+      - ""
+      - "&#7D7893[<sc>click</sc> – <sc>open history</sc>]"
+    actions:
+      - "[player] tokens history"
+  home:
+    slots: "34"
+    material: "NETHER_STAR"
+    name: "<gradient:#B388FF:#E07BFF><bold>MAIN MENU</bold></gradient>"
+    lore:
+      - "&#7D7893<sc>tokens</sc>"
+      - ""
+      - "&#B388FF✦ &#7D7893│ &#CFCADFYour wallet and"
+      - "      &#CFCADFdaily reward."
+      - ""
+      - "&#7D7893[<sc>click</sc> – <sc>open menu</sc>]"
+    actions:
+      - "[open] tokens"
+  balance:
+    slots: "31"
+    material: "head:{player}"
+    name: "<gradient:#B388FF:#E07BFF><bold>YOUR WALLET</bold></gradient>"
+    lore:
+      - "&#7D7893<sc>{player}</sc>"
+      - ""
+      - "&#B388FF✦ &#9A95B0<sc>balance</sc>: &#B388FF&l{tokens_commas} &r&#F4F1FFtokens"
+      - "&#B388FF⚡ &#9A95B0<sc>streak</sc>: &#F4F1FF{daily_streak}"
+      - "&#B388FF⌛ &#9A95B0<sc>daily reward</sc>: &#F4F1FF{daily_status}"
+    update: true
+  close:
+    slots: "35"
+    material: "BARRIER"
+    name: "<gradient:#FF6B8B:#FF8A65><bold>CLOSE</bold></gradient>"
+    lore:
+      - "&#7D7893[<sc>click</sc> – <sc>close menu</sc>]"
+    actions:
+      - "[close]"
+  shop:
+    slots: "28"
+    material: "EMERALD"
+    name: "<gradient:#3DDC97:#7EE787><bold>SHOP</bold></gradient>"
+    lore:
+      - "&#7D7893<sc>shop</sc>"
+      - ""
+      - "&#3DDC97✔ &#3DDC97<sc>you are here</sc>"
+    glow: true
 decorations:
-  - slots: "0-10,12-14,16-21,23-26"
-    material: "PURPLE_STAINED_GLASS_PANE"
+  - slots: "12-14"
+    material: "GRAY_STAINED_GLASS_PANE"
     name: " "
     lore: []
     glow: false
@@ -103,25 +184,32 @@ texts:
   product:
     info:
       - ""
-      - "&7Price: &#b57bff{price} tokens"
+      - "&#B388FF✦ &#9A95B0<sc>price</sc>: &#B388FF&l{price} &r&#F4F1FFtokens"
+    dynamic:
+      - "&#FFC145{trend} &#9A95B0<sc>market</sc>: &#F4F1FF{price_change}% &#7D7893· <sc>normal</sc> {base_price}"
+    dynamic-timed:
+      - "&#FFC145{trend} &#9A95B0<sc>market</sc>: &#F4F1FF{price_change}% &#7D7893· <sc>normal</sc> {base_price}"
+      - "&#5BC8FF⌛ &#9A95B0<sc>changes in</sc> &#F4F1FF{next_change}"
     sale:
-      - "&a&l-{sale}% &8(&7&m{original_price}&8) &7ends in &f{sale_ends}"
+      - "&#3DDC97⚡ &#9A95B0<sc>sale</sc>: &#3DDC97&l-{sale}% &r&#7D7893&m{original_price}&r &#7D7893· &#9A95B0<sc>ends in</sc> &#F4F1FF{sale_ends}"
+    bulk:
+      - "&#5BC8FF› &#9A95B0<sc>shift click</sc>: &#F4F1FF{bulk} &#9A95B0for &#F4F1FF{bulk_price}"
     limit:
-      - "&7Bought: &f{bought}&7/&f{limit}"
+      - "&#FFC145⌛ &#9A95B0<sc>bought</sc>: &#F4F1FF{bought}/{limit}"
     stock:
-      - "&7Left: &f{stock_left}&7/&f{stock}"
+      - "&#5BC8FF› &#9A95B0<sc>left</sc>: &#F4F1FF{stock_left}/{stock}"
     can-buy:
       - ""
-      - "&#b57bffClick to buy"
+      - "&#7D7893[<sc>click</sc> – <sc>buy</sc>]"
     not-enough:
       - ""
-      - "&cYou need &f{missing} &cmore tokens"
+      - "&#FF6B8B✖ &#FF6B8B<sc>you need</sc> &#F4F1FF{missing} &#FF6B8B<sc>more tokens</sc>"
     no-permission:
       - ""
-      - "&cYou can't buy this"
+      - "&#FF6B8B✖ &#FF6B8B<sc>you cannot buy this</sc>"
     limit-reached:
       - ""
-      - "&cYou already bought this"
+      - "&#3DDC97✔ &#3DDC97<sc>already bought</sc>"
     sold-out:
       - ""
-      - "&cSold out"
+      - "&#FF6B8B✖ &#FF6B8B<sc>sold out</sc>"

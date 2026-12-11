@@ -1,0 +1,3571 @@
+#  Flare Tokens · lang/gui/fr.yml · texts of the admin menus (/tokens settings, language, editor)
+#  They are bundled per language (lang/gui/<code>.yml) and follow "language" in config.yml.
+#  Placeholders {value} {menu} ... are filled by the plugin, keep them.
+#  <sc>text</sc> = small capitals (only a-z), &#rrggbb = colour, &l = bold.
+
+common:
+  "on": "&#3DDC97Activé"
+  "off": "&#FF6B8BDésactivé"
+  back:
+    name: "&#FF6B8B&l← Retour"
+    lore: []
+  close:
+    name: "&#FF6B8B&lFermer"
+    lore: []
+  previous:
+    name: "{color}← Page précédente"
+    lore: []
+  next:
+    name: "{color}Page suivante →"
+    lore: []
+settings:
+  players-manage:
+    name: "{color}Gérer un joueur"
+    lore:
+    - "&#CFCADFSolde, historique, booster, prime,"
+    - "&#CFCADFsérie quotidienne, limites et missions"
+    - "&#CFCADFd'un joueur."
+    - ""
+    - "&#9A95B0<sc>en ligne</sc> &#F4F1FF{online}"
+    - "&#7D7893[<sc>clic – ouvrir</sc>]"
+  title: "<sc>Reglages</sc> &#8C8C8C({page}/{pages})"
+  titles:
+    name: "{color}Titres"
+    lore:
+    - "&#CFCADFUn titre au milieu de l'écran"
+    - "&#CFCADFquand un joueur reçoit des tokens (missions,"
+    - "&#CFCADFrécompense quotidienne, votes, prix de saison)."
+    - "&#CFCADFLesquels : titles.show dans config.yml."
+    - ""
+    - "&#9A95B0<sc>etat</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>clic – activer/desactiver</sc>]"
+  seasons:
+    name: "{color}Saisons"
+    lore:
+    - "&#CFCADFLe classement repart à zéro chaque saison ;"
+    - "&#CFCADFles meilleurs joueurs reçoivent un prix."
+    - "&#CFCADFDurée et prix : seasons dans config.yml."
+    - ""
+    - "&#9A95B0<sc>etat</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>clic – activer/desactiver</sc>]"
+  quests:
+    name: "{color}Missions"
+    lore:
+    - "&#CFCADFMissions quotidiennes, hebdomadaires et de saison"
+    - "&#CFCADFqui rapportent des tokens (/tokens quests)."
+    - "&#CFCADFModifie-les dans quests.yml."
+    - ""
+    - "&#9A95B0<sc>missions</sc> &#F4F1FF{count}"
+    - "&#9A95B0<sc>etat</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>clic – activer/desactiver</sc>]"
+  sound:
+    name: "{color}{sound}"
+    lore:
+    - "&#CFCADF{info}"
+    - ""
+    - "&#9A95B0<sc>son</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>clic – changer</sc>]"
+    - "&#7D7893[<sc>clic droit – ecouter</sc>]"
+  sound-names:
+    receive: "Tokens reçus"
+    pay: "Paiement envoyé"
+    redeem: "Chèque encaissé"
+    open-shop: "Boutique ouverte"
+    buy: "Achat"
+    click: "Clic dans le menu"
+    error: "Erreur"
+  sound-info:
+    receive: "Entendu par le joueur qui reçoit des tokens."
+    pay: "Entendu par le joueur qui envoie un paiement."
+    redeem: "Joué quand un chèque est encaissé."
+    open-shop: "Joué à l'ouverture d'un menu de boutique."
+    buy: "Joué après un achat dans une boutique."
+    click: "Joué à chaque clic dans un menu."
+    error: "Joué quand quelque chose échoue, ex. pas assez de tokens."
+  language:
+    name: "{color}Langue"
+    lore:
+    - "&#CFCADFLangue des messages du chat."
+    - "&#CFCADFLes textes des menus se modifient dans menus/."
+    - ""
+    - "&#9A95B0<sc>actuel</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>clic – choisir</sc>]"
+  info-hook-on: "&#5EE08E✔ &#F4F1FF{hook}"
+  info-hook-off: "&#5F5A70✘ {hook}"
+  info-network: "&#7D7893(réseau)"
+  info-update-latest: "&#5EE08Edernière version"
+  info-update-new: "&#FFC83D{latest} disponible"
+  info-update-off: "&#7D7893vérification coupée"
+  info-update-unknown: "&#7D7893pas encore vérifié"
+  info:
+    name: "<gradient:#B388FF:#E07BFF><bold>FlareTokens</bold></gradient> &#9A95B0v{version}"
+    lore:
+    - "&#9A95B0<sc>minecraft</sc> &#F4F1FF{minecraft} &#7D7893({software})"
+    - "&#9A95B0<sc>java</sc> &#F4F1FF{java}"
+    - ""
+    - "&#9A95B0<sc>stockage</sc> &#F4F1FF{storage}"
+    - "&#9A95B0<sc>comptes</sc> &#F4F1FF{accounts}"
+    - "&#9A95B0<sc>boutiques</sc> &#F4F1FF{shops}"
+    - "&#9A95B0<sc>langue</sc> &#F4F1FF{language}"
+    - "&#9A95B0<sc>ce serveur</sc> &#F4F1FF{server}"
+    - ""
+    - "&#9A95B0<sc>plugins</sc> {hooks}"
+    - "&#9A95B0<sc>mises a jour</sc> {update}"
+    - ""
+    - "&#7D7893[<sc>clic – ouvrir le wiki</sc>]"
+  pay:
+    name: "{color}Paiements"
+    lore:
+    - "&#CFCADFLes joueurs peuvent s'envoyer des tokens"
+    - "&#CFCADFavec /tokens pay."
+    - "&#CFCADFDésactivé : la commande est bloquée."
+    - ""
+    - "&#9A95B0<sc>etat</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>clic – activer/desactiver</sc>]"
+  pay-offline:
+    name: "{color}Payer les joueurs hors ligne"
+    lore:
+    - "&#CFCADF/tokens pay fonctionne aussi sur les joueurs"
+    - "&#CFCADFqui ne sont pas en ligne."
+    - "&#CFCADFDésactivé : les deux doivent être en ligne."
+    - ""
+    - "&#9A95B0<sc>etat</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>clic – activer/desactiver</sc>]"
+  cheques:
+    name: "{color}Chèques"
+    lore:
+    - "&#CFCADFLes joueurs transforment des tokens en chèque"
+    - "&#CFCADFavec /tokens withdraw et peuvent le donner :"
+    - "&#CFCADFcelui qui l'encaisse reçoit les tokens."
+    - ""
+    - "&#9A95B0<sc>etat</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>clic – activer/desactiver</sc>]"
+  shop:
+    name: "{color}Boutiques"
+    lore:
+    - "&#CFCADFPermet aux joueurs d'ouvrir les boutiques du"
+    - "&#CFCADFdossier shops/. Les admins peuvent toujours les ouvrir."
+    - "&#CFCADFDésactivé : les boutiques sont fermées aux joueurs."
+    - ""
+    - "&#9A95B0<sc>etat</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>clic – activer/desactiver</sc>]"
+  drops:
+    name: "{color}Butins des mobs"
+    lore:
+    - "&#CFCADFLes joueurs gagnent des tokens en tuant des mobs."
+    - "&#CFCADFQuels mobs et combien : drops.yml."
+    - ""
+    - "&#9A95B0<sc>etat</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>clic – activer/desactiver</sc>]"
+  sounds:
+    name: "{color}Sons"
+    lore:
+    - "&#CFCADFJoue un son lors des clics dans les menus,"
+    - "&#CFCADFdes paiements et des achats."
+    - ""
+    - "&#9A95B0<sc>etat</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>clic – activer/desactiver</sc>]"
+  update-check:
+    name: "{color}Vérification des mises à jour"
+    lore:
+    - "&#CFCADFPrévient les admins à leur connexion"
+    - "&#CFCADFqu'une nouvelle version est disponible."
+    - ""
+    - "&#9A95B0<sc>etat</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>clic – activer/desactiver</sc>]"
+  first-join:
+    name: "{color}Tokens de première connexion"
+    lore:
+    - "&#CFCADFTokens qu'un nouveau joueur reçoit"
+    - "&#CFCADFà sa première connexion. 0 = aucun."
+    - ""
+    - "&#9A95B0<sc>actuel</sc> &#F4F1FF{value} tokens"
+    - "&#7D7893[<sc>clic – modifier</sc>]"
+  look-aliases:
+    name: "{color}Noms de commande"
+    lore:
+    - "&#CFCADFNoms supplémentaires pour la commande,"
+    - "&#CFCADFpar exemple coins ou gems."
+    - "&#CFCADFLe /tokens habituel continue de marcher."
+    - ""
+    - "&#9A95B0<sc>actuel</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>clic – changer</sc>]"
+    - "&#7D7893[<sc>clic droit – tout retirer</sc>]"
+  look-currency:
+    name: "{color}Nom de la monnaie"
+    lore:
+    - "&#CFCADFLe mot affiché pour la monnaie dans"
+    - "&#CFCADFtous les messages et menus, par exemple"
+    - "&#CFCADFCoins. Vide = le mot par défaut."
+    - ""
+    - "&#9A95B0<sc>actuel</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>clic – changer</sc>]"
+    - "&#7D7893[<sc>clic droit – par defaut</sc>]"
+  look-currency-one:
+    name: "{color}Nom au singulier"
+    lore:
+    - "&#CFCADFLe mot pour une seule unité, par"
+    - "&#CFCADFexemple Coin. Vide = le nom"
+    - "&#CFCADFsans son dernier s."
+    - ""
+    - "&#9A95B0<sc>actuel</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>clic – changer</sc>]"
+    - "&#7D7893[<sc>clic droit – automatique</sc>]"
+  look-prefix:
+    name: "{color}Préfixe du chat"
+    lore:
+    - "&#CFCADFLe début de chaque message du chat."
+    - "&#CFCADFLes codes couleur avec & et &#hex marchent."
+    - ""
+    - "&#9A95B0<sc>actuel</sc> {value}"
+    - "&#7D7893[<sc>clic – changer</sc>]"
+  look-title:
+    name: "{color}Titre du plugin"
+    lore:
+    - "&#CFCADFRemplace le nom du plugin dans"
+    - "&#CFCADFl'aide et la page À propos."
+    - "&#CFCADFVide = ne rien changer."
+    - ""
+    - "&#9A95B0<sc>actuel</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>clic – changer</sc>]"
+    - "&#7D7893[<sc>clic droit – par defaut</sc>]"
+  look-import:
+    name: "&#5BC8FFImporter les soldes"
+    lore:
+    - "&#CFCADFCopie les soldes d'un autre plugin"
+    - "&#CFCADFou d'un fichier dans celui-ci."
+    - "&#CFCADFTokenManager, PlayerPoints, CoinsEngine,"
+    - "&#CFCADFBeastTokens, TokenEnchant, Vault..."
+    - ""
+    - "&#7D7893[<sc>clic – lancer</sc>]"
+  look-migrate:
+    name: "&#5BC8FFDéplacer le stockage"
+    lore:
+    - "&#CFCADFCopie tous les soldes vers un autre type"
+    - "&#CFCADFde stockage : yaml, sqlite ou mysql."
+    - "&#CFCADFEnsuite, change le type dans config.yml."
+    - ""
+    - "&#9A95B0<sc>actuel</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>clic – lancer</sc>]"
+  look-reset:
+    name: "&#FF6B8BRéinitialiser les menus"
+    lore:
+    - "&#CFCADFRemplace les menus et boutiques par défaut"
+    - "&#CFCADFpar ceux de cette version."
+    - "&#CFCADFTes fichiers sont d'abord sauvegardés"
+    - "&#CFCADFdans un dossier de backup."
+    - ""
+    - "&#7D7893[<sc>clic – demande confirmation</sc>]"
+  look-info:
+    name: "{color}Apparence et outils"
+    lore:
+    - "&#CFCADFNoms, préfixe et titre du"
+    - "&#CFCADFplugin, et les outils que tu utilises"
+    - "&#CFCADFseulement de temps en temps."
+  requests:
+    name: "{color}Demandes de paiement"
+    lore:
+    - "&#CFCADFLes joueurs se demandent des tokens"
+    - "&#CFCADFavec /tokens request ; l'autre"
+    - "&#CFCADFpaie en un clic."
+    - ""
+    - "&#9A95B0<sc>statut</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>clic – activer/desactiver</sc>]"
+  max-balance:
+    name: "{color}Solde maximum"
+    lore:
+    - "&#CFCADFLe plus de tokens qu'un joueur peut"
+    - "&#CFCADFavoir. Les paiements et chèques qui ne"
+    - "&#CFCADFrentrent pas sont refusés."
+    - ""
+    - "&#9A95B0<sc>actuel</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>clic – modifier, 0 = off</sc>]"
+  earn-limit:
+    name: "{color}Limite de gain par jour"
+    lore:
+    - "&#CFCADFTokens qu'un joueur peut gagner par jour"
+    - "&#CFCADFavec les drops, le temps de jeu, les quêtes, les votes."
+    - "&#CFCADFLes achats et paiements ne comptent pas."
+    - ""
+    - "&#9A95B0<sc>actuel</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>clic – modifier, 0 = off</sc>]"
+  pay-limit:
+    name: "{color}Limite d'envoi par jour"
+    lore:
+    - "&#CFCADFTokens qu'un joueur peut envoyer par jour"
+    - "&#CFCADFavec /tokens pay."
+    - ""
+    - "&#9A95B0<sc>actuel</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>clic – modifier, 0 = off</sc>]"
+  bounty:
+    name: "{color}Primes"
+    lore:
+    - "&#CFCADFTokens sur la tête d'un joueur avec"
+    - "&#CFCADF/tokens bounty : celui qui le tue"
+    - "&#CFCADFles prend."
+    - ""
+    - "&#9A95B0<sc>statut</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>clic – activer/desactiver</sc>]"
+  economy-today:
+    name: "{color}Économie du jour"
+    lore:
+    - "&#CFCADFQui a gagné le plus de tokens aujourd'hui"
+    - "&#CFCADFet ce qui semble bizarre."
+    - ""
+    - "&#7D7893[<sc>clic – ouvrir</sc>]"
+  interest:
+    name: "{color}Intérêts"
+    lore:
+    - "&#CFCADFUne fois par jour, {percent} du solde"
+    - "&#CFCADFest offert, au maximum {max} tokens."
+    - ""
+    - "&#9A95B0<sc>statut</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>clic gauche – activer/desactiver</sc>]"
+    - "&#7D7893[<sc>clic droit – pourcentage</sc>]"
+  wealth-tax:
+    name: "{color}Impôt sur la fortune"
+    lore:
+    - "&#CFCADFUne fois par jour, {percent} de la partie du"
+    - "&#CFCADFsolde au-dessus de {above} est prélevé."
+    - ""
+    - "&#9A95B0<sc>statut</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>clic gauche – activer/desactiver</sc>]"
+    - "&#7D7893[<sc>clic droit – pourcentage</sc>]"
+    - "&#7D7893[<sc>shift + clic droit – la limite</sc>]"
+  lottery:
+    name: "{color}Loterie"
+    lore:
+    - "&#CFCADFLes joueurs achètent des tickets de {price} tokens ;"
+    - "&#CFCADFà chaque tirage, un ticket gagne la cagnotte."
+    - ""
+    - "&#9A95B0<sc>statut</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>clic gauche – activer/desactiver</sc>]"
+    - "&#7D7893[<sc>clic droit – prix du ticket</sc>]"
+  pay-min:
+    name: "{color}Paiement minimum"
+    lore:
+    - "&#CFCADFLe plus petit montant qu'un joueur"
+    - "&#CFCADFpeut envoyer avec /tokens pay."
+    - ""
+    - "&#9A95B0<sc>actuel</sc> &#F4F1FF{value} tokens"
+    - "&#7D7893[<sc>clic – modifier</sc>]"
+  pay-cooldown:
+    name: "{color}Délai entre paiements"
+    lore:
+    - "&#CFCADFSecondes qu'un joueur doit attendre entre"
+    - "&#CFCADFdeux paiements. 0 = pas d'attente."
+    - ""
+    - "&#9A95B0<sc>actuel</sc> &#F4F1FF{value} secondes"
+    - "&#7D7893[<sc>clic – modifier</sc>]"
+  confirm-above:
+    name: "{color}Confirmer à partir de"
+    lore:
+    - "&#CFCADFLes achats coûtant au moins ce montant"
+    - "&#CFCADFouvrent d'abord un menu de confirmation."
+    - "&#CFCADF0 = seulement les produits à confirmer."
+    - ""
+    - "&#9A95B0<sc>actuel</sc> &#F4F1FF{value} tokens"
+    - "&#7D7893[<sc>clic – modifier</sc>]"
+  history:
+    name: "{color}Historique"
+    lore:
+    - "&#CFCADFEnregistre chaque changement de solde,"
+    - "&#CFCADFles joueurs le lisent avec /tokens history."
+    - "&#CFCADFClic droit : durée de conservation."
+    - ""
+    - "&#9A95B0<sc>etat</sc> &#F4F1FF{value}"
+    - "&#9A95B0<sc>conserve</sc> &#F4F1FF{days} jours"
+    - "&#7D7893[<sc>clic gauche – activer/desactiver</sc>]"
+    - "&#7D7893[<sc>clic droit – jours</sc>]"
+  sale:
+    name: "{color}Soldes flash"
+    lore:
+    - "&#CFCADFBaisse les prix des boutiques pendant"
+    - "&#CFCADFune durée limitée, par ex. 20 % pendant 2 heures."
+    - "&#CFCADFAprès le clic, écris : 20 2h (pourcentage, durée)."
+    - ""
+    - "&#9A95B0<sc>en cours</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>clic gauche – en lancer une</sc>]"
+    - "&#7D7893[<sc>clic droit – arreter</sc>]"
+  main-shop:
+    name: "{color}Boutique principale"
+    lore:
+    - "&#CFCADFLa boutique ouverte par /tokens shop."
+    - "&#CFCADFÉcris le nom du fichier, sans .yml."
+    - ""
+    - "&#9A95B0<sc>actuel</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>clic – modifier</sc>]"
+  menus:
+    name: "{color}Menus et boutiques"
+    lore:
+    - "&#CFCADFModifie chaque menu par glisser-déposer :"
+    - "&#CFCADFicônes, emplacements, prix et textes."
+    - "&#CFCADF{shops} boutiques + les menus du plugin."
+    - ""
+    - "&#7D7893[<sc>clic – ouvrir</sc>]"
+  access:
+    name: "{color}Accès des joueurs"
+    lore:
+    - "&#CFCADFChoisis quelles commandes les joueurs normaux"
+    - "&#CFCADFpeuvent utiliser : menu, shop, top, history,"
+    - "&#CFCADFpay et withdraw."
+    - ""
+    - "&#7D7893[<sc>clic – ouvrir</sc>]"
+  top:
+    name: "{color}Meilleurs joueurs"
+    lore:
+    - "&#CFCADFOuvre le classement exactement comme"
+    - "&#CFCADFles joueurs le voient."
+    - ""
+    - "&#7D7893[<sc>clic – ouvrir</sc>]"
+  extras:
+    name: "{color}Récompenses et extras"
+    lore:
+    - "&#CFCADFRécompense quotidienne, tokens de temps de jeu,"
+    - "&#CFCADFéchange, boosters et Discord."
+    - ""
+    - "&#7D7893[<sc>clic – ouvrir</sc>]"
+  menu-skins:
+    name: "{color}Skins de menu"
+    lore:
+    - "&#CFCADFMenus dessinés sur editor.tmstudio.dev :"
+    - "&#CFCADFune image en fond d'un menu,"
+    - "&#CFCADFapportée par un pack de ressources."
+    - "&#CFCADFSans le pack, les joueurs voient les menus normaux."
+    - ""
+    - "&#9A95B0<sc>etat</sc> &#F4F1FF{value}"
+    - "&#9A95B0<sc>flarecore</sc> {core}"
+    - "&#9A95B0<sc>pack</sc> {pack}"
+    - "&#9A95B0<sc>tu vois</sc> {you}"
+    - "&#9A95B0<sc>menus avec skin</sc> &#F4F1FF{count}"
+    - ""
+    - "&#7D7893[<sc>clic – activer/desactiver</sc>] [<sc>clic droit – ce qui manque</sc>]"
+    core-ready: "&#3DDC97installé &#7D7893{version}"
+    core-missing: "&#FF6B8Bnon installé &#7D7893(FlareCore.jar)"
+    core-disabled: "&#FF6B8Binstallé, mais désactivé"
+    core-too-old: "&#FFB86Bà mettre à jour &#7D7893{version}"
+    core-error: "&#FF6B8Bne fonctionne pas &#7D7893(voir la console)"
+    pack-external: "&#F4F1FFenvoyé par ton serveur"
+    pack-managed: "&#F4F1FFenvoyé par FlareCore"
+    pack-problem: "&#FFB86Bun réglage manque &#7D7893(clic droit)"
+    pack-none: "&#7D7893-"
+    you-drawn: "&#3DDC97menus dessinés"
+    you-plain: "&#F4F1FFmenus normaux &#7D7893(pack : {state})"
+    pack-state:
+      unknown: "pas encore de réponse du client"
+      accepted: "accepté, téléchargement"
+      downloaded: "téléchargé"
+      successfully_loaded: "chargé"
+      declined: "refusé"
+      failed_download: "téléchargement échoué"
+      failed_reload: "chargement échoué"
+      invalid_url: "lien incorrect"
+      discarded: "retiré"
+    core-update: "&#FFB86Bmise à jour prête &#7D7893{version}"
+    core-restart: "&#FFB86B{version} téléchargé &#7D7893(redémarre le serveur)"
+    install-hint:
+    - "&#7D7893[<sc>shift + clic – installer FlareCore</sc>]"
+    update-hint:
+    - "&#7D7893[<sc>shift + clic – mettre a jour FlareCore</sc>]"
+  reload:
+    name: "{color!}Recharger les fichiers"
+    lore:
+    - "&#CFCADFRelit tous les fichiers : config,"
+    - "&#CFCADFlang, menus et boutiques."
+    - "&#CFCADFÀ utiliser après une modification manuelle."
+    - ""
+    - "&#7D7893[<sc>clic – recharger</sc>]"
+  # one word per page, shown in the title after the page number (keep it short: it must fit the menu)
+  sections:
+    visuals:
+      name: "{color!}Visuels"
+      lore:
+      - "&#CFCADFToasts, styles d'infobulle, fenêtres de dialogue,"
+      - "&#CFCADFclassements et podiums."
+      - ""
+      - "&#7D7893[<sc>clic – ouvrir</sc>]"
+    events:
+      name: "{color!}Événements"
+      lore:
+      - "&#CFCADFSaisons, primes, la loterie"
+      - "&#CFCADFet les codes à utiliser."
+      - ""
+      - "&#7D7893[<sc>clic – ouvrir</sc>]"
+    payments:
+      name: "{color!}Paiements"
+      lore:
+      - "&#CFCADFPaiements entre joueurs, chèques,"
+      - "&#CFCADFdemandes, échange, panneaux de boutique."
+      - ""
+      - "&#7D7893[<sc>clic – ouvrir</sc>]"
+    economy:
+      name: "{color!}Économie"
+      lore:
+      - "&#CFCADFPaiements entre joueurs, chèques"
+      - "&#CFCADFet les tokens de la première connexion."
+      - ""
+      - "&#7D7893[<sc>clic – ouvrir</sc>]"
+    shops:
+      name: "{color!}Boutiques et menus"
+      lore:
+      - "&#CFCADFBoutiques, boutique principale, soldes,"
+      - "&#CFCADFles menus et l'éditeur web."
+      - ""
+      - "&#7D7893[<sc>clic – ouvrir</sc>]"
+    pack:
+      name: "{color!}Pack de ressources"
+      lore:
+      - "&#CFCADFMenus dessinés via un pack de"
+      - "&#CFCADFressources, et FlareCore qui l'envoie."
+      - ""
+      - "&#7D7893[<sc>clic – ouvrir</sc>]"
+    rewards:
+      name: "{color!}Récompenses"
+      lore:
+      - "&#CFCADFMissions, saisons, titres, drops de mobs,"
+      - "&#CFCADFrécompense du jour, temps de jeu, boosters."
+      - ""
+      - "&#7D7893[<sc>clic – ouvrir</sc>]"
+    players:
+      name: "{color!}Joueurs"
+      lore:
+      - "&#CFCADFCe que les joueurs peuvent utiliser,"
+      - "&#CFCADFle classement et l'historique."
+      - ""
+      - "&#7D7893[<sc>clic – ouvrir</sc>]"
+    look:
+      name: "{color!}Style et textes"
+      lore:
+      - "&#CFCADFNoms de la commande, monnaie, préfixe"
+      - "&#CFCADFdu chat, titre et langue."
+      - ""
+      - "&#7D7893[<sc>clic – ouvrir</sc>]"
+    sounds:
+      name: "{color!}Sons"
+      lore:
+      - "&#CFCADFLe son de chaque événement :"
+      - "&#CFCADFpaiements, achats, clics..."
+      - ""
+      - "&#7D7893[<sc>clic – ouvrir</sc>]"
+    system:
+      name: "{color!}Système"
+      lore:
+      - "&#CFCADFMises à jour, importer les soldes,"
+      - "&#CFCADFdéplacer le stockage, réinitialiser les menus."
+      - ""
+      - "&#7D7893[<sc>clic – ouvrir</sc>]"
+    adminlog:
+      name: "{color!}Journal admin"
+      lore:
+      - "&#CFCADFQui a donné, retiré ou défini des tokens,"
+      - "&#CFCADFcréé des codes ou changé des réglages."
+      - ""
+      - "&#7D7893[<sc>clic – ouvrir</sc>]"
+  pack:
+    auto:
+      name: "{color}Configurer automatiquement"
+      lore:
+        - "&#CFCADFFlareCore trouve tout seul comment le pack"
+        - "&#CFCADFarrive aux joueurs, puis l'envoie."
+        - ""
+        - "&#9A95B0<sc>actuel</sc> &#F4F1FF{pack}"
+        - "&#7D7893[<sc>clic – configurer</sc>]"
+        - "&#7D7893[<sc>clic droit – aide</sc>]"
+    mode-itemsadder: "dans le pack d'ItemsAdder"
+    mode-nexo: "dans le pack de Nexo"
+    mode-shared: "copie prête sur tmstudio.dev"
+    mode-self: "donné par ce serveur"
+    mode-upload: "envoyé sur tmstudio.dev"
+    mode-none: "n'arrive pas aux joueurs"
+    mode-empty: "rien à envoyer pour l'instant"
+    mode-managed: "ton propre lien"
+    mode-external: "le pack de ton serveur"
+    toggle:
+      name: "{color}Skins de menu"
+      lore:
+      - "&#CFCADFMenus dessinés sur editor.tmstudio.dev :"
+      - "&#CFCADFune image en fond d'un menu,"
+      - "&#CFCADFapportée par un pack de ressources."
+      - "&#CFCADFSans le pack, les joueurs voient les menus normaux."
+      - ""
+      - "&#9A95B0<sc>etat</sc> &#F4F1FF{value}"
+      - "&#7D7893[<sc>clic – activer/desactiver</sc>]"
+    core:
+      name: "{color}FlareCore"
+      lore:
+      - "&#CFCADFLe plugin gratuit qui envoie le pack"
+      - "&#CFCADFet met les images sur les menus."
+      - ""
+      - "&#9A95B0<sc>flarecore</sc> {core}"
+    help-hint:
+    - "&#7D7893[<sc>clic – ce qui manque</sc>]"
+    state:
+      name: "{color}Pack de ressources"
+      lore:
+      - "&#CFCADFComment le pack arrive aux joueurs."
+      - ""
+      - "&#9A95B0<sc>pack</sc> {pack}"
+      - "&#7D7893[<sc>clic – ce qui manque</sc>]"
+    you:
+      name: "{color}Ce que tu vois"
+      lore:
+      - "&#CFCADFTes menus maintenant : pour comparer"
+      - "&#CFCADFmenus dessinés et menus normaux."
+      - ""
+      - "&#9A95B0<sc>tu vois</sc> {you}"
+      - "&#7D7893[<sc>clic – dessinés / normaux</sc>]"
+    menus:
+      name: "{color}Menus avec skin"
+      lore:
+      - "&#CFCADFMenus avec une image en fond."
+      - "&#CFCADFOuvre-en un pour changer son skin."
+      - ""
+      - "&#9A95B0<sc>menus avec skin</sc> &#F4F1FF{count}"
+      - "&#7D7893[<sc>clic – ouvrir</sc>]"
+    guide:
+      name: "{color}Guide et éditeur"
+      lore:
+      - "&#CFCADFComment dessiner un menu et envoyer"
+      - "&#CFCADFle pack, étape par étape."
+      - ""
+      - "&#7D7893[<sc>clic – liens dans le chat</sc>]"
+  web:
+    name: "{color}Éditeur web"
+    lore:
+    - "&#CFCADFModifie menus et boutiques dans le"
+    - "&#CFCADFnavigateur, sur editor.tmstudio.dev."
+    - ""
+    - "&#7D7893[<sc>clic – recevoir le lien</sc>]"
+  page-names:
+    p1: "Fonctions"
+    p2: "Valeurs"
+    p3: "Apparence"
+    p4: "Sons"
+extras:
+  title: "<sc>Recompenses et extras</sc>"
+  webhook-set: "&#3DDC97défini"
+  webhook-missing: "&#FF6B8Bmanquant (config.yml discord.webhook-url)"
+  daily:
+    name: "{color}Récompense quotidienne"
+    lore:
+    - "&#CFCADF/tokens daily, plus à chaque"
+    - "&#CFCADFjour d'affilée (&#F4F1FF{days} &#CFCADFjours)."
+    - ""
+    - "&#9A95B0<sc>etat</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>clic – activer/desactiver</sc>]"
+  playtime:
+    name: "{color}Tokens pour le temps de jeu"
+    lore:
+    - "&#CFCADF&#F4F1FF{amount} &#CFCADFtokens toutes les &#F4F1FF{minutes} &#CFCADFminutes"
+    - "&#CFCADFen ligne (rien pour les joueurs AFK)."
+    - ""
+    - "&#9A95B0<sc>etat</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>clic gauche – activer/desactiver</sc>]"
+    - "&#7D7893[<sc>clic droit – minutes</sc>]"
+  exchange:
+    name: "{color}Échange"
+    lore:
+    - "&#CFCADF/tokens exchange : argent <-> tokens."
+    - "&#9A95B0<sc>achat</sc> &#F4F1FF{buy} &#CFCADF· Vente : &#F4F1FF{sell}"
+    - ""
+    - "&#9A95B0<sc>etat</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>clic gauche – activer/desactiver</sc>]"
+    - "&#7D7893[<sc>clic droit – prix d'achat</sc>]"
+  paytoggle:
+    name: "{color}Refuser les paiements"
+    lore:
+    - "&#CFCADFLes joueurs peuvent désactiver les"
+    - "&#CFCADFpaiements reçus avec /tokens paytoggle."
+    - ""
+    - "&#9A95B0<sc>etat</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>clic – activer/desactiver</sc>]"
+  boosters:
+    name: "{color}Boosters"
+    lore:
+    - "&#CFCADFMultiplient les butins, la récompense quotidienne"
+    - "&#CFCADFet les tokens de temps de jeu un moment."
+    - "&#9A95B0<sc>pour tous en ce moment</sc> &#F4F1FF{active}"
+    - ""
+    - "&#9A95B0<sc>etat</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>clic gauche – activer/desactiver</sc>]"
+    - "&#7D7893[<sc>clic droit – lancer / arreter</sc>]"
+  bossbar:
+    name: "{color}Barre de boss du booster"
+    lore:
+    - "&#CFCADFAffiche le booster actif et"
+    - "&#CFCADFle temps restant (1.9+). Couleur : &#F4F1FF{color}"
+    - ""
+    - "&#9A95B0<sc>etat</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>clic – activer/desactiver</sc>]"
+  discord:
+    name: "{color}Messages Discord"
+    lore:
+    - "&#CFCADFSoldes, boosters et achats"
+    - "&#CFCADFà partir de &#F4F1FF{min} &#CFCADFtokens sur Discord."
+    - "&#9A95B0<sc>webhook</sc> &#F4F1FF{webhook}"
+    - ""
+    - "&#9A95B0<sc>etat</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>clic gauche – activer/desactiver</sc>]"
+    - "&#7D7893[<sc>clic droit – seuil d'achat</sc>]"
+
+access:
+  title: "<sc>Acces des joueurs</sc>"
+  menu:
+    name: "{color}/tokens menu"
+    lore:
+    - "&#CFCADFLe menu des tokens."
+    - ""
+    - "&#9A95B0<sc>etat</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>clic – activer/desactiver</sc>]"
+  shop:
+    name: "{color}Boutiques"
+    lore:
+    - "&#CFCADF/tokens shop, /tokenshop et"
+    - "&#CFCADFles commandes des boutiques."
+    - ""
+    - "&#9A95B0<sc>etat</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>clic – activer/desactiver</sc>]"
+  top:
+    name: "{color}Meilleurs joueurs"
+    lore:
+    - "&#CFCADF/tokens top et le menu du classement."
+    - ""
+    - "&#9A95B0<sc>etat</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>clic – activer/desactiver</sc>]"
+  history:
+    name: "{color}Historique perso"
+    lore:
+    - "&#CFCADF/tokens history."
+    - ""
+    - "&#9A95B0<sc>etat</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>clic – activer/desactiver</sc>]"
+  pay:
+    name: "{color}Paiements"
+    lore:
+    - "&#CFCADF/tokens pay."
+    - ""
+    - "&#9A95B0<sc>etat</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>clic – activer/desactiver</sc>]"
+  withdraw:
+    name: "{color}Chèques"
+    lore:
+    - "&#CFCADF/tokens withdraw."
+    - ""
+    - "&#9A95B0<sc>etat</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>clic – activer/desactiver</sc>]"
+language:
+  title: "<sc>Langue</sc>"
+  help:
+    name: "{color}Langue du chat"
+    lore:
+    - "&#CFCADFChange les messages du chat du plugin."
+    - "&#CFCADFLes textes des menus se modifient dans menus/ et shops/."
+    - ""
+    - "&#9A95B0<sc>actuel</sc> &#F4F1FF{value}"
+  entry:
+    name: "{color}{name}"
+    lore:
+    - "&#9A95B0<sc>fichier</sc> &#F4F1FFlang/{code}.yml"
+    - ""
+    - "&#7D7893[<sc>clic – utiliser</sc>]"
+    current:
+    - "&#9A95B0<sc>fichier</sc> &#F4F1FFlang/{code}.yml"
+    - ""
+    - "&#3DDC97✔ &#3DDC97<sc>actif</sc>"
+menus:
+  title: "<sc>Menus et boutiques</sc>"
+  help:
+    name: "{color}Comment ça marche"
+    lore:
+    - "&#9A95B0<sc>haut</sc> &#F4F1FFles menus du plugin."
+    - "&#9A95B0<sc>bas</sc> &#F4F1FFtes boutiques (shops/*.yml)."
+    - ""
+    - "&#7D7893[<sc>clic gauche – modifier par glisser-deposer</sc>]"
+    - "&#7D7893[<sc>clic droit – ouvrir comme un joueur</sc>]"
+  builtin:
+    name: "{color}{menu}"
+    lore:
+    - "&#CFCADF{description}"
+    - "&#9A95B0<sc>etat</sc> &#F4F1FF{state}"
+    - ""
+    - "&#7D7893[<sc>clic gauche – modifier</sc>]"
+    - "&#7D7893[<sc>clic droit – ouvrir</sc>]"
+  shop:
+    name: "{color}{menu}"
+    lore:
+    - "&#9A95B0<sc>objets</sc> &#F4F1FF{items} &#7D7893· &#9A95B0<sc>produits</sc> &#F4F1FF{products}"
+    - "&#9A95B0<sc>commandes</sc> &#F4F1FF{commands}"
+    - "&#9A95B0<sc>etat</sc> &#F4F1FF{state}"
+    - ""
+    - "&#7D7893[<sc>clic gauche – modifier</sc>]"
+    - "&#7D7893[<sc>clic droit – ouvrir</sc>]"
+  new:
+    name: "{color}+ Nouveau menu"
+    lore:
+    - "&#CFCADFUne nouvelle boutique ou catégorie vide."
+    - ""
+    - "&#7D7893[<sc>clic – puis ecris son nom</sc>]"
+  descriptions:
+    tokens: "Menu /tokens : solde, boutique, top, historique"
+    top: "Les joueurs avec le plus de tokens"
+    history: "Tokens reçus et dépensés"
+    confirm: "S'ouvre avant un achat"
+    quests: "Missions qui rapportent des tokens"
+editor:
+  title: "<sc>Edition</sc> &#8C8C8C({menu})"
+  page: "&#8C8C8C· <sc>page</sc> {page}/{pages}"
+  example:
+  - "&#7D7893Valeurs d'exemple : les vraies"
+  - "&#7D7893s'affichent à l'ouverture par un joueur."
+  admin-only-tag:
+  - "&#FF6B8B● admins uniquement"
+  actions-tag:
+  - "&#7D7893» {actions}"
+  more-tag:
+  - "&#7D7893+{count} objet(s) de plus dans cet emplacement"
+  product-tag:
+  - "&#7D7893» prix {price}"
+  list-slot:
+    name: "{color}Emplacement de liste n°{number}"
+    lore:
+    - "&#CFCADFLes entrées de la liste vont ici."
+    - "&#CFCADFDéplace-le, ou retire-le pour supprimer l'emplacement."
+  product-slot:
+    name: "{color}Produit acheté"
+    lore:
+    - "&#CFCADFLe produit de l'achat"
+    - "&#CFCADFs'affiche ici."
+  # the tools that sit in your inventory while you edit a menu in game (/tokens editor)
+  tools:
+    selected: "&#B388FFOutil : &#F4F1FF{tool} &#7D7893· clique sur un slot du menu"
+    click-an-item: "&#FF6B8BClique sur un objet du menu."
+    not-here: "&#FF6B8BCet outil ne marche pas sur cet objet."
+    copied: "&#3DDC97Copié. &#CFCADFClique les slots où il va (clic droit = en copier un autre)."
+    nothing-to-undo: "&#CFCADFRien à annuler."
+    undone: "&#3DDC97Annulé. &#7D7893(encore {count})"
+    rows-now: "&#3DDC97Le menu a maintenant {rows} lignes."
+    rows-max: "&#CFCADFUn menu a 6 lignes au maximum."
+    rows-min: "&#CFCADFUn menu a au moins 1 ligne."
+    amount-now: "&#3DDC97Quantité : {amount}"
+    glow-on: "&#3DDC97Il brille maintenant."
+    glow-off: "&#CFCADFIl ne brille plus."
+    admin-only-on: "&#3DDC97Seuls les admins le voient maintenant."
+    admin-only-off: "&#CFCADFTout le monde le voit maintenant."
+    move:
+      name: "{color}Déplacer"
+      lore:
+      - "&#CFCADFPrends des objets du menu et"
+      - "&#CFCADFmets-les où tu veux."
+      - ""
+      - "&#7D7893[<sc>clic – utiliser</sc>]"
+    copy:
+      name: "{color}Copier"
+      lore:
+      - "&#CFCADFClique dessus, puis sur la case"
+      - "&#CFCADFoù va la copie."
+      - ""
+      - "&#7D7893[<sc>clic – copier</sc>]"
+    delete:
+      name: "&#FF6B8BSupprimer"
+      lore:
+      - "&#CFCADFL'enlève du menu."
+      - "&#CFCADFAnnuler le remet."
+      - ""
+      - "&#7D7893[<sc>clic – supprimer</sc>]"
+    undo:
+      name: "{color}Annuler"
+      lore:
+      - "&#CFCADFRevient d'une modification en arrière."
+      - "&#7D7893{count} modification(s) annulable(s)."
+      - ""
+      - "&#7D7893[<sc>clic – annuler</sc>]"
+    preview:
+      name: "{color}Aperçu"
+      lore:
+      - "&#CFCADFOuvre le menu comme les joueurs le voient."
+      - "&#CFCADFFerme-le pour revenir ici."
+      - ""
+      - "&#7D7893[<sc>clic – apercu</sc>]"
+    rows:
+      name: "{color}Lignes : {rows}"
+      lore:
+      - "&#CFCADFLa hauteur du menu."
+      - ""
+      - "&#7D7893[<sc>clic gauche – une de plus</sc>]"
+      - "&#7D7893[<sc>clic droit – une de moins</sc>]"
+    page:
+      name: "{color}Page {page}/{pages}"
+      lore:
+      - ""
+      - "&#7D7893[<sc>clic gauche – page suivante</sc>]"
+      - "&#7D7893[<sc>clic droit – page precedente</sc>]"
+    help:
+      name: "{color}Comment ça marche"
+      lore:
+      - "&#CFCADFClic gauche : prends un item et déplace-le."
+      - "&#CFCADFClic droit sur un item : modifie-le en bas."
+      - "&#CFCADFClic droit sur une case vide : ajoute quelque chose."
+      - ""
+      - "&#CFCADFTes objets sont gardés en sécurité et"
+      - "&#CFCADFreviennent quand tu fermes l'éditeur."
+    exit:
+      name: "&#3DDC97&lSauvegarder et fermer"
+      lore:
+      - "&#CFCADFFerme l'éditeur de &#F4F1FF{menu}&#CFCADF."
+      - "&#CFCADFTes objets reviennent."
+      - ""
+      - "&#7D7893[<sc>clic – fermer</sc>]"
+    tab-add:
+      name: "{color}Ajouter"
+      lore:
+      - "&#CFCADFBoutons : fermer, retour, pages,"
+      - "&#CFCADFautres menus, commandes, textes."
+      - ""
+      - "&#7D7893[<sc>clic – afficher</sc>]"
+    tab-edit:
+      name: "{color}Modifier"
+      lore:
+      - "&#CFCADFNom, description, matériau,"
+      - "&#CFCADFquantité, brillance, actions, prix."
+      - ""
+      - "&#7D7893[<sc>clic – afficher</sc>]"
+    tab-fill:
+      name: "{color}Couleurs"
+      lore:
+      - "&#CFCADFVitres, remplis les slots vides"
+      - "&#CFCADFou seulement le bord."
+      - ""
+      - "&#7D7893[<sc>clic – afficher</sc>]"
+    tab-items:
+      name: "{color}Mes objets"
+      lore:
+      - "&#CFCADFTes propres objets : mets-en une copie"
+      - "&#CFCADFdans le menu ou vends-les en boutique."
+      - ""
+      - "&#7D7893[<sc>clic – afficher</sc>]"
+    items-previous:
+      name: "{color}← Mes objets {page}/{pages}"
+      lore: []
+    items-next:
+      name: "{color}Mes objets {page}/{pages} →"
+      lore: []
+    items-empty:
+      name: "&#CFCADFTon inventaire est vide"
+      lore:
+      - "&#7D7893Ferme l'éditeur, prends les objets"
+      - "&#7D7893que tu veux utiliser et rouvre-le."
+    item:
+      lore:
+      - ""
+      - "&#7D7893[<sc>clic – mettre une copie ici</sc>]"
+      - "&#7D7893[<sc>shift + clic – le vendre ici</sc>]"
+      lore-menu:
+      - ""
+      - "&#7D7893[<sc>clic – mettre une copie ici</sc>]"
+    add-close:
+      name: "{color}Bouton fermer"
+      lore:
+      - "&#CFCADFFerme le menu."
+      - ""
+      - "&#7D7893[<sc>clic – le mettre ici</sc>]"
+    add-back:
+      name: "{color}Bouton retour"
+      lore:
+      - "&#CFCADFVa au menu ouvert avant."
+      - ""
+      - "&#7D7893[<sc>clic – le mettre ici</sc>]"
+    add-previous:
+      name: "{color}Bouton page précédente"
+      item: "&#F4F1FF&l← Page précédente"
+      lore:
+      - ""
+      - "&#7D7893[<sc>clic – le mettre ici</sc>]"
+    add-next:
+      name: "{color}Bouton page suivante"
+      item: "&#F4F1FF&lPage suivante →"
+      lore:
+      - ""
+      - "&#7D7893[<sc>clic – le mettre ici</sc>]"
+    add-link:
+      name: "{color}Bouton vers un autre menu"
+      lore:
+      - "&#CFCADFOuvre une boutique ou un menu."
+      - ""
+      - "&#7D7893[<sc>clic – le mettre ici</sc>]"
+    add-command:
+      name: "{color}Bouton commande"
+      item-lore:
+      - "&#7D7893[<sc>clic</sc>]"
+      lore:
+      - "&#CFCADFLe joueur lance une commande"
+      - "&#CFCADF(tu l'écris dans le chat)."
+      - ""
+      - "&#7D7893[<sc>clic – le mettre ici</sc>]"
+    add-message:
+      name: "{color}Bouton message"
+      item: "&#F4F1FF&lInfo"
+      lore:
+      - "&#CFCADFEnvoie un message dans le chat"
+      - "&#CFCADF(tu l'écris dans le chat)."
+      - ""
+      - "&#7D7893[<sc>clic – le mettre ici</sc>]"
+    add-head:
+      name: "{color}Tête du joueur avec solde"
+      lore:
+      - "&#CFCADFLa tête de celui qui ouvre le menu."
+      - ""
+      - "&#7D7893[<sc>clic – le mettre ici</sc>]"
+    add-text:
+      name: "{color}Texte"
+      lore:
+      - "&#CFCADFUn panneau avec des mots, rien ne se"
+      - "&#CFCADFpasse au clic (tu l'écris dans le chat)."
+      - ""
+      - "&#7D7893[<sc>clic – le mettre ici</sc>]"
+    add-element:
+      name: "{color}{element}"
+      lore:
+      - "&#CFCADFUne partie de ce menu."
+      - ""
+      - "&#7D7893[<sc>clic – le mettre ici</sc>]"
+    edit-name:
+      name: "{color}Nom"
+      lore:
+      - "&#CFCADFÉcris un nouveau nom dans le chat."
+      - ""
+      - "&#7D7893[<sc>clic – modifier</sc>]"
+    edit-lore:
+      name: "{color}Description"
+      lore:
+      - "&#CFCADFÉcris les lignes dans le chat."
+      - ""
+      - "&#7D7893[<sc>clic – modifier</sc>]"
+    edit-material:
+      name: "{color}Matériau"
+      lore:
+      - "&#CFCADFÉcris un matériau dans le chat"
+      - "&#CFCADF(DIAMOND, head:Notch...)."
+      - ""
+      - "&#7D7893[<sc>clic – modifier</sc>]"
+    edit-amount:
+      name: "{color}Quantité"
+      lore:
+      - "&#7D7893[<sc>clic gauche – une de plus</sc>]"
+      - "&#7D7893[<sc>clic droit – une de moins</sc>]"
+      - "&#7D7893[<sc>shift – dix a la fois</sc>]"
+    edit-glow:
+      name: "{color}Brillance"
+      lore:
+      - "&#CFCADFActive ou coupe la brillance."
+      - ""
+      - "&#7D7893[<sc>clic – activer/desactiver</sc>]"
+    edit-admin:
+      name: "{color}Admins seulement"
+      lore:
+      - "&#CFCADFSeuls les admins voient l'objet."
+      - ""
+      - "&#7D7893[<sc>clic – activer/desactiver</sc>]"
+    edit-actions:
+      name: "{color}Actions"
+      lore:
+      - "&#CFCADFAjoute ce qui se passe au clic,"
+      - "&#CFCADFpar exemple [console] say salut."
+      - ""
+      - "&#7D7893[<sc>clic – modifier</sc>]"
+    edit-sell:
+      name: "&#3DDC97Prix"
+      lore:
+      - "&#CFCADFFait de l'objet un produit, ou"
+      - "&#CFCADFouvre les réglages d'un produit."
+      - ""
+      - "&#7D7893[<sc>clic – modifier</sc>]"
+    fill-color:
+      name: "{color}Vitre"
+      lore:
+      - "&#7D7893[<sc>clic – choisir cette couleur</sc>]"
+    fill-empty:
+      name: "{color}Remplir les slots vides"
+      lore:
+      - "&#CFCADFAvec la dernière couleur choisie."
+      - ""
+      - "&#7D7893[<sc>clic – remplir</sc>]"
+    fill-border:
+      name: "{color}Bord"
+      lore:
+      - "&#CFCADFRemplit les slots vides du bord"
+      - "&#CFCADFavec la dernière couleur choisie."
+      - ""
+      - "&#7D7893[<sc>clic – remplir</sc>]"
+    fill-clear:
+      name: "&#FF6B8BEnlever les vitres"
+      lore:
+      - "&#CFCADFEnlève chaque vitre"
+      - "&#CFCADFsans nom."
+      - ""
+      - "&#7D7893[<sc>clic – enlever</sc>]"
+    start:
+      name: "{color}Clic droit sur une case du menu"
+      lore:
+      - "&#CFCADFUn item : modifie, copie ou supprime-le."
+      - "&#CFCADFUne case vide : ajoute un bouton, un texte,"
+      - "&#CFCADFdu verre ou un de tes items."
+      - ""
+      - "&#CFCADFEn bas : du verre pour tout le menu."
+    slot-header:
+      name: "{color}Case vide {slot}"
+      lore:
+      - "&#CFCADFChoisis en bas quoi mettre ici."
+      - ""
+      - "&#7D7893[<sc>clic – désélectionner</sc>]"
+    item-header:
+      lore:
+      - "&#3DDC97Choisi · case {slot}"
+      - "&#7D7893[<sc>clic – désélectionner</sc>]"
+      - ""
+    part-info:
+      name: "{color}Partie de ce menu"
+      lore:
+      - "&#CFCADFElle peut être déplacée, copiée ou supprimée."
+      - "&#CFCADFSes textes sont dans le fichier du menu."
+    view-items:
+      name: "{color}Mes objets"
+      lore:
+      - "&#CFCADFUne copie d'un de tes items."
+      - ""
+      - "&#7D7893[<sc>clic – afficher</sc>]"
+    view-parts:
+      name: "{color}Parties de ce menu ({count})"
+      lore:
+      - "&#CFCADFRemets une partie que tu as enlevée."
+      - ""
+      - "&#7D7893[<sc>clic – afficher</sc>]"
+    view-back:
+      name: "&#FF6B8B← Retour"
+      lore: []
+    add-glass:
+      name: "{color}Vitre"
+      lore:
+      - "&#CFCADFDans la dernière couleur choisie."
+      - ""
+      - "&#7D7893[<sc>clic – le mettre ici</sc>]"
+      - "&#7D7893[<sc>clic droit – couleur suivante</sc>]"
+    unselected: "&#CFCADFRien de choisi."
+    picked-slot: "&#F4F1FFCase {slot} choisie &#7D7893· choisis en bas quoi mettre"
+    picked-item: "&#F4F1FF{name} choisi &#7D7893· choisis en bas quoi changer"
+    copy-where: "&#CFCADFClique la case où va la copie."
+    deleted: "&#CFCADFSupprimé. Annuler le remet."
+palette:
+  title: "<sc>Ajouter a l'emplacement {slot}</sc>"
+  page-previous:
+    name: "{color}← Page précédente"
+    lore:
+    - "&#CFCADFTu modifies la page &#F4F1FF{page}&#CFCADF sur &#F4F1FF{pages}&#CFCADF."
+    - ""
+    - "&#7D7893[<sc>clic – page precedente</sc>]"
+  page-next:
+    name: "{color}Page suivante →"
+    lore:
+    - "&#CFCADFTu modifies la page &#F4F1FF{page}&#CFCADF sur &#F4F1FF{pages}&#CFCADF."
+    - ""
+    - "&#7D7893[<sc>clic – page suivante</sc>]"
+  help:
+    name: "{color}Palette"
+    lore:
+    - "&#CFCADFChoisis quoi mettre dans l'emplacement."
+    - "&#CFCADFTu peux aussi glisser des objets de"
+    - "&#CFCADFton inventaire directement dans l'éditeur."
+  element:
+    lore:
+    - "&#CFCADFDans &#F4F1FF{amount} &#CFCADFemplacement(s)"
+    - ""
+    - "&#7D7893[<sc>clic – placer ici</sc>]"
+  glass:
+    name: "{color}Vitre"
+    lore:
+    - "&#7D7893[<sc>clic – placer ici</sc>]"
+  link:
+    name: "{color}Bouton vers un autre menu"
+    lore:
+    - "&#CFCADFOuvre une boutique ou un menu"
+    - "&#CFCADF([back] y ramène ici)."
+    - ""
+    - "&#7D7893[<sc>clic – ouvrir</sc>]"
+  back-button:
+    name: "{color}Bouton retour"
+    lore:
+    - "&#CFCADFRetourne au menu précédent."
+    item: "&#F4F1FF&l← Retour"
+  close-button:
+    name: "{color}Bouton fermer"
+    lore:
+    - "&#CFCADFFerme le menu."
+    item: "&#FF6B8B&lFermer"
+  balance:
+    name: "{color}Tête de solde"
+    lore:
+    - "&#CFCADFLa tête du joueur"
+    - "&#CFCADFavec ses tokens."
+    item: "&#F4F1FF&l{player}"
+    item-lore:
+    - "&#9A95B0<sc>solde</sc> &#B388FF{tokens_commas} tokens"
+  sell-hand:
+    name: "{color}+ Vendre l'objet en main"
+    lore:
+    - "&#CFCADFExactement cet objet (enchantements,"
+    - "&#CFCADFnom, tout)."
+    - ""
+    - "&#7D7893[<sc>clic – puis ecris le prix</sc>]"
+picker:
+  title: "<sc>Bouton vers quel menu ?</sc>"
+  entry:
+    lore:
+    - "&#CFCADF{title}"
+    - ""
+    - "&#7D7893[<sc>clic – choisir</sc>]"
+  button-lore:
+  - ""
+  - "&#7D7893[<sc>clic – ouvrir</sc>]"
+product:
+  title: "<sc>Modifier » {item}</sc>"
+  for-sale: "&#3DDC97en vente"
+  not-for-sale: "&#9A95B0pas en vente (simple bouton)"
+  info:
+    name: "{color}{item}"
+    lore:
+    - "&#CFCADF{state}"
+    - "&#9A95B0<sc>nom</sc> &#F4F1FF{name}"
+  price:
+    name: "{color}Prix"
+    lore:
+    - "&#CFCADFTokens que ça coûte."
+    - ""
+    - "&#9A95B0<sc>actuel</sc> &#B388FF{value}"
+    - "&#7D7893[<sc>clic gauche – modifier</sc>]"
+    - "&#7D7893[<sc>clic droit – pas en vente</sc>]"
+  confirm:
+    name: "{color}Menu de confirmation"
+    lore:
+    - "&#CFCADFUn menu de confirmation s'ouvre d'abord."
+    - ""
+    - "&#9A95B0<sc>etat</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>clic – activer/desactiver</sc>]"
+  limit:
+    name: "{color}Limite par joueur"
+    lore:
+    - "&#CFCADFNombre d'achats par joueur."
+    - ""
+    - "&#9A95B0<sc>actuel</sc> &#F4F1FF{value} &#7D7893· &#9A95B0<sc>reinit.</sc> &#F4F1FF{reset}"
+    - "&#7D7893[<sc>clic gauche – modifier</sc>]"
+    - "&#7D7893[<sc>clic droit – delai de reinit.</sc>]"
+  stock:
+    name: "{color}Stock"
+    lore:
+    - "&#CFCADFExemplaires pour tout le serveur"
+    - "&#CFCADF(tous les serveurs avec MySQL)."
+    - ""
+    - "&#9A95B0<sc>actuel</sc> &#F4F1FF{value} &#7D7893· &#9A95B0<sc>reinit.</sc> &#F4F1FF{reset}"
+    - "&#7D7893[<sc>clic gauche – modifier</sc>]"
+    - "&#7D7893[<sc>clic droit – delai de reinit.</sc>]"
+  permission:
+    name: "{color}Permission d'achat"
+    lore:
+    - ""
+    - "&#9A95B0<sc>actuel</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>clic gauche – modifier</sc>]"
+    - "&#7D7893[<sc>clic droit – retirer</sc>]"
+  dynamic:
+    name: "{color}Prix variable"
+    lore:
+    - "&#CFCADFLe prix change tout seul :"
+    - "&#CFCADFdemande = plus cher à l'achat, puis rebaisse"
+    - "&#CFCADFaléatoire = un nouveau prix chaque heure"
+    - "&#CFCADFplanning = jours et heures du fichier."
+    - ""
+    - "&#9A95B0<sc>mode</sc> &#F4F1FF{value}"
+    - "&#9A95B0<sc>limites</sc> &#F4F1FF{min}% &#7D7893– &#F4F1FF{max}%"
+    - "&#7D7893[<sc>clic gauche – mode suivant</sc>]"
+    - "&#7D7893[<sc>clic droit – minimum et maximum</sc>]"
+    - "&#7D7893[<sc>shift clic – vitesse</sc>]"
+  sale:
+    name: "{color}Dans les soldes"
+    lore:
+    - "&#CFCADF/tokens sale baisse son prix."
+    - ""
+    - "&#9A95B0<sc>etat</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>clic – activer/desactiver</sc>]"
+  admin-only:
+    name: "{color}Admins uniquement"
+    lore:
+    - "&#CFCADFLes joueurs normaux ne le voient pas."
+    - ""
+    - "&#9A95B0<sc>etat</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>clic – activer/desactiver</sc>]"
+  name:
+    name: "{color}Nom"
+    lore:
+    - "&#CFCADFLes couleurs et dégradés fonctionnent."
+    - ""
+    - "&#9A95B0<sc>actuel</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>clic – modifier</sc>]"
+  commands:
+    name: "{color}Commandes"
+    lore:
+    - "&#CFCADFCommandes console exécutées à l'achat."
+    - ""
+    - "&#9A95B0<sc>commandes</sc> &#F4F1FF{value}"
+    - "&#9A95B0<sc>derniere</sc> &#F4F1FF{last}"
+    - "&#7D7893[<sc>clic gauche – ajouter</sc>]"
+    - "&#7D7893[<sc>clic droit – retirer le dernier</sc>]"
+  give:
+    name: "{color}Objets donnés"
+    lore:
+    - ""
+    - "&#9A95B0<sc>objets</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>clic gauche – ajouter l'objet en main</sc>]"
+    - "&#7D7893[<sc>clic droit – retirer le dernier</sc>]"
+  delete:
+    name: "&#FF6B8BSupprimer"
+    lore:
+    - "&#CFCADFRetire l'objet du menu."
+    - ""
+    - "&#7D7893[<sc>Maj + clic – supprimer</sc>]"
+  resets:
+    never: "jamais"
+    daily: "chaque jour"
+    weekly: "chaque semaine"
+    monthly: "chaque mois"
+sound-menu:
+  # settings, page 4: pick the sound of an event by ear ({event} and {where} can be used in the title too)
+  title: "<sc>Sons</sc> &#8C8C8C({page}/{pages})"
+  help:
+    name: "{color}{event}"
+    lore:
+    - "&#CFCADFChoisis le son de cet événement."
+    - ""
+    - "&#9A95B0<sc>actuel</sc> &#F4F1FF{value}"
+    - ""
+    - "&#7D7893[<sc>clic gauche – ecouter</sc>]"
+    - "&#7D7893[<sc>clic droit – utiliser</sc>]"
+  category:
+    name: "{color}{name}"
+    lore:
+    - "&#9A95B0<sc>sons</sc> &#F4F1FF{count}"
+    - ""
+    - "&#7D7893[<sc>clic – ouvrir</sc>]"
+  categories:
+    suggested: "Suggérés"
+    entity: "Mobs et joueurs"
+    block: "Blocs"
+    item: "Objets"
+    ui: "Interface"
+    ambient: "Ambiance"
+    music: "Musique"
+    other: "Autres"
+  sound:
+    name: "&#B388FF{name}"
+    lore:
+    - "&#7D7893{key}"
+    used:
+    - "&#3DDC97✔ <sc>actif</sc>"
+    - ""
+  none:
+    name: "&#FF6B8BAucun son"
+    lore:
+    - "&#CFCADFCet événement reste silencieux."
+    - ""
+    - "&#7D7893[<sc>clic – utiliser</sc>]"
+  type:
+    name: "{color}Écrire le nom"
+    lore:
+    - "&#CFCADFÉcris le nom d’un son dans le chat."
+    - ""
+    - "&#7D7893[<sc>clic – ecrire</sc>]"
+
+import:
+  title: "<sc>Importer les soldes</sc>"
+  running: "Plugin détecté"
+  files: "Données trouvées, plugin éteint"
+  missing: "Pas sur ce serveur"
+  missing-message: "{plugin} n'est pas sur ce serveur : rien à importer."
+  info:
+    name: "{color}Comment marche l'import"
+    lore:
+    - "&#CFCADFLes soldes d'un autre plugin remplacent"
+    - "&#CFCADFceux d'ici, pour tous les joueurs."
+    - "&#CFCADFRien n'est écrit dans l'autre plugin."
+  file:
+    name: "{color}Depuis un fichier"
+    lore:
+    - "&#CFCADFN'importe quel fichier .yml dans plugins/ avec"
+    - "&#CFCADFdes joueurs et des montants."
+    - ""
+    - "&#7D7893[<sc>clic – ecrire le nom du fichier</sc>]"
+  tokenmanager:
+    name: "{color}{plugin}"
+    lore:
+    - "&#CFCADFTokens de TokenManager, depuis ses"
+    - "&#CFCADFfichiers ou son MySQL."
+    - ""
+    - "&#9A95B0<sc>statut</sc> {value}"
+    - "&#7D7893[<sc>{hint}</sc>]"
+  playerpoints:
+    name: "{color}{plugin}"
+    lore:
+    - "&#CFCADFPoints de PlayerPoints."
+    - ""
+    - "&#9A95B0<sc>statut</sc> {value}"
+    - "&#7D7893[<sc>{hint}</sc>]"
+  coinsengine:
+    name: "{color}{plugin}"
+    lore:
+    - "&#CFCADFLa monnaie tokens, coins ou gems"
+    - "&#CFCADFde CoinsEngine."
+    - ""
+    - "&#9A95B0<sc>statut</sc> {value}"
+    - "&#7D7893[<sc>{hint}</sc>]"
+  beasttokens:
+    name: "{color}{plugin}"
+    lore:
+    - "&#CFCADFTokens de BeastTokens, depuis sa"
+    - "&#CFCADFbase de données ou ses fichiers."
+    - ""
+    - "&#9A95B0<sc>statut</sc> {value}"
+    - "&#7D7893[<sc>{hint}</sc>]"
+  tokenenchant:
+    name: "{color}{plugin}"
+    lore:
+    - "&#CFCADFTokens de TokenEnchant."
+    - ""
+    - "&#9A95B0<sc>statut</sc> {value}"
+    - "&#7D7893[<sc>{hint}</sc>]"
+  gemseconomy:
+    name: "{color}{plugin}"
+    lore:
+    - "&#CFCADFGems de GemsEconomy."
+    - ""
+    - "&#9A95B0<sc>statut</sc> {value}"
+    - "&#7D7893[<sc>{hint}</sc>]"
+  hint-ok: "clic – lire, puis confirmer"
+  hint-no: "pas sur ce serveur"
+
+economy:
+  title: "<sc>Economie du jour</sc>"
+  today: "aujourd'hui"
+  week: "cette semaine"
+  info:
+    name: "{color!}Gagné {period}"
+    lore:
+    - "&#CFCADFTokens créés par le serveur pour les"
+    - "&#CFCADFjoueurs : drops, temps de jeu, quêtes, votes..."
+    - "&#CFCADFLes achats, paiements et commandes admin"
+    - "&#CFCADFne sont pas des gains."
+    - ""
+    - "&#9A95B0<sc>gagne</sc> &#F4F1FF{total} tokens"
+    - "&#9A95B0<sc>joueurs</sc> &#F4F1FF{players}"
+    - "&#9A95B0<sc>bizarre</sc> &#F4F1FF{strange}"
+  player:
+    name: "{color}#{place} {player}"
+    lore:
+    - ""
+    - "&#9A95B0<sc>gagne</sc> &#F4F1FF{amount} tokens"
+    - "&#7D7893[<sc>clic – historique</sc>]"
+  player-odd:
+    name: "&#FF6B6B#{place} {player} ⚠"
+    lore:
+    - ""
+    - "&#CFCADFBeaucoup plus que les autres : regarde"
+    - "&#CFCADFson historique."
+    - ""
+    - "&#9A95B0<sc>gagne</sc> &#FF6B6B{amount} tokens"
+    - "&#7D7893[<sc>clic – historique</sc>]"
+  empty:
+    name: "{color}Rien de gagné pour l'instant"
+    lore: []
+  show-week:
+    name: "{color}Cette semaine"
+    lore:
+    - "&#7D7893[<sc>clic – changer</sc>]"
+  show-today:
+    name: "{color}Aujourd'hui"
+    lore:
+    - "&#7D7893[<sc>clic – changer</sc>]"
+need:
+  pack-lang: "&#FFB86B⚠ &#CFCADFDemande le pack de ressources (son fichier de langue)"
+  version: "&#FF6B6B✖ &#CFCADFDemande Minecraft &f{version}+ &#9A95B0(ce serveur : {server})"
+  paper: "&#FF6B6B✖ &#CFCADFDemande Paper &f{version}+ &#9A95B0(ce serveur : {software} {server})"
+  pack: "&#FFB86B⚠ &#CFCADFDemande les images de ton pack de ressources"
+  fallback-toast:
+  - "&#9A95B0En attendant : le texte dans l'action bar."
+  fallback-display:
+  - "&#9A95B0En attendant : des lignes flottantes, sans cadre."
+  fallback-tooltip:
+  - "&#9A95B0En attendant : l'infobulle normale."
+  fallback-mannequin:
+  - "&#9A95B0En attendant : des armor stands avec la tête."
+  fallback-dialog:
+  - "&#9A95B0En attendant : des menus de coffre et des commandes de chat."
+undo-confirm:
+  title: "<sc>annuler cette ligne ?</sc>"
+  item:
+    name: "&f{line}"
+    lore:
+    - "&#9A95B0<sc>joueur</sc> &#F4F1FF{target}"
+    - "&#9A95B0<sc>date</sc> &#F4F1FF{date}"
+    - ""
+    - "&#CFCADFUn paiement est annulé pour les deux joueurs."
+    - "&#FF6B6BUne ligne ne peut être annulée qu'une seule fois."
+  confirm:
+    name: "<gradient:#FF6B6B:#FF8A65><bold>ANNULER</bold></gradient>"
+    lore:
+    - "&#CFCADFRend ou reprend ces tokens."
+    - ""
+    - "&#7D7893[<sc>clic – annuler</sc>]"
+  cancel:
+    name: "<gradient:#3DDC97:#7EE787><bold>GARDER</bold></gradient>"
+    lore:
+    - "&#CFCADFRien ne change. Retour à l'historique."
+    - ""
+    - "&#7D7893[<sc>clic – retour</sc>]"
+
+# ---- generated: settings options
+opt-common:
+  all: "Toutes"
+  status: "statut"
+  current: "actuel"
+  hidden: "caché"
+  lines: "{n} lignes"
+  restart: "&#FFB86B⟳ &#CFCADFAppliqué après un redémarrage"
+  click-toggle: "clic – activer/désactiver"
+  click-change: "clic – modifier"
+  right-reset: "clic droit – par défaut"
+  click-next: "clic – suivant"
+  right-previous: "clic droit – précédent"
+  click-open: "clic – ouvrir"
+  click-do: "clic – exécuter"
+  hint-number: "un nombre entier de {min} à {max}"
+  hint-percent: "un pourcentage de 0 à 100, ex. 1.5"
+  hint-decimal: "un nombre, décimales avec un point, ex. 1.5"
+  hint-list: "des mots séparés par un espace, - pour rien"
+  hint-lines: "des lignes séparées par |, - pour rien"
+  hint-text: "le nouveau texte, - pour vide"
+  line: "{n} ligne"
+  day: "Jour {n}"
+  toasts-off: "&#FFB86B⚠ &#CFCADFLes toasts sont désactivés : active-les dans Toasts"
+  hint-color: "une couleur comme #FFC83D"
+  hint-color-list: "des couleurs séparées par un espace : #FFC83D #E4E4EE"
+  hint-item: "un item comme DIAMOND"
+  hint-item-list: "des items séparés par un espace : DIAMOND GOLD_INGOT"
+  hint-date: "un jour comme 2026-12-31"
+  hint-duration: "une durée comme 30d, 2w ou 12h"
+  hint-or-none: ", - pour rien"
+  gone:
+    name: "{color}Introuvable"
+    lore:
+    - "&#CFCADFCe menu n'existe plus."
+  unit:
+    quests: "{n} missions"
+    tokens: "{n} tokens"
+    seconds: "{n} s"
+    minutes: "{n} min"
+    days: "{n} jours"
+    ticks: "{n} ticks"
+    ms: "{n} ms"
+    pixels: "{n} px"
+    percent: "{n}%"
+    places: "{n} places"
+    times: "{n}x"
+    blocks: "{n} blocs"
+    xp: "{n} xp"
+    money: "{n} argent"
+    votes: "{n} votes"
+    tickets: "{n} tickets"
+    players: "{n} joueurs"
+    players-one: "{n} joueur"
+    seasons: "{n} saisons"
+    tokens-one: "{n} token"
+  choice:
+    "auto": "Automatique"
+    "none": "Aucun"
+    "space": "Espace"
+    "before": "Avant"
+    "after": "Après"
+    "true": "Toujours"
+    "false": "Jamais"
+    "strict": "Strict"
+    "simple": "Simple"
+    "actionbar": "Action bar"
+    "chat": "Chat"
+    "length": "Après un temps"
+    "weekly": "Cette semaine"
+    "monthly": "Ce mois"
+    "date": "Un jour précis"
+    "earned": "Gagné"
+    "balance": "Solde"
+    "balances": "Retour au début"
+    "percent": "Garder une part"
+    "task": "Tâche"
+    "goal": "Objectif"
+    "challenge": "Défi"
+    "columns": "Colonnes"
+    "lines": "Lignes"
+    "fixed": "Fixe"
+    "vertical": "Vertical"
+    "center": "Regarde toujours"
+    "full": "Complet"
+    "short": "Court"
+    "slider": "Curseur"
+    "box": "Cadre"
+    "hide": "Cacher"
+    "steve": "Skin par défaut"
+    "armor-stand": "Armor stand"
+    "daily": "Aujourd'hui"
+    "season": "Saison"
+    "yesterday": "Hier"
+    "last-week": "Semaine dernière"
+    "last-month": "Mois dernier"
+    "yearly": "Cette année"
+    "last-year": "Année dernière"
+    "alltime": "Tous les temps"
+    "always": "Toujours"
+opt:
+  "quests":
+    name: "Missions"
+    info:
+    - "Missions quotidiennes, hebdomadaires et de"
+    - "saison qui donnent des tokens (/tokens quests)."
+  "q-rotation-daily":
+    name: "Missions quotidiennes à la fois"
+    info:
+    - "Combien de missions quotidiennes sont"
+    - "actives chaque jour, au hasard."
+  "q-rotation-weekly":
+    name: "Missions hebdomadaires à la fois"
+    info:
+    - "Combien de missions hebdomadaires sont"
+    - "actives chaque semaine, au hasard."
+  "q-rotation-monthly":
+    name: "Missions mensuelles à la fois"
+    info:
+    - "Combien de missions mensuelles sont"
+    - "actives chaque mois, au hasard."
+  "quest-list":
+    name: "Toutes les missions"
+    info:
+    - "Chaque mission : ouvres-en une pour la"
+    - "modifier, ou crées-en une nouvelle."
+  "q-new":
+    name: "Nouvelle mission"
+    info:
+    - "Demande un id court (lettres, chiffres,"
+    - "- et _) et crée la mission."
+  "q-one":
+    name: "Mission"
+    info:
+    - "Ce que les joueurs doivent faire, combien"
+    - "de fois et ce qu'ils reçoivent."
+  "q-name":
+    name: "Nom"
+    info:
+    - "Affiché dans le menu et le chat."
+  "q-description":
+    name: "Description"
+    info:
+    - "Lignes sous le nom."
+  "q-icon":
+    name: "Icône"
+    info:
+    - "Un objet (DIAMOND_SWORD), head:Nom"
+    - "ou texture:<valeur>."
+  "q-type":
+    name: "Quoi faire"
+    info:
+    - "Tuer, casser, poser, pêcher,"
+    - "fabriquer, jouer, voter, gagner..."
+    choice:
+      kill: "Tuer des mobs"
+      break: "Casser des blocs"
+      place: "Poser des blocs"
+      fish: "Pêcher"
+      craft: "Fabriquer des objets"
+      play: "Jouer (minutes)"
+      vote: "Voter"
+      earn: "Gagner des tokens"
+      spend: "Dépenser des tokens"
+      buy: "Acheter en boutique"
+      login: "Rejoindre le serveur"
+      chat: "Écrire dans le chat"
+      command: "Utiliser une commande"
+  "q-targets":
+    name: "Cibles"
+    info:
+    - "Quels mobs, blocs ou objets comptent"
+    - "(ZOMBIE STONE). - = n'importe lequel."
+  "q-amount":
+    name: "Combien de fois"
+    info:
+    - "Nombre de fois à faire."
+  "q-cycle":
+    name: "Répétition"
+    info:
+    - "Quand elle recommence."
+    choice:
+      daily: "Chaque jour"
+      weekly: "Chaque semaine"
+      monthly: "Chaque mois"
+      season: "Chaque saison"
+      once: "Une seule fois"
+  "q-tokens":
+    name: "Tokens"
+    info:
+    - "Tokens qu'elle donne."
+  "q-commands":
+    name: "Commandes"
+    info:
+    - "Commandes console une fois finie."
+    - "{player} {quest} {tokens}"
+  "q-message":
+    name: "Message"
+    info:
+    - "Message dans le chat une fois finie."
+    - "Vide = celui par défaut."
+  "q-claim":
+    name: "Récompense"
+    info:
+    - "Payée tout de suite, ou récupérée"
+    - "d'un clic dans le menu."
+    choice:
+      auto: "Payée tout de suite"
+      click: "Clic pour récupérer"
+  "q-worlds":
+    name: "Mondes"
+    info:
+    - "Seulement dans ces mondes."
+    - "- = partout."
+  "q-permission":
+    name: "Permission"
+    info:
+    - "Seuls les joueurs qui l'ont la voient."
+    - "Vide = tout le monde."
+  "q-delete":
+    name: "Supprimer la mission"
+    info:
+    - "Les joueurs perdent leur progression."
+  "drops":
+    name: "Tokens des mobs"
+    info:
+    - "Tokens pour tuer des mobs, miner,"
+    - "cultiver et pêcher (drops.yml)."
+  "drop-mobs":
+    name: "Mobs"
+    info:
+    - "Quels mobs donnent des tokens, à"
+    - "quelle fréquence et combien."
+  "drop-blocks":
+    name: "Blocs"
+    info:
+    - "Tokens pour miner des minerais et"
+    - "d'autres blocs."
+  "drop-farming":
+    name: "Cultures"
+    info:
+    - "Tokens pour récolter des cultures"
+    - "arrivées à maturité."
+  "drop-fishing":
+    name: "Pêche"
+    info:
+    - "Tokens quand on attrape quelque chose."
+  "drop-one":
+    name: "Drop"
+    info:
+    - "À quelle fréquence et combien de tokens."
+  "drop-chance":
+    name: "Chance"
+    info:
+    - "Pourcentage de fois où il donne"
+    - "des tokens (100 = toujours)."
+  "drop-amount":
+    name: "Tokens"
+    info:
+    - "Combien (5, ou 2-8 au hasard)."
+  "drop-actions":
+    name: "Actions"
+    info:
+    - "Lancées quand il donne des tokens"
+    - "([ACTIONBAR] +{amount} tokens)."
+  "drop-delete":
+    name: "Supprimer"
+    info:
+    - "Il ne donne plus de tokens."
+  "drop-multipliers":
+    name: "Multiplicateurs par permission"
+    info:
+    - "Plus de tokens avec une permission"
+    - "(vip 1.5 = flaretokens.multiplier.vip)."
+    hint: "nom et nombre, virgule entre les paires : vip 1.5, mvp 2"
+  "drop-worlds":
+    name: "Mondes sans drops"
+    info:
+    - "Aucun token dans ces mondes."
+  "drop-spawners":
+    name: "Ignorer les mobs de spawner"
+    info:
+    - "Les mobs des spawners et des œufs"
+    - "ne donnent rien."
+  "drop-reasons":
+    name: "Origines ignorées"
+    info:
+    - "Les mobs nés ainsi ne donnent rien"
+    - "(SPAWNER SPAWNER_EGG...)."
+  "drop-silk":
+    name: "Ignorer toucher de soie"
+    info:
+    - "Les blocs minés avec toucher de"
+    - "soie ne donnent rien."
+  "de-new":
+    name: "Ajouter un mob"
+    info:
+    - "Demande le mob (ZOMBIE, BLAZE...)."
+    hint: "un mob comme ZOMBIE"
+  "db-new":
+    name: "Ajouter un bloc"
+    info:
+    - "Demande le bloc (COAL_ORE...)."
+  "df-new":
+    name: "Ajouter une culture"
+    info:
+    - "Demande la culture (WHEAT, CARROTS...)."
+  "sr-new":
+    name: "Ajouter une place"
+    info:
+    - "Demande la place (4, 5...) et lui"
+    - "donne sa propre récompense."
+  "sr-place":
+    name: "Récompense de saison"
+    info:
+    - "Ce que reçoit cette place à la fin"
+    - "d'une saison."
+    place: "Place {n}"
+    default: "Tous les autres"
+  "sr-tokens":
+    name: "Tokens"
+    info:
+    - "Tokens de cette place."
+  "sr-commands":
+    name: "Commandes"
+    info:
+    - "Commandes console pour le gagnant"
+    - "(un grade, une caisse...). {player} {place}"
+  "sr-message":
+    name: "Message"
+    info:
+    - "Message dans le chat au gagnant."
+    - "{season} {place} {reward}"
+  "sr-delete":
+    name: "Supprimer la place"
+    info:
+    - "Cette place reçoit la récompense"
+    - "de tous les autres."
+  "cheque-material":
+    name: "Objet du chèque"
+    info:
+    - "Un objet (PAPER), head:Nom ou"
+    - "[head] <valeur de texture>."
+    head: "Tête personnalisée"
+  "cheque-lore":
+    name: "Description du chèque"
+    info:
+    - "Lignes sous le nom."
+    - "{amount_commas} {player}"
+  "playtime-ranks":
+    name: "Tokens par grade"
+    info:
+    - "Plus de tokens avec la permission"
+    - "flaretokens.playtime.<grade>."
+    hint: "grade et tokens, virgule entre les paires : vip 15, mvp 25"
+  "admin-log":
+    name: "Journal des admins"
+    info:
+    - "Garde une trace de ce que font les admins."
+  "interest":
+    name: "Intérêts"
+    info:
+    - "Une fois par jour, les joueurs reçoivent une part"
+    - "de leur solde en cadeau."
+  "wealth-tax":
+    name: "Impôt sur la fortune"
+    info:
+    - "Une fois par jour, une part du solde"
+    - "au-dessus d'une limite est prélevée."
+  "format":
+    name: "Format des nombres"
+    info:
+    - "Comment les montants sont écrits :"
+    - "1,000 · 1.000 · 1k · 100 ⛃"
+  "pay":
+    name: "Paiements"
+    info:
+    - "Les joueurs s'envoient des tokens"
+    - "avec /tokens pay."
+  "cheques":
+    name: "Chèques"
+    info:
+    - "Des tokens transformés en item"
+    - "qu'on peut donner ou échanger."
+  "requests":
+    name: "Demandes de paiement"
+    info:
+    - "Les joueurs demandent des tokens aux autres :"
+    - "l'autre clique pour payer."
+  "exchange":
+    name: "Échange"
+    info:
+    - "Acheter et vendre des tokens contre de l'argent"
+    - "(Vault) ou de l'expérience."
+  "signs":
+    name: "Panneaux de boutique"
+    info:
+    - "Un panneau avec l'en-tête sur la"
+    - "première ligne ouvre une boutique."
+  "shop-more":
+    name: "Autres réglages de boutique"
+    info:
+    - "Commandes, vitesse des menus"
+    - "et les éditeurs."
+  "daily":
+    name: "Récompense quotidienne"
+    info:
+    - "Des tokens une fois par jour, plus pour"
+    - "chaque jour de suite."
+  "playtime":
+    name: "Temps de jeu"
+    info:
+    - "Des tokens pour le temps joué,"
+    - "pas pour rester AFK."
+  "votes":
+    name: "Votes"
+    info:
+    - "Des tokens pour chaque vote sur les"
+    - "listes de serveurs (Votifier)."
+  "boosters":
+    name: "Boosters"
+    info:
+    - "Des multiplicateurs de récompenses"
+    - "pendant un moment, avec une boss bar."
+  "titles":
+    name: "Titres"
+    info:
+    - "Le grand texte au milieu de"
+    - "l'écran après une récompense."
+  "seasons":
+    name: "Saisons"
+    info:
+    - "Des classements qui recommencent de temps"
+    - "en temps, avec des récompenses pour les meilleurs."
+  "season-rewards":
+    name: "Récompenses de saison"
+    info:
+    - "Des tokens pour les premières places et"
+    - "pour tous ceux qui ont participé."
+  "bounty":
+    name: "Primes"
+    info:
+    - "Des tokens sur la tête d'un joueur :"
+    - "celui qui le tue les prend."
+  "lottery":
+    name: "Loterie"
+    info:
+    - "Les joueurs achètent des tickets ; à chaque"
+    - "tirage, un ticket gagne la cagnotte."
+  "codes":
+    name: "Codes à utiliser"
+    info:
+    - "Des codes que les joueurs écrivent avec /tokens"
+    - "redeem. Clique sur un code pour le supprimer."
+  "top":
+    name: "Classement"
+    info:
+    - "Le menu des joueurs les plus riches"
+    - "et la fréquence du calcul."
+  "history":
+    name: "Historique"
+    info:
+    - "Chaque changement de solde, à lire"
+    - "avec /tokens history."
+  "toasts":
+    name: "Toasts"
+    info:
+    - "La petite fenêtre en haut à droite :"
+    - "paliers et événements."
+  "tooltips":
+    name: "Styles d'infobulle"
+    info:
+    - "Le cadre autour du nom et de la lore"
+    - "des items, comme le chèque."
+  "tip-style":
+    name: "Style d'infobulle"
+    info:
+    - "Les couleurs du cadre. Les"
+    - "images sont dessinées à partir d'elles."
+  "dialogs":
+    name: "Fenêtres de dialogue"
+    info:
+    - "Des fenêtres avec des champs, curseurs et"
+    - "boutons à la place du chat et des coffres."
+  "dialog-pay":
+    name: "Fenêtre de paiement"
+    info:
+    - "S'ouvre avec /tokens pay sans"
+    - "montant."
+  "dialog-buy":
+    name: "Fenêtre d'achat"
+    info:
+    - "Demande de confirmer un achat"
+    - "dans les boutiques."
+  "leaderboards":
+    name: "Classements"
+    info:
+    - "Classements des joueurs les plus riches"
+    - "qui flottent dans le monde."
+  "podiums":
+    name: "Podiums"
+    info:
+    - "Statues des premiers joueurs"
+    - "avec leur skin."
+  "lb-board":
+    name: "Classement"
+    info:
+    - "Un classement : où il est, ce qu'il"
+    - "compte et combien de places."
+  "pd-board":
+    name: "Podium"
+    info:
+    - "Un podium : ses places, son titre"
+    - "et ce qu'il compte."
+  "lbs-look":
+    name: "Look des classements"
+    info:
+    - "Cadre, bordure, taille et comment"
+    - "les classements tournent."
+  "lbs-text":
+    name: "Textes des classements"
+    info:
+    - "En-tête, pied de page et comment"
+    - "chaque place est écrite."
+  "lbs-color":
+    name: "Couleurs et espaces"
+    info:
+    - "Couleurs des places et des noms,"
+    - "espace entre les colonnes."
+  "pds-look":
+    name: "Look des podiums"
+    info:
+    - "Statues, titre, étiquettes et"
+    - "leurs tailles."
+  "pds-text":
+    name: "Textes du podium"
+    info:
+    - "Les étiquettes au-dessus des statues"
+    - "et leurs couleurs."
+  "auto-install":
+    name: "Installer les plugins"
+    info:
+    - "Au démarrage, les plugins qui"
+    - "manquent sont téléchargés."
+  "storage":
+    name: "Réglages du stockage"
+    info:
+    - "Table et MySQL. Pour déplacer"
+    - "les données, utilise Déplacer le stockage."
+  "network":
+    name: "Réseau"
+    info:
+    - "Plusieurs serveurs sur le même"
+    - "MySQL : nom et synchro."
+  "discord":
+    name: "Discord"
+    info:
+    - "Des messages dans un salon Discord :"
+    - "ventes, boosters, achats."
+  "on":
+    name: "Statut"
+    info:
+    - "On : ça marche. Off : désactivé"
+    - "pour tout le monde."
+  "alert-earned":
+    name: "Alerte au staff"
+    info:
+    - "Un message au staff quand un joueur"
+    - "gagne plus en un jour."
+  "interest-percent":
+    name: "Pourcentage"
+    info:
+    - "La part du solde donnée"
+    - "chaque jour."
+  "interest-max":
+    name: "Maximum par jour"
+    info:
+    - "Les intérêts d'un jour ne dépassent"
+    - "jamais ça. 0 = pas de limite."
+  "interest-min":
+    name: "Plus petit solde"
+    info:
+    - "En dessous de ce solde, il n'y a"
+    - "pas d'intérêts."
+  "wealth-above":
+    name: "Limite"
+    info:
+    - "Seule la part du solde au-dessus"
+    - "de ce montant est taxée."
+  "wealth-percent":
+    name: "Pourcentage"
+    info:
+    - "La part prélevée chaque jour."
+  "format-thousands":
+    name: "Milliers"
+    info:
+    - "Le signe entre les milliers."
+    - "auto : selon la langue."
+  "format-symbol":
+    name: "Symbole"
+    info:
+    - "Un symbole à la place du mot à côté"
+    - "des montants (⛃). Vide : le mot."
+  "format-position":
+    name: "Position du symbole"
+    info:
+    - "Avant (⛃ 100) ou après"
+    - "(100 ⛃) le nombre."
+  "format-suffixes":
+    name: "Montants courts"
+    info:
+    - "Les lettres de 1k, 1M, 1B..."
+  "format-small-caps":
+    name: "Petites capitales"
+    info:
+    - "Les textes écrits en <sc>text</sc>"
+    - "en ꜱᴍᴀʟʟ ᴄᴀᴘɪᴛᴀʟꜱ."
+  "pay-offline":
+    name: "Joueurs hors ligne"
+    info:
+    - "On peut envoyer des tokens à des joueurs"
+    - "qui ne sont pas en ligne."
+  "pay-min":
+    name: "Plus petit paiement"
+    info:
+    - "Le plus petit montant d'un"
+    - "paiement."
+  "pay-cooldown":
+    name: "Attente entre paiements"
+    info:
+    - "Secondes entre deux paiements"
+    - "d'un joueur. 0 = aucune."
+  "pay-tax":
+    name: "Taxe"
+    info:
+    - "La part de chaque paiement"
+    - "qui est prélevée."
+  "pay-toggle":
+    name: "Refuser les paiements"
+    info:
+    - "Les joueurs peuvent désactiver"
+    - "les paiements qu'ils reçoivent."
+  "cheque-min":
+    name: "Plus petit chèque"
+    info:
+    - "Le plus petit montant d'un"
+    - "chèque."
+  "cheque-name":
+    name: "Nom du chèque"
+    info:
+    - "Le nom de l'item."
+  "cheque-glow":
+    name: "Brillance"
+    info:
+    - "Le chèque brille comme un"
+    - "item enchanté."
+  "cheque-style":
+    name: "Style d'infobulle"
+    info:
+    - "Le cadre du chèque : un style"
+    - "de Styles d'infobulle. Vide : normal."
+  "request-expire":
+    name: "Expire après"
+    info:
+    - "Secondes avant qu'une demande"
+    - "disparaisse."
+  "exchange-buy":
+    name: "Prix d'achat"
+    info:
+    - "L'argent pour un token."
+  "exchange-sell":
+    name: "Prix de vente"
+    info:
+    - "L'argent rendu pour un token."
+    - "0 = les tokens ne se vendent pas."
+  "exchange-min":
+    name: "Plus petit échange"
+    info:
+    - "Le plus petit montant d'un"
+    - "échange."
+  "xp-to-tokens":
+    name: "Expérience pour un token"
+    info:
+    - "Points d'expérience pour un"
+    - "token. 0 = off."
+  "tokens-to-xp":
+    name: "Expérience pour des tokens"
+    info:
+    - "Points d'expérience donnés pour un"
+    - "token. 0 = off."
+  "sign-header":
+    name: "En-tête"
+    info:
+    - "La première ligne d'un panneau de boutique."
+  "shop-commands":
+    name: "Commandes de boutique"
+    info:
+    - "Commandes qui ouvrent la boutique"
+    - "principale (tokenshop)."
+  "shop-update":
+    name: "Rafraîchissement des menus"
+    info:
+    - "Ticks entre deux rafraîchissements"
+    - "d'un menu ouvert (20 = 1 seconde)."
+  "shop-click":
+    name: "Attente entre clics"
+    info:
+    - "Millisecondes entre deux clics"
+    - "dans une boutique."
+  "editor-toolbar":
+    name: "Outils d'éditeur"
+    info:
+    - "Les outils dans l'inventaire quand"
+    - "tu modifies un menu en jeu."
+  "web-editor":
+    name: "Éditeur web"
+    info:
+    - "/tokens web donne un lien pour modifier"
+    - "les menus dans le navigateur."
+  "web-minutes":
+    name: "Le lien dure"
+    info:
+    - "Minutes pendant lesquelles un lien"
+    - "d'éditeur web marche."
+  "daily-rewards":
+    name: "Récompenses"
+    info:
+    - "Les tokens de chaque jour, dans l'ordre"
+    - "(10 15 20 ou 10-20 pour au hasard)."
+  "daily-repeat":
+    name: "Répéter la dernière"
+    info:
+    - "Après le dernier jour, la dernière récompense"
+    - "reste, au lieu de recommencer."
+  "daily-remind":
+    name: "Rappel à la connexion"
+    info:
+    - "Un message quand un joueur se connecte"
+    - "et que la récompense est prête."
+  "daily-timezone":
+    name: "Fuseau horaire"
+    info:
+    - "Quand un nouveau jour commence (Europe/Rome)."
+    - "Vide : celui du serveur."
+  "playtime-every":
+    name: "Toutes les"
+    info:
+    - "Minutes de jeu pour une récompense."
+  "playtime-amount":
+    name: "Tokens"
+    info:
+    - "Les tokens d'une récompense (10, ou"
+    - "5-15 pour au hasard)."
+  "playtime-afk":
+    name: "AFK après"
+    info:
+    - "Minutes sans bouger avant qu'un joueur"
+    - "soit AFK. 0 = off."
+  "playtime-afk-check":
+    name: "Test AFK"
+    info:
+    - "strict : marcher dans l'eau ou en wagonnet"
+    - "ne compte pas. simple : ça compte."
+  "playtime-message":
+    name: "Message"
+    info:
+    - "Où la récompense est écrite."
+  "votes-tokens":
+    name: "Tokens par vote"
+    info:
+    - "Tokens pour chaque vote (5, ou"
+    - "3-8 pour au hasard)."
+  "votes-bonus-votes":
+    name: "Votes pour le bonus"
+    info:
+    - "Votes en un jour pour le bonus."
+    - "0 = pas de bonus."
+  "votes-bonus-tokens":
+    name: "Bonus"
+    info:
+    - "Les tokens du bonus quotidien."
+  "votes-broadcast":
+    name: "Le dire à tous"
+    info:
+    - "Un message à tous quand quelqu'un"
+    - "vote."
+  "votes-links":
+    name: "Liens de vote"
+    info:
+    - "Les liens montrés par /tokens vote."
+  "booster-applies":
+    name: "Multiplie"
+    info:
+    - "Ce qu'un booster multiplie :"
+    - "drops, daily, temps de jeu."
+  "booster-max":
+    name: "Multiplicateur maximum"
+    info:
+    - "Le plus grand multiplicateur qu'un"
+    - "booster peut avoir."
+  "booster-bar":
+    name: "Boss bar"
+    info:
+    - "Une barre en haut de l'écran"
+    - "pendant qu'un booster est actif."
+  "booster-color":
+    name: "Couleur de la barre"
+    info:
+    - "La couleur de la boss bar."
+  "booster-style":
+    name: "Style de la barre"
+    info:
+    - "Entière ou en morceaux."
+  "title-quest":
+    name: "Après une mission"
+    info:
+    - "Le titre quand une mission est finie."
+  "title-daily":
+    name: "Après la récompense quotidienne"
+    info:
+    - "Le titre quand la récompense"
+    - "quotidienne est prise."
+  "title-vote":
+    name: "Après un vote"
+    info:
+    - "Le titre après un vote."
+  "title-season":
+    name: "Après une saison"
+    info:
+    - "Le titre des récompenses de saison."
+  "title-playtime":
+    name: "Après le temps de jeu"
+    info:
+    - "Le titre de chaque récompense de temps de jeu."
+  "title-fade-in":
+    name: "Apparition"
+    info:
+    - "Ticks pour apparaître (20 = 1 seconde)."
+  "title-stay":
+    name: "Durée"
+    info:
+    - "Ticks pendant lesquels il reste à l'écran."
+  "title-fade-out":
+    name: "Disparition"
+    info:
+    - "Ticks pour disparaître."
+  "season-name":
+    name: "Nom"
+    info:
+    - "Le nom d'une saison ({number})."
+  "season-mode":
+    name: "Comment elle finit"
+    info:
+    - "length : après un temps · weekly ·"
+    - "monthly · date : un jour précis."
+  "season-length":
+    name: "Durée"
+    info:
+    - "Combien de temps dure une saison"
+    - "(30d, 2w, 12h)."
+  "season-start":
+    name: "Premier départ"
+    info:
+    - "Le jour où la première saison commence"
+    - "(2026-12-01). Vide : maintenant."
+  "season-end":
+    name: "Dernier jour"
+    info:
+    - "Avec le mode date : le jour où"
+    - "elle finit (2026-12-31)."
+  "season-ranking":
+    name: "Classement"
+    info:
+    - "earned : tokens gagnés pendant la saison"
+    - "· balance : les plus riches à la fin."
+  "season-top":
+    name: "Places gardées"
+    info:
+    - "Combien de places l'archive garde."
+  "season-announce":
+    name: "Le dire à tous"
+    info:
+    - "Un message à tous à la fin."
+  "season-history":
+    name: "Saisons gardées"
+    info:
+    - "Combien de saisons l'archive"
+    - "garde."
+  "season-reset":
+    name: "À la fin"
+    info:
+    - "none : les soldes restent · balances :"
+    - "retour au début · percent : une part."
+  "season-keep":
+    name: "Part gardée"
+    info:
+    - "Avec percent : la part de chaque"
+    - "solde qui reste."
+  "reward-1":
+    name: "1re place"
+    info:
+    - "Tokens de la 1re place."
+  "reward-2":
+    name: "2e place"
+    info:
+    - "Tokens de la 2e place."
+  "reward-3":
+    name: "3e place"
+    info:
+    - "Tokens de la 3e place."
+  "reward-default":
+    name: "Autres places"
+    info:
+    - "Tokens des autres places jusqu'à"
+    - "Places gardées."
+  "participation-min":
+    name: "Pour participer"
+    info:
+    - "Tokens à gagner pendant la saison pour"
+    - "avoir la récompense de participation."
+  "participation-tokens":
+    name: "Pour avoir participé"
+    info:
+    - "Tokens pour tous ceux qui ont participé."
+    - "0 = aucun."
+  "bounty-min":
+    name: "Plus petite prime"
+    info:
+    - "Le plus petit montant d'une prime."
+  "bounty-ip":
+    name: "Même adresse"
+    info:
+    - "Pas de récompense si le tueur a la"
+    - "même adresse (deux comptes)."
+  "bounty-max":
+    name: "Prime maximale"
+    info:
+    - "Le montant le plus haut d'une"
+    - "prime. 0 = sans limite."
+  "bounty-max-total":
+    name: "Maximum sur un joueur"
+    info:
+    - "Tokens sur un joueur, toutes"
+    - "primes ensemble. 0 = sans limite."
+  "bounty-max-active":
+    name: "Primes par joueur"
+    info:
+    - "Sur combien de joueurs on peut avoir"
+    - "une prime en même temps. 0 = sans limite."
+  "bounty-cooldown":
+    name: "Attente entre deux primes"
+    info:
+    - "Temps avant que le même"
+    - "joueur en mette une autre."
+  "bounty-expire":
+    name: "Expiration de la prime"
+    info:
+    - "Après ces jours les tokens reviennent"
+    - "à qui les a mis. 0 = jamais."
+  "bounty-tax":
+    name: "Part du serveur"
+    info:
+    - "Part de chaque prime gardée"
+    - "par le serveur. 0 = rien."
+  "bounty-online":
+    name: "Joueurs en ligne seulement"
+    info:
+    - "Primes seulement sur ceux"
+    - "qui sont sur le serveur."
+  "bounty-announce":
+    name: "Prévenir tout le monde"
+    info:
+    - "Un message dans le chat à tout le"
+    - "serveur pour chaque prime."
+  "bounty-tag":
+    name: "Texte à côté du nom"
+    info:
+    - "Texte de %flaretokens_bounty_tag%"
+    - "pour TAB : {amount} = 1,2k."
+  "lottery-price":
+    name: "Prix du ticket"
+    info:
+    - "Tokens pour un ticket."
+  "lottery-max":
+    name: "Tickets par joueur"
+    info:
+    - "Le plus de tickets d'un joueur"
+    - "pour un tirage."
+  "lottery-times":
+    name: "Heures de tirage"
+    info:
+    - "Quand ont lieu les tirages (20:00 08:00)."
+  "lottery-players":
+    name: "Minimum de joueurs"
+    info:
+    - "Joueurs avec des tickets nécessaires"
+    - "pour un tirage."
+  "lottery-pot":
+    name: "Cagnotte de départ"
+    info:
+    - "Tokens dans la cagnotte au départ."
+  "lottery-cut":
+    name: "Part de la maison"
+    info:
+    - "La part de la cagnotte qui n'est pas"
+    - "donnée au gagnant."
+  "lottery-draw":
+    name: "Tirer maintenant"
+    info:
+    - "Tire la loterie tout de suite."
+  "top-open":
+    name: "Ouvrir le classement"
+    info:
+    - "Le menu des joueurs les plus riches."
+  "top-size":
+    name: "Places"
+    info:
+    - "Combien de places a le classement."
+  "top-refresh":
+    name: "Calculé toutes les"
+    info:
+    - "Secondes entre deux calculs"
+    - "du classement."
+  "history-days":
+    name: "Gardé pendant"
+    info:
+    - "Jours pendant lesquels une ligne de l'historique est gardée."
+  "history-logs":
+    name: "Fichiers de log"
+    info:
+    - "Chaque changement est aussi écrit dans"
+    - "logs/ (un fichier par jour)."
+  "toast-milestones":
+    name: "Paliers"
+    info:
+    - "Un toast quand le solde dépasse"
+    - "un montant."
+  "toast-amounts":
+    name: "Montants"
+    info:
+    - "Les montants des paliers"
+    - "(1000 10000 100000)."
+  "toast-icon":
+    name: "Icône"
+    info:
+    - "L'item dans le toast."
+  "toast-frame":
+    name: "Cadre"
+    info:
+    - "task et goal : ligne jaune ·"
+    - "challenge : ligne violette."
+  "toast-text":
+    name: "Texte"
+    info:
+    - "Le texte d'un palier"
+    - "({milestone} {balance})."
+  "toast-header":
+    name: "Ligne au-dessus"
+    info:
+    - "La ligne au-dessus du texte, dans le pack. Elle"
+    - "change chaque toast de ce cadre."
+  "toast-header-frame":
+    name: "Ligne de"
+    info:
+    - "Le cadre dont la ligne change"
+    - "(aussi pour les toasts vanilla)."
+  "toast-test":
+    name: "L'essayer"
+    info:
+    - "Te montre le toast de palier."
+  "tip-new":
+    name: "Nouveau style"
+    info:
+    - "Une copie de cheque avec un nouveau nom."
+  "tip-bg-top":
+    name: "Cadre, haut"
+    info:
+    - "Couleur du cadre en haut."
+  "tip-bg-bottom":
+    name: "Cadre, bas"
+    info:
+    - "Couleur du cadre en bas."
+  "tip-opacity":
+    name: "Opacité du cadre"
+    info:
+    - "100 = plein, 0 = invisible."
+  "tip-border-top":
+    name: "Bordure, haut"
+    info:
+    - "Couleur de la bordure en haut."
+  "tip-border-bottom":
+    name: "Bordure, bas"
+    info:
+    - "Couleur de la bordure en bas."
+  "tip-border-width":
+    name: "Largeur de la bordure"
+    info:
+    - "1 à 3 pixels."
+  "tip-inner":
+    name: "Ligne intérieure"
+    info:
+    - "Une fine ligne dans la bordure."
+    - "Vide : aucune."
+  "tip-inner-opacity":
+    name: "Opacité de la ligne"
+    info:
+    - "100 = plein, 0 = invisible."
+  "tip-corners":
+    name: "Coins"
+    info:
+    - "Un point sur chaque coin."
+    - "Vide : aucun."
+  "tip-delete":
+    name: "Supprimer le style"
+    info:
+    - "Les items qui l'utilisent retrouvent"
+    - "le cadre normal."
+  "pack-files":
+    name: "Fichiers du pack"
+    info:
+    - "Réécrit les images et le zip,"
+    - "et dit où ils sont."
+  "dialog-try":
+    name: "L'essayer"
+    info:
+    - "T'ouvre la fenêtre de paiement."
+  "d-title":
+    name: "Titre"
+    info:
+    - "Le titre en haut de la fenêtre."
+  "d-show-item":
+    name: "Montrer l'item"
+    info:
+    - "L'item avec son infobulle dans la"
+    - "fenêtre."
+  "d-item-text":
+    name: "Texte de l'item"
+    info:
+    - "Les lignes à côté de l'item."
+  "d-body":
+    name: "Texte"
+    info:
+    - "Les lignes de texte de la fenêtre."
+  "d-width":
+    name: "Largeur"
+    info:
+    - "Largeur des textes et des champs, en pixels."
+  "d-player-label":
+    name: "Champ du joueur"
+    info:
+    - "Le libellé du champ du joueur."
+  "d-amount-label":
+    name: "Montant"
+    info:
+    - "Le libellé du montant."
+  "d-amount-input":
+    name: "Comment choisir le montant"
+    info:
+    - "slider · box : écrit · auto :"
+    - "curseur jusqu'à une limite, champ au-dessus."
+  "d-slider-max":
+    name: "Curseur jusqu'à"
+    info:
+    - "balance : tous les tokens du"
+    - "joueur, ou un nombre."
+  "d-slider-step":
+    name: "Pas du curseur"
+    info:
+    - "De combien avance le curseur"
+    - "à chaque pas."
+  "d-start":
+    name: "Le curseur commence à"
+    info:
+    - "Un nombre, ou un pourcentage du"
+    - "maximum (10%)."
+  "d-yes":
+    name: "Bouton oui"
+    info:
+    - "Le texte du bouton qui"
+    - "confirme."
+  "d-yes-tooltip":
+    name: "Info du bouton oui"
+    info:
+    - "Le texte montré quand la souris est"
+    - "dessus. Vide : aucun."
+  "d-no":
+    name: "Bouton non"
+    info:
+    - "Le texte du bouton qui"
+    - "revient en arrière."
+  "d-no-tooltip":
+    name: "Info du bouton non"
+    info:
+    - "Le texte montré quand la souris est"
+    - "dessus. Vide : aucun."
+  "d-button-width":
+    name: "Largeur des boutons"
+    info:
+    - "Largeur des boutons, en pixels."
+  "d-escape":
+    name: "Fermer avec Échap"
+    info:
+    - "La fenêtre peut se fermer avec"
+    - "la touche Échap."
+  "lb-refresh":
+    name: "Lecture toutes les"
+    info:
+    - "Secondes entre deux lectures du"
+    - "classement par les classements."
+  "lb-new":
+    name: "Nouveau classement ici"
+    info:
+    - "Un classement là où tu es, face à"
+    - "là où tu regardes."
+  "board-ranking":
+    name: "Classement"
+    info:
+    - "Ce qu'il compte : solde, aujourd'hui,"
+    - "cette semaine, ce mois, la saison."
+  "board-size":
+    name: "Places"
+    info:
+    - "Combien de places il montre."
+  "board-style":
+    name: "Style"
+    info:
+    - "Le style qu'il utilise."
+  "board-move":
+    name: "Déplacer ici"
+    info:
+    - "Le déplace là où tu es."
+  "board-tp":
+    name: "Y aller"
+    info:
+    - "Te téléporte vers lui."
+  "board-delete":
+    name: "Supprimer"
+    info:
+    - "Le retire pour toujours."
+  "lb-layout":
+    name: "Disposition"
+    info:
+    - "columns : colonnes droites ·"
+    - "lines : une ligne centrée par place."
+  "lb-scale":
+    name: "Taille"
+    info:
+    - "La taille du texte."
+  "lb-billboard":
+    name: "Rotation"
+    info:
+    - "fixed : à plat comme un panneau · vertical :"
+    - "gauche et droite · center : toujours."
+  "lb-background":
+    name: "Couleur du cadre"
+    info:
+    - "La couleur du cadre."
+  "lb-opacity":
+    name: "Opacité du cadre"
+    info:
+    - "100 = plein, 0 = invisible."
+  "lb-border":
+    name: "Couleur de la bordure"
+    info:
+    - "La couleur de la bordure."
+    - "Vide : pas de bordure."
+  "lb-border-size":
+    name: "Taille de la bordure"
+    info:
+    - "Pixels de la bordure."
+  "lb-separator":
+    name: "Séparateur"
+    info:
+    - "La ligne sous l'en-tête et au-dessus"
+    - "du pied de page. Vide : aucune."
+  "lb-shadow":
+    name: "Ombre du texte"
+    info:
+    - "Une ombre sous les lettres."
+  "lb-through":
+    name: "Visible à travers les blocs"
+    info:
+    - "Le classement se voit à travers"
+    - "les murs."
+  "lb-range":
+    name: "Visible depuis"
+    info:
+    - "1.0 ≈ 64 blocs."
+  "lb-padding":
+    name: "Espace intérieur"
+    info:
+    - "Pixels entre le texte et le"
+    - "bord du cadre."
+  "lb-header":
+    name: "En-tête"
+    info:
+    - "Les lignes du haut ({ranking}"
+    - "{size} {refresh})."
+  "lb-footer":
+    name: "Pied de page"
+    info:
+    - "Les lignes du bas."
+  "lb-rank":
+    name: "Place"
+    info:
+    - "Comment une place est écrite (#{rank})."
+  "lb-name":
+    name: "Nom"
+    info:
+    - "Comment un nom est écrit ({name})."
+  "lb-amount":
+    name: "Montant"
+    info:
+    - "Comment un montant est écrit"
+    - "({amount} {currency})."
+  "lb-amount-format":
+    name: "Format du montant"
+    info:
+    - "full : 12,500 · short : 12.5k"
+  "lb-empty":
+    name: "Place libre"
+    info:
+    - "Ce que montre une place sans"
+    - "joueur."
+  "lb-line":
+    name: "Ligne"
+    info:
+    - "Avec la disposition lines : comment une place"
+    - "est écrite."
+  "lb-bold":
+    name: "Places en gras"
+    info:
+    - "Les premières places écrites en gras."
+  "lb-rank-colors":
+    name: "Couleurs des places"
+    info:
+    - "Couleurs des places 1, 2, 3..."
+  "lb-other-rank":
+    name: "Couleur des autres places"
+    info:
+    - "La couleur des places suivantes."
+  "lb-name-colors":
+    name: "Couleurs des noms"
+    info:
+    - "Couleurs des noms des places"
+    - "1, 2, 3..."
+  "lb-other-name":
+    name: "Couleur des autres noms"
+    info:
+    - "La couleur des noms suivants."
+  "lb-gap-name":
+    name: "Espace avant le nom"
+    info:
+    - "Pixels entre la place et le nom."
+  "lb-gap-amount":
+    name: "Espace avant le montant"
+    info:
+    - "Pixels entre le nom et le montant."
+  "pd-new":
+    name: "Nouveau podium ici"
+    info:
+    - "La 1re place là où tu es, face à"
+    - "là où tu regardes."
+  "pd-place":
+    name: "Poser une place ici"
+    info:
+    - "Demande le numéro de la place et"
+    - "la pose là où tu es."
+  "pd-title-here":
+    name: "Titre ici"
+    info:
+    - "Le titre flotte là où tu es."
+  "pd-title-auto":
+    name: "Titre sur la 1re place"
+    info:
+    - "Le titre revient au-dessus de la"
+    - "1re place."
+  "pd-statue":
+    name: "Statue"
+    info:
+    - "auto : mannequin dès 1.21.9+ ·"
+    - "armor-stand : toujours l'armor stand."
+  "pd-title":
+    name: "Titre"
+    info:
+    - "Le texte au-dessus du podium."
+    - "Vide : pas de titre."
+  "pd-title-height":
+    name: "Hauteur du titre"
+    info:
+    - "Blocs au-dessus de la 1re place."
+  "pd-title-scale":
+    name: "Taille du titre"
+    info:
+    - "La taille du titre."
+  "pd-label-height":
+    name: "Hauteur de l'étiquette"
+    info:
+    - "Blocs au-dessus des pieds de la"
+    - "statue."
+  "pd-label-scale":
+    name: "Taille de l'étiquette"
+    info:
+    - "La taille des étiquettes."
+  "pd-label-background":
+    name: "Cadre de l'étiquette"
+    info:
+    - "La couleur du cadre des"
+    - "étiquettes."
+  "pd-label-opacity":
+    name: "Opacité du cadre d'étiquette"
+    info:
+    - "100 = plein, 0 = invisible."
+  "pd-label-shadow":
+    name: "Ombre de l'étiquette"
+    info:
+    - "Une ombre sous les lettres."
+  "pd-empty":
+    name: "Places libres"
+    info:
+    - "hide : pas de statue · steve : une statue"
+    - "avec le skin par défaut."
+  "pd-armor":
+    name: "Couleurs d'armure"
+    info:
+    - "Armure en cuir des armor stands"
+    - "des places 1, 2, 3."
+  "pd-hands":
+    name: "Items en main"
+    info:
+    - "Un item dans la main des places"
+    - "1, 2, 3 (GOLDEN_SWORD)."
+  "pd-label-lines":
+    name: "Étiquette"
+    info:
+    - "Les lignes au-dessus de chaque statue"
+    - "({rank} {name} {amount})."
+  "pd-empty-label":
+    name: "Étiquette d'une place libre"
+    info:
+    - "Les lignes au-dessus d'une place sans"
+    - "joueur."
+  "pd-rank-colors":
+    name: "Couleurs des places"
+    info:
+    - "Couleurs des places 1, 2, 3..."
+  "pd-other-rank":
+    name: "Couleur des autres places"
+    info:
+    - "La couleur des places suivantes."
+  "install-papi":
+    name: "PlaceholderAPI"
+    info:
+    - "Télécharge PlaceholderAPI quand"
+    - "il manque."
+  "install-vault":
+    name: "Vault"
+    info:
+    - "Télécharge Vault quand il manque"
+    - "(pour l'échange et les prix en argent)."
+  "storage-table":
+    name: "Nom de la table"
+    info:
+    - "Le nom de la table des"
+    - "soldes."
+  "storage-refresh":
+    name: "Relire toutes les"
+    info:
+    - "MySQL : secondes entre deux lectures"
+    - "des joueurs en ligne. 0 = off."
+  "mysql-host":
+    name: "Adresse MySQL"
+    info:
+    - "L'adresse de la base de données."
+  "mysql-port":
+    name: "Port MySQL"
+    info:
+    - "En général 3306."
+  "mysql-database":
+    name: "Base de données"
+    info:
+    - "Le nom de la base de données."
+  "mysql-user":
+    name: "Utilisateur"
+    info:
+    - "L'utilisateur de la base de données."
+  "mysql-password":
+    name: "Mot de passe"
+    info:
+    - "Jamais montré. Ce que tu écris dans le"
+    - "chat est caché aux autres."
+  "mysql-flags":
+    name: "Options de connexion"
+    info:
+    - "Options ajoutées à la connexion."
+  "server-name":
+    name: "Nom du serveur"
+    info:
+    - "Le nom de ce serveur dans le"
+    - "réseau. Vide : automatique."
+  "network-sync":
+    name: "Synchro toutes les"
+    info:
+    - "Secondes entre deux vérifications des"
+    - "changements des autres serveurs."
+  "network-notify":
+    name: "Prévenir le joueur"
+    info:
+    - "Un message quand le solde change"
+    - "sur un autre serveur."
+  "discord-webhook":
+    name: "Webhook"
+    info:
+    - "Le lien du webhook Discord."
+    - "Jamais montré."
+  "discord-name":
+    name: "Nom de l'expéditeur"
+    info:
+    - "Le nom de l'expéditeur dans Discord."
+  "discord-color":
+    name: "Couleur"
+    info:
+    - "La couleur de la ligne à côté du"
+    - "message."
+  "discord-sale":
+    name: "Ventes"
+    info:
+    - "Un message quand une vente commence."
+  "discord-booster":
+    name: "Boosters"
+    info:
+    - "Un message quand un booster commence."
+  "discord-min":
+    name: "Achats à partir de"
+    info:
+    - "Les achats à partir de ce prix sont envoyés."
+    - "0 = aucun."
+  "stats":
+    name: "Stats anonymes"
+    info:
+    - "Envoie des chiffres anonymes (version,"
+    - "joueurs) pour améliorer le plugin."
+  "daily-milestones":
+    name: "Paliers"
+    info:
+    - "Récompenses en plus certains jours de la"
+    - "série (jour 7, jour 30...)."
+  "toast-daily":
+    name: "Paliers quotidiens"
+    info:
+    - "Quels jours de palier de la récompense"
+    - "quotidienne montrent un toast."
+  "dm-day":
+    name: "Palier"
+    info:
+    - "Les récompenses de ce jour de la"
+    - "série."
+  "dm-actions":
+    name: "Récompenses"
+    info:
+    - "Actions du jour ([tokens_give] 500,"
+    - "[booster] 2 1h, [message] ...)."
+  "dm-broadcast":
+    name: "Le dire à tous"
+    info:
+    - "Un message à tous quand quelqu'un"
+    - "atteint ce jour."
+  "dm-toast":
+    name: "Toast"
+    info:
+    - "La petite fenêtre dans le coin"
+    - "ce jour-là. Même interrupteur que dans Toasts."
+  "dm-toast-text":
+    name: "Texte du toast"
+    info:
+    - "Texte propre au toast de ce jour."
+    - "Vide : le texte commun."
+  "dm-delete":
+    name: "Supprimer le palier"
+    info:
+    - "Ce jour ne donne plus de récompense"
+    - "en plus."
+  "dm-new":
+    name: "Nouveau palier"
+    info:
+    - "Demande le jour de la série"
+    - "et le crée."
+  "toast-daily-icon":
+    name: "Icône"
+    info:
+    - "L'item dans le toast des"
+    - "paliers quotidiens."
+  "toast-daily-frame":
+    name: "Cadre"
+    info:
+    - "task et goal : ligne jaune ·"
+    - "challenge : ligne violette."
+  "toast-daily-text":
+    name: "Texte commun"
+    info:
+    - "Le texte du toast ({day})."
+    - "Un jour peut avoir le sien."
+  "board-columns":
+    name: "Groupes de places"
+    info:
+    - "Les longs classements en groupes côte à côte."
+    - "auto : 1 jusqu'à 15, 2 jusqu'à 40, puis 3."
+  "lb-gap-groups":
+    name: "Espace entre groupes"
+    info:
+    - "Pixels entre deux groupes de places."
+  "lbs-new":
+    name: "Nouveau style"
+    info:
+    - "Une copie de default avec un nouveau nom."
+  "pds-new":
+    name: "Nouveau style"
+    info:
+    - "Une copie de default avec un nouveau nom."
+  "lb-style":
+    name: "Style"
+    info:
+    - "Look, textes et couleurs des classements"
+    - "qui l'utilisent."
+  "pd-style":
+    name: "Style"
+    info:
+    - "Look et textes des podiums qui"
+    - "l'utilisent."
+  "style-copy":
+    name: "Copier"
+    info:
+    - "Un nouveau style qui commence comme celui-ci."
+  "style-delete":
+    name: "Supprimer le style"
+    info:
+    - "Les classements qui l'utilisent retournent à default."
+  "tip-players":
+    name: "Qui les voit"
+    info:
+    - "auto : les joueurs qui ont chargé le pack du"
+    - "serveur · always : tout le monde (proxy)."
+  "pd-tool":
+    name: "Outil de podium"
+    info:
+    - "Clic droit sur un bloc : la place suivante"
+    - "va là, face à toi."
+  "pd-unplace":
+    name: "Retirer une place"
+    info:
+    - "Demande le numéro et la retire."
+  "top-hide-zero":
+    name: "Cacher 0 token"
+    info:
+    - "Les joueurs à 0 token sont exclus"
+    - "de tous les classements."
+  "top-count-commands":
+    name: "Compter /tokens give"
+    info:
+    - "Les tokens donnés avec /tokens give (staff,"
+    - "caisses, votes...) comptent comme gagnés."
+  tip-try:
+    name: "L'essayer"
+    info:
+    - "Te donne un papier avec ce style."
+    sample: "&#FFC83DStyle d'infobulle : {style}"
+    sample-lore:
+    - "&7Un exemple du style."
+    - "&7Demande les fichiers du pack de ressources."
+codes:
+  code:
+    name: "{color}{code}"
+    lore:
+    - "&#9A95B0<sc>tokens</sc> &#F4F1FF{amount}"
+    - "&#9A95B0<sc>utilisations</sc> &#F4F1FF{uses}"
+    - "&#9A95B0<sc>jours restants</sc> &#F4F1FF{days}"
+    - "&#9A95B0<sc>cree par</sc> &#F4F1FF{by}"
+    - "&#7D7893[<sc>clic – supprimer</sc>]"
+  new:
+    name: "{color}Nouveau code"
+    lore:
+    - "&#CFCADFÉcris dans le chat : CODE montant [utilisations] [jours]"
+    - "&#7D7893[<sc>clic – creer</sc>]"
+delete-confirm:
+  title: "<sc>supprimer {name} ?</sc>"
+  confirm:
+    name: "<gradient:#FF6B6B:#FF8A65><bold>SUPPRIMER</bold></gradient>"
+    lore:
+    - "&#CFCADF{name} disparaît pour toujours."
+    - ""
+    - "&#7D7893[<sc>clic – supprimer</sc>]"
+  cancel:
+    name: "<gradient:#3DDC97:#7EE787><bold>GARDER</bold></gradient>"
+    lore:
+    - "&#CFCADFRien ne change."
+    - ""
+    - "&#7D7893[<sc>clic – retour</sc>]"
+# ---- end of settings options
+
+# Settings → Resource pack → Drawn menus
+drawn:
+  title: "<sc>menus dessinés</sc>"
+  versions-title: "<sc>versions</sc> &8({menu})"
+  copy-title: "<sc>dessin pour</sc> &8{menu}"
+  help:
+    name: "{color}Menus dessinés"
+    lore:
+      - "&#CFCADFChaque menu avec son dessin ou sans."
+      - ""
+      - "&#CFCADFClic : l'éditeur s'ouvre sur ce menu,"
+      - "&#CFCADFdessine ou choisis-en un, Save to server,"
+      - "&#CFCADFpuis [Apply] dans le chat."
+      - "&#CFCADFClic droit : anciennes versions."
+      - "&#CFCADFMaj + clic : le dessin d'un autre menu."
+  menu:
+    name: "{color}{menu}"
+    lore:
+      - "&#9A95B0<sc>dessin</sc> {state}"
+      - "&#9A95B0<sc>lignes</sc> &#F4F1FF{rows}"
+      - ""
+      - "&#7D7893[<sc>clic – modifier en ligne</sc>]"
+      - "&#7D7893[<sc>clic droit – versions</sc>]"
+      - "&#7D7893[<sc>maj + clic – dessin d'un autre menu</sc>]"
+  source:
+    name: "{color}{menu}"
+    lore:
+      - "&#9A95B0<sc>lignes</sc> &#F4F1FF{rows}"
+      - ""
+      - "&#7D7893[<sc>clic – utiliser ce dessin</sc>]"
+  version:
+    name: "{color}{when}"
+    lore:
+      - "&#9A95B0<sc>dessin</sc> {state}"
+      - "&#7D7893{name}"
+      - ""
+      - "&#7D7893[<sc>clic – le remettre</sc>]"
+  state-drawn: "&#5EE08Ea un dessin"
+  state-plain: "&#9A95B0aucun"
+  state-newer: "&#FFB86Bdemande un FlareCore plus récent"
+  copy-none:
+    name: "{color}Aucun dessin à copier"
+    lore:
+      - "&#CFCADFAucun autre menu n'a encore de dessin."
+  versions-none:
+    name: "{color}Aucune version plus ancienne"
+    lore:
+      - "&#CFCADFUne copie est gardée à chaque fois que le menu"
+      - "&#CFCADFchange depuis l'éditeur."
+
+adminlog:
+  title: "<sc>journal admin</sc>"
+  entry:
+    name: "{color}{admin} &#7D7893· &#F4F1FF{action}"
+    lore:
+      - "&#9A95B0<sc>joueur</sc> &#F4F1FF{target}"
+      - "&#9A95B0<sc>montant</sc> &#F4F1FF{amount}"
+      - "&#9A95B0<sc>détail</sc> &#CFCADF{detail}"
+      - "&#9A95B0<sc>quand</sc> &#F4F1FF{time}"
+      - "&#9A95B0<sc>serveur</sc> &#F4F1FF{server}"
+      - ""
+      - "&#7D7893[<sc>clic – seulement cet admin</sc>]"
+  empty:
+    name: "{color}Rien pour l'instant"
+    lore:
+      - "&#CFCADFLes actions des admins s'affichent ici :"
+      - "&#CFCADFtokens donnés et retirés, codes, réglages."
+  filter:
+    name: "{color}Filtre"
+    lore:
+      - "&#9A95B0<sc>afficher</sc> &#F4F1FF{filter}"
+      - "&#9A95B0<sc>admin</sc> &#F4F1FF{admin}"
+      - "&#9A95B0<sc>entrées</sc> &#F4F1FF{count}"
+      - ""
+      - "&#7D7893[<sc>clic – filtre suivant</sc>]"
+      - "&#7D7893[<sc>clic droit – tous les admins</sc>]"
+  filters:
+    all: "tout"
+    tokens: "tokens"
+    settings: "réglages et éditeur"
+    codes: "codes"
+  everyone: "tout le monde"
+  act:
+    give: "a donné des tokens"
+    remove: "a retiré des tokens"
+    set: "a défini un solde"
+    give-all: "a donné des tokens à tous"
+    remove-all: "a retiré des tokens à tous"
+    undo: "a annulé une ligne"
+    code-create: "a créé un code"
+    code-delete: "a supprimé un code"
+    import: "a importé les soldes"
+    migrate: "a déplacé le stockage"
+    web-apply: "a appliqué des changements de l'éditeur"
+    web-undo: "a annulé des changements de l'éditeur"
+    setting: "a changé un réglage"
+
+help:
+  players: "pour les joueurs"
+  admins: "pour le staff"
+  placeholders: "placeholders"
+  click: "clic – dans le chat, prêts à copier"
+  chat-title: "commandes et placeholders"
+  hover-write: "Clic pour l'écrire"
+  hover-copy: "Clic pour le copier"
+  args:
+    player: "joueur"
+    amount: "montant"
+    tickets: "tickets"
+    levels: "niveaux"
+    shop: "boutique"
+    multiplier: "multiplicateur"
+    time: "durée"
+    name: "nom"
+  d:
+    pay: "envoie des tokens à un joueur"
+    paytoggle: "accepte ou refuse les paiements"
+    withdraw:
+    - "tokens en chèque ; clic"
+    - "droit pour l'encaisser"
+    request:
+    - "demande des tokens à un joueur,"
+    - "il paie en un clic"
+    exchange-buy: "argent en tokens"
+    exchange-sell: "tokens en argent"
+    exchange-levels: "tokens en niveaux"
+    sign:
+    - "en-tête ligne 1 d'un panneau, boutique"
+    - "ligne 2 : clic droit l'ouvre"
+    shop: "ouvre la boutique"
+    daily: "prend la récompense du jour"
+    playtime:
+    - "des tokens toutes les quelques minutes,"
+    - "rien en AFK"
+    vote: "liens de vote, tokens par vote"
+    booster-see: "voir les boosters actifs"
+    booster-give:
+    - "lance un booster pour un joueur"
+    - "ou pour tous (*)"
+    season: "la saison actuelle et ses gagnants"
+    bounty-place:
+    - "des tokens sur la tête d'un joueur :"
+    - "celui qui le tue les prend"
+    bounty-list: "les plus grosses primes"
+    bounty-show: "la prime sur un joueur"
+    lottery-open: "la cagnotte et tes tickets"
+    lottery-buy: "acheter des tickets"
+    top: "les joueurs les plus riches"
+    history: "tokens reçus et dépensés"
+    lb-create: "un classement flottant ici"
+  p:
+    daily_streak: "jours d'affilée"
+    daily_ready: "prête ou déjà prise"
+    daily_time: "temps avant la prochaine"
+    playtime_next: "minutes avant les prochains tokens"
+    booster: "multiplicateur du joueur"
+    booster_time: "temps restant de son booster"
+    booster_global: "multiplicateur pour tous"
+    booster_global_time: "temps restant pour tous"
+    bounty_tag:
+    - "pour TAB ou le nom : ☠ 1,2k,"
+    - "vide sans prime"
+    bounty: "prime sur le joueur"
+    bounty_formatted: "pareil, court (1,2k)"
+    bounties: "joueurs avec une prime"
+    bounty_top_1_name: "plus grosse prime : nom (1, 2, 3...)"
+    bounty_top_1_amount: "plus grosse prime : tokens"
+    position: "place au classement"
+    top_1_name: "joueur le plus riche (1, 2, 3...)"
+    top_1_tokens: "ses tokens"
+    top_weekly_1_name:
+    - "premier de la semaine (aussi"
+    - "daily, monthly)"
+    tokens: "solde"
+    tokens_formatted: "solde court (1,2k)"
+    tokens_commas: "solde avec séparateurs"
+
+# Settings > Players > Manage a player
+players:
+  title: "<sc>joueur</sc> &#8C8C8C{player}"
+  online: "&#5EE08Een ligne &#7D7893· {server}"
+  offline: "&#9A95B0hors ligne"
+  booster-hint: "multiplicateur et durée, ex. 2 1h"
+  head:
+    name: "{color}{player}"
+    lore:
+    - "&#9A95B0<sc>tokens</sc> &#F4F1FF{tokens}"
+    - "&#9A95B0<sc>maintenant</sc> {state}"
+    - "&#9A95B0<sc>historique</sc> &#F4F1FF{history}"
+    - "&#9A95B0<sc>série quotidienne</sc> &#F4F1FF{streak}"
+    - "&#9A95B0<sc>prime</sc> &#F4F1FF{bounty}"
+    - "&#9A95B0<sc>booster</sc> &#F4F1FF{booster}"
+  give:
+    name: "{color}Donner des tokens"
+    lore:
+    - "&#CFCADFAjoute des tokens à {player}."
+    - ""
+    - "&#7D7893[<sc>clic – écris le montant</sc>]"
+  take:
+    name: "{color}Retirer des tokens"
+    lore:
+    - "&#CFCADFRetire des tokens à {player}."
+    - ""
+    - "&#7D7893[<sc>clic – écris le montant</sc>]"
+  set:
+    name: "{color}Définir le solde"
+    lore:
+    - "&#CFCADFLe solde devient exactement"
+    - "&#CFCADFle montant que tu écris."
+    - ""
+    - "&#9A95B0<sc>maintenant</sc> &#F4F1FF{tokens}"
+    - "&#7D7893[<sc>clic – écris le montant</sc>]"
+  history:
+    name: "{color}Historique"
+    lore:
+    - "&#CFCADFChaque token reçu et dépensé."
+    - ""
+    - "&#9A95B0<sc>entrées</sc> &#F4F1FF{history}"
+    - "&#7D7893[<sc>clic – ouvrir</sc>]"
+  booster:
+    name: "{color}Booster personnel"
+    lore:
+    - "&#CFCADFPlus de tokens pour {player} seul."
+    - ""
+    - "&#9A95B0<sc>maintenant</sc> &#F4F1FF{booster}"
+    - "&#7D7893[<sc>clic – donner</sc>] [<sc>clic droit – arrêter</sc>]"
+  bounty:
+    name: "{color}Prime"
+    lore:
+    - "&#CFCADFRetire la prime sur {player} : les"
+    - "&#CFCADFtokens reviennent à qui l'a posée."
+    - ""
+    - "&#9A95B0<sc>sur lui</sc> &#F4F1FF{bounty}"
+    - "&#7D7893[<sc>clic – retirer</sc>]"
+  daily:
+    name: "{color}Série quotidienne"
+    lore:
+    - "&#CFCADFLa série repart du jour 1 et la"
+    - "&#CFCADFrécompense du jour peut être prise."
+    - ""
+    - "&#9A95B0<sc>maintenant</sc> &#F4F1FF{streak}"
+    - "&#7D7893[<sc>clic – réinitialiser</sc>]"
+  limits:
+    name: "{color}Limites d'achat"
+    lore:
+    - "&#CFCADF{player} peut racheter les"
+    - "&#CFCADFproduits limités par joueur."
+    - ""
+    - "&#7D7893[<sc>clic – réinitialiser</sc>]"
+  quests:
+    name: "{color}Missions"
+    lore:
+    - "&#CFCADFChaque mission de {player}"
+    - "&#CFCADFrepart de zéro."
+    - ""
+    - "&#7D7893[<sc>clic – réinitialiser</sc>]"
+  refresh:
+    name: "{color}Actualiser"
+    lore:
+    - "&#CFCADFRelit les données."
+    - ""
+    - "&#7D7893[<sc>clic – actualiser</sc>]"
+  bounty-confirm:
+    title: "<sc>sûr ?</sc>"
+    confirm:
+      name: "<gradient:#FF6B6B:#FF8A65><bold>CONFIRMER</bold></gradient>"
+      lore:
+      - "&#CFCADFLa prime sur {player} disparaît"
+      - "&#CFCADFet les tokens sont rendus."
+      - ""
+      - "&#7D7893[<sc>clic – confirmer</sc>]"
+    cancel:
+      name: "<gradient:#3DDC97:#7EE787><bold>ANNULER</bold></gradient>"
+      lore:
+      - "&#CFCADFRien ne change."
+      - ""
+      - "&#7D7893[<sc>clic – retour</sc>]"
+  daily-confirm:
+    title: "<sc>sûr ?</sc>"
+    confirm:
+      name: "<gradient:#FF6B6B:#FF8A65><bold>CONFIRMER</bold></gradient>"
+      lore:
+      - "&#CFCADFLa série quotidienne de {player}"
+      - "&#CFCADFrepart du jour 1."
+      - ""
+      - "&#7D7893[<sc>clic – confirmer</sc>]"
+    cancel:
+      name: "<gradient:#3DDC97:#7EE787><bold>ANNULER</bold></gradient>"
+      lore:
+      - "&#CFCADFRien ne change."
+      - ""
+      - "&#7D7893[<sc>clic – retour</sc>]"
+  limits-confirm:
+    title: "<sc>sûr ?</sc>"
+    confirm:
+      name: "<gradient:#FF6B6B:#FF8A65><bold>CONFIRMER</bold></gradient>"
+      lore:
+      - "&#CFCADFLes limites d'achat de {player}"
+      - "&#CFCADFrepartent de zéro."
+      - ""
+      - "&#7D7893[<sc>clic – confirmer</sc>]"
+    cancel:
+      name: "<gradient:#3DDC97:#7EE787><bold>ANNULER</bold></gradient>"
+      lore:
+      - "&#CFCADFRien ne change."
+      - ""
+      - "&#7D7893[<sc>clic – retour</sc>]"
+  quests-confirm:
+    title: "<sc>sûr ?</sc>"
+    confirm:
+      name: "<gradient:#FF6B6B:#FF8A65><bold>CONFIRMER</bold></gradient>"
+      lore:
+      - "&#CFCADFLes missions de {player}"
+      - "&#CFCADFrepartent de zéro."
+      - ""
+      - "&#7D7893[<sc>clic – confirmer</sc>]"
+    cancel:
+      name: "<gradient:#3DDC97:#7EE787><bold>ANNULER</bold></gradient>"
+      lore:
+      - "&#CFCADFRien ne change."
+      - ""
+      - "&#7D7893[<sc>clic – retour</sc>]"
+  pick:
+    name: "Gérer un joueur"
+    info:
+    - "Clique sur un joueur en ligne, ou cherche"
+    - "n'importe qui déjà venu."
+    player:
+      name: "{color}{player}"
+      lore:
+      - "&#9A95B0<sc>tokens</sc> &#F4F1FF{tokens}"
+      - ""
+      - "&#7D7893[<sc>clic – ouvrir</sc>]"
+    nobody:
+      name: "{color}Personne en ligne"
+      lore:
+      - "&#CFCADFCherche un joueur par son nom."
+    search:
+      name: "{color}Chercher un joueur"
+      lore:
+      - "&#CFCADFN'importe quel joueur déjà venu."
+      - ""
+      - "&#7D7893[<sc>clic – écris le nom</sc>]"

@@ -1,0 +1,158 @@
+#  Flare Tokens · quests.yml  (missions)
+#  Players open them with /tokens quests. Every mission pays tokens and/or runs commands.
+#  Everything here can also be changed in game: /tokens settings > Rewards > Missions.
+#
+#  enabled        false = missions off (nothing is counted)
+#  rotation       how many missions of each cycle are on at the same time, chosen at random and
+#                 the same for everybody. 0 = all of them. A new choice every day / week / month.
+#                   rotation:
+#                     daily: 3        <- 3 of your daily missions each day
+#
+#  ── One mission ──────────────────────────────────────────
+#  name           shown in the menu and in chat
+#  description    lines under the name
+#  icon           material of the item (DIAMOND_SWORD, head:Notch, texture:<value>)
+#  type           what the player must do:
+#                   kill      kill mobs               targets: ZOMBIE, SKELETON ...
+#                   break     break blocks            targets: STONE, DIAMOND_ORE ...
+#                   place     place blocks            targets: OAK_LOG ...
+#                   fish      catch things            targets: COD, SALMON ...
+#                   craft     craft items             targets: BREAD ...
+#                   play      minutes online          (no target)
+#                   vote      vote for the server     (no target)
+#                   earn      earn tokens             (no target)
+#                   spend     spend tokens in a shop  (no target)
+#                   buy       buy products in a shop  (no target)
+#                   login     join the server         (no target)
+#                   chat      write in chat           (no target)
+#                   command   use a command           targets: SPAWN, HOME (without /)
+#  target(s)      empty = anything. One value (target: ZOMBIE) or a list (targets: [ZOMBIE, HUSK])
+#  amount         how many times
+#  cycle          daily · weekly · monthly · season · once
+#                 season = starts again with every season (see seasons in config.yml)
+#  worlds         only in these worlds (empty = everywhere)
+#  permission     only players with this permission see it (empty = everyone)
+#  claim          auto (default): paid as soon as it is finished  ·  click: the player collects it in the menu
+#  rewards:
+#    tokens       tokens to give (also written in the history as "quest <id>")
+#    commands     console commands. Placeholders: {player} {quest} {tokens}
+#    message      chat message (empty = the default one in lang/*.yml)
+#
+#  Tip: write texts between "quotes". Colors &a &#b57bff · gradients <gradient:#8e2de2:#c471f5>Text</gradient>
+
+enabled: false
+
+rotation:
+  daily: 0
+  weekly: 0
+
+quests:
+  zombie-hunter:
+    name: "&#FF6B8BZombie hunter"
+    description:
+      - "&#CFCADFKill zombies and keep"
+      - "&#CFCADFthe night safe."
+    icon: ROTTEN_FLESH
+    type: kill
+    targets: [ZOMBIE, HUSK, DROWNED]
+    amount: 30
+    cycle: daily
+    rewards:
+      tokens: 25
+
+  stone-breaker:
+    name: "&#B388FFStone breaker"
+    description:
+      - "&#CFCADFMine stone and deepslate."
+    icon: IRON_PICKAXE
+    type: break
+    targets: [STONE, DEEPSLATE, COBBLESTONE]
+    amount: 300
+    cycle: daily
+    rewards:
+      tokens: 30
+
+  angler:
+    name: "&#5BC8FFAngler"
+    description:
+      - "&#CFCADFCatch some fish."
+    icon: FISHING_ROD
+    type: fish
+    amount: 15
+    cycle: daily
+    rewards:
+      tokens: 20
+
+  stay-a-while:
+    name: "&#3DDC97Stay a while"
+    description:
+      - "&#CFCADFPlay for one hour today."
+    icon: CLOCK
+    type: play
+    amount: 60
+    cycle: daily
+    rewards:
+      tokens: 40
+
+  voter:
+    name: "&#FFC145Voter"
+    description:
+      - "&#CFCADFVote for the server."
+    icon: GOLD_INGOT
+    type: vote
+    amount: 1
+    cycle: daily
+    claim: click
+    rewards:
+      tokens: 15
+
+  weekly-miner:
+    name: "&#E07BFFDeep miner"
+    description:
+      - "&#CFCADFFind diamonds this week."
+    icon: DIAMOND_PICKAXE
+    type: break
+    targets: [DIAMOND_ORE, DEEPSLATE_DIAMOND_ORE]
+    amount: 20
+    cycle: weekly
+    claim: click
+    rewards:
+      tokens: 200
+      message: "{prefix}&7You finished &f{quest}&7: &#b57bff+{tokens} &7tokens!"
+
+  weekly-earner:
+    name: "&#FFC145Token collector"
+    description:
+      - "&#CFCADFEarn tokens this week."
+    icon: EMERALD
+    type: earn
+    amount: 500
+    cycle: weekly
+    rewards:
+      tokens: 100
+
+  season-grinder:
+    name: "&#FF8A65Season grinder"
+    description:
+      - "&#CFCADFKill monsters during the season."
+    icon: NETHERITE_SWORD
+    type: kill
+    amount: 1000
+    cycle: season
+    claim: click
+    rewards:
+      tokens: 750
+      commands:
+        - "broadcast &f{player} &7finished &f{quest}&7!"
+
+  first-steps:
+    name: "&#7EE787First steps"
+    description:
+      - "&#CFCADFBuy something in the shop."
+      - "&#CFCADFOnly once."
+    icon: CHEST
+    type: buy
+    amount: 1
+    cycle: once
+    rewards:
+      tokens: 50

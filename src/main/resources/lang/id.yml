@@ -1,0 +1,790 @@
+#  Flare Tokens · lang/id.yml · chat messages (menu texts are in menus/ and shops/)
+#  One line or a list of lines   ·   "" or [] = off   ·   {prefix} = the prefix below
+#
+#  ── Format ──────────────────────────────────────────────
+#  Colors    &a &c &e &f &7 ...   &l bold  &o italic  &n underline
+#  Hex       "&#b57bffText"   Gradient "<gradient:#8e2de2:#c471f5>Text</gradient>"
+#  Click     "<click:run_command:'/tokens'>Text</click>"   Hover "<hover:show_text:'Text'>Text</hover>"
+#  Every message also understands PlaceholderAPI placeholders.
+
+prefix: "<gradient:#8e2de2:#c471f5><bold>TOKENS</bold></gradient> &7» &7"
+
+general:
+  player-offline: "{prefix}&f{target} &7tidak online."
+  no-permission: "{prefix}&cKamu tidak punya izin untuk melakukan itu."
+  players-only: "{prefix}&cHanya pemain yang bisa memakai ini."
+  player-not-found: "{prefix}&f{target} &7belum pernah masuk ke server."
+  invalid-amount: "{prefix}&f{input} &7bukan jumlah yang valid."
+  unknown-command: "{prefix}&7Perintah tidak dikenal. <click:run_command:'/{label} help'><hover:show_text:'&7Klik untuk melihat perintah'>&#b57bff/{label} help</hover></click>"
+  reloaded: "{prefix}&7File dimuat ulang &8(&7{shops} toko&8)&7."
+  config-broken: "{prefix}&cconfig.yml ada kesalahan &7(lihat konsol): tidak ada yang dimuat ulang. Perbaiki file lalu jalankan /tokens reload."
+  menus-reset-warn: "{prefix}&7Ini mengganti menu bawaan (&ftokens, top, history, confirm&7) dan toko (&fmain, ranks, items&7) dengan tampilan baru. File kamu saat ini disimpan dulu. Ketik &f/tokens menus reset confirm &7untuk melanjutkan."
+  menus-reset-done: "{prefix}&7Menu direset. File lamamu disimpan di &f{folder}&7."
+  menus-reset-failed: "{prefix}&cMenu tidak bisa direset: &7{error}"
+  everyone: "semua orang"
+  cancelled: "{prefix}&7Plugin lain memblokir perubahan ini."
+  wait: "{prefix}&7Tunggu sebentar sebelum melakukannya lagi."
+
+# Shown when a player writes /tokens
+balance:
+  self: "{prefix}&7Kamu punya &#b57bff{tokens_commas} &7token."
+  other: "{prefix}&f{target} &7punya &#b57bff{amount_commas} &7token."
+  hint: "{prefix}<click:run_command:'/{label} help'><hover:show_text:'&7Klik untuk melihat perintah'>&7Perintah: &#b57bff/{label} help</hover></click>"
+
+first-join: "{prefix}&7Selamat datang! Kamu mendapat &#b57bff{amount_commas} &7token."
+
+help:
+  # Only the commands the player can use are shown. Lines are clickable.
+  header:
+    - ""
+    - " <gradient:#8e2de2:#c471f5>FLARE TOKENS</gradient> &7v{version}"
+    - ""
+  # only for the staff (who has a staff command): a short note with the link to the wiki
+  admin:
+    - " &7Ekonomi token servermu: hadiah, toko, peringkat, dan lainnya."
+    - " &7Semua diatur di &f/{label} settings&7, setiap opsi dijelaskan di <click:open_url:'https://tmstudio.dev/wiki/flaretokens'><hover:show_text:'&7Klik untuk membuka wiki'>&#b57bff&nwiki</hover></click>&7."
+    - ""
+  sections:
+    mine: " &#B57BFF▍ &#E9DDFF&lToken kamu"
+    earn: " &#B57BFF▍ &#E9DDFF&lDapatkan token"
+    use: " &#B57BFF▍ &#E9DDFF&lPakai token"
+    balances: " &#FFC83D▍ &#FFE7A8&lSaldo"
+    events: " &#FFC83D▍ &#FFE7A8&lBooster, diskon dan kode"
+    visuals: " &#FFC83D▍ &#FFE7A8&lPapan peringkat dan visual"
+    server: " &#FFC83D▍ &#FFE7A8&lServer"
+  staff: " &#5F5A70━━━━━━━━ &#FFC83D&lStaf &#5F5A70━━━━━━━━"
+  lines:
+    leaderboard: " <click:suggest_command:'/{label} leaderboard '><hover:show_text:'&7Klik untuk menulisnya'>&#b57bff/{label} leaderboard &7<create|move|ranking|size|columns|style|delete|list> <name></hover></click> &7- papan peringkat melayang"
+    podium: " <click:suggest_command:'/{label} podium '><hover:show_text:'&7Klik untuk menulisnya'>&#b57bff/{label} podium &7<create|place|unplace|tool|title|delete> <name></hover></click> &7- podium dengan patung"
+    toast: " <click:suggest_command:'/{label} toast '><hover:show_text:'&7Klik untuk menulisnya'>&#b57bff/{label} toast &7<player> [ITEM] <text></hover></click> &7- coba toast"
+    pack: " <click:suggest_command:'/{label} pack '><hover:show_text:'&7Klik untuk menulisnya'>&#b57bff/{label} pack</hover></click> &7- file resource pack dan SHA-1"
+    balance: " <click:suggest_command:'/{label} balance '><hover:show_text:'&7Klik untuk menulisnya'>&#b57bff/{label} balance &7[player]</hover></click> &7- lihat saldo"
+    pay: " <click:suggest_command:'/{label} pay '><hover:show_text:'&7Klik untuk menulisnya'>&#b57bff/{label} pay &7<player> <amount></hover></click> &7- kirim token"
+    daily: " <click:run_command:'/{label} daily'><hover:show_text:'&7Klik untuk mengambil'>&#b57bff/{label} daily</hover></click> &7- hadiah harian"
+    exchange: " <click:run_command:'/{label} exchange'><hover:show_text:'&7Klik untuk melihat harga'>&#b57bff/{label} exchange &7<buy|sell> <amount></hover></click> &7- uang atau level <-> token"
+    booster-status: " <click:run_command:'/{label} booster'><hover:show_text:'&7Klik untuk melihatnya'>&#b57bff/{label} booster</hover></click> &7- booster token aktif"
+    booster: " <click:suggest_command:'/{label} booster '><hover:show_text:'&7Klik untuk menulisnya'>&#b57bff/{label} booster &7<multiplier> <time> [player|*] | stop</hover></click> &7- booster token"
+    paytoggle: " <click:run_command:'/{label} paytoggle'><hover:show_text:'&7Klik untuk mengganti'>&#b57bff/{label} paytoggle</hover></click> &7- terima atau tolak pembayaran"
+    withdraw: " <click:suggest_command:'/{label} withdraw '><hover:show_text:'&7Klik untuk menulisnya'>&#b57bff/{label} withdraw &7<amount></hover></click> &7- ubah token menjadi cek"
+    menu: " <click:run_command:'/{label} menu'><hover:show_text:'&7Klik untuk membuka'>&#b57bff/{label} menu</hover></click> &7- menu tokenmu"
+    quests: " <click:run_command:'/{label} quests'><hover:show_text:'&7Klik untuk membuka'>&#b57bff/{label} quests</hover></click> &7- misi yang memberi token"
+    season: " <click:run_command:'/{label} season'><hover:show_text:'&7Klik untuk melihat'>&#b57bff/{label} season</hover></click> &7- musim saat ini dan para pemenangnya"
+    shop: " <click:run_command:'/{label} shop'><hover:show_text:'&7Klik untuk membuka'>&#b57bff/{label} shop &7[shop]</hover></click> &7- buka toko"
+    top: " <click:run_command:'/{label} top'><hover:show_text:'&7Klik untuk membuka'>&#b57bff/{label} top &7[ranking]</hover></click> &7- pemain terkaya"
+    vote: " <click:run_command:'/{label} vote'><hover:show_text:'&7Klik untuk melihatnya'>&#b57bff/{label} vote</hover></click> &7- tautan vote"
+    redeem: " <click:suggest_command:'/{label} redeem '><hover:show_text:'&7Klik untuk menulisnya'>&#b57bff/{label} redeem &7<code></hover></click> &7- token dari sebuah kode"
+    request: " <click:suggest_command:'/{label} request '><hover:show_text:'&7Klik untuk menulisnya'>&#b57bff/{label} request &7<player> <amount></hover></click> &7- minta token ke pemain"
+    bounty: " <click:suggest_command:'/{label} bounty '><hover:show_text:'&7Klik untuk menulisnya'>&#b57bff/{label} bounty &7[player] [amount]</hover></click> &7- hadiah buruan untuk pemain"
+    lottery: " <click:run_command:'/{label} lottery'><hover:show_text:'&7Klik untuk membuka'>&#b57bff/{label} lottery &7[buy <tickets>]</hover></click> &7- lotre"
+    code: " <click:suggest_command:'/{label} code '><hover:show_text:'&7Klik untuk menulisnya'>&#b57bff/{label} code &7<create|delete|list></hover></click> &7- kode tukar"
+    history: " <click:run_command:'/{label} history'><hover:show_text:'&7Klik untuk membuka'>&#b57bff/{label} history &7[player]</hover></click> &7- token yang didapat dan dipakai"
+    give: " <click:suggest_command:'/{label} give '><hover:show_text:'&7Klik untuk menulisnya'>&#b57bff/{label} give &7<player|*> <amount> [-s]</hover></click> &7- beri token"
+    remove: " <click:suggest_command:'/{label} remove '><hover:show_text:'&7Klik untuk menulisnya'>&#b57bff/{label} remove &7<player|*> <amount> [-s]</hover></click> &7- ambil token"
+    set: " <click:suggest_command:'/{label} set '><hover:show_text:'&7Klik untuk menulisnya'>&#b57bff/{label} set &7<player> <amount> [-s]</hover></click> &7- atur saldo"
+    sale: " <click:suggest_command:'/{label} sale '><hover:show_text:'&7Klik untuk menulisnya'>&#b57bff/{label} sale &7<percent> <time> [shop] | stop</hover></click> &7- diskon terbatas waktu"
+    settings: " <click:run_command:'/{label} settings'><hover:show_text:'&7Klik untuk membuka'>&#b57bff/{label} settings</hover></click> &7- semua opsi dalam satu menu"
+    editor: " <click:run_command:'/{label} editor'><hover:show_text:'&7Klik untuk membuka'>&#b57bff/{label} editor &7[menu]</hover></click> &7- edit menu dan toko di dalam game &8(juga /{label} layout)"
+    web: " <click:run_command:'/{label} web'><hover:show_text:'&7Klik untuk membuka editor web'>&#b57bff/{label} web</hover></click> &7- ubah menu dan toko di situs"
+    reload: " <click:run_command:'/{label} reload'><hover:show_text:'&7Klik untuk memuat ulang'>&#b57bff/{label} reload</hover></click> &7- muat ulang file"
+    import: " <click:suggest_command:'/{label} import '><hover:show_text:'&7Klik untuk menulisnya'>&#b57bff/{label} import &7<plugin|file></hover></click> &7- saldo dari plugin lain"
+    migrate: " <click:suggest_command:'/{label} migrate '><hover:show_text:'&7Klik untuk menulisnya'>&#b57bff/{label} migrate &7<yaml|sqlite|mysql></hover></click> &7- salin semua saldo"
+    version: " <click:run_command:'/{label} about'><hover:show_text:'&7Klik untuk membuka'>&#b57bff/{label} about</hover></click> &7- info plugin dan pembaruan"
+  footer:
+    - " &7-s = senyap (pemain tidak menerima pesan)"
+    - ""
+
+usage:
+  import: "{prefix}&7Gunakan &#b57bff/{label} import <tokenmanager|playerpoints|coinsengine|beasttokens|tokenenchant|gemseconomy|file <file>>"
+  balance: "{prefix}&7Gunakan &#b57bff/{label} balance [player]"
+  pay: "{prefix}&7Gunakan &#b57bff/{label} pay <player> <amount>"
+  withdraw: "{prefix}&7Gunakan &#b57bff/{label} withdraw <amount>"
+  give: "{prefix}&7Gunakan &#b57bff/{label} give <player|*> <amount> [-s]"
+  remove: "{prefix}&7Gunakan &#b57bff/{label} remove <player|*> <amount> [-s]"
+  set: "{prefix}&7Gunakan &#b57bff/{label} set <player> <amount> [-s]"
+  migrate: "{prefix}&7Gunakan &#b57bff/{label} migrate <yaml|sqlite|mysql>"
+  history: "{prefix}&7Gunakan &#b57bff/{label} history <player> [page]"
+
+admin:
+  give: "{prefix}&7Memberi &#b57bff{amount_commas} &7token kepada &f{target}&7. &8({tokens_after})"
+  give-all: "{prefix}&7Memberi &#b57bff{amount_commas} &7token kepada &f{count} &7pemain online."
+  remove: "{prefix}&7Mengambil &#b57bff{amount_commas} &7token dari &f{target}&7. &8({tokens_after})"
+  remove-all: "{prefix}&7Mengambil &#b57bff{amount_commas} &7token dari &f{count} &7pemain online."
+  set: "{prefix}&7Saldo &f{target} &7diatur menjadi &#b57bff{amount_commas}&7."
+  migrate-start: "{prefix}&7Menyalin semua saldo ke &f{target}&7..."
+  migrate-done: "{prefix}&7Berhasil menyalin &#b57bff{count} &7akun ke &f{target}&7. Atur storage.type ke &f{target} &7lalu restart untuk memakainya."
+  migrate-same: "{prefix}&7Penyimpanan sudah &f{target}&7."
+  migrate-error: "{prefix}&cSaldo tidak bisa disalin: &7{error}"
+
+# Messages to the player whose balance changed
+received:
+  give: "{prefix}&7Kamu menerima &#b57bff{amount_commas} &7token."
+  remove: "{prefix}&#b57bff{amount_commas} &7token diambil dari saldomu."
+  set: "{prefix}&7Saldomu sekarang &#b57bff{amount_commas} &7token."
+  # At the join: payments and votes that arrived while the player was offline
+  offline: "{prefix}&7Saat kamu pergi, kamu menerima &#b57bff{amount_commas} &7token &8(&7{count} kali&8)&7."
+
+pay:
+  disabled: "{prefix}&7Pembayaran dinonaktifkan."
+  sent: "{prefix}&7Kamu mengirim &#b57bff{amount_commas} &7token ke &f{target}&7."
+  received: "{prefix}&f{player} &7mengirimkan &#b57bff{amount_commas} &7token kepadamu."
+  self: "{prefix}&7Kamu tidak bisa membayar dirimu sendiri."
+  not-enough: "{prefix}&7Kamu tidak punya &#b57bff{amount_commas} &7token &8(&7kamu punya {tokens_commas}&8)&7."
+  min: "{prefix}&7Kamu bisa mengirim minimal &#b57bff{min} &7token."
+  offline: "{prefix}&f{target} &7tidak online."
+  cooldown: "{prefix}&7Tunggu &f{seconds} detik &7sebelum membayar lagi."
+  # Shown to the sender when pay.tax-percent is above 0
+  tax: "{prefix}&7Pajak: &#b57bff{tax_commas} &7token &8({percent}%)&7, &f{target} &7menerima &#b57bff{received_commas}&7."
+  blocked: "{prefix}&f{target} &7sedang tidak menerima pembayaran."
+
+# /tokens daily
+daily:
+  claimed: "{prefix}&7Hadiah harian: &#b57bff+{amount_commas} token &8(&7hari ke-&f{streak}&8)&7. Besok: &#b57bff{next}&7."
+  boosted: "{prefix}&7Booster &f{multiplier}x &7diterapkan &8(&7tanpa booster {base}&8)&7."
+  already: "{prefix}&7Kamu sudah mengambilnya hari ini. Hadiah berikutnya bisa diambil dalam &f{time}&7."
+  reminder: "{prefix}&7Hadiah harianmu siap &8(&7hari ke-&f{day}&8)&7: <click:run_command:'/{label} daily'><hover:show_text:'&7Klik untuk mengambil'>&#b57bff/{label} daily</hover></click>"
+  disabled: "{prefix}&7Hadiah harian dinonaktifkan di server ini."
+  # config.yml daily.milestones.<day>.broadcast
+  milestone-broadcast: "{prefix}&f{player} &7mengambil hadiah harian &#b57bff{day} hari berturut-turut&7!"
+  error: "{prefix}&7Hadiahmu tidak bisa dibaca sekarang, coba lagi sebentar."
+  # %flaretokens_daily_ready%
+  placeholder-ready: "Siap"
+  placeholder-claimed: "Sudah diambil"
+
+# Tokens for time played ({prefix} is left out in the action bar)
+playtime:
+  reward: "{prefix}&#b57bff+{amount_commas} token &7untuk {minutes} menit bermain"
+
+# /tokens exchange
+exchange:
+  info-buy: "{prefix}&7Beli token: &f{price} &7per token. <click:suggest_command:'/{label} exchange buy '><hover:show_text:'&7Klik untuk menulisnya'>&#b57bff/{label} exchange buy <amount></hover></click>"
+  info-sell: "{prefix}&7Jual token: &f{price} &7per token. <click:suggest_command:'/{label} exchange sell '><hover:show_text:'&7Klik untuk menulisnya'>&#b57bff/{label} exchange sell <amount|all></hover></click>"
+  bought: "{prefix}&7Kamu membeli &#b57bff{amount_commas} token &7seharga &f{money}&7."
+  sold: "{prefix}&7Kamu menjual &#b57bff{amount_commas} token &7seharga &f{money}&7."
+  not-enough-money: "{prefix}&7Kamu butuh &f{money} &7untuk &#b57bff{amount_commas} token&7."
+  min: "{prefix}&7Kamu bisa menukar minimal &#b57bff{min} &7token."
+  buy-off: "{prefix}&7Pembelian token dinonaktifkan."
+  sell-off: "{prefix}&7Penjualan token dinonaktifkan."
+  usage: "{prefix}&7Gunakan &#b57bff/{label} exchange <buy|sell> <amount> &7atau &#b57bff/{label} exchange <xp|levels> <levels>"
+  disabled: "{prefix}&7Penukaran dinonaktifkan di server ini."
+  no-economy: "{prefix}&7Penukaran membutuhkan Vault dan plugin ekonomi."
+  failed: "{prefix}&7Plugin ekonomi tidak menerima pembayaran, tokenmu dikembalikan."
+  info-xp: "{prefix}&7Jual level: &#b57bff{tokens} token &7per level. <click:suggest_command:'/{label} exchange xp '><hover:show_text:'&7Klik untuk menulisnya'>&#b57bff/{label} exchange xp <levels|all></hover></click>"
+  info-levels: "{prefix}&7Beli level: &#b57bff{tokens} token &7per level. <click:suggest_command:'/{label} exchange levels '><hover:show_text:'&7Klik untuk menulisnya'>&#b57bff/{label} exchange levels <levels></hover></click>"
+  sold-xp: "{prefix}&7Kamu menjual &f{levels} level &7seharga &#b57bff{amount_commas} token&7."
+  bought-xp: "{prefix}&7Kamu membeli &f{levels} level &7seharga &#b57bff{amount_commas} token&7."
+  not-enough-xp: "{prefix}&7Kamu tidak punya &f{levels} level&7."
+  xp-off: "{prefix}&7Penjualan level dinonaktifkan."
+  levels-off: "{prefix}&7Pembelian level dinonaktifkan."
+
+# Token boosters
+booster:
+  started: "{prefix}&a&lBOOSTER! &f{multiplier}x token &7untuk semua orang selama &f{time}&7!"
+  ended: "{prefix}&7Booster token telah berakhir."
+  personal: "{prefix}&7Kamu mendapat booster token &f{multiplier}x &7selama &f{time}&7!"
+  personal-ended: "{prefix}&7Booster tokenmu telah berakhir."
+  status-global: "{prefix}&7Booster untuk semua: &f{multiplier}x&7, berakhir dalam &f{time}&7."
+  status-personal: "{prefix}&7Boostermu: &f{multiplier}x&7, berakhir dalam &f{time}&7."
+  none: "{prefix}&7Tidak ada booster aktif saat ini."
+  given: "{prefix}&7Memberi booster &f{multiplier}x &7selama &f{time} &7kepada &f{target}&7."
+  cleared: "{prefix}&7Booster milik &f{target} &7dihapus."
+  usage: "{prefix}&7Gunakan &#b57bff/{label} booster <multiplier> <time> [player|*] &7(maks {max}x, waktu: 30m, 1h, 1d) atau &#b57bff/{label} booster stop [player|*]"
+  disabled: "{prefix}&7Booster dinonaktifkan di server ini."
+  # Boss bar while a booster is active (config.yml booster.bossbar)
+  bossbar-global: "&#b57bff&l{multiplier}x TOKEN &7untuk semua &8· &f{time}"
+  bossbar-personal: "&#b57bff&l{multiplier}x TOKEN &8· &f{time}"
+  ask: "{prefix}&7Tulis &fpengali &7dan &fwaktu &7booster untuk semua orang (mis. &f2 1h&7)."
+  stronger-active: "{prefix}&7Booster yang lebih kuat sudah aktif (&f{multiplier}x&7, berakhir dalam &f{time}&7). Hentikan dulu: &#b57bff/{label} booster stop"
+
+# Tokens for votes (config.yml votes)
+votes:
+  thanks: "{prefix}&7Terima kasih sudah vote! &#b57bff+{amount_commas} token&7."
+  bonus: "{prefix}&7{votes} vote hari ini: bonus &#b57bff+{amount_commas} token&7!"
+  broadcast: "{prefix}&f{player} &7sudah vote dan mendapat &#b57bff{amount_commas} &7token. &8(/tokens vote)"
+  links-header: "{prefix}&7Vote untuk server dan dapatkan token:"
+  no-links: "{prefix}&7Belum ada tautan vote."
+
+# Shop signs (config.yml signs). {shop} = shop name
+signs:
+  line-1: "&#8E2DE2&l[Tokens]"
+  line-2: "{shop}"
+  line-3: "&7Klik kanan"
+  line-4: "&7untuk membuka"
+  created: "{prefix}&7Papan toko untuk &f{shop} &7dibuat."
+  unknown-shop: "{prefix}&7Tidak ada toko bernama &f{shop}&7."
+
+# /tokens import <plugin>|file <file>
+import:
+  reading: "{prefix}&7Membaca saldo..."
+  found: "{prefix}&7Ditemukan &f{count} &7saldo (&#b57bff{total} token&7) di &f{source}&7. Saldo ini akan menggantikan saldo FlareTokens milik para pemain tersebut. Untuk menjalankannya: <click:suggest_command:'{command}'><hover:show_text:'&7Klik untuk menulisnya'>&#b57bff{command}</hover></click>"
+  start: "{prefix}&7Mengimpor &f{count} &7saldo..."
+  done: "{prefix}&aMengimpor &f{count} &asaldo (&#b57bff{total} token&a) dari &f{source}&a."
+  empty: "{prefix}&7Tidak ada saldo di &f{source}&7."
+  unknown-names: "{prefix}&7{count} pemain hanya dikenal lewat nama dan belum pernah masuk ke server ini, jadi dilewati: &f{names}"
+  error: "{prefix}&cImpor gagal: &f{error}"
+  usage: "{prefix}&7Gunakan &#b57bff/{label} import <tokenmanager|playerpoints|coinsengine|beasttokens|tokenenchant|gemseconomy> &7atau &#b57bff/{label} import file <OtherPlugin/file.yml>"
+
+# Discord messages (config.yml discord). **bold** works, colors are removed.
+discord:
+  sale: "**Diskon {percent}%** untuk semua harga di toko token selama **{time}**!"
+  sale-shop: "**Diskon {percent}%** di toko **{shop}** selama **{time}**!"
+  booster: "**{multiplier}x token** untuk semua orang selama **{time}**!"
+  purchase: "**{player}** membeli **{product}** seharga **{price} token**."
+
+# /tokens paytoggle (only when pay.allow-toggle is true in config.yml)
+paytoggle:
+  refused: "{prefix}&7Kamu tidak lagi menerima pembayaran. &8(/{label} paytoggle untuk mengaktifkan lagi)"
+  accepted: "{prefix}&7Kamu kembali menerima pembayaran."
+  disabled: "{prefix}&7Opsi ini dinonaktifkan di server ini."
+  error: "{prefix}&7Tidak bisa mengubahnya sekarang, coba lagi sebentar."
+
+withdraw:
+  disabled: "{prefix}&7Cek dinonaktifkan."
+  done: "{prefix}&7Kamu mengubah &#b57bff{amount_commas} &7token menjadi cek."
+  not-enough: "{prefix}&7Kamu tidak punya &#b57bff{amount_commas} &7token."
+  min: "{prefix}&7Kamu bisa menarik minimal &#b57bff{min} &7token."
+  inventory-full: "{prefix}&7Kamu butuh satu slot kosong di inventaris."
+  redeemed: "{prefix}&7Kamu menguangkan &#b57bff{amount_commas} &7token."
+  creative: "{prefix}&7Cek tidak bisa dipakai di mode kreatif."
+  used: "{prefix}&7Cek ini sudah diuangkan."
+  invalid: "{prefix}&7Cek ini tidak valid."
+  error: "{prefix}&7Cek tidak bisa diperiksa sekarang, coba lagi sebentar."
+
+# /tokens top in chat. PlaceholderAPI placeholders in "line" are of the player of that line,
+# e.g. a rank before the name: " &#b57bff#{position} %luckperms_prefix%&f{name} &7- {amount_commas}"
+# Titles in the middle of the screen (config.yml "titles"). Leave title and subtitle empty ("") to hide one of them.
+titles:
+  quest:
+    title: "&#b57bff+{tokens} token"
+    subtitle: "&7Misi selesai: &f{quest}"
+  daily:
+    title: "&#b57bff+{amount_commas} token"
+    subtitle: "&7Hadiah harian &8· &7hari ke-&f{streak}"
+  vote:
+    title: "&#b57bff+{amount_commas} token"
+    subtitle: "&7Terima kasih sudah vote!"
+  season:
+    title: "&#b57bff+{reward} token"
+    subtitle: "&7Peringkat &f#{place} &7di &f{season}"
+  playtime:
+    title: "&#b57bff+{amount_commas} token"
+    subtitle: "&7Untuk waktumu di server"
+quests:
+  not-enabled: "{prefix}&7Misi sedang mati. Admin bisa menyalakannya di &f/{label} settings&7 > Hadiah > Misi."
+  none: "{prefix}&7Tidak ada misi hari ini. Kembali lagi nanti!"
+  header:
+    - ""
+    - " <gradient:#8e2de2:#c471f5><bold>MISI</bold></gradient>"
+  line: " &7▪ &f{quest} &8- &7{progress}/{amount} &8(&#b57bff+{tokens}&8) &8· &7{time}"
+  line-ready: " <click:run_command:'/{label} quests claim {id}'><hover:show_text:'&7Klik untuk mengambil'>&a✔ &f{quest} &8- &aklik untuk mengambil &8(&#b57bff+{tokens}&8)</hover></click>"
+  line-claimed: " &8✔ &7{quest} &8- selesai"
+  ready: "{prefix}&7Misi &f{quest} &7sudah selesai! Ambil hadiahnya dengan &f/tokens quests&7."
+  done: "{prefix}&7Misi &f{quest} &7selesai: &#b57bff+{tokens} &7token!"
+  cannot-claim: "{prefix}&7Kamu belum bisa mengambil misi itu sekarang."
+seasons:
+  not-enabled: "{prefix}&7Musim sedang nonaktif. Admin bisa mengaktifkannya di &f/{label} settings&7."
+  info:
+    - ""
+    - " <gradient:#8e2de2:#c471f5><bold>{season}</bold></gradient> &7berakhir dalam &f{time}"
+    - " &7Peringkatmu: &f{place} &7dengan &f{amount} &7token diperoleh"
+    - " <click:run_command:'/{label} season top'><hover:show_text:'&7Klik untuk membuka'>&#b57bff/{label} season top</hover></click> &7- papan peringkat"
+    - " <click:run_command:'/{label} season history'><hover:show_text:'&7Klik untuk melihat'>&#b57bff/{label} season history</hover></click> &7- pemenang sebelumnya"
+    - ""
+  ended:
+    - ""
+    - " <gradient:#8e2de2:#c471f5><bold>{season}</bold></gradient> &7telah berakhir! &f{next} &7dimulai sekarang."
+  winner: " &#b57bff#{place} &f{player} &7- {amount} token"
+  reward: "{prefix}&7Kamu meraih peringkat &f#{place} &7di &f{season}&7: &f{reward} token&7."
+  history-header: "{prefix}&7Pemenang &f{season}"
+  history-line: " &#b57bff#{place} &f{player} &7- {amount}"
+  history-none: "{prefix}&7Belum ada musim di arsip."
+  ending: "{prefix}&7Mengakhiri musim..."
+
+top:
+  period-alltime: " &7Didapat &fsepanjang masa"
+  period-last-year: " &7Didapat &ftahun lalu"
+  period-yearly: " &7Didapat &ftahun ini"
+  period-last-month: " &7Didapat &fbulan lalu"
+  period-last-week: " &7Didapat &fminggu lalu"
+  period-yesterday: " &7Didapat &fkemarin"
+  header:
+    - ""
+    - " <gradient:#8e2de2:#c471f5><bold>TOP TOKENS</bold></gradient>"
+    - ""
+  line: " &#b57bff#{position} &f{name} &7- {amount_commas}"
+  empty: " &7Belum ada yang punya token."
+  footer: ""
+  # /tokens top daily | weekly | monthly (tokens earned in that time), shown above the list
+  period-season: " &7Diperoleh di &f{season}"
+  period-daily: " &7Didapat &fhari ini"
+  period-weekly: " &7Didapat &fminggu ini"
+  period-monthly: " &7Didapat &fbulan ini"
+
+shop:
+  disabled: "{prefix}&7Toko dinonaktifkan."
+  not-found: "{prefix}&7Tidak ada toko bernama &f{shop}&7."
+  requirements: "{prefix}&7Kamu tidak bisa membuka toko ini sekarang."
+  not-enough: "{prefix}&7Kamu butuh &#b57bff{price} &7token &8(&7kurang {missing}&8)&7."
+  not-enough-money: "{prefix}&7Kamu butuh &#b57bff{price} &7untuk ini."
+  opened-for: "{prefix}&7Membuka &f{shop} &7untuk &f{target}&7."
+  bought: "{prefix}&7Kamu membeli {product} &7seharga &#b57bff{price} &7token."
+  no-permission-item: "{prefix}&7Kamu tidak bisa membeli {product}&7."
+  limit-reached: "{prefix}&7Kamu belum bisa membeli {product} &7lagi."
+  sold-out: "{prefix}{product} &7sudah habis."
+  price-changed: "{prefix}&7Harga {product} &7berubah: periksa lagi."
+  error: "{prefix}&cTerjadi kesalahan, coba lagi sebentar."
+
+# /tokens about (also /tokens version): plugin info for admins
+about:
+  header:
+    - ""
+    - " <gradient:#8e2de2:#c471f5>FLARE TOKENS</gradient>"
+  checking: " &7Memeriksa pembaruan..."
+  # first line, depends on the update check
+  latest: " &7Versi plugin: &a{version} &8- &aversi terbaru!"
+  outdated: " &7Versi plugin: &c{version} &8- &c&lUSANG! &7Perbarui ke &#b57bff{latest} <click:open_url:'{url}'><hover:show_text:'&7Klik untuk membuka halaman unduhan'>&#b57bff&n[Unduh]</hover></click>"
+  failed: " &7Versi plugin: &f{version} &8- &7pembaruan tidak bisa diperiksa sekarang"
+  check-off: " &7Versi plugin: &f{version} &8- &7pemeriksaan pembaruan nonaktif"
+  info:
+    - " &7Versi server: &f{minecraft} &8({server})"
+    - " &7Java: &f{java} &8| &7Penyimpanan: &f{storage}"
+    - " &7Notifikasi pembaruan: {notifier}"
+    - " &7Hook plugin: {hooks}"
+    - " &7Izin: <click:run_command:'/{label} about permissions'><hover:show_text:'&7Klik untuk melihat semua izin'>&#b57bff&n[Lihat daftar]</hover></click>"
+  notifier-on: "&atrue"
+  notifier-off: "&cfalse"
+  # {hook} = name of the plugin; hooked = installed and in use, missing = not installed
+  hooked: "&a{hook}"
+  missing: "&8{hook}"
+  separator: "&7, "
+  permissions:
+    header:
+      - ""
+      - " <gradient:#8e2de2:#c471f5>FLARE TOKENS</gradient> &7izin"
+    line: " <click:copy_to_clipboard:'{permission}'><hover:show_text:'&7Klik untuk menyalin'>&#b57bff{permission}</hover></click> &8- &7{description} &8({default})"
+    # who has it without a permissions plugin
+    everyone: "semua orang"
+    op: "op"
+    not-op: "bukan op"
+    nobody: "tidak ada"
+
+# Sent to admins (flaretokens.admin) when they join and a new version is out
+update:
+  available: "{prefix}&7FlareTokens &#b57bff{latest} &7sudah rilis &8(&7kamu memakai {version}&8)&7. <click:open_url:'{url}'><hover:show_text:'&7Klik untuk membuka halaman unduhan'>&#b57bff&n[Unduh]</hover></click>"
+
+drops:
+  # Default message of drops.yml (when a mob has no "actions")
+  received: "&#b57bff+{amount} token"
+
+history:
+  header:
+    - ""
+    - " <gradient:#8e2de2:#c471f5><bold>RIWAYAT</bold></gradient> &7milik &f{target} &8(&7halaman {page}&8)"
+  line: " &8{date} &#b57bff{sign}{amount} &7→ &f{balance} &8· &7{cause} &8({server})"
+  empty: " &7Tidak ada apa-apa di sini."
+
+# Timed sales (/tokens sale). {percent} {time} {shop}
+sale:
+  started: "{prefix}&a&lDISKON! &f-{percent}% &7di {shop} &7selama &f{time}&7!"
+  ended: "{prefix}&7Diskon telah berakhir."
+  every-shop: "semua toko"
+  status: "{prefix}&7Diskon: &f-{percent}% &7di {shop}&7, berakhir dalam &f{time}&7."
+  none: "{prefix}&7Tidak ada diskon saat ini."
+  usage: "{prefix}&7Gunakan &#b57bff/{label} sale <percent> <time> [shop] &7(waktu: 30m, 2h, 1d) atau &#b57bff/{label} sale stop"
+  ask: "{prefix}&7Tulis &f<percent> <time> [toko] &7di chat, mis. &f20 2h&7."
+
+# "Write it in chat" of the admin menus
+input:
+  hint: "{prefix}<click:suggest_command:'{current}'><hover:show_text:'&7Klik untuk menulisnya'>&8[&7sekarang: &f{current}&8]</hover></click> &7Tulis <click:run_command:'/flaretokens input cancel'><hover:show_text:'&7Klik untuk batal'>&f&ncancel</hover></click> &7untuk kembali."
+  hint-empty: "{prefix}&7Tulis <click:run_command:'/flaretokens input cancel'><hover:show_text:'&7Klik untuk batal'>&f&ncancel</hover></click> &7untuk kembali."
+  cancelled: "{prefix}&7Dibatalkan."
+
+editor:
+  editing: "{prefix}&7Mengedit &f{menu}&7: pindahkan item, &fshift + klik kanan &7slot untuk palet, &fshift + klik kiri &7item untuk pengaturan produk. Tutup menu untuk menyimpan."
+  saved: "{prefix}&7Disimpan: &f{menu}&7."
+  admin-only-on: "{prefix}&7Sekarang hanya admin yang melihatnya."
+  admin-only-off: "{prefix}&7Sekarang semua orang melihatnya."
+  ask-price: "{prefix}&7Tulis &fharga &7dalam token."
+  ask-dynamic-range: "{prefix}&7Tulis &fharga terendah dan tertinggi&7 dalam % dari harga normal (misalnya &f50 200&7)."
+  ask-dynamic-demand: "{prefix}&7Tulis &f+% per pembelian&7 dan &f-% per 10 menit&7 (misalnya &f3 2&7)."
+  ask-dynamic-swing: "{prefix}&7Tulis berapa % harga boleh naik atau turun (misalnya &f20&7)."
+  ask-limit: "{prefix}&7Tulis berapa kali &fsetiap pemain &7boleh membelinya (0 = tanpa batas)."
+  ask-stock: "{prefix}&7Tulis berapa banyak stok untuk &fseluruh server &7(0 = tanpa stok)."
+  ask-permission: "{prefix}&7Tulis &fizin &7yang dibutuhkan untuk membelinya (none = semua orang)."
+  ask-name: "{prefix}&7Tulis &fnama &7item (warna dan gradasi bisa dipakai)."
+  ask-command: "{prefix}&7Tulis &fperintah konsol &7yang dijalankan saat item dibeli ({player} {uuid})."
+  ask-new-menu: "{prefix}&7Tulis &fnama &7menu baru (huruf, angka, - dan _)."
+  new-menu: "{prefix}&7Dibuat: &fshops/{menu}.yml&7. Buka dengan &#b57bff/tokens shop {menu}&7 atau tautkan dari menu lain."
+  new-menu-taken: "{prefix}&f{menu} &7bukan nama yang valid atau sudah dipakai."
+  product-created: "{prefix}&7Produk dibuat seharga &#b57bff{price} &7token: pembeli mendapat persis item itu."
+  empty-hand: "{prefix}&7Pegang itemnya di tanganmu dulu."
+  delete-shift: "{prefix}&7Shift + klik untuk menghapusnya."
+  deleted: "{prefix}&7Dihapus: &f{item}&7."
+  broken: "{prefix}&cmenus/{menu}.yml ada kesalahan &7(lihat konsol): perbaiki file lalu jalankan /tokens reload, setelah itu edit."
+  editing-tools: "{prefix}&7Mengedit &f{menu}&7. Itemmu aman dan kembali saat editor ditutup. &fKlik kiri &7memindah item, &fklik kanan &7memilih item atau slot kosong: yang bisa dilakukan muncul di inventorimu."
+  toolbar-failed: "{prefix}&cInventarismu tidak bisa disimpan dengan aman, jadi editor terbuka tanpa alat &7(lihat konsol)."
+  inventory-back: "{prefix}&7Item yang kamu punya sebelum membuka editor menu sudah kembali ke inventarismu."
+  tools-help: "{prefix}&fKlik kiri &7mengambil item menu dan memindahkannya. &fKlik kanan &7item: ubah, salin atau hapus dengan item di inventori. &fKlik kanan &7slot kosong: tambah tombol, teks, kaca atau itemmu. &fUrungkan &7membatalkan satu perubahan, &fSimpan dan tutup &7selesai."
+  ask-lore: "{prefix}&7Tulis &fdeskripsi&7: baris dipisah dengan &f|&7, atau &f- &7untuk kosong."
+  ask-material: "{prefix}&7Tulis &fmaterial &7(misalnya &fDIAMOND&7 atau &fhead:Notch&7)."
+  bad-material: "{prefix}&f{input} &7bukan material di server ini."
+  ask-action: "{prefix}&7Tulis &faksi &7yang ditambahkan (misalnya &f[console] say halo&7), atau &f- &7untuk menghapus semuanya."
+  bad-action: "{prefix}&7Aksi diawali jenisnya dalam kurung siku, misalnya &f[player] spawn&7."
+  ask-button-command: "{prefix}&7Tulis &fperintah &7yang dijalankan pemain (misalnya &fspawn&7)."
+  ask-button-message: "{prefix}&7Tulis &fpesan &7yang dikirim tombol."
+
+settings:
+  ask-player: "{prefix}&7Tulis &fnama &7pemain."
+  ask-player-give: "{prefix}&7Tulis berapa token yang &fdiberikan &7ke &f{player}&7."
+  ask-player-remove: "{prefix}&7Tulis berapa token yang &fdiambil &7dari &f{player}&7."
+  ask-player-set: "{prefix}&7Tulis &fsaldo &7baru &f{player}&7."
+  ask-booster: "{prefix}&7Tulis &fpengali &7dan &fwaktu &7booster untuk &f{player}&7 (mis. 2 1h)."
+  ask-quest: "{prefix}&7Tulis &fid &7pendek untuk misi baru (huruf, angka, - dan _)."
+  ask-mob: "{prefix}&7Tulis &fmob&7-nya (mis. ZOMBIE, BLAZE, WARDEN)."
+  ask-block: "{prefix}&7Tulis &fblok&7-nya (mis. COAL_ORE, DIAMOND_ORE)."
+  ask-crop: "{prefix}&7Tulis &ftanaman&7-nya (mis. WHEAT, CARROTS, MELON)."
+  ask-season-place: "{prefix}&7Tulis &fperingkat &7yang mendapat hadiah sendiri (4, 5...)."
+  ask-map: "{prefix}&7Tulis &f{option}&7: {hint}. &f- &7untuk kosong."
+  pack-setup-step: " &8› &7{step}"
+  pack-setup-start: "{prefix}&7Menyiapkan paket menu gambar..."
+  ask-day: "{prefix}&7Tulis hari beruntun (7, 14, 30...)."
+  ask-option: "{prefix}&7Tulis nilai baru untuk &f{option}&7 ({hint})."
+  option-invalid: "{prefix}&c\"{input}\" tidak valid di sini: &7{hint}."
+  ask-style-name: "{prefix}&7Tulis nama gaya baru (huruf, angka, - dan _)."
+  ask-board-name: "{prefix}&7Tulis nama papan peringkat baru (huruf, angka, - dan _). Papan dibuat di tempat kamu berdiri."
+  ask-podium-name: "{prefix}&7Tulis nama podium baru (huruf, angka, - dan _). Juara pertama ada di tempat kamu berdiri."
+  ask-place: "{prefix}&7Tulis nomor posisi (1, 2, 3...). Posisi dipasang di tempat kamu berdiri."
+  ask-code: "{prefix}&7Tulis kodenya: &fCODE amount [uses] [days]&7 (mis. SUMMER 500 100 7)."
+  name-bad: "{prefix}&c\"{input}\" bukan nama yang valid: hanya huruf, angka, - dan _."
+  dialog-off: "{prefix}&7Jendela dialog tidak bisa dibuka di server ini, atau dimatikan."
+  skins-help:
+    head: "{prefix}&fSkin menu &7- yang dibutuhkan:"
+    core-missing: "&8 • &7Taruh &fFlareCore.jar &7di folder &fplugins &7lalu restart. Gratis dan dipakai bersama oleh semua plugin Flare."
+    core-disabled: "&8 • &fFlareCore &7terpasang tapi nonaktif: lihat konsol untuk tahu kenapa."
+    core-old: "&8 • &7Perbarui &fFlareCore.jar&7: versi FlareTokens ini butuh yang lebih baru."
+    core-error: "&8 • &fFlareCore &7tidak menjawab: lihat konsol saat server menyala."
+    switch-off: "&8 • &7Nyalakan &fSkin menu &7(klik tombol ini)."
+    pack-problem: "&8 • &7Di &fplugins/FlareCore/config.yml&7: {problem}"
+    all-set: "&8 • &aSemua siap. &7Pemain melihat menu bergambar setelah client mereka memuat pack."
+    player: "&8 • &7Setiap pemain memilih dengan &f/flare skin on&7, &foff &7atau &fauto&7. &8(\"on\" adalah pernyataan pemain: server tidak bisa memeriksa pack yang tidak ia kirim.)"
+  # settings > Resource pack > Guide and editor
+  pack-guide: "{prefix}&7Panduan: <click:open_url:'https://tmstudio.dev/wiki/flaretokens/menu-skins'><hover:show_text:'&7Klik untuk membuka'>&#b57bff&ntmstudio.dev/wiki/flaretokens/menu-skins</hover></click> &8| &7Editor: <click:run_command:'/tokens web'><hover:show_text:'&7Klik untuk dapat link'>&#b57bff/tokens web</hover></click>"
+  changed: "{prefix}&f{option} &7sekarang {value}&7."
+  ask-first-join: "{prefix}&7Tulis jumlah token yang diberikan saat &fpertama kali masuk&7."
+  ask-sound: "{prefix}&7Tulis &fnama suara&7 (misalnya &fENTITY_PLAYER_LEVELUP&7), atau &f-&7 untuk tanpa suara."
+  ask-aliases: "{prefix}&7Tulis &fnama perintah tambahan&7, dipisah spasi (misalnya &fcoins gems&7)."
+  ask-currency: "{prefix}&7Tulis &fnama mata uang &7(misalnya &fCoins&7)."
+  ask-currency-one: "{prefix}&7Tulis nama untuk &fsatu &7(misalnya &fCoin&7)."
+  ask-prefix: "{prefix}&7Tulis &fprefix &7baru untuk pesan chat. Kode warna bisa dipakai."
+  ask-title: "{prefix}&7Tulis &fjudul &7baru yang tampil di bantuan."
+  ask-import: "{prefix}&7Tulis apa yang akan diimpor: &ftokenmanager&7, &fplayerpoints &7atau &fnama file&7."
+  ask-migrate: "{prefix}&7Tulis penyimpanan tujuan: &fyaml&7, &fsqlite &7atau &fmysql&7."
+  ask-reset: "{prefix}&7Ini akan mengganti menu dan toko bawaan (filemu disimpan dulu). Tulis &fconfirm &7untuk melanjutkan."
+  aliases-bad: "{prefix}&cNama perintah hanya boleh berisi huruf, angka, - dan _."
+  ask-pay-min: "{prefix}&7Tulis jumlah &fminimum &7untuk /tokens pay."
+  ask-max-balance: "{prefix}&7Tulis &fsaldo maksimum &7(0 = tanpa maksimum)."
+  ask-earn-limit: "{prefix}&7Tulis jumlah token yang bisa &fdidapat pemain per hari &7(0 = tanpa batas)."
+  ask-pay-limit: "{prefix}&7Tulis jumlah token yang bisa &fdikirim pemain per hari &7(0 = tanpa batas)."
+  ask-interest: "{prefix}&7Tulis &fbunga &7per hari dalam persen (mis. 1 atau 0.5)."
+  ask-wealth-percent: "{prefix}&7Tulis &fpajak kekayaan &7per hari dalam persen (mis. 1)."
+  ask-wealth-above: "{prefix}&7Tulis saldo &fdi atas mana &7pajak kekayaan diambil."
+  ask-ticket-price: "{prefix}&7Tulis &fharga &7tiket lotre."
+  ask-pay-cooldown: "{prefix}&7Tulis &fdetik &7jeda antara dua pembayaran."
+  ask-confirm-above: "{prefix}&7Produk yang harganya &fminimal &7sebesar ini meminta konfirmasi (0 = hanya confirm: true)."
+  ask-history-days: "{prefix}&7Tulis jumlah &fhari &7riwayat yang disimpan (0 = selamanya)."
+  ask-main-shop: "{prefix}&7Tulis &ftoko &7yang dibuka oleh /tokens shop."
+  ask-playtime-minutes: "{prefix}&7Tulis setiap berapa &fmenit &7pemain online mendapat hadiah waktu bermain."
+  ask-exchange-buy: "{prefix}&7Tulis &fuang &7yang dibayar untuk 1 token (0 = pembelian nonaktif)."
+  ask-discord-min: "{prefix}&7Pembelian toko minimal sebesar ini &ftoken &7dikirim ke Discord (0 = nonaktif)."
+  core-install:
+    # settings > Menu skins, shift click: FlareCore downloaded from tmstudio.dev and started
+    confirm: "{prefix}&7Ini mengunduh &fFlareCore &7dari &ftmstudio.dev &7ke folder plugins lalu menjalankannya. &fShift + klik lagi &7dalam 15 detik untuk lanjut."
+    confirm-update: "{prefix}&7Ini mengunduh &fFlareCore &7baru dari &ftmstudio.dev&7. Dipakai mulai restart berikutnya. &fShift + klik lagi &7dalam 15 detik untuk lanjut."
+    starting: "{prefix}&7Mengunduh FlareCore..."
+    started: "{prefix}&aFlareCore {version} terpasang dan berjalan. &7Tidak perlu restart."
+    restart: "{prefix}&aFlareCore {version} sudah diunduh. &7Restart server untuk memakainya."
+    not-available: "{prefix}&7Situs belum punya FlareCore untuk diunduh. Ambil dari &ftmstudio.dev &7dan taruh di folder plugins."
+    failed: "{prefix}&cFlareCore tidak bisa diunduh. &7Tidak ada yang berubah; alasannya ada di konsol."
+    busy: "{prefix}&7FlareCore sedang diunduh."
+
+skin:
+  # /tokens skin: sends the player to /flare skin (FlareCore), where he turns drawn menus on or off for himself
+  no-core: "{prefix}&7Menu bergambar tidak tersedia di server ini."
+
+web:
+  skins-turned-on: "{prefix}&7Menu gambar tadinya mati: sekarang sudah menyala."
+  pictures-no-core: "{prefix}&7Menu sudah disimpan, tapi gambarnya butuh &fFlareCore 1.2 &7atau lebih baru agar sampai ke pemain."
+  pictures-sent: "{prefix}&7Gambar sudah ada di paket: pemain yang online menerimanya sekarang."
+  change-pictures: "&8 + &f{file} &7gambar menu gambar"
+  change-pictures-too-big: "&8 ! &c{file} &7gambar dilewati: terlalu besar (maks. 2 MB per gambar, 16 MB total)"
+  # /tokens web: the menus and shops in Menucraft, the menu editor on editor.tmstudio.dev
+  disabled: "{prefix}&7Editor web dimatikan &8(web-editor.enabled di config.yml)&7."
+  usage: "{prefix}&7Pakai &#b57bff/{label} web &8| &#b57bff/{label} web apply <kode> &8| &#b57bff/{label} web close"
+  usage-apply: "{prefix}&7Pakai &#b57bff/{label} web apply <kode> &7dengan kode dari &fSave to server&7. Tambahkan &#b57bff force &7untuk mengganti file yang berubah di server setelah link-mu."
+  opening: "{prefix}&7Membuka editor web..."
+  link: "{prefix}&7Editormu siap selama &f{time}&7: <click:open_url:'{link}'><hover:show_text:'&7Klik untuk membuka'>&#b57bff&n{link}</hover></click>"
+  link-console: "{prefix}&7Editormu siap selama &f{time}&7: &f{link}"
+  no-session: "{prefix}&7Tidak ada editor yang terbuka. Pakai dulu &#b57bff/{label} web&7."
+  fetching: "{prefix}&7Mengambil perubahanmu..."
+  bad-code: "{prefix}&7Kode itu tidak valid, atau dari editor lain. Pakai lagi &fSave to server&7."
+  changes-header: "{prefix}&7Perubahan dari editor &8(&f{count}&8)&7:"
+  change-new: "  &a+ &f{file} &8baru"
+  change-changed: "  &e~ &f{file} &8diubah"
+  change-bad: "  &c✖ &f{file} &8tidak dipakai: &7{reason}"
+  change-conflict: "  &6! &f{file} &8diubah di server setelah link-mu: &7tidak dipakai"
+  change-glyph: "  &e~ &f{file} &8gambarnya sudah dipakai menu lain: &7ia mendapat yang kosong. Unduh pack lagi."
+  conflicts: "{prefix}&6{count} file berubah di server setelah kamu membuat link &8(di game, manual, atau oleh admin lain)&7. File itu dibiarkan apa adanya, jadi tidak ada yang hilang. Buat link baru dengan &#b57bff/{label} web&7, atau tetap ganti: &#b57bff/{label} web apply {code} force"
+  changes-same: "{prefix}&7Tidak ada yang berbeda dari file di server."
+  nothing-good: "{prefix}&7Tidak ada yang bisa diterapkan."
+  confirm: "{prefix}&7Terapkan &f{count} &7file? <click:run_command:'/{label} web confirm'><hover:show_text:'&7Cadangan dibuat dulu'>&a[Terapkan]</hover></click> <click:run_command:'/{label} web cancel'><hover:show_text:'&7Tidak ada yang berubah'>&c[Batal]</hover></click>"
+  nothing-pending: "{prefix}&7Tidak ada yang menunggu untuk diterapkan."
+  try-hint: "{prefix}&7Mau lihat dulu? <click:run_command:'/{label} web try'><hover:show_text:'&7Hanya kamu yang melihat, tidak ada yang disimpan'>&e[Coba]</hover></click>"
+  try-player: "{prefix}&7Hanya pemain di dalam game yang bisa mencoba."
+  try-sending: "{prefix}&7Membuat pack dengan gambar baru, hanya untukmu..."
+  try-no-pack: "{prefix}&7Gambar baru tidak bisa ditampilkan ({reason}): menu dibuka dengan gambar lama."
+  trying: "{prefix}&7Sekarang hanya kamu yang melihat. <click:run_command:'/{label} web confirm'><hover:show_text:'&7Cadangan dibuat dulu'>&a[Terapkan]</hover></click> <click:run_command:'/{label} web cancel'><hover:show_text:'&7Tidak ada yang berubah'>&c[Batal]</hover></click>"
+  try-failed: "{prefix}&cMenu ini tidak bisa dibuka sebagai percobaan. Terapkan untuk melihatnya."
+  cancelled: "{prefix}&7Dibatalkan. Tidak ada yang berubah."
+  applied: "{prefix}&aDiterapkan &8(&f{count} &7file, cadangan &f{backup}&8)&7. Batalkan dengan &#b57bff/tokens web undo&7."
+  failed: "{prefix}&cTidak berhasil: &7{error}"
+  undone: "{prefix}&7Penerapan terakhir sudah dikembalikan."
+  nothing-undo: "{prefix}&7Tidak ada yang bisa dibatalkan."
+  error-network: "{prefix}&cSitus tidak menjawab. Coba lagi sebentar lagi."
+  error-busy: "{prefix}&cTerlalu banyak editor terbuka. Coba lagi nanti."
+  error-large: "{prefix}&cMenu terlalu besar untuk editor."
+  error-refused: "{prefix}&cSitus tidak menerima file."
+  closed: "{prefix}&7Link editor sudah ditutup."
+  nothing-close: "{prefix}&7Tidak ada link editor yang terbuka."
+  cooldown: "{prefix}&7Tunggu &f{time} s &7sebelum membukanya lagi."
+
+# Maximum balance, daily limits, interest and wealth tax (config.yml economy)
+economy:
+  alert: "{prefix}&c⚠ &f{player} &7mendapat &f{amount} token &7hari ini (lebih dari {line}). Periksa riwayatnya."
+  max-reached: "{prefix}&7Kamu mencapai saldo maksimum &f{max} token&7."
+  earn-limit: "{prefix}&7Kamu sudah mendapat token terbanyak untuk hari ini (&f{limit}&7). Besok lagi!"
+  pay-limit: "{prefix}&7Kamu hanya bisa mengirim maksimal &f{limit} token &7per hari. Sisa hari ini: &f{left}&7."
+  receiver-full: "{prefix}&f{target} &7tidak bisa menerima sebanyak itu: saldo maksimum adalah &f{max} token&7."
+  cheque-full: "{prefix}&7Cek ini tidak muat: saldo maksimum adalah &f{max} token&7."
+  interest: "{prefix}&aBunga hari ini: &f+{amount} token &a({percent}%)."
+  wealth-tax: "{prefix}&7Pajak kekayaan hari ini: &f-{amount} token &7({percent}% dari bagian di atas {above})."
+
+# Undo a history line (admins, history menu)
+undo:
+  hint: "&#7D7893[<sc>shift + klik kanan – batalkan</sc>]"
+  confirm: "{prefix}&7Batalkan &f{line}&7? Shift + klik kanan lagi dalam 10 detik."
+  done: "{prefix}&aDibatalkan untuk &f{target}&a: &f{line}"
+  already: "{prefix}&7Baris ini sudah dibatalkan."
+  error: "{prefix}&cTidak bisa membatalkan: coba lagi."
+  other: "{prefix}&7Dan untuk &f{target}&7: &f{amount}"
+  other-missing: "{prefix}&7Pemain lainnya (&f{target}&7) tidak ditemukan: hanya sisi ini yang dibatalkan."
+
+codes:
+  exists: "{prefix}&cKode &f{code} &csudah ada: &7hapus dulu (&f/{label} code delete {code}&7) atau pilih nama lain."
+  redeem-usage: "{prefix}&7Gunakan &#b57bff/{label} redeem <code>"
+  slow: "{prefix}&7Tunggu sebentar sebelum mencoba kode lain."
+  unknown: "{prefix}&7Kode ini tidak ada."
+  expired: "{prefix}&7Kode ini sudah kedaluwarsa."
+  already: "{prefix}&7Kamu sudah memakai kode ini."
+  used-up: "{prefix}&7Kode ini sudah dipakai terlalu banyak pemain."
+  redeemed: "{prefix}&aKode &f{code} &aditukar: &f+{amount} token&a!"
+  usage: "{prefix}&7Gunakan &#b57bff/{label} code create <CODE> <amount> [uses] [days]&7, &#b57bff/{label} code delete <CODE> &7atau &#b57bff/{label} code list"
+  created: "{prefix}&aKode &f{code} &adibuat: &f{amount} token&a, pemakaian &f{uses}&a, hari &f{days}&a."
+  deleted: "{prefix}&7Kode &f{code} &7dihapus."
+  none: "{prefix}&7Tidak ada kode."
+  list-header: " &#b57bff&lKODE"
+  list-line: " &f{code} &8· &#b57bff{amount} token &8· &7pemakaian {uses} &8· &7sisa hari {days}"
+
+
+requests:
+  disabled: "{prefix}&7Permintaan pembayaran dimatikan."
+  usage: "{prefix}&7Gunakan &#b57bff/{label} request <player> <amount>"
+  self: "{prefix}&7Kamu tidak bisa meminta ke dirimu sendiri."
+  pending: "{prefix}&7Kamu sudah meminta ke &f{target}&7: tunggu jawabannya."
+  busy: "{prefix}&f{target} &7punya terlalu banyak permintaan sekarang."
+  sent: "{prefix}&7Kamu meminta &f{amount} token &7ke &f{target}&7."
+  received: "{prefix}&f{player} &7meminta &f{amount} token &7darimu. <click:run_command:'/{label} request accept {player}'><hover:show_text:'&aBayar {amount} token'>&a&l[BAYAR]</hover></click> <click:run_command:'/{label} request deny {player}'><hover:show_text:'&cTolak'>&c&l[TOLAK]</hover></click> &8({seconds}s)"
+  none: "{prefix}&7Tidak ada permintaan dari &f{player}&7 (atau sudah kedaluwarsa)."
+  denied: "{prefix}&7Kamu menolak permintaan &f{player}&7."
+  denied-you: "{prefix}&f{target} &7menolak permintaanmu sebesar &f{amount} token&7."
+
+
+bounty:
+  disabled: "{prefix}&7Hadiah buruan dimatikan."
+  on-player: "{prefix}&7Hadiah buruan untuk &f{target}&7: &#b57bff{amount} token"
+  min: "{prefix}&7Hadiah buruan terkecil adalah &f{min} token&7."
+  self: "{prefix}&7Kamu tidak bisa memasang hadiah buruan untuk dirimu sendiri."
+  placed: "{prefix}&f{player} &7memasang &#b57bff{amount} token &7untuk &f{target}&7! Total: &#b57bff{total} token"
+  claimed: "{prefix}&f{player} &7membunuh &f{target} &7dan mengambil hadiah buruan &#b57bff{amount} token&7!"
+  none: "{prefix}&7Tidak ada hadiah buruan."
+  list-header: " &#b57bff&lHADIAH BURUAN"
+  list-line: " &7#{place} &f{target} &8· &#b57bff{amount} token"
+  max: "{prefix}&7Hadiah buruan terbesar adalah &f{max} token&7."
+  max-total: "{prefix}&f{target} &7tidak bisa punya lebih: kamu bisa menambah paling banyak &f{max} token&7."
+  max-active: "{prefix}&7Kamu sudah punya hadiah aktif maksimal (&f{max}&7)."
+  cooldown: "{prefix}&7Tunggu &f{time} &7sebelum hadiah berikutnya."
+  busy: "{prefix}&7Tunggu, hadiahmu yang terakhir masih dipasang."
+  offline: "{prefix}&f{target} &7sedang offline: hadiah hanya untuk pemain yang online."
+  exempt: "{prefix}&7Kamu tidak bisa memasang hadiah pada &f{target}&7."
+  placed-you: "{prefix}&7Kamu memasang &#b57bff{amount} token &7pada &f{target}&7. Total: &#b57bff{total} token"
+  expired: "{prefix}&7Hadiahmu pada &f{target} &7habis waktunya: &#b57bff{amount} token &7kembali."
+
+
+lottery:
+  disabled: "{prefix}&7Lotre dimatikan."
+  info: "{prefix}&7Lotre: hadiah &#b57bff{pot} token&7, tiket &f{price} token&7, kamu punya &f{have} &7tiket, undian dalam &f{time}&7. <click:suggest_command:'/{label} lottery buy 1'><hover:show_text:'&7Klik untuk menulisnya'>&a&l[BELI]</hover></click>"
+  max: "{prefix}&7Maksimal &f{max} &7tiket per undian (kamu punya &f{have}&7)."
+  bought: "{prefix}&aKamu membeli &f{tickets} &atiket seharga &f{cost} token&a. Kamu punya &f{have}&a, hadiah &#b57bff{pot} token&a, undian dalam &f{time}&a."
+  postponed: "{prefix}&7Pemain lotre belum cukup (minimal {min}): tiket disimpan untuk undian berikutnya."
+  winner: "{prefix}&f{player} &amemenangkan lotre: &#b57bff{amount} token&a! &8({tickets} dari {total} tiket)"
+
+
+# visuals.yml: leaderboards, podiums, toasts, resource pack files
+visuals:
+  bad-item: "{prefix}&c\"{input}\" bukan item: &7tulis nama seperti DIAMOND atau GOLD_INGOT."
+  bad-columns: "{prefix}&c\"{input}\" bukan jumlah grup: &7tulis auto atau 1 sampai 4."
+  bad-ranking: "{prefix}&c\"{input}\" bukan peringkat. &7Pilih salah satu: &f{list}"
+  bad-style: "{prefix}&c\"{input}\" bukan gaya. &7Gaya: &f{list}"
+  bad-size: "{prefix}&c\"{input}\" bukan jumlah posisi: &7tulis 1 sampai 100."
+  podium-title-auto: "{prefix}&aJudul &f{id} &akembali di atas juara pertama."
+  no-place: "{prefix}&f{id} &7tidak punya posisi &f{place}&7."
+  place-taken: "{prefix}&cPosisi &f{place} &csudah ada di blok ini: &7berdirilah di blok lain."
+  tool-name: "&#FFC83DAlat podium &7({id})"
+  tool-given: "{prefix}&aAlat podium untuk &f{id}&a: klik kanan sebuah blok untuk menaruh posisi berikutnya di sana (patung menghadap kamu). Jongkok + klik kanan di udara untuk menyimpannya."
+  tool-done: "{prefix}&7Alat podium &f{id} &7disimpan."
+  pay-none: "{prefix}&7Kamu tidak punya token untuk dikirim (minimal &f{min}&7)."
+  pay-no-player: "{prefix}&7Tulis nama pemain di jendela."
+  pay-no-amount: "{prefix}&7Pilih berapa token yang dikirim."
+  tooltips-off: "{prefix}&7Gaya tooltip dimatikan: nyalakan di Settings → Visuals → Tooltip styles."
+  tool-lore:
+    - "&7Klik kanan sebuah blok: posisi berikutnya."
+    - "&7Jongkok + klik kanan di udara: simpan."
+  toast-off: "{prefix}&7Toast dimatikan: nyalakan di Settings → Visuals → Toasts."
+  turned-on: "{prefix}&7{kind} tadinya dimatikan: sekarang menyala (Settings → Visuals untuk mematikan)."
+  ranking:
+    yesterday: "Pendapatan terbanyak kemarin"
+    last-week: "Pendapatan terbanyak minggu lalu"
+    last-month: "Pendapatan terbanyak bulan lalu"
+    yearly: "Pendapatan terbanyak tahun ini"
+    last-year: "Pendapatan terbanyak tahun lalu"
+    alltime: "Pendapatan terbanyak sepanjang masa"
+    balance: "Pemain terkaya"
+    daily: "Pendapatan terbanyak hari ini"
+    weekly: "Pendapatan terbanyak minggu ini"
+    monthly: "Pendapatan terbanyak bulan ini"
+    season: "Teratas musim ini"
+  minutes: "{n} mnt"
+  seconds: "{n} dtk"
+  board-list: "{prefix}&7{kind}: &f{list}"
+  board-old: "{prefix}&7Server ini lebih lama dari &f{version}&7: papan digambar sebagai baris melayang, tanpa kotak."
+  podium-old: "{prefix}&7Server ini lebih lama dari &f{version}&7: patungnya berupa armor stand dengan kepala pemain."
+  board-usage: "{prefix}&7Gunakan &#b57bff/{label} leaderboard create|move|delete|ranking|size|columns|style <name>&7 atau &#b57bff/{label} leaderboard list"
+  podium-usage: "{prefix}&7Gunakan &#b57bff/{label} podium create <name> [ranking]&7, &#b57bff/{label} podium place <name> <place>&7, &#b57bff/{label} podium unplace <name> <place>&7, &#b57bff/{label} podium tool <name>&7, &#b57bff/{label} podium title <name>&7 atau &#b57bff/{label} podium delete <name>"
+  board-exists: "{prefix}&7Sudah ada yang bernama &f{id}&7."
+  board-missing: "{prefix}&7Tidak ada yang bernama &f{id}&7."
+  board-created: "{prefix}&aPapan peringkat &f{id} &adibuat di sini (&f{ranking}&a). Papan menghadap ke arah pandanganmu."
+  board-moved: "{prefix}&aPapan peringkat &f{id} &adipindah ke sini."
+  board-deleted: "{prefix}&f{id} &7dihapus."
+  board-changed: "{prefix}&f{id} &adiubah."
+  podium-created: "{prefix}&aPodium &f{id} &adibuat: juara pertama ada di sini. Sekarang berdirilah di tempat kedua dan tulis &f/{label} podium place {id} 2&a."
+  podium-placed: "{prefix}&aPosisi &f{place} &adari &f{id} &aada di sini."
+  podium-title: "{prefix}&aJudul &f{id} &amelayang di sini."
+  toast-usage: "{prefix}&7Gunakan &#b57bff/{label} toast <player> [ITEM] <text>"
+  toast-sent: "{prefix}&7Toast ditampilkan ke &f{player}&7."
+  pack-written: "{prefix}&7File resource pack ditulis: &f{folder} &7dan &f{zip}&7. SHA-1 untuk server.properties: &f<click:copy_to_clipboard:'{sha1}'><hover:show_text:'&7Klik untuk menyalin'>{sha1}</hover></click>"
+
+drawn:
+  failed: "{prefix}&cTidak berhasil: &7{error}"
+  copied: "{prefix}&7Gambar dari &f{from} &7sekarang ada di &f{menu}&7: editor terbuka untuk menyesuaikannya dengan tombolnya."
+  restored: "{prefix}&7Menu &f{menu} &7kembali seperti semula (versi sebelumnya juga disimpan)."
+
+# Reasons shown with an error (an import, a change from the web editor...)
+reasons:
+  import-unknown: "sumber tidak dikenal"
+  import-inside: "file harus ada di dalam folder plugins"
+  import-not-found: "file tidak ditemukan: {0}"
+  import-yml: "hanya file .yml"
+  import-write-file: "tulis file-nya, mis. PluginLain/data.yml"
+  import-tm-table: "nama tabel aneh di config TokenManager"
+  import-pp-table: "tidak ada tabel poin di database PlayerPoints"
+  import-pp-none: "data PlayerPoints tidak ditemukan. Dengan MySQL jalankan dulu /points export, lalu impor lagi"
+  import-missing: "{0} tidak ada di server ini (tidak ada plugin maupun folder plugins/{1})"
+  import-no-data: "tidak bisa bertanya ke {0} dan plugins/{1} tidak punya data"
+  import-no-balances: "tidak ada saldo di plugins/{0} (kalau memakai MySQL, nyalakan plugin-nya agar API-nya dipakai)"
+  web-not-text: "bukan teks"
+  web-too-large: "terlalu besar"
+  web-bad-yaml: "YAML tidak valid"
+  web-button-missing: "tombol '{0}' tidak ada"
+  web-slot-out: "slot di luar menu"
+  web-negative: "angka negatif"
+  web-rows: "baris harus 1-6"
+  web-name: "nama tidak diizinkan"
+  core-too-old: "FlareCore terlalu lama"
+  core-needed: "perlu FlareCore 1.2 atau lebih baru"
+  no-skin: "tidak ada gambar di {0}"
+# Texts of visuals.yml that players see: a text still equal to the English one of visuals.yml is shown with these.
+visual-texts:
+  exact:
+    milestone: "&#FFC83DKamu punya {milestone} token"
+    milestone-big: "&#FFC83D&l{milestone} token!"
+    daily: "&#FFC83D{day} hari berturut-turut!"
+    pay-title: "&#FFC83D&lBayar token"
+    pay-body1: "&#D9B8FFKirim token ke pemain lain"
+    pay-body2: "&7Saldomu: &#FFC83D{balance} token"
+    pay-player: "&#D9B8FFPemain"
+    pay-amount: "&#FFC83DJumlah"
+    pay-send: "&aKirim"
+    pay-send-tip: "&7Kirim tokennya"
+    cancel: "&cBatal"
+    buy-title: "&#FFC83D&lKonfirmasi pembelian"
+    buy-price: "&7Harga: &#FFC83D{price} token"
+    buy-body: "&fBeli {product} &fseharga &#FFC83D{price} token&f?"
+    confirm-yes: "&aYa"
+    confirm-no: "&cTidak"
+  parts:
+    top: "TOP TOKEN"
+    updated: "Diperbarui tiap {refresh}"
+
+# Settings > Players > Manage a player
+players:
+  no-bounty: "{prefix}&7Tidak ada hadiah buruan pada &f{target}&7."
+  bounty-removed: "{prefix}&7Hadiah buruan pada &f{target} &7dicabut: &#b57bff{amount} token &7kembali ke yang memasangnya."
+  daily-reset: "{prefix}&7Rentetan harian &f{target} &7mulai lagi dari hari 1."
+  limits-reset: "{prefix}&7Batas pembelian &f{target} &7direset (&f{count}&7)."
+  quests-reset: "{prefix}&7Misi &f{target} &7mulai lagi dari nol."
+
+# Showcase mode (TMDevelopment showcase server only)
+showcase:
+  inactive: "{prefix}&7Mode etalase mati."
+  not-unlocked: "{prefix}&cBelum terbuka."
+  wait: "{prefix}&7Terlalu banyak percobaan. Tunggu {minutes} menit."
+  checking: "{prefix}&7Memeriksa..."
+  unlocked: "{prefix}&aMode etalase AKTIF di server ini."
+  locked: "{prefix}&7Mode etalase mati dan kuncinya dihapus."
+  no-connection: "{prefix}&cTidak bisa menghubungi tmstudio.dev. Coba lagi nanti."
+  state-on: "&aAKTIF"
+  state-off: "&cMATI"
+  status:
+    - "{prefix}&7Mode etalase: {state}"
+    - "&7ID server: &f{server}"
+    - "&7Dibuka: &f{when}"
+    - "&7Sesi sekarang: &f{sessions}"
+  usage: "{prefix}&7Cara pakai: /{label} showcase <unlock|lock|status|start <pemain>|end <pemain>>"
+  ask-password: "{prefix}&7Ketik kata sandi di chat (tidak ada yang melihatnya). Ketik &fcancel&7 untuk batal."
+  no-password-in-command: "{prefix}&cJangan tulis kata sandi di perintah: server menyimpan perintah di log. Pakai &f/{label} showcase unlock&c lalu ketik di chat."
+  console-only: "{prefix}&7Hanya konsol yang bisa memulai atau mengakhiri sesi."
+  op-only: "{prefix}&7Hanya konsol atau operator yang bisa melakukannya."
+  not-online: "{prefix}&7{player} tidak online."
+  started: "{prefix}&7{player} sekarang dalam sesi etalase."
+  ended: "{prefix}&7Sesi etalase {player} selesai."
+  already: "{prefix}&7{player} sudah dalam sesi."
+  not-in: "{prefix}&7{player} tidak dalam sesi."
+  bye: "{prefix}&7Etalase selesai: token demo hilang dan tidak ada yang disimpan."
+  disabled: "{prefix}&cDinonaktifkan di etalase."
+  actions-skipped: "{prefix}&8Di etalase, perintah server dari hadiah dan menu tidak dijalankan."
+  daily-day: "{prefix}&8Etalase: setiap klaim dihitung sebagai hari baru, jadi kamu bisa melihat streak dan pencapaian."
+  welcome:
+    - "&8&m                                        "
+    - "&d&lFlareTokens &7etalase"
+    - "&7Kamu melihat plugin sebagai admin dan punya &f{balance} &7token demo, hanya untuk kunjungan ini."
+    - "&7Coba &f/{label} shop&7, &f/{label} daily &7dan &f/{label} settings&7."
+    - "&7Apa pun yang kamu lakukan di sini tidak disimpan atau dilihat pemain lain."
+    - "&8&m                                        "

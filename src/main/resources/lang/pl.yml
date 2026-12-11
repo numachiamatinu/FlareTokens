@@ -1,0 +1,790 @@
+#  Flare Tokens · lang/pl.yml · chat messages (menu texts are in menus/ and shops/)
+#  One line or a list of lines   ·   "" or [] = off   ·   {prefix} = the prefix below
+#
+#  ── Format ──────────────────────────────────────────────
+#  Colors    &a &c &e &f &7 ...   &l bold  &o italic  &n underline
+#  Hex       "&#b57bffText"   Gradient "<gradient:#8e2de2:#c471f5>Text</gradient>"
+#  Click     "<click:run_command:'/tokens'>Text</click>"   Hover "<hover:show_text:'Text'>Text</hover>"
+#  Every message also understands PlaceholderAPI placeholders.
+
+prefix: "<gradient:#8e2de2:#c471f5><bold>TOKENS</bold></gradient> &7» &7"
+
+general:
+  player-offline: "{prefix}&f{target} &7nie jest online."
+  no-permission: "{prefix}&cNie masz uprawnień, aby to zrobić."
+  players-only: "{prefix}&cTylko gracze mogą tego użyć."
+  player-not-found: "{prefix}&f{target} &7nigdy nie był na serwerze."
+  invalid-amount: "{prefix}&f{input} &7nie jest prawidłową kwotą."
+  unknown-command: "{prefix}&7Nieznana komenda. <click:run_command:'/{label} help'><hover:show_text:'&7Kliknij, aby zobaczyć komendy'>&#b57bff/{label} help</hover></click>"
+  reloaded: "{prefix}&7Pliki przeładowane &8(&7sklepy: {shops}&8)&7."
+  config-broken: "{prefix}&cW pliku config.yml jest błąd &7(sprawdź konsolę): nic nie zostało przeładowane. Popraw plik i użyj /tokens reload."
+  menus-reset-warn: "{prefix}&7To zastąpi domyślne menu (&ftokens, top, history, confirm&7) i sklepy (&fmain, ranks, items&7) nowym wyglądem. Twoje obecne pliki zostaną wcześniej zapisane. Wpisz &f/tokens menus reset confirm&7, aby kontynuować."
+  menus-reset-done: "{prefix}&7Menu zostały zresetowane. Twoje stare pliki zapisano w &f{folder}&7."
+  menus-reset-failed: "{prefix}&cNie udało się zresetować menu: &7{error}"
+  everyone: "wszyscy"
+  cancelled: "{prefix}&7Inny plugin zablokował tę zmianę."
+  wait: "{prefix}&7Poczekaj chwilę, zanim zrobisz to ponownie."
+
+# Shown when a player writes /tokens
+balance:
+  self: "{prefix}&7Masz &#b57bff{tokens_commas} &7tokenów."
+  other: "{prefix}&f{target} &7ma &#b57bff{amount_commas} &7tokenów."
+  hint: "{prefix}<click:run_command:'/{label} help'><hover:show_text:'&7Kliknij, aby zobaczyć komendy'>&7Komendy: &#b57bff/{label} help</hover></click>"
+
+first-join: "{prefix}&7Witaj! Otrzymujesz &#b57bff{amount_commas} &7tokenów."
+
+help:
+  # Only the commands the player can use are shown. Lines are clickable.
+  header:
+    - ""
+    - " <gradient:#8e2de2:#c471f5>FLARE TOKENS</gradient> &7v{version}"
+    - ""
+  # only for the staff (who has a staff command): a short note with the link to the wiki
+  admin:
+    - " &7Ekonomia tokenów na twoim serwerze: nagrody, sklep, rankingi i więcej."
+    - " &7Wszystko ustawisz w &f/{label} settings&7, każdą opcję wyjaśnia <click:open_url:'https://tmstudio.dev/wiki/flaretokens'><hover:show_text:'&7Kliknij, aby otworzyć wiki'>&#b57bff&nwiki</hover></click>&7."
+    - ""
+  sections:
+    mine: " &#B57BFF▍ &#E9DDFF&lTwoje tokeny"
+    earn: " &#B57BFF▍ &#E9DDFF&lZarabiaj tokeny"
+    use: " &#B57BFF▍ &#E9DDFF&lUżywaj tokenów"
+    balances: " &#FFC83D▍ &#FFE7A8&lSalda"
+    events: " &#FFC83D▍ &#FFE7A8&lBoostery, promocje i kody"
+    visuals: " &#FFC83D▍ &#FFE7A8&lRankingi i wygląd"
+    server: " &#FFC83D▍ &#FFE7A8&lSerwer"
+  staff: " &#5F5A70━━━━━━━━ &#FFC83D&lEkipa &#5F5A70━━━━━━━━"
+  lines:
+    leaderboard: " <click:suggest_command:'/{label} leaderboard '><hover:show_text:'&7Kliknij, aby wpisać'>&#b57bff/{label} leaderboard &7<create|move|ranking|size|columns|style|delete|list> <name></hover></click> &7- latające rankingi"
+    podium: " <click:suggest_command:'/{label} podium '><hover:show_text:'&7Kliknij, aby wpisać'>&#b57bff/{label} podium &7<create|place|unplace|tool|title|delete> <name></hover></click> &7- podia ze statuami"
+    toast: " <click:suggest_command:'/{label} toast '><hover:show_text:'&7Kliknij, aby wpisać'>&#b57bff/{label} toast &7<player> [ITEM] <text></hover></click> &7- wypróbuj toast"
+    pack: " <click:suggest_command:'/{label} pack '><hover:show_text:'&7Kliknij, aby wpisać'>&#b57bff/{label} pack</hover></click> &7- pliki paczki zasobów i SHA-1"
+    balance: " <click:suggest_command:'/{label} balance '><hover:show_text:'&7Kliknij, aby wpisać'>&#b57bff/{label} balance &7[player]</hover></click> &7- sprawdź saldo"
+    pay: " <click:suggest_command:'/{label} pay '><hover:show_text:'&7Kliknij, aby wpisać'>&#b57bff/{label} pay &7<player> <amount></hover></click> &7- wyślij tokeny"
+    daily: " <click:run_command:'/{label} daily'><hover:show_text:'&7Kliknij, aby odebrać'>&#b57bff/{label} daily</hover></click> &7- codzienna nagroda"
+    exchange: " <click:run_command:'/{label} exchange'><hover:show_text:'&7Kliknij, aby zobaczyć ceny'>&#b57bff/{label} exchange &7<buy|sell> <amount></hover></click> &7- pieniądze lub poziomy <-> tokeny"
+    booster-status: " <click:run_command:'/{label} booster'><hover:show_text:'&7Kliknij, aby zobaczyć'>&#b57bff/{label} booster</hover></click> &7- aktywne boostery tokenów"
+    booster: " <click:suggest_command:'/{label} booster '><hover:show_text:'&7Kliknij, aby wpisać'>&#b57bff/{label} booster &7<multiplier> <time> [player|*] | stop</hover></click> &7- boostery tokenów"
+    paytoggle: " <click:run_command:'/{label} paytoggle'><hover:show_text:'&7Kliknij, aby przełączyć'>&#b57bff/{label} paytoggle</hover></click> &7- przyjmuj lub odrzucaj płatności"
+    withdraw: " <click:suggest_command:'/{label} withdraw '><hover:show_text:'&7Kliknij, aby wpisać'>&#b57bff/{label} withdraw &7<amount></hover></click> &7- zamień tokeny w czek"
+    menu: " <click:run_command:'/{label} menu'><hover:show_text:'&7Kliknij, aby otworzyć'>&#b57bff/{label} menu</hover></click> &7- twoje menu tokenów"
+    quests: " <click:run_command:'/{label} quests'><hover:show_text:'&7Kliknij, aby otworzyć'>&#b57bff/{label} quests</hover></click> &7- misje, które dają tokeny"
+    season: " <click:run_command:'/{label} season'><hover:show_text:'&7Kliknij, aby zobaczyć'>&#b57bff/{label} season</hover></click> &7- obecny sezon i jego zwycięzcy"
+    shop: " <click:run_command:'/{label} shop'><hover:show_text:'&7Kliknij, aby otworzyć'>&#b57bff/{label} shop &7[shop]</hover></click> &7- otwórz sklep"
+    top: " <click:run_command:'/{label} top'><hover:show_text:'&7Kliknij, aby otworzyć'>&#b57bff/{label} top &7[ranking]</hover></click> &7- najbogatsi gracze"
+    vote: " <click:run_command:'/{label} vote'><hover:show_text:'&7Kliknij, aby zobaczyć'>&#b57bff/{label} vote</hover></click> &7- linki do głosowania"
+    redeem: " <click:suggest_command:'/{label} redeem '><hover:show_text:'&7Kliknij, aby wpisać'>&#b57bff/{label} redeem &7<code></hover></click> &7- tokeny z kodu"
+    request: " <click:suggest_command:'/{label} request '><hover:show_text:'&7Kliknij, aby wpisać'>&#b57bff/{label} request &7<player> <amount></hover></click> &7- poproś gracza o tokeny"
+    bounty: " <click:suggest_command:'/{label} bounty '><hover:show_text:'&7Kliknij, aby wpisać'>&#b57bff/{label} bounty &7[player] [amount]</hover></click> &7- nagrody za graczy"
+    lottery: " <click:run_command:'/{label} lottery'><hover:show_text:'&7Kliknij, aby otworzyć'>&#b57bff/{label} lottery &7[buy <tickets>]</hover></click> &7- loteria"
+    code: " <click:suggest_command:'/{label} code '><hover:show_text:'&7Kliknij, aby wpisać'>&#b57bff/{label} code &7<create|delete|list></hover></click> &7- kody do odebrania"
+    history: " <click:run_command:'/{label} history'><hover:show_text:'&7Kliknij, aby otworzyć'>&#b57bff/{label} history &7[player]</hover></click> &7- zdobyte i wydane tokeny"
+    give: " <click:suggest_command:'/{label} give '><hover:show_text:'&7Kliknij, aby wpisać'>&#b57bff/{label} give &7<player|*> <amount> [-s]</hover></click> &7- daj tokeny"
+    remove: " <click:suggest_command:'/{label} remove '><hover:show_text:'&7Kliknij, aby wpisać'>&#b57bff/{label} remove &7<player|*> <amount> [-s]</hover></click> &7- zabierz tokeny"
+    set: " <click:suggest_command:'/{label} set '><hover:show_text:'&7Kliknij, aby wpisać'>&#b57bff/{label} set &7<player> <amount> [-s]</hover></click> &7- ustaw saldo"
+    sale: " <click:suggest_command:'/{label} sale '><hover:show_text:'&7Kliknij, aby wpisać'>&#b57bff/{label} sale &7<percent> <time> [shop] | stop</hover></click> &7- wyprzedaż na czas"
+    settings: " <click:run_command:'/{label} settings'><hover:show_text:'&7Kliknij, aby otworzyć'>&#b57bff/{label} settings</hover></click> &7- wszystkie opcje w jednym menu"
+    editor: " <click:run_command:'/{label} editor'><hover:show_text:'&7Kliknij, aby otworzyć'>&#b57bff/{label} editor &7[menu]</hover></click> &7- edytuj menu i sklepy w grze &8(także /{label} layout)"
+    web: " <click:run_command:'/{label} web'><hover:show_text:'&7Kliknij, aby otworzyć edytor web'>&#b57bff/{label} web</hover></click> &7- edytuj menu i sklepy na stronie"
+    reload: " <click:run_command:'/{label} reload'><hover:show_text:'&7Kliknij, aby przeładować'>&#b57bff/{label} reload</hover></click> &7- przeładuj pliki"
+    import: " <click:suggest_command:'/{label} import '><hover:show_text:'&7Kliknij, aby wpisać'>&#b57bff/{label} import &7<plugin|file></hover></click> &7- salda z innego pluginu"
+    migrate: " <click:suggest_command:'/{label} migrate '><hover:show_text:'&7Kliknij, aby wpisać'>&#b57bff/{label} migrate &7<yaml|sqlite|mysql></hover></click> &7- skopiuj wszystkie salda"
+    version: " <click:run_command:'/{label} about'><hover:show_text:'&7Kliknij, aby otworzyć'>&#b57bff/{label} about</hover></click> &7- informacje o pluginie i aktualizacje"
+  footer:
+    - " &7-s = po cichu (gracz nie dostaje wiadomości)"
+    - ""
+
+usage:
+  import: "{prefix}&7Użyj &#b57bff/{label} import <tokenmanager|playerpoints|coinsengine|beasttokens|tokenenchant|gemseconomy|file <file>>"
+  balance: "{prefix}&7Użycie: &#b57bff/{label} balance [player]"
+  pay: "{prefix}&7Użycie: &#b57bff/{label} pay <player> <amount>"
+  withdraw: "{prefix}&7Użycie: &#b57bff/{label} withdraw <amount>"
+  give: "{prefix}&7Użycie: &#b57bff/{label} give <player|*> <amount> [-s]"
+  remove: "{prefix}&7Użycie: &#b57bff/{label} remove <player|*> <amount> [-s]"
+  set: "{prefix}&7Użycie: &#b57bff/{label} set <player> <amount> [-s]"
+  migrate: "{prefix}&7Użycie: &#b57bff/{label} migrate <yaml|sqlite|mysql>"
+  history: "{prefix}&7Użycie: &#b57bff/{label} history <player> [page]"
+
+admin:
+  give: "{prefix}&7Dano &#b57bff{amount_commas} &7tokenów graczowi &f{target}&7. &8({tokens_after})"
+  give-all: "{prefix}&7Dano &#b57bff{amount_commas} &7tokenów każdemu z &f{count} &7graczy online."
+  remove: "{prefix}&7Zabrano &#b57bff{amount_commas} &7tokenów graczowi &f{target}&7. &8({tokens_after})"
+  remove-all: "{prefix}&7Zabrano &#b57bff{amount_commas} &7tokenów każdemu z &f{count} &7graczy online."
+  set: "{prefix}&7Saldo gracza &f{target} &7ustawiono na &#b57bff{amount_commas}&7."
+  migrate-start: "{prefix}&7Kopiuję wszystkie salda do &f{target}&7..."
+  migrate-done: "{prefix}&7Skopiowano &#b57bff{count} &7kont do &f{target}&7. Ustaw storage.type na &f{target} &7i uruchom serwer ponownie, aby tego używać."
+  migrate-same: "{prefix}&7Magazyn danych to już &f{target}&7."
+  migrate-error: "{prefix}&cNie udało się skopiować sald: &7{error}"
+
+# Messages to the player whose balance changed
+received:
+  give: "{prefix}&7Otrzymujesz &#b57bff{amount_commas} &7tokenów."
+  remove: "{prefix}&#b57bff{amount_commas} &7tokenów zostało zabranych z twojego salda."
+  set: "{prefix}&7Twoje saldo wynosi teraz &#b57bff{amount_commas} &7tokenów."
+  # At the join: payments and votes that arrived while the player was offline
+  offline: "{prefix}&7Gdy cię nie było, otrzymujesz &#b57bff{amount_commas} &7tokenów &8(&7{count} razy&8)&7."
+
+pay:
+  disabled: "{prefix}&7Płatności są wyłączone."
+  sent: "{prefix}&7Wysłano &#b57bff{amount_commas} &7tokenów graczowi &f{target}&7."
+  received: "{prefix}&f{player} &7przesyła ci &#b57bff{amount_commas} &7tokenów."
+  self: "{prefix}&7Nie możesz zapłacić sam sobie."
+  not-enough: "{prefix}&7Nie masz &#b57bff{amount_commas} &7tokenów &8(&7masz {tokens_commas}&8)&7."
+  min: "{prefix}&7Możesz wysłać co najmniej &#b57bff{min} &7tokenów."
+  offline: "{prefix}&f{target} &7nie jest online."
+  cooldown: "{prefix}&7Poczekaj &f{seconds}s &7przed kolejną płatnością."
+  # Shown to the sender when pay.tax-percent is above 0
+  tax: "{prefix}&7Podatek: &#b57bff{tax_commas} &7tokenów &8({percent}%)&7, &f{target} &7dostał &#b57bff{received_commas}&7."
+  blocked: "{prefix}&f{target} &7obecnie nie przyjmuje płatności."
+
+# /tokens daily
+daily:
+  claimed: "{prefix}&7Codzienna nagroda: &#b57bff+{amount_commas} tokenów &8(&7dzień &f{streak}&8)&7. Jutro: &#b57bff{next}&7."
+  boosted: "{prefix}&7Booster &f{multiplier}x &7zastosowany &8(&7{base} bez niego&8)&7."
+  already: "{prefix}&7Dzisiejsza nagroda została już odebrana. Następna za &f{time}&7."
+  reminder: "{prefix}&7Twoja codzienna nagroda jest gotowa &8(&7dzień &f{day}&8)&7: <click:run_command:'/{label} daily'><hover:show_text:'&7Kliknij, aby odebrać'>&#b57bff/{label} daily</hover></click>"
+  disabled: "{prefix}&7Codzienne nagrody są wyłączone na tym serwerze."
+  # config.yml daily.milestones.<day>.broadcast
+  milestone-broadcast: "{prefix}&f{player} &7odbiera codzienną nagrodę już &#b57bff{day}. dzień z rzędu&7!"
+  error: "{prefix}&7Nie można teraz odczytać nagrody, spróbuj za chwilę."
+  # %flaretokens_daily_ready%
+  placeholder-ready: "Gotowa"
+  placeholder-claimed: "Odebrana"
+
+# Tokens for time played ({prefix} is left out in the action bar)
+playtime:
+  reward: "{prefix}&#b57bff+{amount_commas} tokenów &7za {minutes} minut gry"
+
+# /tokens exchange
+exchange:
+  info-buy: "{prefix}&7Kup tokeny: &f{price} &7za sztukę. <click:suggest_command:'/{label} exchange buy '><hover:show_text:'&7Kliknij, aby wpisać'>&#b57bff/{label} exchange buy <amount></hover></click>"
+  info-sell: "{prefix}&7Sprzedaj tokeny: &f{price} &7za sztukę. <click:suggest_command:'/{label} exchange sell '><hover:show_text:'&7Kliknij, aby wpisać'>&#b57bff/{label} exchange sell <amount|all></hover></click>"
+  bought: "{prefix}&7Kupiono &#b57bff{amount_commas} tokenów &7za &f{money}&7."
+  sold: "{prefix}&7Sprzedano &#b57bff{amount_commas} tokenów &7za &f{money}&7."
+  not-enough-money: "{prefix}&7Potrzebujesz &f{money} &7na &#b57bff{amount_commas} tokenów&7."
+  min: "{prefix}&7Możesz wymienić co najmniej &#b57bff{min} &7tokenów."
+  buy-off: "{prefix}&7Kupowanie tokenów jest wyłączone."
+  sell-off: "{prefix}&7Sprzedawanie tokenów jest wyłączone."
+  usage: "{prefix}&7Użycie: &#b57bff/{label} exchange <buy|sell> <amount> &7lub &#b57bff/{label} exchange <xp|levels> <levels>"
+  disabled: "{prefix}&7Wymiana jest wyłączona na tym serwerze."
+  no-economy: "{prefix}&7Wymiana wymaga Vault i pluginu ekonomii."
+  failed: "{prefix}&7Plugin ekonomii nie przyjął płatności, twoje tokeny zostały zwrócone."
+  info-xp: "{prefix}&7Sprzedaj poziomy: &#b57bff{tokens} tokenów &7za poziom. <click:suggest_command:'/{label} exchange xp '><hover:show_text:'&7Kliknij, aby wpisać'>&#b57bff/{label} exchange xp <levels|all></hover></click>"
+  info-levels: "{prefix}&7Kup poziomy: &#b57bff{tokens} tokenów &7za poziom. <click:suggest_command:'/{label} exchange levels '><hover:show_text:'&7Kliknij, aby wpisać'>&#b57bff/{label} exchange levels <levels></hover></click>"
+  sold-xp: "{prefix}&7Sprzedano &f{levels} poziomów &7za &#b57bff{amount_commas} tokenów&7."
+  bought-xp: "{prefix}&7Kupiono &f{levels} poziomów &7za &#b57bff{amount_commas} tokenów&7."
+  not-enough-xp: "{prefix}&7Nie masz &f{levels} poziomów&7."
+  xp-off: "{prefix}&7Sprzedawanie poziomów jest wyłączone."
+  levels-off: "{prefix}&7Kupowanie poziomów jest wyłączone."
+
+# Token boosters
+booster:
+  started: "{prefix}&a&lBOOSTER! &f{multiplier}x tokenów &7dla wszystkich przez &f{time}&7!"
+  ended: "{prefix}&7Booster tokenów się skończył."
+  personal: "{prefix}&7Dostajesz booster tokenów &f{multiplier}x &7na &f{time}&7!"
+  personal-ended: "{prefix}&7Twój booster tokenów się skończył."
+  status-global: "{prefix}&7Booster dla wszystkich: &f{multiplier}x&7, kończy się za &f{time}&7."
+  status-personal: "{prefix}&7Twój booster: &f{multiplier}x&7, kończy się za &f{time}&7."
+  none: "{prefix}&7Obecnie nie ma żadnego boostera."
+  given: "{prefix}&7Dano booster &f{multiplier}x &7na &f{time} &7graczowi &f{target}&7."
+  cleared: "{prefix}&7Usunięto boostery gracza &f{target}&7."
+  usage: "{prefix}&7Użycie: &#b57bff/{label} booster <multiplier> <time> [player|*] &7(maks. {max}x, czas: 30m, 1h, 1d) lub &#b57bff/{label} booster stop [player|*]"
+  disabled: "{prefix}&7Boostery są wyłączone na tym serwerze."
+  # Boss bar while a booster is active (config.yml booster.bossbar)
+  bossbar-global: "&#b57bff&l{multiplier}x TOKENÓW &7dla wszystkich &8· &f{time}"
+  bossbar-personal: "&#b57bff&l{multiplier}x TOKENÓW &8· &f{time}"
+  ask: "{prefix}&7Wpisz &fmnożnik &7i &fczas &7boostera dla wszystkich (np. &f2 1h&7)."
+  stronger-active: "{prefix}&7Silniejszy booster jest już aktywny (&f{multiplier}x&7, kończy się za &f{time}&7). Najpierw go zatrzymaj: &#b57bff/{label} booster stop"
+
+# Tokens for votes (config.yml votes)
+votes:
+  thanks: "{prefix}&7Dzięki za głosowanie! &#b57bff+{amount_commas} tokenów&7."
+  bonus: "{prefix}&7{votes} głosów dzisiaj: &#b57bff+{amount_commas} tokenów &7ekstra!"
+  broadcast: "{prefix}&f{player} &7głosuje i dostaje &#b57bff{amount_commas} &7tokenów. &8(/tokens vote)"
+  links-header: "{prefix}&7Zagłosuj na serwer i zdobądź tokeny:"
+  no-links: "{prefix}&7Nie ma jeszcze linków do głosowania."
+
+# Shop signs (config.yml signs). {shop} = shop name
+signs:
+  line-1: "&#8E2DE2&l[Tokens]"
+  line-2: "{shop}"
+  line-3: "&7Prawy przycisk"
+  line-4: "&7aby otworzyć"
+  created: "{prefix}&7Utworzono tabliczkę sklepu &f{shop}&7."
+  unknown-shop: "{prefix}&7Nie ma sklepu o nazwie &f{shop}&7."
+
+# /tokens import <plugin>|file <file>
+import:
+  reading: "{prefix}&7Odczytuję salda..."
+  found: "{prefix}&7Znaleziono &f{count} &7sald (&#b57bff{total} tokenów&7) w &f{source}&7. Zastąpią one saldo FlareTokens tych graczy. Aby je zapisać: <click:suggest_command:'{command}'><hover:show_text:'&7Kliknij, aby wpisać'>&#b57bff{command}</hover></click>"
+  start: "{prefix}&7Importuję &f{count} &7sald..."
+  done: "{prefix}&aZaimportowano &f{count} &asald (&#b57bff{total} tokenów&a) z &f{source}&a."
+  empty: "{prefix}&7Nie znaleziono sald w &f{source}&7."
+  unknown-names: "{prefix}&7{count} graczy jest znanych tylko z nicku i nigdy nie weszło na ten serwer, więc zostali pominięci: &f{names}"
+  error: "{prefix}&cNie udało się zaimportować: &f{error}"
+  usage: "{prefix}&7Użycie: &#b57bff/{label} import <tokenmanager|playerpoints|coinsengine|beasttokens|tokenenchant|gemseconomy> &7lub &#b57bff/{label} import file <OtherPlugin/file.yml>"
+
+# Discord messages (config.yml discord). **bold** works, colors are removed.
+discord:
+  sale: "**{percent}% zniżki** na wszystkie ceny w sklepie z tokenami na **{time}**!"
+  sale-shop: "**{percent}% zniżki** w sklepie **{shop}** na **{time}**!"
+  booster: "**{multiplier}x tokenów** dla wszystkich przez **{time}**!"
+  purchase: "**{player}** kupił **{product}** za **{price} tokenów**."
+
+# /tokens paytoggle (only when pay.allow-toggle is true in config.yml)
+paytoggle:
+  refused: "{prefix}&7Nie przyjmujesz już płatności. &8(/{label} paytoggle, aby je włączyć)"
+  accepted: "{prefix}&7Znów przyjmujesz płatności."
+  disabled: "{prefix}&7Ta opcja jest wyłączona na tym serwerze."
+  error: "{prefix}&7Nie można teraz tego zmienić, spróbuj za chwilę."
+
+withdraw:
+  disabled: "{prefix}&7Czeki są wyłączone."
+  done: "{prefix}&7Zamieniono &#b57bff{amount_commas} &7tokenów w czek."
+  not-enough: "{prefix}&7Nie masz &#b57bff{amount_commas} &7tokenów."
+  min: "{prefix}&7Możesz wypłacić co najmniej &#b57bff{min} &7tokenów."
+  inventory-full: "{prefix}&7Potrzebujesz wolnego miejsca w ekwipunku."
+  redeemed: "{prefix}&7Zrealizowano czek na &#b57bff{amount_commas} &7tokenów."
+  creative: "{prefix}&7Czeków nie można używać w trybie kreatywnym."
+  used: "{prefix}&7Ten czek został już zrealizowany."
+  invalid: "{prefix}&7Ten czek jest nieprawidłowy."
+  error: "{prefix}&7Nie można teraz sprawdzić czeku, spróbuj za chwilę."
+
+# /tokens top in chat. PlaceholderAPI placeholders in "line" are of the player of that line,
+# e.g. a rank before the name: " &#b57bff#{position} %luckperms_prefix%&f{name} &7- {amount_commas}"
+# Titles in the middle of the screen (config.yml "titles"). Leave title and subtitle empty ("") to hide one of them.
+titles:
+  quest:
+    title: "&#b57bff+{tokens} tokenów"
+    subtitle: "&7Misja ukończona: &f{quest}"
+  daily:
+    title: "&#b57bff+{amount_commas} tokenów"
+    subtitle: "&7Nagroda dzienna &8· &7dzień &f{streak}"
+  vote:
+    title: "&#b57bff+{amount_commas} tokenów"
+    subtitle: "&7Dzięki za głosowanie!"
+  season:
+    title: "&#b57bff+{reward} tokenów"
+    subtitle: "&7Miejsce &f#{place} &7w &f{season}"
+  playtime:
+    title: "&#b57bff+{amount_commas} tokenów"
+    subtitle: "&7Za czas spędzony na serwerze"
+quests:
+  not-enabled: "{prefix}&7Misje są wyłączone. Admin może je włączyć w &f/{label} settings&7 > Nagrody > Misje."
+  none: "{prefix}&7Dziś nie ma misji. Wróć później!"
+  header:
+    - ""
+    - " <gradient:#8e2de2:#c471f5><bold>MISJE</bold></gradient>"
+  line: " &7▪ &f{quest} &8- &7{progress}/{amount} &8(&#b57bff+{tokens}&8) &8· &7{time}"
+  line-ready: " <click:run_command:'/{label} quests claim {id}'><hover:show_text:'&7Kliknij, aby odebrać'>&a✔ &f{quest} &8- &akliknij, aby odebrać &8(&#b57bff+{tokens}&8)</hover></click>"
+  line-claimed: " &8✔ &7{quest} &8- gotowe"
+  ready: "{prefix}&7Misja &f{quest} &7jest ukończona! Odbierz nagrodę przez &f/tokens quests&7."
+  done: "{prefix}&7Misja &f{quest} &7ukończona: &#b57bff+{tokens} &7tokenów!"
+  cannot-claim: "{prefix}&7Nie możesz teraz odebrać tej misji."
+seasons:
+  not-enabled: "{prefix}&7Sezony są wyłączone. Admin może je włączyć w &f/{label} settings&7."
+  info:
+    - ""
+    - " <gradient:#8e2de2:#c471f5><bold>{season}</bold></gradient> &7kończy się za &f{time}"
+    - " &7Twoje miejsce: &f{place} &7z &f{amount} &7zdobytymi tokenami"
+    - " <click:run_command:'/{label} season top'><hover:show_text:'&7Kliknij, aby otworzyć'>&#b57bff/{label} season top</hover></click> &7- ranking"
+    - " <click:run_command:'/{label} season history'><hover:show_text:'&7Kliknij, aby zobaczyć'>&#b57bff/{label} season history</hover></click> &7- ostatni zwycięzcy"
+    - ""
+  ended:
+    - ""
+    - " <gradient:#8e2de2:#c471f5><bold>{season}</bold></gradient> &7dobiegł końca! &f{next} &7zaczyna się teraz."
+  winner: " &#b57bff#{place} &f{player} &7- {amount} tokenów"
+  reward: "{prefix}&7Zająłeś miejsce &f#{place} &7w &f{season}&7: &f{reward} tokenów&7."
+  history-header: "{prefix}&7Zwycięzcy sezonu &f{season}"
+  history-line: " &#b57bff#{place} &f{player} &7- {amount}"
+  history-none: "{prefix}&7Archiwum nie zawiera jeszcze żadnego sezonu."
+  ending: "{prefix}&7Kończenie sezonu..."
+
+top:
+  period-alltime: " &7Zarobione &fod zawsze"
+  period-last-year: " &7Zarobione &fw zeszłym roku"
+  period-yearly: " &7Zarobione &fw tym roku"
+  period-last-month: " &7Zarobione &fw zeszłym miesiącu"
+  period-last-week: " &7Zarobione &fw zeszłym tygodniu"
+  period-yesterday: " &7Zarobione &fwczoraj"
+  header:
+    - ""
+    - " <gradient:#8e2de2:#c471f5><bold>TOP TOKENÓW</bold></gradient>"
+    - ""
+  line: " &#b57bff#{position} &f{name} &7- {amount_commas}"
+  empty: " &7Nikt jeszcze nie ma tokenów."
+  footer: ""
+  # /tokens top daily | weekly | monthly (tokens earned in that time), shown above the list
+  period-season: " &7Zdobyte w &f{season}"
+  period-daily: " &7Zdobyte &fdzisiaj"
+  period-weekly: " &7Zdobyte &fw tym tygodniu"
+  period-monthly: " &7Zdobyte &fw tym miesiącu"
+
+shop:
+  disabled: "{prefix}&7Sklep jest wyłączony."
+  not-found: "{prefix}&7Nie ma sklepu o nazwie &f{shop}&7."
+  requirements: "{prefix}&7Nie możesz teraz otworzyć tego sklepu."
+  not-enough: "{prefix}&7Potrzebujesz &#b57bff{price} &7tokenów &8(&7brakuje {missing}&8)&7."
+  not-enough-money: "{prefix}&7Potrzebujesz na to &#b57bff{price}&7."
+  opened-for: "{prefix}&7Otwarto &f{shop} &7dla &f{target}&7."
+  bought: "{prefix}&7Kupiono {product} &7za &#b57bff{price} &7tokenów."
+  no-permission-item: "{prefix}&7Nie możesz kupić {product}&7."
+  limit-reached: "{prefix}&7Na razie nie możesz ponownie kupić {product}&7."
+  sold-out: "{prefix}{product} &7jest wyprzedane."
+  price-changed: "{prefix}&7Cena {product} &7się zmieniła: sprawdź ją ponownie."
+  error: "{prefix}&cCoś poszło nie tak, spróbuj za chwilę."
+
+# /tokens about (also /tokens version): plugin info for admins
+about:
+  header:
+    - ""
+    - " <gradient:#8e2de2:#c471f5>FLARE TOKENS</gradient>"
+  checking: " &7Sprawdzam aktualizacje..."
+  # first line, depends on the update check
+  latest: " &7Wersja pluginu: &a{version} &8- &anajnowsza wersja!"
+  outdated: " &7Wersja pluginu: &c{version} &8- &c&lPRZESTARZAŁA! &7Zaktualizuj do &#b57bff{latest} <click:open_url:'{url}'><hover:show_text:'&7Kliknij, aby otworzyć stronę pobierania'>&#b57bff&n[Pobierz]</hover></click>"
+  failed: " &7Wersja pluginu: &f{version} &8- &7nie udało się teraz sprawdzić aktualizacji"
+  check-off: " &7Wersja pluginu: &f{version} &8- &7sprawdzanie aktualizacji jest wyłączone"
+  info:
+    - " &7Wersja serwera: &f{minecraft} &8({server})"
+    - " &7Java: &f{java} &8| &7Magazyn danych: &f{storage}"
+    - " &7Powiadomienia o aktualizacjach: {notifier}"
+    - " &7Integracje pluginu: {hooks}"
+    - " &7Uprawnienia: <click:run_command:'/{label} about permissions'><hover:show_text:'&7Kliknij, aby zobaczyć wszystkie uprawnienia'>&#b57bff&n[Pokaż listę]</hover></click>"
+  notifier-on: "&atrue"
+  notifier-off: "&cfalse"
+  # {hook} = name of the plugin; hooked = installed and in use, missing = not installed
+  hooked: "&a{hook}"
+  missing: "&8{hook}"
+  separator: "&7, "
+  permissions:
+    header:
+      - ""
+      - " <gradient:#8e2de2:#c471f5>FLARE TOKENS</gradient> &7uprawnienia"
+    line: " <click:copy_to_clipboard:'{permission}'><hover:show_text:'&7Kliknij, aby skopiować'>&#b57bff{permission}</hover></click> &8- &7{description} &8({default})"
+    # who has it without a permissions plugin
+    everyone: "wszyscy"
+    op: "op"
+    not-op: "nie op"
+    nobody: "nikt"
+
+# Sent to admins (flaretokens.admin) when they join and a new version is out
+update:
+  available: "{prefix}&7FlareTokens &#b57bff{latest} &7już jest &8(&7masz {version}&8)&7. <click:open_url:'{url}'><hover:show_text:'&7Kliknij, aby otworzyć stronę pobierania'>&#b57bff&n[Pobierz]</hover></click>"
+
+drops:
+  # Default message of drops.yml (when a mob has no "actions")
+  received: "&#b57bff+{amount} tokenów"
+
+history:
+  header:
+    - ""
+    - " <gradient:#8e2de2:#c471f5><bold>HISTORIA</bold></gradient> &7gracza &f{target} &8(&7strona {page}&8)"
+  line: " &8{date} &#b57bff{sign}{amount} &7→ &f{balance} &8· &7{cause} &8({server})"
+  empty: " &7Nic tu nie ma."
+
+# Timed sales (/tokens sale). {percent} {time} {shop}
+sale:
+  started: "{prefix}&a&lWYPRZEDAŻ! &f-{percent}% &7w {shop} &7na &f{time}&7!"
+  ended: "{prefix}&7Wyprzedaż się skończyła."
+  every-shop: "wszystkich sklepach"
+  status: "{prefix}&7Wyprzedaż: &f-{percent}% &7w {shop}&7, kończy się za &f{time}&7."
+  none: "{prefix}&7Obecnie nie ma wyprzedaży."
+  usage: "{prefix}&7Użycie: &#b57bff/{label} sale <percent> <time> [shop] &7(czas: 30m, 2h, 1d) lub &#b57bff/{label} sale stop"
+  ask: "{prefix}&7Wpisz na czacie &f<percent> <time> [shop]&7, np. &f20 2h&7."
+
+# "Write it in chat" of the admin menus
+input:
+  hint: "{prefix}<click:suggest_command:'{current}'><hover:show_text:'&7Kliknij, aby wpisać'>&8[&7teraz: &f{current}&8]</hover></click> &7Wpisz <click:run_command:'/flaretokens input cancel'><hover:show_text:'&7Kliknij, aby anulować'>&f&ncancel</hover></click>&7, aby wrócić."
+  hint-empty: "{prefix}&7Wpisz <click:run_command:'/flaretokens input cancel'><hover:show_text:'&7Kliknij, aby anulować'>&f&ncancel</hover></click>&7, aby wrócić."
+  cancelled: "{prefix}&7Anulowano."
+
+editor:
+  editing: "{prefix}&7Edytujesz &f{menu}&7: przesuwaj przedmioty, &fShift + prawy przycisk &7na slocie otwiera paletę, &fShift + lewy przycisk &7na przedmiocie otwiera ustawienia produktu. Zamknij menu, aby zapisać."
+  saved: "{prefix}&7Zapisano &f{menu}&7."
+  admin-only-on: "{prefix}&7Teraz widzą to tylko administratorzy."
+  admin-only-off: "{prefix}&7Teraz widzą to wszyscy."
+  ask-price: "{prefix}&7Wpisz &fcenę &7w tokenach."
+  ask-dynamic-range: "{prefix}&7Wpisz &fnajniższą i najwyższą cenę&7 jako % zwykłej ceny (na przykład &f50 200&7)."
+  ask-dynamic-demand: "{prefix}&7Wpisz &f+% za zakup&7 i &f-% na 10 minut&7 (na przykład &f3 2&7)."
+  ask-dynamic-swing: "{prefix}&7Wpisz, o ile % cena może wzrosnąć lub spaść (na przykład &f20&7)."
+  ask-limit: "{prefix}&7Wpisz, ile razy &fkażdy gracz &7może to kupić (0 = bez limitu)."
+  ask-stock: "{prefix}&7Wpisz, ile sztuk jest dla &fcałego serwera &7(0 = bez zapasu)."
+  ask-permission: "{prefix}&7Wpisz &fuprawnienie &7potrzebne do zakupu (none = wszyscy)."
+  ask-name: "{prefix}&7Wpisz &fnazwę &7przedmiotu (kolory i gradienty działają)."
+  ask-command: "{prefix}&7Wpisz &fkomendę konsoli&7, która uruchomi się po zakupie ({player} {uuid})."
+  ask-new-menu: "{prefix}&7Wpisz &fnazwę &7nowego menu (litery, cyfry, - i _)."
+  new-menu: "{prefix}&7Utworzono &fshops/{menu}.yml&7. Otwórz je przez &#b57bff/tokens shop {menu}&7 lub dodaj do niego link w innym menu."
+  new-menu-taken: "{prefix}&f{menu} &7to niepoprawna nazwa albo jest już zajęta."
+  product-created: "{prefix}&7Utworzono produkt za &#b57bff{price} &7tokenów: kupujący dostaną dokładnie ten przedmiot."
+  empty-hand: "{prefix}&7Najpierw weź przedmiot do ręki."
+  delete-shift: "{prefix}&7Shift + kliknięcie, aby usunąć."
+  deleted: "{prefix}&7Usunięto &f{item}&7."
+  broken: "{prefix}&cW pliku menus/{menu}.yml jest błąd &7(sprawdź konsolę): popraw plik i użyj /tokens reload, a potem edytuj go."
+  editing-tools: "{prefix}&7Edytujesz &f{menu}&7. Twoje itemy są bezpieczne i wrócą po zamknięciu edytora. &fLewy klik &7przenosi item, &fprawy klik &7wybiera item lub pusty slot: co możesz zrobić, pojawi się w ekwipunku."
+  toolbar-failed: "{prefix}&cNie udało się zabezpieczyć twojego ekwipunku, więc edytor otwiera się bez narzędzi &7(zobacz konsolę)."
+  inventory-back: "{prefix}&7Przedmioty, które miałeś przed otwarciem edytora menu, są z powrotem w twoim ekwipunku."
+  tools-help: "{prefix}&fLewy klik &7bierze item z menu i go przenosi. &fPrawy klik &7na item: zmień, skopiuj lub usuń go itemami z ekwipunku. &fPrawy klik &7na pusty slot: dodaj przycisk, tekst, szkło lub swój item. &fCofnij &7cofa jedną zmianę, &fZapisz i zamknij &7kończy."
+  ask-lore: "{prefix}&7Napisz &fopis&7: linie oddzielone &f|&7, albo &f- &7dla żadnego."
+  ask-material: "{prefix}&7Napisz &fmateriał &7(na przykład &fDIAMOND&7 albo &fhead:Notch&7)."
+  bad-material: "{prefix}&f{input} &7nie jest materiałem tego serwera."
+  ask-action: "{prefix}&7Napisz &fakcję &7do dodania (na przykład &f[console] say hej&7), albo &f- &7aby usunąć wszystkie."
+  bad-action: "{prefix}&7Akcja zaczyna się od typu w nawiasach, na przykład &f[player] spawn&7."
+  ask-button-command: "{prefix}&7Napisz &fkomendę&7, którą wykona gracz (na przykład &fspawn&7)."
+  ask-button-message: "{prefix}&7Napisz &fwiadomość&7, którą wyśle przycisk."
+
+settings:
+  ask-player: "{prefix}&7Wpisz &fnick &7gracza."
+  ask-player-give: "{prefix}&7Wpisz, ile tokenów &fdać &7graczowi &f{player}&7."
+  ask-player-remove: "{prefix}&7Wpisz, ile tokenów &fzabrać &7graczowi &f{player}&7."
+  ask-player-set: "{prefix}&7Wpisz nowe &fsaldo &7gracza &f{player}&7."
+  ask-booster: "{prefix}&7Wpisz &fmnożnik &7i &fczas &7boostera gracza &f{player}&7 (np. 2 1h)."
+  ask-quest: "{prefix}&7Wpisz krótkie &fid &7nowej misji (litery, cyfry, - i _)."
+  ask-mob: "{prefix}&7Wpisz &fmoba &7(np. ZOMBIE, BLAZE, WARDEN)."
+  ask-block: "{prefix}&7Wpisz &fblok &7(np. COAL_ORE, DIAMOND_ORE)."
+  ask-crop: "{prefix}&7Wpisz &fuprawę &7(np. WHEAT, CARROTS, MELON)."
+  ask-season-place: "{prefix}&7Wpisz &fmiejsce&7, które dostanie własną nagrodę (4, 5...)."
+  ask-map: "{prefix}&7Wpisz &f{option}&7: {hint}. &f- &7aby nic."
+  pack-setup-step: " &8› &7{step}"
+  pack-setup-start: "{prefix}&7Ustawiam paczkę rysowanych menu..."
+  ask-day: "{prefix}&7Wpisz dzień serii (7, 14, 30...)."
+  ask-option: "{prefix}&7Wpisz nową wartość dla &f{option}&7 ({hint})."
+  option-invalid: "{prefix}&c\"{input}\" jest tu nieprawidłowe: &7{hint}."
+  ask-style-name: "{prefix}&7Wpisz nazwę nowego stylu (litery, cyfry, - i _)."
+  ask-board-name: "{prefix}&7Wpisz nazwę nowego rankingu (litery, cyfry, - i _). Powstanie tam, gdzie stoisz."
+  ask-podium-name: "{prefix}&7Wpisz nazwę nowego podium (litery, cyfry, - i _). Pierwsze miejsce jest tam, gdzie stoisz."
+  ask-place: "{prefix}&7Wpisz numer miejsca (1, 2, 3...). Zostanie ustawione tam, gdzie stoisz."
+  ask-code: "{prefix}&7Wpisz kod: &fCODE amount [uses] [days]&7 (np. SUMMER 500 100 7)."
+  name-bad: "{prefix}&c\"{input}\" to niepoprawna nazwa: tylko litery, cyfry, - i _."
+  dialog-off: "{prefix}&7Okna dialogowe nie otwierają się na tym serwerze albo są wyłączone."
+  skins-help:
+    head: "{prefix}&fSkórki menu &7- czego potrzeba:"
+    core-missing: "&8 • &7Wrzuć &fFlareCore.jar &7do folderu &fplugins &7i zrestartuj. Jest darmowy i wspólny dla wszystkich pluginów Flare."
+    core-disabled: "&8 • &fFlareCore &7jest zainstalowany, ale wyłączony: sprawdź w konsoli dlaczego."
+    core-old: "&8 • &7Zaktualizuj &fFlareCore.jar&7: ta wersja FlareTokens potrzebuje nowszej."
+    core-error: "&8 • &fFlareCore &7nie odpowiedział: sprawdź konsolę przy starcie serwera."
+    switch-off: "&8 • &7Włącz &fSkórki menu &7(kliknij ten przycisk)."
+    pack-problem: "&8 • &7W &fplugins/FlareCore/config.yml&7: {problem}"
+    all-set: "&8 • &aWszystko gotowe. &7Gracze widzą rysowane menu, gdy ich klient wczyta paczkę."
+    player: "&8 • &7Każdy gracz wybiera przez &f/flare skin on&7, &foff &7lub &fauto&7. &8(\"on\" to słowo gracza: serwer nie może sprawdzić paczki, której nie wysłał.)"
+  # settings > Resource pack > Guide and editor
+  pack-guide: "{prefix}&7Poradnik: <click:open_url:'https://tmstudio.dev/wiki/flaretokens/menu-skins'><hover:show_text:'&7Kliknij, aby otworzyć'>&#b57bff&ntmstudio.dev/wiki/flaretokens/menu-skins</hover></click> &8| &7Edytor: <click:run_command:'/tokens web'><hover:show_text:'&7Kliknij po swój link'>&#b57bff/tokens web</hover></click>"
+  changed: "{prefix}&f{option} &7jest teraz {value}&7."
+  ask-first-join: "{prefix}&7Wpisz liczbę tokenów za &fpierwsze wejście&7."
+  ask-sound: "{prefix}&7Wpisz &fnazwę dźwięku&7 (na przykład &fENTITY_PLAYER_LEVELUP&7) albo &f-&7, aby wyłączyć dźwięk."
+  ask-aliases: "{prefix}&7Wpisz &fdodatkowe nazwy komendy&7, oddzielone spacjami (na przykład &fcoins gems&7)."
+  ask-currency: "{prefix}&7Wpisz &fnazwę waluty &7(na przykład &fCoins&7)."
+  ask-currency-one: "{prefix}&7Wpisz nazwę dla &fjednej sztuki &7(na przykład &fCoin&7)."
+  ask-prefix: "{prefix}&7Wpisz nowy &fprefiks &7wiadomości na czacie. Kody kolorów działają."
+  ask-title: "{prefix}&7Wpisz nowy &ftytuł &7pokazywany w pomocy."
+  ask-import: "{prefix}&7Wpisz, co zaimportować: &ftokenmanager&7, &fplayerpoints &7lub &fnazwę pliku&7."
+  ask-migrate: "{prefix}&7Wpisz docelowy sposób zapisu danych: &fyaml&7, &fsqlite &7lub &fmysql&7."
+  ask-reset: "{prefix}&7To zastąpi domyślne menu i sklepy (Twoje pliki zostaną wcześniej zapisane). Wpisz &fconfirm&7, aby kontynuować."
+  aliases-bad: "{prefix}&cW nazwie komendy można używać tylko liter, cyfr oraz znaków - i _."
+  ask-pay-min: "{prefix}&7Wpisz &fminimalną &7kwotę dla /tokens pay."
+  ask-max-balance: "{prefix}&7Wpisz &fmaksymalne saldo &7(0 = bez maksimum)."
+  ask-earn-limit: "{prefix}&7Wpisz, ile tokenów gracz może &fzdobyć dziennie &7(0 = bez limitu)."
+  ask-pay-limit: "{prefix}&7Wpisz, ile tokenów gracz może &fwysłać dziennie &7(0 = bez limitu)."
+  ask-interest: "{prefix}&7Wpisz dzienne &foprocentowanie &7w procentach (np. 1 lub 0.5)."
+  ask-wealth-percent: "{prefix}&7Wpisz dzienny &fpodatek od majątku &7w procentach (np. 1)."
+  ask-wealth-above: "{prefix}&7Wpisz saldo, &fpowyżej którego &7pobierany jest podatek od majątku."
+  ask-ticket-price: "{prefix}&7Wpisz &fcenę &7losu na loterii."
+  ask-pay-cooldown: "{prefix}&7Wpisz, ile &fsekund &7ma być między dwiema płatnościami."
+  ask-confirm-above: "{prefix}&7Produkty kosztujące &fco najmniej &7tyle wymagają potwierdzenia (0 = tylko z confirm: true)."
+  ask-history-days: "{prefix}&7Wpisz, ile &fdni &7historii przechowywać (0 = zawsze)."
+  ask-main-shop: "{prefix}&7Wpisz &fsklep&7, który otwiera /tokens shop."
+  ask-playtime-minutes: "{prefix}&7Wpisz, co ile &fminut &7gracze online dostają nagrodę za czas gry."
+  ask-exchange-buy: "{prefix}&7Wpisz, ile &fpieniędzy &7kosztuje 1 token (0 = kupowanie wyłączone)."
+  ask-discord-min: "{prefix}&7Zakupy w sklepie od tylu &ftokenów &7są wysyłane na Discord (0 = wyłączone)."
+  core-install:
+    # settings > Menu skins, shift click: FlareCore downloaded from tmstudio.dev and started
+    confirm: "{prefix}&7To pobiera &fFlareCore &7z &ftmstudio.dev &7do folderu plugins i go uruchamia. &fShift + klik jeszcze raz &7w ciągu 15 sekund, aby kontynuować."
+    confirm-update: "{prefix}&7To pobiera nowy &fFlareCore &7z &ftmstudio.dev&7. Będzie używany od następnego restartu. &fShift + klik jeszcze raz &7w ciągu 15 sekund, aby kontynuować."
+    starting: "{prefix}&7Pobieram FlareCore..."
+    started: "{prefix}&aFlareCore {version} jest zainstalowany i działa. &7Restart nie jest potrzebny."
+    restart: "{prefix}&aFlareCore {version} został pobrany. &7Zrestartuj serwer, aby go używać."
+    not-available: "{prefix}&7Strona nie ma teraz FlareCore do pobrania. Pobierz go z &ftmstudio.dev &7i wrzuć do folderu plugins."
+    failed: "{prefix}&cNie udało się pobrać FlareCore. &7Nic się nie zmieniło; powód jest w konsoli."
+    busy: "{prefix}&7FlareCore jest już pobierany."
+
+skin:
+  # /tokens skin: sends the player to /flare skin (FlareCore), where he turns drawn menus on or off for himself
+  no-core: "{prefix}&7Rysowane menu nie są dostępne na tym serwerze."
+
+web:
+  skins-turned-on: "{prefix}&7Rysowane menu były wyłączone: teraz są włączone."
+  pictures-no-core: "{prefix}&7Menu są zapisane, ale ich obrazki potrzebują &fFlareCore 1.2 &7lub nowszego, żeby trafić do graczy."
+  pictures-sent: "{prefix}&7Obrazki są w paczce: gracze online dostają ją teraz."
+  change-pictures: "&8 + &f{file} &7obrazki rysowanych menu"
+  change-pictures-too-big: "&8 ! &c{file} &7obrazków pominiętych: za duże (maks. 2 MB każdy, 16 MB łącznie)"
+  # /tokens web: the menus and shops in Menucraft, the menu editor on editor.tmstudio.dev
+  disabled: "{prefix}&7Edytor web jest wyłączony &8(web-editor.enabled w config.yml)&7."
+  usage: "{prefix}&7Użyj &#b57bff/{label} web &8| &#b57bff/{label} web apply <kod> &8| &#b57bff/{label} web close"
+  usage-apply: "{prefix}&7Użyj &#b57bff/{label} web apply <kod> &7z kodem z &fSave to server&7. Dodaj &#b57bff force&7, aby zastąpić pliki zmienione na serwerze po twoim linku."
+  opening: "{prefix}&7Otwieram edytor web..."
+  link: "{prefix}&7Twój edytor jest gotowy na &f{time}&7: <click:open_url:'{link}'><hover:show_text:'&7Kliknij, aby otworzyć'>&#b57bff&n{link}</hover></click>"
+  link-console: "{prefix}&7Twój edytor jest gotowy na &f{time}&7: &f{link}"
+  no-session: "{prefix}&7Żaden edytor nie jest otwarty. Najpierw użyj &#b57bff/{label} web&7."
+  fetching: "{prefix}&7Pobieram twoje zmiany..."
+  bad-code: "{prefix}&7Ten kod jest nieprawidłowy albo pochodzi z innego edytora. Użyj ponownie &fSave to server&7."
+  changes-header: "{prefix}&7Zmiany z edytora &8(&f{count}&8)&7:"
+  change-new: "  &a+ &f{file} &8nowy"
+  change-changed: "  &e~ &f{file} &8zmieniony"
+  change-bad: "  &c✖ &f{file} &8nieużyty: &7{reason}"
+  change-conflict: "  &6! &f{file} &8zmieniony na serwerze po twoim linku: &7nieużyty"
+  change-glyph: "  &e~ &f{file} &8jego obrazek był już użyty przez inne menu: &7dostał wolny. Pobierz paczkę ponownie."
+  conflicts: "{prefix}&6{count} plik(ów) zmieniło się na serwerze po utworzeniu linku &8(w grze, ręcznie lub przez innego admina)&7. Zostały bez zmian, więc nic nie ginie. Utwórz nowy link przez &#b57bff/{label} web&7 albo i tak je zastąp: &#b57bff/{label} web apply {code} force"
+  changes-same: "{prefix}&7Nic się nie różni od plików na serwerze."
+  nothing-good: "{prefix}&7Nie ma nic do zastosowania."
+  confirm: "{prefix}&7Zastosować &f{count} &7plik(ów)? <click:run_command:'/{label} web confirm'><hover:show_text:'&7Najpierw robiona jest kopia'>&a[Zastosuj]</hover></click> <click:run_command:'/{label} web cancel'><hover:show_text:'&7Nic się nie zmieni'>&c[Anuluj]</hover></click>"
+  nothing-pending: "{prefix}&7Nic nie czeka na zastosowanie."
+  try-hint: "{prefix}&7Chcesz najpierw zobaczyć? <click:run_command:'/{label} web try'><hover:show_text:'&7Widzisz to tylko ty, nic się nie zapisuje'>&e[Sprobuj]</hover></click>"
+  try-player: "{prefix}&7Tylko gracz w grze moze to wypróbować."
+  try-sending: "{prefix}&7Tworzę pack z nowymi obrazkami, tylko dla ciebie..."
+  try-no-pack: "{prefix}&7Nie można pokazać nowych obrazków ({reason}): menu otworzy się ze starymi."
+  trying: "{prefix}&7Teraz widzisz to tylko ty. <click:run_command:'/{label} web confirm'><hover:show_text:'&7Najpierw robiona jest kopia'>&a[Zastosuj]</hover></click> <click:run_command:'/{label} web cancel'><hover:show_text:'&7Nic się nie zmieni'>&c[Anuluj]</hover></click>"
+  try-failed: "{prefix}&cTego menu nie da się otworzyć na próbę. Zastosuj je, aby je zobaczyć."
+  cancelled: "{prefix}&7Anulowano. Nic się nie zmieniło."
+  applied: "{prefix}&aZastosowano &8(&f{count} &7plik(ów), kopia &f{backup}&8)&7. Cofnij przez &#b57bff/tokens web undo&7."
+  failed: "{prefix}&cNie udało się: &7{error}"
+  undone: "{prefix}&7Ostatnie zastosowanie zostało cofnięte."
+  nothing-undo: "{prefix}&7Nie ma nic do cofnięcia."
+  error-network: "{prefix}&cStrona nie odpowiedziała. Spróbuj za chwilę."
+  error-busy: "{prefix}&cZa dużo otwartych edytorów. Spróbuj później."
+  error-large: "{prefix}&cMenu są za duże dla edytora."
+  error-refused: "{prefix}&cStrona nie przyjęła plików."
+  closed: "{prefix}&7Link edytora jest zamknięty."
+  nothing-close: "{prefix}&7Nie ma otwartego linku edytora."
+  cooldown: "{prefix}&7Poczekaj &f{time} s&7, zanim otworzysz go ponownie."
+
+# Maximum balance, daily limits, interest and wealth tax (config.yml economy)
+economy:
+  alert: "{prefix}&c⚠ &f{player} &7zdobył(a) dziś &f{amount} tokenów &7(więcej niż {line}). Sprawdź jego historię."
+  max-reached: "{prefix}&7Osiągasz maksymalne saldo: &f{max} tokenów&7."
+  earn-limit: "{prefix}&7Zdobyłeś maksimum tokenów na dziś (&f{limit}&7). Jutro będzie więcej!"
+  pay-limit: "{prefix}&7Możesz wysłać najwyżej &f{limit} tokenów &7dziennie. Zostało dziś: &f{left}&7."
+  receiver-full: "{prefix}&f{target} &7nie może otrzymać tyle: maksymalne saldo to &f{max} tokenów&7."
+  cheque-full: "{prefix}&7Ten czek się nie zmieści: maksymalne saldo to &f{max} tokenów&7."
+  interest: "{prefix}&aOdsetki za dzień: &f+{amount} tokenów &a({percent}%)."
+  wealth-tax: "{prefix}&7Podatek od majątku za dzień: &f-{amount} tokenów &7({percent}% części powyżej {above})."
+
+# Undo a history line (admins, history menu)
+undo:
+  hint: "&#7D7893[<sc>shift + prawy klik – cofnij</sc>]"
+  confirm: "{prefix}&7Cofnąć &f{line}&7? Kliknij ją ponownie prawym z shiftem w ciągu 10 sekund."
+  done: "{prefix}&aCofnięto dla &f{target}&a: &f{line}"
+  already: "{prefix}&7Ta linia została już cofnięta."
+  error: "{prefix}&cNie udało się cofnąć: spróbuj jeszcze raz."
+  other: "{prefix}&7I dla &f{target}&7: &f{amount}"
+  other-missing: "{prefix}&7Nie znaleziono drugiego gracza (&f{target}&7): cofnięto tylko tę stronę."
+
+codes:
+  exists: "{prefix}&cKod &f{code} &cjuż istnieje: &7najpierw go usuń (&f/{label} code delete {code}&7) albo wybierz inną nazwę."
+  redeem-usage: "{prefix}&7Użyj &#b57bff/{label} redeem <code>"
+  slow: "{prefix}&7Poczekaj chwilę, zanim wpiszesz kolejny kod."
+  unknown: "{prefix}&7Taki kod nie istnieje."
+  expired: "{prefix}&7Ten kod wygasł."
+  already: "{prefix}&7Już użyłeś tego kodu."
+  used-up: "{prefix}&7Ten kod został już użyty przez zbyt wielu graczy."
+  redeemed: "{prefix}&aKod &f{code} &aodebrany: &f+{amount} tokenów&a!"
+  usage: "{prefix}&7Użyj &#b57bff/{label} code create <CODE> <amount> [uses] [days]&7, &#b57bff/{label} code delete <CODE> &7lub &#b57bff/{label} code list"
+  created: "{prefix}&aKod &f{code} &astworzony: &f{amount} tokenów&a, użycia &f{uses}&a, dni &f{days}&a."
+  deleted: "{prefix}&7Kod &f{code} &7usunięty."
+  none: "{prefix}&7Nie ma żadnych kodów."
+  list-header: " &#b57bff&lKODY"
+  list-line: " &f{code} &8· &#b57bff{amount} tokenów &8· &7użycia {uses} &8· &7dni do końca {days}"
+
+
+requests:
+  disabled: "{prefix}&7Prośby o płatność są wyłączone."
+  usage: "{prefix}&7Użyj &#b57bff/{label} request <player> <amount>"
+  self: "{prefix}&7Nie możesz poprosić samego siebie."
+  pending: "{prefix}&7Już poprosiłeś &f{target}&7: poczekaj na odpowiedź."
+  busy: "{prefix}&f{target} &7ma teraz zbyt wiele próśb."
+  sent: "{prefix}&7Poprosiłeś &f{target} &7o &f{amount} tokenów&7."
+  received: "{prefix}&f{player} &7prosi cię o &f{amount} tokenów&7. <click:run_command:'/{label} request accept {player}'><hover:show_text:'&aZapłać {amount} tokenów'>&a&l[ZAPŁAĆ]</hover></click> <click:run_command:'/{label} request deny {player}'><hover:show_text:'&cOdrzuć'>&c&l[ODRZUĆ]</hover></click> &8({seconds}s)"
+  none: "{prefix}&7Brak prośby od &f{player}&7 (albo wygasła)."
+  denied: "{prefix}&7Odrzuciłeś prośbę gracza &f{player}&7."
+  denied-you: "{prefix}&f{target} &7odrzucił(a) twoją prośbę o &f{amount} tokenów&7."
+
+
+bounty:
+  disabled: "{prefix}&7Nagrody za graczy są wyłączone."
+  on-player: "{prefix}&7Nagroda za &f{target}&7: &#b57bff{amount} tokenów"
+  min: "{prefix}&7Najmniejsza nagroda to &f{min} tokenów&7."
+  self: "{prefix}&7Nie możesz wyznaczyć nagrody za siebie."
+  placed: "{prefix}&f{player} &7wyznaczył(a) &#b57bff{amount} tokenów &7za &f{target}&7! Razem: &#b57bff{total} tokenów"
+  claimed: "{prefix}&f{player} &7zabił(a) &f{target} &7i zdobył(a) nagrodę &#b57bff{amount} tokenów&7!"
+  none: "{prefix}&7Nie ma żadnych nagród."
+  list-header: " &#b57bff&lNAGRODY"
+  list-line: " &7#{place} &f{target} &8· &#b57bff{amount} tokenów"
+  max: "{prefix}&7Największa nagroda to &f{max} tokenów&7."
+  max-total: "{prefix}&f{target} &7nie może mieć więcej: możesz dodać najwyżej &f{max} tokenów&7."
+  max-active: "{prefix}&7Masz już maksimum aktywnych nagród (&f{max}&7)."
+  cooldown: "{prefix}&7Poczekaj &f{time} &7przed następną nagrodą."
+  busy: "{prefix}&7Poczekaj, twoja ostatnia nagroda jeszcze się wystawia."
+  offline: "{prefix}&f{target} &7jest offline: nagrody tylko na graczy online."
+  exempt: "{prefix}&7Nie możesz wystawić nagrody za &f{target}&7."
+  placed-you: "{prefix}&7Wystawiłeś &#b57bff{amount} tokenów &7za &f{target}&7. Razem: &#b57bff{total} tokenów"
+  expired: "{prefix}&7Twoja nagroda za &f{target} &7wygasła: wraca &#b57bff{amount} tokenów&7."
+
+
+lottery:
+  disabled: "{prefix}&7Loteria jest wyłączona."
+  info: "{prefix}&7Loteria: pula &#b57bff{pot} tokenów&7, los &f{price} tokenów&7, masz &f{have} &7losów, losowanie za &f{time}&7. <click:suggest_command:'/{label} lottery buy 1'><hover:show_text:'&7Kliknij, aby wpisać'>&a&l[KUP]</hover></click>"
+  max: "{prefix}&7Najwyżej &f{max} &7losów na losowanie (masz &f{have}&7)."
+  bought: "{prefix}&aKupiono &f{tickets} &alos(ów) za &f{cost} tokenów&a. Masz &f{have}&a, pula &#b57bff{pot} tokenów&a, losowanie za &f{time}&a."
+  postponed: "{prefix}&7Za mało graczy w loterii (co najmniej {min}): losy zostają na następne losowanie."
+  winner: "{prefix}&f{player} &awygrał(a) loterię: &#b57bff{amount} tokenów&a! &8({tickets} z {total} losów)"
+
+
+# visuals.yml: leaderboards, podiums, toasts, resource pack files
+visuals:
+  bad-item: "{prefix}&c\"{input}\" to nie przedmiot: &7wpisz nazwę, np. DIAMOND albo GOLD_INGOT."
+  bad-columns: "{prefix}&c\"{input}\" to nie liczba grup: &7wpisz auto albo od 1 do 4."
+  bad-ranking: "{prefix}&c\"{input}\" to nie ranking. &7Wybierz jeden: &f{list}"
+  bad-style: "{prefix}&c\"{input}\" to nie styl. &7Style: &f{list}"
+  bad-size: "{prefix}&c\"{input}\" to nie liczba miejsc: &7wpisz od 1 do 100."
+  podium-title-auto: "{prefix}&aTytuł &f{id} &awrócił nad pierwsze miejsce."
+  no-place: "{prefix}&f{id} &7nie ma miejsca &f{place}&7."
+  place-taken: "{prefix}&cMiejsce &f{place} &cjest już na tym bloku: &7stań na innym bloku."
+  tool-name: "&#FFC83DNarzędzie podium &7({id})"
+  tool-given: "{prefix}&aNarzędzie podium dla &f{id}&a: kliknij blok prawym przyciskiem, aby postawić na nim następne miejsce (statua patrzy na ciebie). Kucnij + prawy klik w powietrzu, aby je schować."
+  tool-done: "{prefix}&7Narzędzie podium &f{id} &7schowane."
+  pay-none: "{prefix}&7Nie masz tokenów do wysłania (co najmniej &f{min}&7)."
+  pay-no-player: "{prefix}&7Wpisz w oknie nick gracza."
+  pay-no-amount: "{prefix}&7Wybierz, ile tokenów wysłać."
+  tooltips-off: "{prefix}&7Style podpowiedzi są wyłączone: włącz je w Settings → Visuals → Tooltip styles."
+  tool-lore:
+    - "&7Prawy klik na blok: następne miejsce."
+    - "&7Kucnięcie + prawy klik w powietrzu: schowaj."
+  toast-off: "{prefix}&7Toasty są wyłączone: włącz je w Settings → Visuals → Toasts."
+  turned-on: "{prefix}&7{kind} były wyłączone: teraz są włączone (Settings → Visuals, aby wyłączyć)."
+  ranking:
+    yesterday: "Najwięcej zdobyli wczoraj"
+    last-week: "Najwięcej zdobyli w zeszłym tygodniu"
+    last-month: "Najwięcej zdobyli w zeszłym miesiącu"
+    yearly: "Najwięcej zdobyli w tym roku"
+    last-year: "Najwięcej zdobyli w zeszłym roku"
+    alltime: "Najwięcej zdobyli w historii"
+    balance: "Najbogatsi gracze"
+    daily: "Najwięcej zdobyli dziś"
+    weekly: "Najwięcej zdobyli w tym tygodniu"
+    monthly: "Najwięcej zdobyli w tym miesiącu"
+    season: "Czołówka sezonu"
+  minutes: "{n} min"
+  seconds: "{n} s"
+  board-list: "{prefix}&7{kind}: &f{list}"
+  board-old: "{prefix}&7Ten serwer jest starszy niż &f{version}&7: ranking jest rysowany jako latające linie, bez ramki."
+  podium-old: "{prefix}&7Ten serwer jest starszy niż &f{version}&7: statuy to armor standy z głową gracza."
+  board-usage: "{prefix}&7Użyj &#b57bff/{label} leaderboard create|move|delete|ranking|size|columns|style <name>&7 lub &#b57bff/{label} leaderboard list"
+  podium-usage: "{prefix}&7Użyj &#b57bff/{label} podium create <name> [ranking]&7, &#b57bff/{label} podium place <name> <place>&7, &#b57bff/{label} podium unplace <name> <place>&7, &#b57bff/{label} podium tool <name>&7, &#b57bff/{label} podium title <name>&7 lub &#b57bff/{label} podium delete <name>"
+  board-exists: "{prefix}&7Jest już jeden o nazwie &f{id}&7."
+  board-missing: "{prefix}&7Nie ma żadnego o nazwie &f{id}&7."
+  board-created: "{prefix}&aRanking &f{id} &astworzony tutaj (&f{ranking}&a). Jest zwrócony tam, gdzie patrzysz."
+  board-moved: "{prefix}&aRanking &f{id} &aprzeniesiony tutaj."
+  board-deleted: "{prefix}&f{id} &7usunięty."
+  board-changed: "{prefix}&f{id} &azmieniony."
+  podium-created: "{prefix}&aPodium &f{id} &astworzone: pierwsze miejsce jest tutaj. Teraz stań na drugim i wpisz &f/{label} podium place {id} 2&a."
+  podium-placed: "{prefix}&aMiejsce &f{place} &apodium &f{id} &ajest tutaj."
+  podium-title: "{prefix}&aTytuł &f{id} &aunosi się tutaj."
+  toast-usage: "{prefix}&7Użyj &#b57bff/{label} toast <player> [ITEM] <text>"
+  toast-sent: "{prefix}&7Toast pokazany graczowi &f{player}&7."
+  pack-written: "{prefix}&7Pliki paczki zasobów zapisane: &f{folder} &7i &f{zip}&7. SHA-1 do server.properties: &f<click:copy_to_clipboard:'{sha1}'><hover:show_text:'&7Kliknij, aby skopiować'>{sha1}</hover></click>"
+
+drawn:
+  failed: "{prefix}&cNie udało się: &7{error}"
+  copied: "{prefix}&7Rysunek z &f{from} &7jest teraz w &f{menu}&7: otwiera się edytor, żeby dopasować go do przycisków."
+  restored: "{prefix}&7Menu &f{menu} &7wróciło do poprzedniego stanu (wcześniejsza wersja też zostaje)."
+
+# Reasons shown with an error (an import, a change from the web editor...)
+reasons:
+  import-unknown: "nieznane źródło"
+  import-inside: "plik musi być w folderze plugins"
+  import-not-found: "nie znaleziono pliku: {0}"
+  import-yml: "tylko pliki .yml"
+  import-write-file: "wpisz plik, np. InnyPlugin/data.yml"
+  import-tm-table: "dziwna nazwa tabeli w configu TokenManager"
+  import-pp-table: "brak tabeli punktów w bazie PlayerPoints"
+  import-pp-none: "nie znaleziono danych PlayerPoints. Przy MySQL najpierw uruchom /points export, potem importuj ponownie"
+  import-missing: "{0} nie ma na tym serwerze (ani pluginu, ani folderu plugins/{1})"
+  import-no-data: "nie można zapytać {0}, a plugins/{1} nie ma danych"
+  import-no-balances: "nie znaleziono sald w plugins/{0} (jeśli używa MySQL, włącz plugin, aby użyć jego API)"
+  web-not-text: "to nie tekst"
+  web-too-large: "za duże"
+  web-bad-yaml: "niepoprawny YAML"
+  web-button-missing: "brakuje przycisku '{0}'"
+  web-slot-out: "slot poza menu"
+  web-negative: "liczba ujemna"
+  web-rows: "rzędów musi być 1-6"
+  web-name: "niedozwolona nazwa"
+  core-too-old: "FlareCore jest za stary"
+  core-needed: "potrzebny FlareCore 1.2 lub nowszy"
+  no-skin: "brak rysunku w {0}"
+# Texts of visuals.yml that players see: a text still equal to the English one of visuals.yml is shown with these.
+visual-texts:
+  exact:
+    milestone: "&#FFC83DMasz {milestone} tokenów"
+    milestone-big: "&#FFC83D&l{milestone} tokenów!"
+    daily: "&#FFC83D{day} dni z rzędu!"
+    pay-title: "&#FFC83D&lZapłać tokenami"
+    pay-body1: "&#D9B8FFWyślij tokeny innemu graczowi"
+    pay-body2: "&7Twoje saldo: &#FFC83D{balance} tokenów"
+    pay-player: "&#D9B8FFGracz"
+    pay-amount: "&#FFC83DIlość"
+    pay-send: "&aWyślij"
+    pay-send-tip: "&7Wyślij tokeny"
+    cancel: "&cAnuluj"
+    buy-title: "&#FFC83D&lPotwierdź zakup"
+    buy-price: "&7Cena: &#FFC83D{price} tokenów"
+    buy-body: "&fKupić {product} &fza &#FFC83D{price} tokenów&f?"
+    confirm-yes: "&aTak"
+    confirm-no: "&cNie"
+  parts:
+    top: "TOP TOKENY"
+    updated: "Odświeżane co {refresh}"
+
+# Settings > Players > Manage a player
+players:
+  no-bounty: "{prefix}&7Na &f{target} &7nie ma żadnej nagrody."
+  bounty-removed: "{prefix}&7Nagroda za &f{target} &7zdjęta: &#b57bff{amount} tokenów &7wróciło do wystawiających."
+  daily-reset: "{prefix}&7Seria dzienna gracza &f{target} &7zaczyna się od dnia 1."
+  limits-reset: "{prefix}&7Limity zakupów gracza &f{target} &7zresetowane (&f{count}&7)."
+  quests-reset: "{prefix}&7Misje gracza &f{target} &7zaczynają się od zera."
+
+# Showcase mode (TMDevelopment showcase server only)
+showcase:
+  inactive: "{prefix}&7Tryb wystawy jest wyłączony."
+  not-unlocked: "{prefix}&cNie odblokowano."
+  wait: "{prefix}&7Za dużo prób. Poczekaj {minutes} min."
+  checking: "{prefix}&7Sprawdzanie..."
+  unlocked: "{prefix}&aTryb wystawy jest WŁĄCZONY na tym serwerze."
+  locked: "{prefix}&7Tryb wystawy jest wyłączony, klucz usunięty."
+  no-connection: "{prefix}&cNie można połączyć się z tmstudio.dev. Spróbuj później."
+  state-on: "&aWŁĄCZONY"
+  state-off: "&cWYŁĄCZONY"
+  status:
+    - "{prefix}&7Tryb wystawy: {state}"
+    - "&7ID serwera: &f{server}"
+    - "&7Odblokowano: &f{when}"
+    - "&7Sesje teraz: &f{sessions}"
+  usage: "{prefix}&7Użycie: /{label} showcase <unlock|lock|status|start <gracz>|end <gracz>>"
+  ask-password: "{prefix}&7Wpisz hasło na czacie (nikt inny go nie widzi). Wpisz &fcancel&7, aby przerwać."
+  no-password-in-command: "{prefix}&cNie wpisuj hasła w komendzie: serwer zapisuje komendy w logu. Użyj &f/{label} showcase unlock&c i wpisz je na czacie."
+  console-only: "{prefix}&7Tylko konsola może zacząć lub zakończyć sesję."
+  op-only: "{prefix}&7Tylko konsola lub operator może to zrobić."
+  not-online: "{prefix}&7{player} nie jest online."
+  started: "{prefix}&7{player} jest teraz w sesji wystawy."
+  ended: "{prefix}&7Sesja wystawy gracza {player} zakończona."
+  already: "{prefix}&7{player} jest już w sesji."
+  not-in: "{prefix}&7{player} nie jest w sesji."
+  bye: "{prefix}&7Wystawa się skończyła: tokeny demo zniknęły i nic nie zapisano."
+  disabled: "{prefix}&cWyłączone w wystawie."
+  actions-skipped: "{prefix}&8W wystawie komendy serwera z nagród i menu nie działają."
+  daily-day: "{prefix}&8Wystawa: każdy odbiór liczy się jako nowy dzień, więc zobaczysz serię i progi."
+  welcome:
+    - "&8&m                                        "
+    - "&d&lFlareTokens &7wystawa"
+    - "&7Widzisz plugin jak admin i masz &f{balance} &7tokenów demo, tylko na tę wizytę."
+    - "&7Spróbuj &f/{label} shop&7, &f/{label} daily &7i &f/{label} settings&7."
+    - "&7Nic, co tu robisz, nie jest zapisywane ani widoczne dla innych."
+    - "&8&m                                        "

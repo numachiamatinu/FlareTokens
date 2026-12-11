@@ -1,0 +1,3571 @@
+#  Flare Tokens · lang/gui/tr.yml · texts of the admin menus (/tokens settings, language, editor)
+#  They are bundled per language (lang/gui/<code>.yml) and follow "language" in config.yml.
+#  Placeholders {value} {menu} ... are filled by the plugin, keep them.
+#  <sc>text</sc> = small capitals (only a-z), &#rrggbb = colour, &l = bold.
+
+common:
+  "on": "&#3DDC97Açık"
+  "off": "&#FF6B8BKapalı"
+  back:
+    name: "&#FF6B8B&l← Geri"
+    lore: []
+  close:
+    name: "&#FF6B8B&lKapat"
+    lore: []
+  previous:
+    name: "{color}← Önceki sayfa"
+    lore: []
+  next:
+    name: "{color}Sonraki sayfa →"
+    lore: []
+settings:
+  players-manage:
+    name: "{color}Oyuncu yönet"
+    lore:
+    - "&#CFCADFBir oyuncunun bakiyesi, geçmişi, booster'ı,"
+    - "&#CFCADFödülü, günlük serisi, limitleri"
+    - "&#CFCADFve görevleri."
+    - ""
+    - "&#9A95B0<sc>çevrimiçi</sc> &#F4F1FF{online}"
+    - "&#7D7893[<sc>tikla – ac</sc>]"
+  title: "<sc>Ayarlar</sc> &#8C8C8C({page}/{pages})"
+  titles:
+    name: "{color}Başlıklar"
+    lore:
+    - "&#CFCADFBir oyuncu token aldığında (görevler,"
+    - "&#CFCADFgünlük ödül, oylar, sezon ödülleri)"
+    - "&#CFCADFekranın ortasında bir başlık çıkar."
+    - "&#CFCADFHangileri: config.yml içinde titles.show."
+    - ""
+    - "&#9A95B0<sc>durum</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>tikla – ac/kapat</sc>]"
+  seasons:
+    name: "{color}Sezonlar"
+    lore:
+    - "&#CFCADFSıralama her sezon sıfırlanır;"
+    - "&#CFCADFen iyi oyuncular ödül kazanır."
+    - "&#CFCADFSüre ve ödüller: config.yml içinde seasons."
+    - ""
+    - "&#9A95B0<sc>durum</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>tikla – ac/kapat</sc>]"
+  quests:
+    name: "{color}Görevler"
+    lore:
+    - "&#CFCADFToken kazandıran günlük, haftalık"
+    - "&#CFCADFve sezonluk görevler (/tokens quests)."
+    - "&#CFCADFquests.yml dosyasında düzenle."
+    - ""
+    - "&#9A95B0<sc>gorev</sc> &#F4F1FF{count}"
+    - "&#9A95B0<sc>durum</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>tikla – ac/kapat</sc>]"
+  sound:
+    name: "{color}{sound}"
+    lore:
+    - "&#CFCADF{info}"
+    - ""
+    - "&#9A95B0<sc>ses</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>tikla – degistir</sc>]"
+    - "&#7D7893[<sc>sag tikla – dinle</sc>]"
+  sound-names:
+    receive: "Token alındı"
+    pay: "Ödeme gönderildi"
+    redeem: "Çek bozduruldu"
+    open-shop: "Mağaza açıldı"
+    buy: "Satın alma"
+    click: "Menü tıklaması"
+    error: "Hata"
+  sound-info:
+    receive: "Token alan oyuncu duyar."
+    pay: "Ödeme gönderen oyuncu duyar."
+    redeem: "Bir çek bozdurulunca çalar."
+    open-shop: "Bir mağaza menüsü açılınca çalar."
+    buy: "Mağazada bir satın almadan sonra çalar."
+    click: "Menüdeki her tıklamada çalar."
+    error: "Bir şey başarısız olunca çalar, örn. yetersiz token."
+  language:
+    name: "{color}Dil"
+    lore:
+    - "&#CFCADFSohbet mesajlarının dili."
+    - "&#CFCADFMenü metinleri menus/ içinde düzenlenir."
+    - ""
+    - "&#9A95B0<sc>mevcut</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>tikla – sec</sc>]"
+  info-hook-on: "&#5EE08E✔ &#F4F1FF{hook}"
+  info-hook-off: "&#5F5A70✘ {hook}"
+  info-network: "&#7D7893(ağ)"
+  info-update-latest: "&#5EE08Een son sürüm"
+  info-update-new: "&#FFC83D{latest} mevcut"
+  info-update-off: "&#7D7893kontrol kapalı"
+  info-update-unknown: "&#7D7893henüz kontrol edilmedi"
+  info:
+    name: "<gradient:#B388FF:#E07BFF><bold>FlareTokens</bold></gradient> &#9A95B0v{version}"
+    lore:
+    - "&#9A95B0<sc>minecraft</sc> &#F4F1FF{minecraft} &#7D7893({software})"
+    - "&#9A95B0<sc>java</sc> &#F4F1FF{java}"
+    - ""
+    - "&#9A95B0<sc>depolama</sc> &#F4F1FF{storage}"
+    - "&#9A95B0<sc>hesaplar</sc> &#F4F1FF{accounts}"
+    - "&#9A95B0<sc>magazalar</sc> &#F4F1FF{shops}"
+    - "&#9A95B0<sc>dil</sc> &#F4F1FF{language}"
+    - "&#9A95B0<sc>bu sunucu</sc> &#F4F1FF{server}"
+    - ""
+    - "&#9A95B0<sc>pluginler</sc> {hooks}"
+    - "&#9A95B0<sc>guncellemeler</sc> {update}"
+    - ""
+    - "&#7D7893[<sc>tikla – wiki'yi ac</sc>]"
+  pay:
+    name: "{color}Ödemeler"
+    lore:
+    - "&#CFCADFOyuncular /tokens pay ile birbirine"
+    - "&#CFCADFtoken gönderebilir."
+    - "&#CFCADFKapalı: komut engellenir."
+    - ""
+    - "&#9A95B0<sc>durum</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>tikla – ac / kapat</sc>]"
+  pay-offline:
+    name: "{color}Çevrimdışı oyuncuya ödeme"
+    lore:
+    - "&#CFCADF/tokens pay çevrimdışı"
+    - "&#CFCADFoyuncularda da çalışır."
+    - "&#CFCADFKapalı: ikisi de çevrimiçi olmalı."
+    - ""
+    - "&#9A95B0<sc>durum</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>tikla – ac / kapat</sc>]"
+  cheques:
+    name: "{color}Çekler"
+    lore:
+    - "&#CFCADFOyuncular /tokens withdraw ile tokenleri"
+    - "&#CFCADFçek eşyasına dönüştürüp devredebilir:"
+    - "&#CFCADFçeki bozduran tokenleri alır."
+    - ""
+    - "&#9A95B0<sc>durum</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>tikla – ac / kapat</sc>]"
+  shop:
+    name: "{color}Mağazalar"
+    lore:
+    - "&#CFCADFOyuncuların shops/ mağazalarını açmasına"
+    - "&#CFCADFizin verir. Yöneticiler her zaman açabilir."
+    - "&#CFCADFKapalı: mağazalar oyunculara kapalı."
+    - ""
+    - "&#9A95B0<sc>durum</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>tikla – ac / kapat</sc>]"
+  drops:
+    name: "{color}Mob ödülleri"
+    lore:
+    - "&#CFCADFOyuncular mob öldürerek token kazanır."
+    - "&#CFCADFHangi mob ve ne kadar: drops.yml."
+    - ""
+    - "&#9A95B0<sc>durum</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>tikla – ac / kapat</sc>]"
+  sounds:
+    name: "{color}Sesler"
+    lore:
+    - "&#CFCADFMenü tıklamalarında, ödemelerde"
+    - "&#CFCADFve alışverişlerde ses çalar."
+    - ""
+    - "&#9A95B0<sc>durum</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>tikla – ac / kapat</sc>]"
+  update-check:
+    name: "{color}Güncelleme kontrolü"
+    lore:
+    - "&#CFCADFYöneticilere girişte yeni bir"
+    - "&#CFCADFsürüm çıktığını bildirir."
+    - ""
+    - "&#9A95B0<sc>durum</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>tikla – ac / kapat</sc>]"
+  first-join:
+    name: "{color}İlk giriş tokeni"
+    lore:
+    - "&#CFCADFYeni oyuncunun sunucuya ilk"
+    - "&#CFCADFgirişte aldığı token. 0 = yok."
+    - ""
+    - "&#9A95B0<sc>mevcut</sc> &#F4F1FF{value} token"
+    - "&#7D7893[<sc>tikla – degistir</sc>]"
+  look-aliases:
+    name: "{color}Komut adları"
+    lore:
+    - "&#CFCADFKomut için ek adlar,"
+    - "&#CFCADFörneğin coins veya gems."
+    - "&#CFCADFNormal /tokens de çalışmaya devam eder."
+    - ""
+    - "&#9A95B0<sc>mevcut</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>tikla – degistir</sc>]"
+    - "&#7D7893[<sc>sag tikla – hepsini kaldir</sc>]"
+  look-currency:
+    name: "{color}Para birimi adı"
+    lore:
+    - "&#CFCADFPara biriminin tüm mesajlarda ve"
+    - "&#CFCADFmenülerde görünen adı, örneğin"
+    - "&#CFCADFCoins. Boş = varsayılan ad."
+    - ""
+    - "&#9A95B0<sc>mevcut</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>tikla – degistir</sc>]"
+    - "&#7D7893[<sc>sag tikla – varsayilan</sc>]"
+  look-currency-one:
+    name: "{color}Tekil ad"
+    lore:
+    - "&#CFCADFTek bir birimin adı, örneğin"
+    - "&#CFCADFCoin. Boş = adın sonundaki"
+    - "&#CFCADFs harfi olmadan hali."
+    - ""
+    - "&#9A95B0<sc>mevcut</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>tikla – degistir</sc>]"
+    - "&#7D7893[<sc>sag tikla – otomatik</sc>]"
+  look-prefix:
+    name: "{color}Sohbet ön eki"
+    lore:
+    - "&#CFCADFHer sohbet mesajının başlangıcı."
+    - "&#CFCADF& ve &#hex renk kodları çalışır."
+    - ""
+    - "&#9A95B0<sc>mevcut</sc> {value}"
+    - "&#7D7893[<sc>tikla – degistir</sc>]"
+  look-title:
+    name: "{color}Eklenti başlığı"
+    lore:
+    - "&#CFCADFYardımda ve hakkında sayfasında"
+    - "&#CFCADFeklenti adının yerine geçer."
+    - "&#CFCADFBoş = olduğu gibi bırak."
+    - ""
+    - "&#9A95B0<sc>mevcut</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>tikla – degistir</sc>]"
+    - "&#7D7893[<sc>sag tikla – varsayilan</sc>]"
+  look-import:
+    name: "&#5BC8FFBakiyeleri içe aktar"
+    lore:
+    - "&#CFCADFBaşka bir eklentinin ya da bir"
+    - "&#CFCADFdosyanın bakiyelerini buraya kopyala."
+    - "&#CFCADFTokenManager, PlayerPoints, CoinsEngine,"
+    - "&#CFCADFBeastTokens, TokenEnchant, Vault..."
+    - ""
+    - "&#7D7893[<sc>tikla – baslat</sc>]"
+  look-migrate:
+    name: "&#5BC8FFDepolamayı taşı"
+    lore:
+    - "&#CFCADFTüm bakiyeleri başka bir depolama"
+    - "&#CFCADFtürüne kopyala: yaml, sqlite veya mysql."
+    - "&#CFCADFSonra yeni türü config.yml içinde ayarla."
+    - ""
+    - "&#9A95B0<sc>simdi</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>tikla – baslat</sc>]"
+  look-reset:
+    name: "&#FF6B8BMenüleri sıfırla"
+    lore:
+    - "&#CFCADFVarsayılan menülerin ve mağazaların"
+    - "&#CFCADFyerine bu sürümdekileri koyar."
+    - "&#CFCADFDosyaların önce bir yedek"
+    - "&#CFCADFklasörüne kaydedilir."
+    - ""
+    - "&#7D7893[<sc>tikla – onay ister</sc>]"
+  look-info:
+    name: "{color}Görünüm ve araçlar"
+    lore:
+    - "&#CFCADFEklentinin adları, ön eki ve başlığı,"
+    - "&#CFCADFbir de yalnızca ara sıra"
+    - "&#CFCADFkullandığın araçlar."
+  requests:
+    name: "{color}Ödeme istekleri"
+    lore:
+    - "&#CFCADFOyuncular birbirinden /tokens request ile"
+    - "&#CFCADFtoken ister; karşı taraf"
+    - "&#CFCADFtek tıkla öder."
+    - ""
+    - "&#9A95B0<sc>durum</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>tikla – ac/kapat</sc>]"
+  max-balance:
+    name: "{color}En yüksek bakiye"
+    lore:
+    - "&#CFCADFBir oyuncunun sahip olabileceği en fazla token."
+    - "&#CFCADFSığmayan ödemeler ve çekler"
+    - "&#CFCADFreddedilir."
+    - ""
+    - "&#9A95B0<sc>mevcut</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>tikla – degistir, 0 = kapali</sc>]"
+  earn-limit:
+    name: "{color}Günlük kazanç sınırı"
+    lore:
+    - "&#CFCADFBir oyuncunun günde kazanabileceği token:"
+    - "&#CFCADFdrop, oyun süresi, görev, oy."
+    - "&#CFCADFSatın alma ve ödemeler sayılmaz."
+    - ""
+    - "&#9A95B0<sc>mevcut</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>tikla – degistir, 0 = kapali</sc>]"
+  pay-limit:
+    name: "{color}Günlük gönderme sınırı"
+    lore:
+    - "&#CFCADFBir oyuncunun günde /tokens pay ile"
+    - "&#CFCADFgönderebileceği token."
+    - ""
+    - "&#9A95B0<sc>mevcut</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>tikla – degistir, 0 = kapali</sc>]"
+  bounty:
+    name: "{color}Ödüller"
+    lore:
+    - "&#CFCADF/tokens bounty ile bir oyuncunun başına"
+    - "&#CFCADFkonan token: onu öldüren"
+    - "&#CFCADFtokenleri alır."
+    - ""
+    - "&#9A95B0<sc>durum</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>tikla – ac/kapat</sc>]"
+  economy-today:
+    name: "{color}Bugünün ekonomisi"
+    lore:
+    - "&#CFCADFBugün en çok token kazananlar"
+    - "&#CFCADFve garip görünenler."
+    - ""
+    - "&#7D7893[<sc>tikla – ac</sc>]"
+  interest:
+    name: "{color}Faiz"
+    lore:
+    - "&#CFCADFGünde bir kez bakiyenin {percent} kadarı"
+    - "&#CFCADFhediye olur, en fazla {max} token."
+    - ""
+    - "&#9A95B0<sc>durum</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>sol tik – ac/kapat</sc>]"
+    - "&#7D7893[<sc>sag tik – yuzde</sc>]"
+  wealth-tax:
+    name: "{color}Servet vergisi"
+    lore:
+    - "&#CFCADFGünde bir kez, bakiyenin {above} üstündeki"
+    - "&#CFCADFkısmından {percent} alınır."
+    - ""
+    - "&#9A95B0<sc>durum</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>sol tik – ac/kapat</sc>]"
+    - "&#7D7893[<sc>sag tik – yuzde</sc>]"
+    - "&#7D7893[<sc>shift + sag tik – sinir</sc>]"
+  lottery:
+    name: "{color}Piyango"
+    lore:
+    - "&#CFCADFOyuncular {price} tokenlik biletler alır;"
+    - "&#CFCADFher çekilişte bir bilet havuzu kazanır."
+    - ""
+    - "&#9A95B0<sc>durum</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>sol tik – ac/kapat</sc>]"
+    - "&#7D7893[<sc>sag tik – bilet fiyati</sc>]"
+  pay-min:
+    name: "{color}En düşük ödeme"
+    lore:
+    - "&#CFCADFOyuncunun /tokens pay ile"
+    - "&#CFCADFgönderebileceği en küçük miktar."
+    - ""
+    - "&#9A95B0<sc>mevcut</sc> &#F4F1FF{value} token"
+    - "&#7D7893[<sc>tikla – degistir</sc>]"
+  pay-cooldown:
+    name: "{color}Ödeme bekleme süresi"
+    lore:
+    - "&#CFCADFİki ödeme arasında beklenecek"
+    - "&#CFCADFsaniye. 0 = bekleme yok."
+    - ""
+    - "&#9A95B0<sc>mevcut</sc> &#F4F1FF{value} saniye"
+    - "&#7D7893[<sc>tikla – degistir</sc>]"
+  confirm-above:
+    name: "{color}Onay isteme sınırı"
+    lore:
+    - "&#CFCADFBu tutar ve üstündeki alışverişler"
+    - "&#CFCADFönce bir onay menüsü açar."
+    - "&#CFCADF0 = yalnızca onay gerektiren ürünler."
+    - ""
+    - "&#9A95B0<sc>mevcut</sc> &#F4F1FF{value} token"
+    - "&#7D7893[<sc>tikla – degistir</sc>]"
+  history:
+    name: "{color}Geçmiş"
+    lore:
+    - "&#CFCADFHer bakiye değişikliğini kaydeder,"
+    - "&#CFCADFoyuncular /tokens history ile görebilir."
+    - "&#CFCADFSağ tık, saklama süresini ayarlar."
+    - ""
+    - "&#9A95B0<sc>durum</sc> &#F4F1FF{value}"
+    - "&#9A95B0<sc>saklanan</sc> &#F4F1FF{days} gün"
+    - "&#7D7893[<sc>sol tik – ac / kapat</sc>]"
+    - "&#7D7893[<sc>sag tik – gun</sc>]"
+  sale:
+    name: "{color}Flaş indirim"
+    lore:
+    - "&#CFCADFMağaza fiyatlarını sınırlı bir süre"
+    - "&#CFCADFdüşürür, örneğin 2 saat boyunca %20."
+    - "&#CFCADFTıkladıktan sonra yaz: 20 2h (yüzde, süre)."
+    - ""
+    - "&#9A95B0<sc>simdi</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>sol tik – baslat</sc>]"
+    - "&#7D7893[<sc>sag tik – simdi bitir</sc>]"
+  main-shop:
+    name: "{color}Ana mağaza"
+    lore:
+    - "&#CFCADF/tokens shop ile açılan mağaza."
+    - "&#CFCADFDosya adını .yml olmadan yaz."
+    - ""
+    - "&#9A95B0<sc>mevcut</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>tikla – degistir</sc>]"
+  menus:
+    name: "{color}Menüler ve mağazalar"
+    lore:
+    - "&#CFCADFHer menüyü sürükle bırak ile düzenle:"
+    - "&#CFCADFsimgeler, yuvalar, fiyatlar ve metinler."
+    - "&#CFCADF{shops} mağaza + eklentinin menüleri."
+    - ""
+    - "&#7D7893[<sc>tikla – ac</sc>]"
+  access:
+    name: "{color}Oyuncu erişimi"
+    lore:
+    - "&#CFCADFNormal oyuncuların hangi komutları"
+    - "&#CFCADFkullanabileceğini seç: menu, shop, top,"
+    - "&#CFCADFhistory, pay ve withdraw."
+    - ""
+    - "&#7D7893[<sc>tikla – ac</sc>]"
+  top:
+    name: "{color}En iyi oyuncular"
+    lore:
+    - "&#CFCADFSıralamayı oyuncuların"
+    - "&#CFCADFgördüğü şekilde açar."
+    - ""
+    - "&#7D7893[<sc>tikla – ac</sc>]"
+  extras:
+    name: "{color}Ödüller ve ekstralar"
+    lore:
+    - "&#CFCADFGünlük ödül, oynama süresi tokeni,"
+    - "&#CFCADFtakas, boosterlar ve Discord."
+    - ""
+    - "&#7D7893[<sc>tikla – ac</sc>]"
+  menu-skins:
+    name: "{color}Menü görünümleri"
+    lore:
+    - "&#CFCADFeditor.tmstudio.dev ile çizilmiş menüler:"
+    - "&#CFCADFmenünün arka planında bir resim,"
+    - "&#CFCADFbir kaynak paketiyle gelir."
+    - "&#CFCADFPaketi olmayan oyuncular normal menüyü görür."
+    - ""
+    - "&#9A95B0<sc>durum</sc> &#F4F1FF{value}"
+    - "&#9A95B0<sc>flarecore</sc> {core}"
+    - "&#9A95B0<sc>paket</sc> {pack}"
+    - "&#9A95B0<sc>sen goruyorsun</sc> {you}"
+    - "&#9A95B0<sc>gorunumlu menuler</sc> &#F4F1FF{count}"
+    - ""
+    - "&#7D7893[<sc>tik – ac/kapat</sc>] [<sc>sag tik – eksik olan</sc>]"
+    core-ready: "&#3DDC97kurulu &#7D7893{version}"
+    core-missing: "&#FF6B8Bkurulu değil &#7D7893(FlareCore.jar)"
+    core-disabled: "&#FF6B8Bkurulu ama kapalı"
+    core-too-old: "&#FFB86Bgüncelle &#7D7893{version}"
+    core-error: "&#FF6B8Bçalışmıyor &#7D7893(konsola bak)"
+    pack-external: "&#F4F1FFsunucun gönderiyor"
+    pack-managed: "&#F4F1FFFlareCore gönderiyor"
+    pack-problem: "&#FFB86Bbir ayar gerekli &#7D7893(sağ tık)"
+    pack-none: "&#7D7893-"
+    you-drawn: "&#3DDC97çizilmiş menüler"
+    you-plain: "&#F4F1FFnormal menüler &#7D7893(paket: {state})"
+    pack-state:
+      unknown: "istemciden henüz yanıt yok"
+      accepted: "kabul edildi, iniyor"
+      downloaded: "indirildi"
+      successfully_loaded: "yüklendi"
+      declined: "reddedildi"
+      failed_download: "indirme başarısız"
+      failed_reload: "yükleme başarısız"
+      invalid_url: "hatalı bağlantı"
+      discarded: "kaldırıldı"
+    core-update: "&#FFB86Bgüncelleme hazır &#7D7893{version}"
+    core-restart: "&#FFB86B{version} indirildi &#7D7893(sunucuyu yeniden başlat)"
+    install-hint:
+    - "&#7D7893[<sc>shift + tik – FlareCore kur</sc>]"
+    update-hint:
+    - "&#7D7893[<sc>shift + tik – FlareCore guncelle</sc>]"
+  reload:
+    name: "{color!}Dosyaları yeniden yükle"
+    lore:
+    - "&#CFCADFTüm dosyaları tekrar okur: config,"
+    - "&#CFCADFlang, menüler ve mağazalar."
+    - "&#CFCADFBir dosyayı elle düzenledikten sonra kullan."
+    - ""
+    - "&#7D7893[<sc>tikla – yukle</sc>]"
+  # one word per page, shown in the title after the page number (keep it short: it must fit the menu)
+  sections:
+    visuals:
+      name: "{color!}Görünüm"
+      lore:
+      - "&#CFCADFToastlar, ipucu stilleri, diyalog pencereleri,"
+      - "&#CFCADFsıralamalar ve podyumlar."
+      - ""
+      - "&#7D7893[<sc>tikla – ac</sc>]"
+    events:
+      name: "{color!}Etkinlikler"
+      lore:
+      - "&#CFCADFSezonlar, ödüller, piyango"
+      - "&#CFCADFve kullanım kodları."
+      - ""
+      - "&#7D7893[<sc>tikla – ac</sc>]"
+    payments:
+      name: "{color!}Ödemeler"
+      lore:
+      - "&#CFCADFOyuncular arası ödemeler, çekler,"
+      - "&#CFCADFistekler, takas, mağaza tabelaları."
+      - ""
+      - "&#7D7893[<sc>tikla – ac</sc>]"
+    economy:
+      name: "{color!}Ekonomi"
+      lore:
+      - "&#CFCADFOyuncular arası ödemeler, çekler"
+      - "&#CFCADFve ilk girişte verilen tokenler."
+      - ""
+      - "&#7D7893[<sc>tikla – ac</sc>]"
+    shops:
+      name: "{color!}Mağazalar ve menüler"
+      lore:
+      - "&#CFCADFMağazalar, ana mağaza, indirimler,"
+      - "&#CFCADFmenüler ve web editörü."
+      - ""
+      - "&#7D7893[<sc>tikla – ac</sc>]"
+    pack:
+      name: "{color!}Kaynak paketi"
+      lore:
+      - "&#CFCADFKaynak paketiyle gelen çizili menüler"
+      - "&#CFCADFve paketi gönderen FlareCore."
+      - ""
+      - "&#7D7893[<sc>tikla – ac</sc>]"
+    rewards:
+      name: "{color!}Ödüller"
+      lore:
+      - "&#CFCADFGörevler, sezonlar, unvanlar, mob dropları,"
+      - "&#CFCADFgünlük ödül, oyun süresi ve boosterlar."
+      - ""
+      - "&#7D7893[<sc>tikla – ac</sc>]"
+    players:
+      name: "{color!}Oyuncular"
+      lore:
+      - "&#CFCADFOyuncuların ne kullanabileceği,"
+      - "&#CFCADFsıralama ve geçmiş."
+      - ""
+      - "&#7D7893[<sc>tikla – ac</sc>]"
+    look:
+      name: "{color!}Görünüm ve metinler"
+      lore:
+      - "&#CFCADFKomut adları, para birimi, sohbet"
+      - "&#CFCADFöneki, eklenti başlığı ve dil."
+      - ""
+      - "&#7D7893[<sc>tikla – ac</sc>]"
+    sounds:
+      name: "{color!}Sesler"
+      lore:
+      - "&#CFCADFHer olayın sesi:"
+      - "&#CFCADFödemeler, satın almalar, tıklamalar..."
+      - ""
+      - "&#7D7893[<sc>tikla – ac</sc>]"
+    system:
+      name: "{color!}Sistem"
+      lore:
+      - "&#CFCADFGüncelleme kontrolü, bakiye aktarma,"
+      - "&#CFCADFdepolamayı taşıma, menüleri sıfırlama."
+      - ""
+      - "&#7D7893[<sc>tikla – ac</sc>]"
+    adminlog:
+      name: "{color!}Admin kaydı"
+      lore:
+      - "&#CFCADFKim token verdi, aldı veya ayarladı,"
+      - "&#CFCADFkod oluşturdu ya da ayar değiştirdi."
+      - ""
+      - "&#7D7893[<sc>tikla – ac</sc>]"
+  pack:
+    auto:
+      name: "{color}Otomatik ayarla"
+      lore:
+        - "&#CFCADFFlareCore paketin oyunculara nasıl"
+        - "&#CFCADFulaşacağını kendi bulur, sonra gönderir."
+        - ""
+        - "&#9A95B0<sc>şimdi</sc> &#F4F1FF{pack}"
+        - "&#7D7893[<sc>tıkla – ayarla</sc>]"
+        - "&#7D7893[<sc>sağ tık – yardım</sc>]"
+    mode-itemsadder: "ItemsAdder paketinin içinde"
+    mode-nexo: "Nexo paketinin içinde"
+    mode-shared: "tmstudio.dev üzerinde hazır kopya"
+    mode-self: "bu sunucu veriyor"
+    mode-upload: "tmstudio.dev'e yüklendi"
+    mode-none: "oyunculara ulaşmıyor"
+    mode-empty: "henüz gönderilecek bir şey yok"
+    mode-managed: "kendi bağlantın"
+    mode-external: "sunucunun paketi"
+    toggle:
+      name: "{color}Menü görünümleri"
+      lore:
+      - "&#CFCADFeditor.tmstudio.dev ile çizilmiş menüler:"
+      - "&#CFCADFmenünün arka planında bir resim,"
+      - "&#CFCADFbir kaynak paketiyle gelir."
+      - "&#CFCADFPaketi olmayan oyuncular normal menüyü görür."
+      - ""
+      - "&#9A95B0<sc>durum</sc> &#F4F1FF{value}"
+      - "&#7D7893[<sc>tikla – ac / kapat</sc>]"
+    core:
+      name: "{color}FlareCore"
+      lore:
+      - "&#CFCADFPaketi gönderen ve resimleri menülere"
+      - "&#CFCADFkoyan ücretsiz eklenti."
+      - ""
+      - "&#9A95B0<sc>flarecore</sc> {core}"
+    help-hint:
+    - "&#7D7893[<sc>tıkla – eksik olan</sc>]"
+    state:
+      name: "{color}Kaynak paketi"
+      lore:
+      - "&#CFCADFPaketin oyunculara nasıl ulaştığı."
+      - ""
+      - "&#9A95B0<sc>paket</sc> {pack}"
+      - "&#7D7893[<sc>tıkla – eksik olan</sc>]"
+    you:
+      name: "{color}Senin gördüğün"
+      lore:
+      - "&#CFCADFŞu anki menülerin: çizili ve düz"
+      - "&#CFCADFmenüleri karşılaştırmak için."
+      - ""
+      - "&#9A95B0<sc>sen goruyorsun</sc> {you}"
+      - "&#7D7893[<sc>tıkla – çizili / düz</sc>]"
+    menus:
+      name: "{color}Skinli menüler"
+      lore:
+      - "&#CFCADFArka planı resim olan menüler."
+      - "&#CFCADFSkinini değiştirmek için birini aç."
+      - ""
+      - "&#9A95B0<sc>gorunumlu menuler</sc> &#F4F1FF{count}"
+      - "&#7D7893[<sc>tikla – ac</sc>]"
+    guide:
+      name: "{color}Rehber ve editör"
+      lore:
+      - "&#CFCADFMenü çizmek ve paketi göndermek,"
+      - "&#CFCADFadım adım."
+      - ""
+      - "&#7D7893[<sc>tıkla – sohbette linkler</sc>]"
+  web:
+    name: "{color}Web editörü"
+    lore:
+    - "&#CFCADFMenüleri ve mağazaları tarayıcıda"
+    - "&#CFCADFdüzenle, editor.tmstudio.dev üzerinde."
+    - ""
+    - "&#7D7893[<sc>tıkla – linki al</sc>]"
+  page-names:
+    p1: "Özellikler"
+    p2: "Değerler"
+    p3: "Görünüm"
+    p4: "Sesler"
+extras:
+  title: "<sc>Oduller ve ekstralar</sc>"
+  webhook-set: "&#3DDC97ayarlı"
+  webhook-missing: "&#FF6B8Beksik (config.yml discord.webhook-url)"
+  daily:
+    name: "{color}Günlük ödül"
+    lore:
+    - "&#CFCADF/tokens daily, üst üste her gün"
+    - "&#CFCADFdaha fazla (&#F4F1FF{days} &#CFCADFgün)."
+    - ""
+    - "&#9A95B0<sc>durum</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>tikla – ac / kapat</sc>]"
+  playtime:
+    name: "{color}Oynama süresi tokeni"
+    lore:
+    - "&#CFCADFÇevrimiçi her &#F4F1FF{minutes} &#CFCADFdakikada &#F4F1FF{amount} &#CFCADFtoken"
+    - "&#CFCADF(AFK oyuncular token almaz)."
+    - ""
+    - "&#9A95B0<sc>durum</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>sol tik – ac / kapat</sc>]"
+    - "&#7D7893[<sc>sag tik – dakika</sc>]"
+  exchange:
+    name: "{color}Takas"
+    lore:
+    - "&#CFCADF/tokens exchange: para <-> token."
+    - "&#9A95B0<sc>alis</sc> &#F4F1FF{buy} &#CFCADF· Satış: &#F4F1FF{sell}"
+    - ""
+    - "&#9A95B0<sc>durum</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>sol tik – ac / kapat</sc>]"
+    - "&#7D7893[<sc>sag tik – alis fiyati</sc>]"
+  paytoggle:
+    name: "{color}Ödemeleri reddet"
+    lore:
+    - "&#CFCADFOyuncular /tokens paytoggle ile gelen"
+    - "&#CFCADFödemeleri kapatabilir."
+    - ""
+    - "&#9A95B0<sc>durum</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>tikla – ac / kapat</sc>]"
+  boosters:
+    name: "{color}Boosterlar"
+    lore:
+    - "&#CFCADFÖdülleri, günlük ve oynama süresi"
+    - "&#CFCADFtokenlerini bir süre çarpar."
+    - "&#9A95B0<sc>su an herkes icin</sc> &#F4F1FF{active}"
+    - ""
+    - "&#9A95B0<sc>durum</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>sol tik – ac / kapat</sc>]"
+    - "&#7D7893[<sc>sag tik – baslat / durdur</sc>]"
+  bossbar:
+    name: "{color}Booster boss barı"
+    lore:
+    - "&#CFCADFAktif boosteri ve kalan süreyi"
+    - "&#CFCADFgösterir (1.9+). Renk: &#F4F1FF{color}"
+    - ""
+    - "&#9A95B0<sc>durum</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>tikla – ac / kapat</sc>]"
+  discord:
+    name: "{color}Discord mesajları"
+    lore:
+    - "&#CFCADFİndirimler, boosterlar ve alışverişler"
+    - "&#CFCADF&#F4F1FF{min} &#CFCADFtoken ve üstü Discord'a gider."
+    - "&#9A95B0<sc>webhook</sc> &#F4F1FF{webhook}"
+    - ""
+    - "&#9A95B0<sc>durum</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>sol tik – ac / kapat</sc>]"
+    - "&#7D7893[<sc>sag tik – alisveris siniri</sc>]"
+
+access:
+  title: "<sc>Oyuncu erisimi</sc>"
+  menu:
+    name: "{color}/tokens menu"
+    lore:
+    - "&#CFCADFToken menüsü."
+    - ""
+    - "&#9A95B0<sc>durum</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>tikla – ac / kapat</sc>]"
+  shop:
+    name: "{color}Mağazalar"
+    lore:
+    - "&#CFCADF/tokens shop, /tokenshop ve"
+    - "&#CFCADFmağaza komutları."
+    - ""
+    - "&#9A95B0<sc>durum</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>tikla – ac / kapat</sc>]"
+  top:
+    name: "{color}En iyi oyuncular"
+    lore:
+    - "&#CFCADF/tokens top ve sıralama menüsü."
+    - ""
+    - "&#9A95B0<sc>durum</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>tikla – ac / kapat</sc>]"
+  history:
+    name: "{color}Kendi geçmişi"
+    lore:
+    - "&#CFCADF/tokens history."
+    - ""
+    - "&#9A95B0<sc>durum</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>tikla – ac / kapat</sc>]"
+  pay:
+    name: "{color}Ödemeler"
+    lore:
+    - "&#CFCADF/tokens pay."
+    - ""
+    - "&#9A95B0<sc>durum</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>tikla – ac / kapat</sc>]"
+  withdraw:
+    name: "{color}Çekler"
+    lore:
+    - "&#CFCADF/tokens withdraw."
+    - ""
+    - "&#9A95B0<sc>durum</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>tikla – ac / kapat</sc>]"
+language:
+  title: "<sc>Dil</sc>"
+  help:
+    name: "{color}Sohbet dili"
+    lore:
+    - "&#CFCADFEklentinin sohbet mesajlarını değiştirir."
+    - "&#CFCADFMenü metinleri menus/ ve shops/ içinde düzenlenir."
+    - ""
+    - "&#9A95B0<sc>mevcut</sc> &#F4F1FF{value}"
+  entry:
+    name: "{color}{name}"
+    lore:
+    - "&#9A95B0<sc>dosya</sc> &#F4F1FFlang/{code}.yml"
+    - ""
+    - "&#7D7893[<sc>tikla – kullan</sc>]"
+    current:
+    - "&#9A95B0<sc>dosya</sc> &#F4F1FFlang/{code}.yml"
+    - ""
+    - "&#3DDC97✔ &#3DDC97<sc>kullanimda</sc>"
+menus:
+  title: "<sc>Menuler ve magazalar</sc>"
+  help:
+    name: "{color}Nasıl çalışır"
+    lore:
+    - "&#9A95B0<sc>ust</sc> &#F4F1FFeklentinin menüleri."
+    - "&#9A95B0<sc>alt</sc> &#F4F1FFsenin mağazaların (shops/*.yml)."
+    - ""
+    - "&#7D7893[<sc>sol tik – surukle birak ile duzenle</sc>]"
+    - "&#7D7893[<sc>sag tik – oyuncu gibi ac</sc>]"
+  builtin:
+    name: "{color}{menu}"
+    lore:
+    - "&#CFCADF{description}"
+    - "&#9A95B0<sc>durum</sc> &#F4F1FF{state}"
+    - ""
+    - "&#7D7893[<sc>sol tik – duzenle</sc>]"
+    - "&#7D7893[<sc>sag tik – ac</sc>]"
+  shop:
+    name: "{color}{menu}"
+    lore:
+    - "&#9A95B0<sc>esya</sc> &#F4F1FF{items} &#7D7893· &#9A95B0<sc>urun</sc> &#F4F1FF{products}"
+    - "&#9A95B0<sc>komut</sc> &#F4F1FF{commands}"
+    - "&#9A95B0<sc>durum</sc> &#F4F1FF{state}"
+    - ""
+    - "&#7D7893[<sc>sol tik – duzenle</sc>]"
+    - "&#7D7893[<sc>sag tik – ac</sc>]"
+  new:
+    name: "{color}+ Yeni menü"
+    lore:
+    - "&#CFCADFYeni, boş bir mağaza veya kategori."
+    - ""
+    - "&#7D7893[<sc>tikla – adini yaz</sc>]"
+  descriptions:
+    tokens: "/tokens menüsü: bakiye, mağaza, sıralama, geçmiş"
+    top: "En çok tokeni olan oyuncular"
+    history: "Kazanılan ve harcanan tokenler"
+    confirm: "Satın almadan önce açılır"
+    quests: "Token kazandıran görevler"
+editor:
+  title: "<sc>Duzenleniyor</sc> &#8C8C8C({menu})"
+  page: "&#8C8C8C· <sc>sayfa</sc> {page}/{pages}"
+  example:
+  - "&#7D7893Örnek değerler: gerçekleri"
+  - "&#7D7893oyuncular açınca doldurulur."
+  admin-only-tag:
+  - "&#FF6B8B● yalnızca yöneticiler"
+  actions-tag:
+  - "&#7D7893» {actions}"
+  more-tag:
+  - "&#7D7893Bu yuvada {count} eşya daha var"
+  product-tag:
+  - "&#7D7893» fiyat {price}"
+  list-slot:
+    name: "{color}Liste yuvası #{number}"
+    lore:
+    - "&#CFCADFListenin öğeleri buraya gelir."
+    - "&#CFCADFYuvayı kaldırmak için eşyayı al."
+  product-slot:
+    name: "{color}Satın alınan ürün"
+    lore:
+    - "&#CFCADFAlışverişin ürünü"
+    - "&#CFCADFburada gösterilir."
+  # the tools that sit in your inventory while you edit a menu in game (/tokens editor)
+  tools:
+    selected: "&#B388FFAraç: &#F4F1FF{tool} &#7D7893· menüde bir slota tıkla"
+    click-an-item: "&#FF6B8BMenüdeki bir eşyaya tıkla."
+    not-here: "&#FF6B8BBu araç bu eşyada çalışmaz."
+    copied: "&#3DDC97Kopyalandı. &#CFCADFGideceği slotlara tıkla (sağ tık = başka birini kopyala)."
+    nothing-to-undo: "&#CFCADFGeri alınacak bir şey yok."
+    undone: "&#3DDC97Geri alındı. &#7D7893({count} tane daha)"
+    rows-now: "&#3DDC97Menü artık {rows} satır."
+    rows-max: "&#CFCADFBir menü en fazla 6 satırdır."
+    rows-min: "&#CFCADFBir menü en az 1 satırdır."
+    amount-now: "&#3DDC97Miktar: {amount}"
+    glow-on: "&#3DDC97Artık parlıyor."
+    glow-off: "&#CFCADFArtık parlamıyor."
+    admin-only-on: "&#3DDC97Artık sadece adminler görüyor."
+    admin-only-off: "&#CFCADFArtık herkes görüyor."
+    move:
+      name: "{color}Taşı"
+      lore:
+      - "&#CFCADFMenüdeki eşyaları al ve"
+      - "&#CFCADFistediğin yere koy."
+      - ""
+      - "&#7D7893[<sc>tikla – kullan</sc>]"
+    copy:
+      name: "{color}Kopyala"
+      lore:
+      - "&#CFCADFTıkla, sonra kopyanın"
+      - "&#CFCADFgideceği slota tıkla."
+      - ""
+      - "&#7D7893[<sc>tıkla – kopyala</sc>]"
+    delete:
+      name: "&#FF6B8BSil"
+      lore:
+      - "&#CFCADFMenüden çıkarır."
+      - "&#CFCADFGeri al onu geri getirir."
+      - ""
+      - "&#7D7893[<sc>tıkla – sil</sc>]"
+    undo:
+      name: "{color}Geri al"
+      lore:
+      - "&#CFCADFBir değişikliği geri alır."
+      - "&#7D7893Geri alınabilecek değişiklik: {count}."
+      - ""
+      - "&#7D7893[<sc>tikla – geri al</sc>]"
+    preview:
+      name: "{color}Önizleme"
+      lore:
+      - "&#CFCADFMenüyü oyuncuların gördüğü gibi açar."
+      - "&#CFCADFBuraya dönmek için kapat."
+      - ""
+      - "&#7D7893[<sc>tikla – onizleme</sc>]"
+    rows:
+      name: "{color}Satır: {rows}"
+      lore:
+      - "&#CFCADFMenünün yüksekliği."
+      - ""
+      - "&#7D7893[<sc>sol tik – bir fazla</sc>]"
+      - "&#7D7893[<sc>sag tik – bir eksik</sc>]"
+    page:
+      name: "{color}Sayfa {page}/{pages}"
+      lore:
+      - ""
+      - "&#7D7893[<sc>sol tik – sonraki sayfa</sc>]"
+      - "&#7D7893[<sc>sag tik – onceki sayfa</sc>]"
+    help:
+      name: "{color}Nasıl çalışır"
+      lore:
+      - "&#CFCADFSol tık: bir itemi al ve taşı."
+      - "&#CFCADFBir iteme sağ tık: aşağıdan değiştir."
+      - "&#CFCADFBoş bir slota sağ tık: bir şey ekle."
+      - ""
+      - "&#CFCADFKendi eşyaların güvende tutulur ve"
+      - "&#CFCADFeditörü kapatınca geri gelir."
+    exit:
+      name: "&#3DDC97&lKaydet ve kapat"
+      lore:
+      - "&#CFCADF&#F4F1FF{menu}&#CFCADF editörünü kapatır."
+      - "&#CFCADFEşyaların geri gelir."
+      - ""
+      - "&#7D7893[<sc>tikla – kapat</sc>]"
+    tab-add:
+      name: "{color}Ekle"
+      lore:
+      - "&#CFCADFButonlar: kapat, geri, sayfalar,"
+      - "&#CFCADFdiğer menüler, komutlar, yazılar."
+      - ""
+      - "&#7D7893[<sc>tikla – goster</sc>]"
+    tab-edit:
+      name: "{color}Düzenle"
+      lore:
+      - "&#CFCADFİsim, açıklama, materyal,"
+      - "&#CFCADFmiktar, parlama, eylemler, fiyat."
+      - ""
+      - "&#7D7893[<sc>tikla – goster</sc>]"
+    tab-fill:
+      name: "{color}Renkler"
+      lore:
+      - "&#CFCADFCam paneller, boş slotları"
+      - "&#CFCADFya da sadece kenarı doldur."
+      - ""
+      - "&#7D7893[<sc>tikla – goster</sc>]"
+    tab-items:
+      name: "{color}Eşyalarım"
+      lore:
+      - "&#CFCADFKendi eşyaların: menüye bir kopya"
+      - "&#CFCADFkoy ya da markette sat."
+      - ""
+      - "&#7D7893[<sc>tikla – goster</sc>]"
+    items-previous:
+      name: "{color}← Eşyalarım {page}/{pages}"
+      lore: []
+    items-next:
+      name: "{color}Eşyalarım {page}/{pages} →"
+      lore: []
+    items-empty:
+      name: "&#CFCADFEnvanterin boş"
+      lore:
+      - "&#7D7893Editörü kapat, kullanmak istediğin"
+      - "&#7D7893eşyaları al ve tekrar aç."
+    item:
+      lore:
+      - ""
+      - "&#7D7893[<sc>tıkla – buraya kopya koy</sc>]"
+      - "&#7D7893[<sc>shift + tık – burada sat</sc>]"
+      lore-menu:
+      - ""
+      - "&#7D7893[<sc>tıkla – buraya kopya koy</sc>]"
+    add-close:
+      name: "{color}Kapat butonu"
+      lore:
+      - "&#CFCADFMenüyü kapatır."
+      - ""
+      - "&#7D7893[<sc>tıkla – buraya koy</sc>]"
+    add-back:
+      name: "{color}Geri butonu"
+      lore:
+      - "&#CFCADFÖnce açılan menüye gider."
+      - ""
+      - "&#7D7893[<sc>tıkla – buraya koy</sc>]"
+    add-previous:
+      name: "{color}Önceki sayfa butonu"
+      item: "&#F4F1FF&l← Önceki sayfa"
+      lore:
+      - ""
+      - "&#7D7893[<sc>tıkla – buraya koy</sc>]"
+    add-next:
+      name: "{color}Sonraki sayfa butonu"
+      item: "&#F4F1FF&lSonraki sayfa →"
+      lore:
+      - ""
+      - "&#7D7893[<sc>tıkla – buraya koy</sc>]"
+    add-link:
+      name: "{color}Başka bir menüye buton"
+      lore:
+      - "&#CFCADFBir market ya da menü açar."
+      - ""
+      - "&#7D7893[<sc>tıkla – buraya koy</sc>]"
+    add-command:
+      name: "{color}Komut butonu"
+      item-lore:
+      - "&#7D7893[<sc>tikla</sc>]"
+      lore:
+      - "&#CFCADFOyuncu bir komut çalıştırır"
+      - "&#CFCADF(sohbete sen yazarsın)."
+      - ""
+      - "&#7D7893[<sc>tıkla – buraya koy</sc>]"
+    add-message:
+      name: "{color}Mesaj butonu"
+      item: "&#F4F1FF&lBilgi"
+      lore:
+      - "&#CFCADFSohbete bir mesaj gönderir"
+      - "&#CFCADF(sohbete sen yazarsın)."
+      - ""
+      - "&#7D7893[<sc>tıkla – buraya koy</sc>]"
+    add-head:
+      name: "{color}Bakiyeli oyuncu kafası"
+      lore:
+      - "&#CFCADFMenüyü açan kişinin kafası."
+      - ""
+      - "&#7D7893[<sc>tıkla – buraya koy</sc>]"
+    add-text:
+      name: "{color}Yazı"
+      lore:
+      - "&#CFCADFKelimeler olan bir tabela, tıklayınca"
+      - "&#CFCADFbir şey olmaz (sohbete sen yazarsın)."
+      - ""
+      - "&#7D7893[<sc>tıkla – buraya koy</sc>]"
+    add-element:
+      name: "{color}{element}"
+      lore:
+      - "&#CFCADFBu menünün bir parçası."
+      - ""
+      - "&#7D7893[<sc>tıkla – buraya koy</sc>]"
+    edit-name:
+      name: "{color}İsim"
+      lore:
+      - "&#CFCADFSohbete yeni bir isim yaz."
+      - ""
+      - "&#7D7893[<sc>tikla – degistir</sc>]"
+    edit-lore:
+      name: "{color}Açıklama"
+      lore:
+      - "&#CFCADFSatırları sohbete yaz."
+      - ""
+      - "&#7D7893[<sc>tikla – degistir</sc>]"
+    edit-material:
+      name: "{color}Materyal"
+      lore:
+      - "&#CFCADFSohbete bir materyal yaz"
+      - "&#CFCADF(DIAMOND, head:Notch...)."
+      - ""
+      - "&#7D7893[<sc>tikla – degistir</sc>]"
+    edit-amount:
+      name: "{color}Miktar"
+      lore:
+      - "&#7D7893[<sc>sol tik – bir fazla</sc>]"
+      - "&#7D7893[<sc>sag tik – bir eksik</sc>]"
+      - "&#7D7893[<sc>shift – onar onar</sc>]"
+    edit-glow:
+      name: "{color}Parlama"
+      lore:
+      - "&#CFCADFParlamayı açar ya da kapatır."
+      - ""
+      - "&#7D7893[<sc>tikla – ac / kapat</sc>]"
+    edit-admin:
+      name: "{color}Sadece adminler"
+      lore:
+      - "&#CFCADFEşyayı sadece adminler görür."
+      - ""
+      - "&#7D7893[<sc>tikla – ac / kapat</sc>]"
+    edit-actions:
+      name: "{color}Eylemler"
+      lore:
+      - "&#CFCADFTıklayınca ne olacağını ekler,"
+      - "&#CFCADFörneğin [console] say selam."
+      - ""
+      - "&#7D7893[<sc>tikla – degistir</sc>]"
+    edit-sell:
+      name: "&#3DDC97Fiyat"
+      lore:
+      - "&#CFCADFEşyayı bir ürün yapar ya da bir"
+      - "&#CFCADFürünün ayarlarını açar."
+      - ""
+      - "&#7D7893[<sc>tikla – degistir</sc>]"
+    fill-color:
+      name: "{color}Cam panel"
+      lore:
+      - "&#7D7893[<sc>tıkla – bu rengi seç</sc>]"
+    fill-empty:
+      name: "{color}Boş slotları doldur"
+      lore:
+      - "&#CFCADFEn son seçilen renkle."
+      - ""
+      - "&#7D7893[<sc>tikla – doldur</sc>]"
+    fill-border:
+      name: "{color}Kenar"
+      lore:
+      - "&#CFCADFKenardaki boş slotları en son"
+      - "&#CFCADFseçilen renkle doldurur."
+      - ""
+      - "&#7D7893[<sc>tikla – doldur</sc>]"
+    fill-clear:
+      name: "&#FF6B8BCamları kaldır"
+      lore:
+      - "&#CFCADFİsimsiz her cam paneli"
+      - "&#CFCADFkaldırır."
+      - ""
+      - "&#7D7893[<sc>tikla – kaldir</sc>]"
+    start:
+      name: "{color}Menüde bir slota sağ tıkla"
+      lore:
+      - "&#CFCADFBir item: değiştir, kopyala veya sil."
+      - "&#CFCADFBoş slot: buton, metin, cam"
+      - "&#CFCADFya da kendi itemlerinden birini ekle."
+      - ""
+      - "&#CFCADFAşağıda: tüm menü için cam."
+    slot-header:
+      name: "{color}Boş slot {slot}"
+      lore:
+      - "&#CFCADFBuraya ne koyacağını aşağıdan seç."
+      - ""
+      - "&#7D7893[<sc>tıkla – seçimi kaldır</sc>]"
+    item-header:
+      lore:
+      - "&#3DDC97Seçildi · slot {slot}"
+      - "&#7D7893[<sc>tıkla – seçimi kaldır</sc>]"
+      - ""
+    part-info:
+      name: "{color}Bu menünün parçası"
+      lore:
+      - "&#CFCADFTaşınabilir, kopyalanabilir veya silinebilir."
+      - "&#CFCADFMetinleri menü dosyasında."
+    view-items:
+      name: "{color}Eşyalarım"
+      lore:
+      - "&#CFCADFKendi itemlerinden birinin kopyası."
+      - ""
+      - "&#7D7893[<sc>tikla – goster</sc>]"
+    view-parts:
+      name: "{color}Bu menünün parçaları ({count})"
+      lore:
+      - "&#CFCADFÇıkardığın bir parçayı geri koy."
+      - ""
+      - "&#7D7893[<sc>tikla – goster</sc>]"
+    view-back:
+      name: "&#FF6B8B← Geri"
+      lore: []
+    add-glass:
+      name: "{color}Cam panel"
+      lore:
+      - "&#CFCADFSon seçilen renkte."
+      - ""
+      - "&#7D7893[<sc>tıkla – buraya koy</sc>]"
+      - "&#7D7893[<sc>sağ tık – sonraki renk</sc>]"
+    unselected: "&#CFCADFHiçbir şey seçili değil."
+    picked-slot: "&#F4F1FFSlot {slot} seçildi &#7D7893· aşağıdan ne koyacağını seç"
+    picked-item: "&#F4F1FF{name} seçildi &#7D7893· aşağıdan neyi değiştireceğini seç"
+    copy-where: "&#CFCADFKopyanın gideceği slota tıkla."
+    deleted: "&#CFCADFSilindi. Geri al onu geri getirir."
+palette:
+  title: "<sc>{slot}. yuvaya ekle</sc>"
+  page-previous:
+    name: "{color}← Önceki sayfa"
+    lore:
+    - "&#CFCADFSayfa &#F4F1FF{page}&#CFCADF / &#F4F1FF{pages}&#CFCADF düzenleniyor."
+    - ""
+    - "&#7D7893[<sc>tikla – onceki sayfa</sc>]"
+  page-next:
+    name: "{color}Sonraki sayfa →"
+    lore:
+    - "&#CFCADFSayfa &#F4F1FF{page}&#CFCADF / &#F4F1FF{pages}&#CFCADF düzenleniyor."
+    - ""
+    - "&#7D7893[<sc>tikla – sonraki sayfa</sc>]"
+  help:
+    name: "{color}Palet"
+    lore:
+    - "&#CFCADFYuvaya ne koyacağını seç."
+    - "&#CFCADFEnvanterindeki eşyaları da doğrudan"
+    - "&#CFCADFeditöre sürükleyebilirsin."
+  element:
+    lore:
+    - "&#CFCADF&#F4F1FF{amount} &#CFCADFyuvada"
+    - ""
+    - "&#7D7893[<sc>tikla – buraya koy</sc>]"
+  glass:
+    name: "{color}Cam panel"
+    lore:
+    - "&#7D7893[<sc>tikla – buraya koy</sc>]"
+  link:
+    name: "{color}Başka menüye düğme"
+    lore:
+    - "&#CFCADFBir mağazayı veya menüyü açar"
+    - "&#CFCADF([back] oradan buraya döner)."
+    - ""
+    - "&#7D7893[<sc>tikla – ac</sc>]"
+  back-button:
+    name: "{color}Geri düğmesi"
+    lore:
+    - "&#CFCADFÖnceki menüye gider."
+    item: "&#F4F1FF&l← Geri"
+  close-button:
+    name: "{color}Kapat düğmesi"
+    lore:
+    - "&#CFCADFMenüyü kapatır."
+    item: "&#FF6B8B&lKapat"
+  balance:
+    name: "{color}Bakiye kafası"
+    lore:
+    - "&#CFCADFOyuncunun kafası ve"
+    - "&#CFCADFtoken bakiyesi."
+    item: "&#F4F1FF&l{player}"
+    item-lore:
+    - "&#9A95B0<sc>bakiye</sc> &#B388FF{tokens_commas} token"
+  sell-hand:
+    name: "{color}+ Elindeki eşyayı sat"
+    lore:
+    - "&#CFCADFTam olarak o eşya (büyüler,"
+    - "&#CFCADFad, her şey)."
+    - ""
+    - "&#7D7893[<sc>tikla – fiyati yaz</sc>]"
+picker:
+  title: "<sc>Dugme hangi menuye?</sc>"
+  entry:
+    lore:
+    - "&#CFCADF{title}"
+    - ""
+    - "&#7D7893[<sc>tikla – sec</sc>]"
+  button-lore:
+  - ""
+  - "&#7D7893[<sc>tikla – ac</sc>]"
+product:
+  title: "<sc>Duzenle » {item}</sc>"
+  for-sale: "&#3DDC97satışta"
+  not-for-sale: "&#9A95B0satışta değil (yalnızca düğme)"
+  info:
+    name: "{color}{item}"
+    lore:
+    - "&#CFCADF{state}"
+    - "&#9A95B0<sc>ad</sc> &#F4F1FF{name}"
+  price:
+    name: "{color}Fiyat"
+    lore:
+    - "&#CFCADFKaç token ettiği."
+    - ""
+    - "&#9A95B0<sc>mevcut</sc> &#B388FF{value}"
+    - "&#7D7893[<sc>sol tik – degistir</sc>]"
+    - "&#7D7893[<sc>sag tik – satista degil</sc>]"
+  confirm:
+    name: "{color}Onay menüsü"
+    lore:
+    - "&#CFCADFÖnce bir onay menüsü açılır."
+    - ""
+    - "&#9A95B0<sc>durum</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>tikla – ac / kapat</sc>]"
+  limit:
+    name: "{color}Oyuncu başına sınır"
+    lore:
+    - "&#CFCADFHer oyuncunun kaç kez alabileceği."
+    - ""
+    - "&#9A95B0<sc>mevcut</sc> &#F4F1FF{value} &#7D7893· &#9A95B0<sc>sifirlanma</sc> &#F4F1FF{reset}"
+    - "&#7D7893[<sc>sol tik – degistir</sc>]"
+    - "&#7D7893[<sc>sag tik – sifirlama suresi</sc>]"
+  stock:
+    name: "{color}Stok"
+    lore:
+    - "&#CFCADFTüm sunucu için adet"
+    - "&#CFCADF(MySQL ile tüm sunucular)."
+    - ""
+    - "&#9A95B0<sc>mevcut</sc> &#F4F1FF{value} &#7D7893· &#9A95B0<sc>sifirlanma</sc> &#F4F1FF{reset}"
+    - "&#7D7893[<sc>sol tik – degistir</sc>]"
+    - "&#7D7893[<sc>sag tik – sifirlama suresi</sc>]"
+  permission:
+    name: "{color}Satın alma izni"
+    lore:
+    - ""
+    - "&#9A95B0<sc>mevcut</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>sol tik – degistir</sc>]"
+    - "&#7D7893[<sc>sag tik – kaldir</sc>]"
+  dynamic:
+    name: "{color}Değişen fiyat"
+    lore:
+    - "&#CFCADFFiyat kendiliğinden değişir:"
+    - "&#CFCADFtalep = alınca pahalanır, sonra yavaşça düşer"
+    - "&#CFCADFrastgele = her saat yeni bir fiyat"
+    - "&#CFCADFprogram = dosyadaki gün ve saatler."
+    - ""
+    - "&#9A95B0<sc>mod</sc> &#F4F1FF{value}"
+    - "&#9A95B0<sc>sinirlar</sc> &#F4F1FF{min}% &#7D7893– &#F4F1FF{max}%"
+    - "&#7D7893[<sc>sol tikla – sonraki mod</sc>]"
+    - "&#7D7893[<sc>sag tikla – en dusuk ve en yuksek</sc>]"
+    - "&#7D7893[<sc>shift tikla – hiz</sc>]"
+  sale:
+    name: "{color}Süreli indirimlerde"
+    lore:
+    - "&#CFCADF/tokens sale fiyatını düşürür."
+    - ""
+    - "&#9A95B0<sc>durum</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>tikla – ac / kapat</sc>]"
+  admin-only:
+    name: "{color}Yalnızca yöneticiler"
+    lore:
+    - "&#CFCADFNormal oyuncular görmez."
+    - ""
+    - "&#9A95B0<sc>durum</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>tikla – ac / kapat</sc>]"
+  name:
+    name: "{color}Ad"
+    lore:
+    - "&#CFCADFRenkler ve gradyanlar çalışır."
+    - ""
+    - "&#9A95B0<sc>mevcut</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>tikla – degistir</sc>]"
+  commands:
+    name: "{color}Komutlar"
+    lore:
+    - "&#CFCADFSatın alınınca konsol komutları çalışır."
+    - ""
+    - "&#9A95B0<sc>komutlar</sc> &#F4F1FF{value}"
+    - "&#9A95B0<sc>sonuncu</sc> &#F4F1FF{last}"
+    - "&#7D7893[<sc>sol tik – ekle</sc>]"
+    - "&#7D7893[<sc>sag tik – sonuncuyu kaldir</sc>]"
+  give:
+    name: "{color}Verilen eşyalar"
+    lore:
+    - ""
+    - "&#9A95B0<sc>esyalar</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>sol tik – elindeki esyayi ekle</sc>]"
+    - "&#7D7893[<sc>sag tik – sonuncuyu kaldir</sc>]"
+  delete:
+    name: "&#FF6B8BSil"
+    lore:
+    - "&#CFCADFEşyayı menüden kaldırır."
+    - ""
+    - "&#7D7893[<sc>shift tik – sil</sc>]"
+  resets:
+    never: "asla"
+    daily: "her gün"
+    weekly: "her hafta"
+    monthly: "her ay"
+sound-menu:
+  # settings, page 4: pick the sound of an event by ear ({event} and {where} can be used in the title too)
+  title: "<sc>Sesler</sc> &#8C8C8C({page}/{pages})"
+  help:
+    name: "{color}{event}"
+    lore:
+    - "&#CFCADFBu olayın sesini seç."
+    - ""
+    - "&#9A95B0<sc>su an</sc> &#F4F1FF{value}"
+    - ""
+    - "&#7D7893[<sc>sol tik – dinle</sc>]"
+    - "&#7D7893[<sc>sag tik – kullan</sc>]"
+  category:
+    name: "{color}{name}"
+    lore:
+    - "&#9A95B0<sc>sesler</sc> &#F4F1FF{count}"
+    - ""
+    - "&#7D7893[<sc>tikla – ac</sc>]"
+  categories:
+    suggested: "Önerilenler"
+    entity: "Moblar ve oyuncular"
+    block: "Bloklar"
+    item: "Eşyalar"
+    ui: "Arayüz"
+    ambient: "Ortam"
+    music: "Müzik"
+    other: "Diğer"
+  sound:
+    name: "&#B388FF{name}"
+    lore:
+    - "&#7D7893{key}"
+    used:
+    - "&#3DDC97✔ <sc>kullanimda</sc>"
+    - ""
+  none:
+    name: "&#FF6B8BSes yok"
+    lore:
+    - "&#CFCADFBu olay sessiz kalır."
+    - ""
+    - "&#7D7893[<sc>tikla – kullan</sc>]"
+  type:
+    name: "{color}Adını yaz"
+    lore:
+    - "&#CFCADFSohbete bir ses adı yaz."
+    - ""
+    - "&#7D7893[<sc>tikla – yaz</sc>]"
+
+import:
+  title: "<sc>Bakiyeleri aktar</sc>"
+  running: "Eklenti bulundu"
+  files: "Veri var, eklenti kapalı"
+  missing: "Bu sunucuda yok"
+  missing-message: "{plugin} bu sunucuda yok: aktarılacak bir şey yok."
+  info:
+    name: "{color}Aktarma nasıl çalışır"
+    lore:
+    - "&#CFCADFBaşka bir eklentinin bakiyeleri, her oyuncu için"
+    - "&#CFCADFburadakilerin yerine geçer."
+    - "&#CFCADFDiğer eklentiye hiçbir şey yazılmaz."
+  file:
+    name: "{color}Dosyadan"
+    lore:
+    - "&#CFCADFplugins/ içindeki oyuncu ve miktar"
+    - "&#CFCADFiçeren herhangi bir .yml dosyası."
+    - ""
+    - "&#7D7893[<sc>tikla – dosya adini yaz</sc>]"
+  tokenmanager:
+    name: "{color}{plugin}"
+    lore:
+    - "&#CFCADFTokenManager tokenleri, dosyalarından"
+    - "&#CFCADFya da MySQL'inden."
+    - ""
+    - "&#9A95B0<sc>durum</sc> {value}"
+    - "&#7D7893[<sc>{hint}</sc>]"
+  playerpoints:
+    name: "{color}{plugin}"
+    lore:
+    - "&#CFCADFPlayerPoints puanları."
+    - ""
+    - "&#9A95B0<sc>durum</sc> {value}"
+    - "&#7D7893[<sc>{hint}</sc>]"
+  coinsengine:
+    name: "{color}{plugin}"
+    lore:
+    - "&#CFCADFCoinsEngine'in token, coin ya da"
+    - "&#CFCADFgem para birimi."
+    - ""
+    - "&#9A95B0<sc>durum</sc> {value}"
+    - "&#7D7893[<sc>{hint}</sc>]"
+  beasttokens:
+    name: "{color}{plugin}"
+    lore:
+    - "&#CFCADFBeastTokens tokenleri, veritabanından"
+    - "&#CFCADFya da dosyalarından."
+    - ""
+    - "&#9A95B0<sc>durum</sc> {value}"
+    - "&#7D7893[<sc>{hint}</sc>]"
+  tokenenchant:
+    name: "{color}{plugin}"
+    lore:
+    - "&#CFCADFTokenEnchant tokenleri."
+    - ""
+    - "&#9A95B0<sc>durum</sc> {value}"
+    - "&#7D7893[<sc>{hint}</sc>]"
+  gemseconomy:
+    name: "{color}{plugin}"
+    lore:
+    - "&#CFCADFGemsEconomy gem'leri."
+    - ""
+    - "&#9A95B0<sc>durum</sc> {value}"
+    - "&#7D7893[<sc>{hint}</sc>]"
+  hint-ok: "tikla – oku, sonra onayla"
+  hint-no: "bu sunucuda yok"
+
+economy:
+  title: "<sc>Bugunun ekonomisi</sc>"
+  today: "bugün"
+  week: "bu hafta"
+  info:
+    name: "{color!}Kazanılan ({period})"
+    lore:
+    - "&#CFCADFSunucunun oyuncular için oluşturduğu tokenler:"
+    - "&#CFCADFdrop, oyun süresi, görev, oy..."
+    - "&#CFCADFSatın almalar, ödemeler ve admin komutları"
+    - "&#CFCADFkazanç sayılmaz."
+    - ""
+    - "&#9A95B0<sc>kazanilan</sc> &#F4F1FF{total} token"
+    - "&#9A95B0<sc>oyuncular</sc> &#F4F1FF{players}"
+    - "&#9A95B0<sc>garip</sc> &#F4F1FF{strange}"
+  player:
+    name: "{color}#{place} {player}"
+    lore:
+    - ""
+    - "&#9A95B0<sc>kazanilan</sc> &#F4F1FF{amount} token"
+    - "&#7D7893[<sc>tikla – gecmis</sc>]"
+  player-odd:
+    name: "&#FF6B6B#{place} {player} ⚠"
+    lore:
+    - ""
+    - "&#CFCADFDiğerlerinden çok fazla: geçmişine"
+    - "&#CFCADFbak."
+    - ""
+    - "&#9A95B0<sc>kazanilan</sc> &#FF6B6B{amount} token"
+    - "&#7D7893[<sc>tikla – gecmis</sc>]"
+  empty:
+    name: "{color}Henüz kazanç yok"
+    lore: []
+  show-week:
+    name: "{color}Bu hafta"
+    lore:
+    - "&#7D7893[<sc>tikla – degistir</sc>]"
+  show-today:
+    name: "{color}Bugün"
+    lore:
+    - "&#7D7893[<sc>tikla – degistir</sc>]"
+need:
+  pack-lang: "&#FFB86B⚠ &#CFCADFKaynak paketi gerekli (dil dosyası)"
+  version: "&#FF6B6B✖ &#CFCADFMinecraft &f{version}+ gerekli &#9A95B0(bu sunucu: {server})"
+  paper: "&#FF6B6B✖ &#CFCADFPaper &f{version}+ gerekli &#9A95B0(bu sunucu: {software} {server})"
+  pack: "&#FFB86B⚠ &#CFCADFKaynak paketindeki resimler gerekli"
+  fallback-toast:
+  - "&#9A95B0O zamana kadar: action bar'da yazı."
+  fallback-display:
+  - "&#9A95B0O zamana kadar: kutusuz, havada duran satırlar."
+  fallback-tooltip:
+  - "&#9A95B0O zamana kadar: normal ipucu."
+  fallback-mannequin:
+  - "&#9A95B0O zamana kadar: kafalı armor stand'ler."
+  fallback-dialog:
+  - "&#9A95B0O zamana kadar: sandık menüleri ve sohbet komutları."
+undo-confirm:
+  title: "<sc>bu satir geri alinsin mi?</sc>"
+  item:
+    name: "&f{line}"
+    lore:
+    - "&#9A95B0<sc>oyuncu</sc> &#F4F1FF{target}"
+    - "&#9A95B0<sc>tarih</sc> &#F4F1FF{date}"
+    - ""
+    - "&#CFCADFÖdeme iki oyuncu için de geri alınır."
+    - "&#FF6B6BBir satır yalnızca bir kez geri alınabilir."
+  confirm:
+    name: "<gradient:#FF6B6B:#FF8A65><bold>GERİ AL</bold></gradient>"
+    lore:
+    - "&#CFCADFBu tokenleri geri verir ya da geri alır."
+    - ""
+    - "&#7D7893[<sc>tikla – geri al</sc>]"
+  cancel:
+    name: "<gradient:#3DDC97:#7EE787><bold>KALSIN</bold></gradient>"
+    lore:
+    - "&#CFCADFHiçbir şey değişmez. Geçmişe dön."
+    - ""
+    - "&#7D7893[<sc>tikla – geri</sc>]"
+
+# ---- generated: settings options
+opt-common:
+  all: "Hepsi"
+  status: "durum"
+  current: "mevcut"
+  hidden: "gizli"
+  lines: "{n} satır"
+  restart: "&#FFB86B⟳ &#CFCADFYeniden başlatınca uygulanır"
+  click-toggle: "tikla – ac/kapat"
+  click-change: "tikla – degistir"
+  right-reset: "sag tik – varsayilan"
+  click-next: "tikla – sonraki"
+  right-previous: "sag tik – onceki"
+  click-open: "tikla – ac"
+  click-do: "tikla – yap"
+  hint-number: "{min} ile {max} arasında bir tam sayı"
+  hint-percent: "0 ile 100 arası bir yüzde, örn. 1.5"
+  hint-decimal: "bir sayı, ondalık için nokta, örn. 1.5"
+  hint-list: "aralarında boşluk olan kelimeler, yoksa -"
+  hint-lines: "aralarında | olan satırlar, yoksa -"
+  hint-text: "yeni metin, boş için -"
+  line: "{n} satır"
+  day: "{n}. gün"
+  toasts-off: "&#FFB86B⚠ &#CFCADFToastlar kapalı: Toasts'tan aç"
+  hint-color: "#FFC83D gibi bir renk"
+  hint-color-list: "aralarında boşluk olan renkler: #FFC83D #E4E4EE"
+  hint-item: "DIAMOND gibi bir eşya"
+  hint-item-list: "aralarında boşluk olan eşyalar: DIAMOND GOLD_INGOT"
+  hint-date: "2026-12-31 gibi bir gün"
+  hint-duration: "30d, 2w veya 12h gibi bir süre"
+  hint-or-none: ", yoksa -"
+  gone:
+    name: "{color}Bulunamadı"
+    lore:
+    - "&#CFCADFBu menü artık yok."
+  unit:
+    quests: "{n} görev"
+    tokens: "{n} token"
+    seconds: "{n} sn"
+    minutes: "{n} dk"
+    days: "{n} gün"
+    ticks: "{n} tick"
+    ms: "{n} ms"
+    pixels: "{n} px"
+    percent: "{n}%"
+    places: "{n} sıra"
+    times: "{n}x"
+    blocks: "{n} blok"
+    xp: "{n} xp"
+    money: "{n} para"
+    votes: "{n} oy"
+    tickets: "{n} bilet"
+    players: "{n} oyuncu"
+    players-one: "{n} oyuncu"
+    seasons: "{n} sezon"
+    tokens-one: "{n} token"
+  choice:
+    "auto": "Otomatik"
+    "none": "Yok"
+    "space": "Boşluk"
+    "before": "Önce"
+    "after": "Sonra"
+    "true": "Her zaman"
+    "false": "Hiçbir zaman"
+    "strict": "Sıkı"
+    "simple": "Basit"
+    "actionbar": "Action bar"
+    "chat": "Sohbet"
+    "length": "Bir süre sonra"
+    "weekly": "Bu hafta"
+    "monthly": "Bu ay"
+    "date": "Belli bir günde"
+    "earned": "Kazanılan"
+    "balance": "Bakiye"
+    "balances": "Baştan başla"
+    "percent": "Bir kısmını tut"
+    "task": "Görev"
+    "goal": "Hedef"
+    "challenge": "Meydan okuma"
+    "columns": "Sütunlar"
+    "lines": "Satırlar"
+    "fixed": "Sabit"
+    "vertical": "Dikey"
+    "center": "Hep bakar"
+    "full": "Tam"
+    "short": "Kısa"
+    "slider": "Kaydırıcı"
+    "box": "Kutu"
+    "hide": "Gizle"
+    "steve": "Varsayılan skin"
+    "armor-stand": "Armor stand"
+    "daily": "Bugün"
+    "season": "Sezon"
+    "yesterday": "Dün"
+    "last-week": "Geçen hafta"
+    "last-month": "Geçen ay"
+    "yearly": "Bu yıl"
+    "last-year": "Geçen yıl"
+    "alltime": "Tüm zamanlar"
+    "always": "Her zaman"
+opt:
+  "quests":
+    name: "Görevler"
+    info:
+    - "Token veren günlük, haftalık ve"
+    - "sezonluk görevler (/tokens quests)."
+  "q-rotation-daily":
+    name: "Aynı anda günlük görev"
+    info:
+    - "Her gün kaç günlük görevin açık"
+    - "olduğu, rastgele seçilir."
+  "q-rotation-weekly":
+    name: "Aynı anda haftalık görev"
+    info:
+    - "Her hafta kaç haftalık görevin açık"
+    - "olduğu, rastgele seçilir."
+  "q-rotation-monthly":
+    name: "Aynı anda aylık görev"
+    info:
+    - "Her ay kaç aylık görevin açık"
+    - "olduğu, rastgele seçilir."
+  "quest-list":
+    name: "Tüm görevler"
+    info:
+    - "Her görev: değiştirmek için birini"
+    - "aç ya da yeni bir tane oluştur."
+  "q-new":
+    name: "Yeni görev"
+    info:
+    - "Kısa bir id sorar (harf, rakam,"
+    - "- ve _) ve görevi oluşturur."
+  "q-one":
+    name: "Görev"
+    info:
+    - "Oyuncuların ne yapması gerektiği, kaç"
+    - "kez ve ne alacakları."
+  "q-name":
+    name: "Ad"
+    info:
+    - "Menüde ve sohbette görünür."
+  "q-description":
+    name: "Açıklama"
+    info:
+    - "Adın altındaki satırlar."
+  "q-icon":
+    name: "Simge"
+    info:
+    - "Bir eşya (DIAMOND_SWORD), head:Ad"
+    - "veya texture:<değer>."
+  "q-type":
+    name: "Ne yapılacak"
+    info:
+    - "Öldür, kır, koy, balık tut,"
+    - "üret, oyna, oy ver, kazan..."
+    choice:
+      kill: "Mob öldür"
+      break: "Blok kır"
+      place: "Blok koy"
+      fish: "Balık tut"
+      craft: "Eşya üret"
+      play: "Oyna (dakika)"
+      vote: "Oy ver"
+      earn: "Token kazan"
+      spend: "Token harca"
+      buy: "Mağazadan al"
+      login: "Sunucuya gir"
+      chat: "Sohbete yaz"
+      command: "Komut kullan"
+  "q-targets":
+    name: "Hedefler"
+    info:
+    - "Hangi moblar, bloklar veya eşyalar"
+    - "sayılır (ZOMBIE STONE). - = hepsi."
+  "q-amount":
+    name: "Kaç kez"
+    info:
+    - "Yapılması gereken sayı."
+  "q-cycle":
+    name: "Tekrar"
+    info:
+    - "Ne zaman yeniden başlar."
+    choice:
+      daily: "Her gün"
+      weekly: "Her hafta"
+      monthly: "Her ay"
+      season: "Her sezon"
+      once: "Sadece bir kez"
+  "q-tokens":
+    name: "Token"
+    info:
+    - "Verdiği token."
+  "q-commands":
+    name: "Komutlar"
+    info:
+    - "Bitince çalışan konsol komutları."
+    - "{player} {quest} {tokens}"
+  "q-message":
+    name: "Mesaj"
+    info:
+    - "Bitince sohbet mesajı."
+    - "Boş = varsayılan."
+  "q-claim":
+    name: "Ödül"
+    info:
+    - "Hemen ödenir ya da menüde bir"
+    - "tıkla alınır."
+    choice:
+      auto: "Hemen ödenir"
+      click: "Almak için tıkla"
+  "q-worlds":
+    name: "Dünyalar"
+    info:
+    - "Sadece bu dünyalarda."
+    - "- = her yerde."
+  "q-permission":
+    name: "İzin"
+    info:
+    - "Sadece bu izni olanlar görür."
+    - "Boş = herkes."
+  "q-delete":
+    name: "Görevi sil"
+    info:
+    - "Oyuncular ilerlemelerini kaybeder."
+  "drops":
+    name: "Moblardan token"
+    info:
+    - "Mob öldürme, kazma, tarım ve"
+    - "balıkçılık için token (drops.yml)."
+  "drop-mobs":
+    name: "Moblar"
+    info:
+    - "Hangi moblar token verir, ne"
+    - "sıklıkla ve kaç tane."
+  "drop-blocks":
+    name: "Bloklar"
+    info:
+    - "Maden ve diğer blokları"
+    - "kazmak için token."
+  "drop-farming":
+    name: "Ekinler"
+    info:
+    - "Tam büyümüş ekinleri"
+    - "hasat etmek için token."
+  "drop-fishing":
+    name: "Balıkçılık"
+    info:
+    - "Bir şey yakalayınca token."
+  "drop-one":
+    name: "Drop"
+    info:
+    - "Ne sıklıkla ve kaç token."
+  "drop-chance":
+    name: "Şans"
+    info:
+    - "Token verdiği zamanların yüzdesi"
+    - "(100 = her zaman)."
+  "drop-amount":
+    name: "Token"
+    info:
+    - "Kaç tane (5, ya da rastgele 2-8)."
+  "drop-actions":
+    name: "Eylemler"
+    info:
+    - "Token verince çalışır"
+    - "([ACTIONBAR] +{amount} token)."
+  "drop-delete":
+    name: "Sil"
+    info:
+    - "Artık token vermez."
+  "drop-multipliers":
+    name: "İzne göre çarpanlar"
+    info:
+    - "Bir izinle daha fazla token"
+    - "(vip 1.5 = flaretokens.multiplier.vip)."
+    hint: "ad ve sayı, çiftler arasında virgül: vip 1.5, mvp 2"
+  "drop-worlds":
+    name: "Dropsuz dünyalar"
+    info:
+    - "Bu dünyalarda token yok."
+  "drop-spawners":
+    name: "Spawner moblarını yok say"
+    info:
+    - "Spawner ve yumurtadan çıkan"
+    - "moblar bir şey vermez."
+  "drop-reasons":
+    name: "Yok sayılan doğma nedenleri"
+    info:
+    - "Böyle doğan moblar bir şey"
+    - "vermez (SPAWNER SPAWNER_EGG...)."
+  "drop-silk":
+    name: "İpeksi dokunuşu yok say"
+    info:
+    - "İpeksi dokunuşla kazılan bloklar"
+    - "bir şey vermez."
+  "de-new":
+    name: "Mob ekle"
+    info:
+    - "Mobu sorar (ZOMBIE, BLAZE...)."
+    hint: "ZOMBIE gibi bir mob"
+  "db-new":
+    name: "Blok ekle"
+    info:
+    - "Bloğu sorar (COAL_ORE...)."
+  "df-new":
+    name: "Ekin ekle"
+    info:
+    - "Ekini sorar (WHEAT, CARROTS...)."
+  "sr-new":
+    name: "Sıra ekle"
+    info:
+    - "Sırayı sorar (4, 5...) ve ona"
+    - "kendi ödülünü verir."
+  "sr-place":
+    name: "Sezon ödülü"
+    info:
+    - "Bu sıranın sezon sonunda"
+    - "aldığı ödül."
+    place: "{n}. sıra"
+    default: "Diğer herkes"
+  "sr-tokens":
+    name: "Token"
+    info:
+    - "Bu sıranın tokenleri."
+  "sr-commands":
+    name: "Komutlar"
+    info:
+    - "Kazanan için konsol komutları"
+    - "(rütbe, kasa...). {player} {place}"
+  "sr-message":
+    name: "Mesaj"
+    info:
+    - "Kazanana sohbet mesajı."
+    - "{season} {place} {reward}"
+  "sr-delete":
+    name: "Sırayı sil"
+    info:
+    - "Bu sıra diğer herkesin"
+    - "ödülünü alır."
+  "cheque-material":
+    name: "Çekin eşyası"
+    info:
+    - "Bir eşya (PAPER), head:Ad veya"
+    - "[head] <doku değeri>."
+    head: "Özel kafa"
+  "cheque-lore":
+    name: "Çekin açıklaması"
+    info:
+    - "Adın altındaki satırlar."
+    - "{amount_commas} {player}"
+  "playtime-ranks":
+    name: "Rütbeye göre token"
+    info:
+    - "flaretokens.playtime.<rütbe> izniyle"
+    - "daha fazla token."
+    hint: "rütbe ve token, çiftler arasında virgül: vip 15, mvp 25"
+  "admin-log":
+    name: "Admin kaydı"
+    info:
+    - "Adminlerin yaptıklarını kaydeder."
+  "interest":
+    name: "Faiz"
+    info:
+    - "Oyuncular günde bir kez bakiyelerinin"
+    - "bir kısmını hediye olarak alır."
+  "wealth-tax":
+    name: "Servet vergisi"
+    info:
+    - "Günde bir kez bakiyenin belli bir sınırın"
+    - "üstündeki kısmı alınır."
+  "format":
+    name: "Sayı biçimi"
+    info:
+    - "Miktarların yazılışı:"
+    - "1,000 · 1.000 · 1k · 100 ⛃"
+  "pay":
+    name: "Ödemeler"
+    info:
+    - "Oyuncular /tokens pay ile birbirine"
+    - "token gönderir."
+  "cheques":
+    name: "Çekler"
+    info:
+    - "Verilebilen ya da takas edilebilen"
+    - "bir eşyaya dönüşen tokenler."
+  "requests":
+    name: "Ödeme istekleri"
+    info:
+    - "Oyuncular başkalarından token ister:"
+    - "karşı taraf tıklayıp öder."
+  "exchange":
+    name: "Takas"
+    info:
+    - "Tokenleri para (Vault) ya da"
+    - "tecrübe ile al ve sat."
+  "signs":
+    name: "Mağaza tabelaları"
+    info:
+    - "İlk satırında başlık olan bir tabela"
+    - "mağaza açar."
+  "shop-more":
+    name: "Diğer mağaza ayarları"
+    info:
+    - "Komutlar, menülerin hızı"
+    - "ve editörler."
+  "daily":
+    name: "Günlük ödül"
+    info:
+    - "Günde bir kez token, art arda"
+    - "her gün için daha fazla."
+  "playtime":
+    name: "Oyun süresi"
+    info:
+    - "Oynanan süre için token,"
+    - "AFK durmak için değil."
+  "votes":
+    name: "Oylar"
+    info:
+    - "Sunucu listelerindeki her oy için"
+    - "token (Votifier)."
+  "boosters":
+    name: "Boosterlar"
+    info:
+    - "Ödüllerin bir süreliğine çarpanları,"
+    - "boss bar ile."
+  "titles":
+    name: "Başlıklar"
+    info:
+    - "Ödülden sonra ekranın ortasında"
+    - "çıkan büyük yazı."
+  "seasons":
+    name: "Sezonlar"
+    info:
+    - "Belli aralıklarla yeniden başlayan"
+    - "sıralamalar, en iyilere ödüllerle."
+  "season-rewards":
+    name: "Sezon ödülleri"
+    info:
+    - "İlk sıralara ve katılan herkese"
+    - "token."
+  "bounty":
+    name: "Ödüller"
+    info:
+    - "Bir oyuncunun başına konan token:"
+    - "onu öldüren alır."
+  "lottery":
+    name: "Piyango"
+    info:
+    - "Oyuncular bilet alır; her çekilişte"
+    - "bir bilet havuzu kazanır."
+  "codes":
+    name: "Kullanım kodları"
+    info:
+    - "Oyuncuların /tokens redeem ile"
+    - "yazdığı kodlar. Silmek için koda tıkla."
+  "top":
+    name: "Sıralama"
+    info:
+    - "En zengin oyuncuların menüsü"
+    - "ve ne sıklıkla sayıldığı."
+  "history":
+    name: "Geçmiş"
+    info:
+    - "Her bakiye değişikliği,"
+    - "/tokens history ile görülür."
+  "toasts":
+    name: "Toastlar"
+    info:
+    - "Sağ üst köşedeki küçük pencere:"
+    - "başarılar ve olaylar."
+  "tooltips":
+    name: "İpucu stilleri"
+    info:
+    - "Eşyaların adı ve açıklaması"
+    - "etrafındaki kutu, çek gibi."
+  "tip-style":
+    name: "İpucu stili"
+    info:
+    - "Kutunun renkleri. Resimler"
+    - "bunlardan çizilir."
+  "dialogs":
+    name: "Diyalog pencereleri"
+    info:
+    - "Sohbet ve sandıklar yerine kutulu,"
+    - "kaydırıcılı, butonlu pencereler."
+  "dialog-pay":
+    name: "Ödeme penceresi"
+    info:
+    - "Miktarsız /tokens pay ile"
+    - "açılır."
+  "dialog-buy":
+    name: "Satın alma penceresi"
+    info:
+    - "Mağazalarda satın almayı"
+    - "onaylamayı ister."
+  "leaderboards":
+    name: "Sıralama panoları"
+    info:
+    - "En zengin oyuncuların"
+    - "dünyada havada duran panoları."
+  "podiums":
+    name: "Podyumlar"
+    info:
+    - "İlk oyuncuların kendi skinli"
+    - "heykelleri."
+  "lb-board":
+    name: "Sıralama panosu"
+    info:
+    - "Bir pano: nerede, neyi sayar"
+    - "ve kaç sıra var."
+  "pd-board":
+    name: "Podyum"
+    info:
+    - "Bir podyum: sıraları, başlığı"
+    - "ve neyi saydığı."
+  "lbs-look":
+    name: "Panoların görünümü"
+    info:
+    - "Kutu, çerçeve, boyut ve panoların"
+    - "nasıl döndüğü."
+  "lbs-text":
+    name: "Panoların yazıları"
+    info:
+    - "Üst yazı, alt yazı ve her sıranın"
+    - "nasıl yazıldığı."
+  "lbs-color":
+    name: "Renkler ve boşluklar"
+    info:
+    - "Sıraların ve adların renkleri,"
+    - "sütunlar arası boşluk."
+  "pds-look":
+    name: "Podyumların görünümü"
+    info:
+    - "Heykeller, başlık, etiketler ve"
+    - "boyutları."
+  "pds-text":
+    name: "Podyum yazıları"
+    info:
+    - "Heykellerin üstündeki etiketler"
+    - "ve renkleri."
+  "auto-install":
+    name: "Eklentileri kur"
+    info:
+    - "Başlangıçta eksik eklentiler"
+    - "indirilir."
+  "storage":
+    name: "Depolama ayarları"
+    info:
+    - "Tablo ve MySQL. Verileri taşımak için"
+    - "Depolamayı taşı'yı kullan."
+  "network":
+    name: "Ağ"
+    info:
+    - "Aynı MySQL üzerinde birkaç sunucu:"
+    - "ad ve eşitleme."
+  "discord":
+    name: "Discord"
+    info:
+    - "Bir Discord kanalına mesajlar:"
+    - "satışlar, boosterlar, satın almalar."
+  "on":
+    name: "Durum"
+    info:
+    - "Açık: çalışır. Kapalı: herkes için"
+    - "kapatılır."
+  "alert-earned":
+    name: "Yetkililere uyarı"
+    info:
+    - "Bir oyuncu bir günde fazla"
+    - "kazanınca yetkililere mesaj."
+  "interest-percent":
+    name: "Yüzde"
+    info:
+    - "Her gün verilen bakiye"
+    - "payı."
+  "interest-max":
+    name: "Günlük en fazla"
+    info:
+    - "Bir günün faizi bunu"
+    - "asla geçmez. 0 = sınır yok."
+  "interest-min":
+    name: "En küçük bakiye"
+    info:
+    - "Bu bakiyenin altında"
+    - "faiz yok."
+  "wealth-above":
+    name: "Sınır"
+    info:
+    - "Bakiyenin yalnızca bu miktarın"
+    - "üstündeki kısmı vergilenir."
+  "wealth-percent":
+    name: "Yüzde"
+    info:
+    - "Her gün alınan pay."
+  "format-thousands":
+    name: "Binlikler"
+    info:
+    - "Binler arasındaki işaret."
+    - "auto: dile göre."
+  "format-symbol":
+    name: "Simge"
+    info:
+    - "Miktarların yanında kelime yerine"
+    - "bir simge (⛃). Boş: kelime."
+  "format-position":
+    name: "Simge konumu"
+    info:
+    - "Sayının önünde (⛃ 100) ya da"
+    - "arkasında (100 ⛃)."
+  "format-suffixes":
+    name: "Kısa miktarlar"
+    info:
+    - "1k, 1M, 1B harfleri..."
+  "format-small-caps":
+    name: "Küçük büyük harfler"
+    info:
+    - "<sc>metin</sc> olarak yazılan yazılar"
+    - "ꜱᴍᴀʟʟ ᴄᴀᴘɪᴛᴀʟꜱ olur."
+  "pay-offline":
+    name: "Çevrimdışı oyuncular"
+    info:
+    - "Çevrimiçi olmayan oyunculara"
+    - "token gönderilebilir."
+  "pay-min":
+    name: "En küçük ödeme"
+    info:
+    - "Bir ödemenin en küçük"
+    - "miktarı."
+  "pay-cooldown":
+    name: "Ödemeler arası bekleme"
+    info:
+    - "Bir oyuncunun iki ödemesi"
+    - "arasındaki saniye. 0 = yok."
+  "pay-tax":
+    name: "Vergi"
+    info:
+    - "Her ödemeden alınan"
+    - "pay."
+  "pay-toggle":
+    name: "Ödemeleri reddet"
+    info:
+    - "Oyuncular aldıkları ödemeleri"
+    - "kapatabilir."
+  "cheque-min":
+    name: "En küçük çek"
+    info:
+    - "Bir çekin en küçük"
+    - "miktarı."
+  "cheque-name":
+    name: "Çekin adı"
+    info:
+    - "Eşyanın adı."
+  "cheque-glow":
+    name: "Parıltı"
+    info:
+    - "Çek, büyülü bir eşya gibi"
+    - "parlar."
+  "cheque-style":
+    name: "İpucu stili"
+    info:
+    - "Çekin kutusu: İpucu stilleri'nden"
+    - "bir stil. Boş: normal."
+  "request-expire":
+    name: "Şundan sonra biter"
+    info:
+    - "Bir isteğin kaybolmasına"
+    - "kalan saniye."
+  "exchange-buy":
+    name: "Alış fiyatı"
+    info:
+    - "Bir token için para."
+  "exchange-sell":
+    name: "Satış fiyatı"
+    info:
+    - "Bir token için geri verilen para."
+    - "0 = tokenler satılamaz."
+  "exchange-min":
+    name: "En küçük takas"
+    info:
+    - "Bir takasın en küçük"
+    - "miktarı."
+  "xp-to-tokens":
+    name: "Token başına tecrübe"
+    info:
+    - "Bir token için tecrübe"
+    - "puanı. 0 = kapalı."
+  "tokens-to-xp":
+    name: "Tokenler için tecrübe"
+    info:
+    - "Bir token karşılığı verilen"
+    - "tecrübe puanı. 0 = kapalı."
+  "sign-header":
+    name: "Başlık"
+    info:
+    - "Mağaza tabelasının ilk satırı."
+  "shop-commands":
+    name: "Mağaza komutları"
+    info:
+    - "Ana mağazayı (tokenshop)"
+    - "açan komutlar."
+  "shop-update":
+    name: "Menü yenileme"
+    info:
+    - "Açık bir menünün iki yenilenmesi"
+    - "arası tick (20 = 1 saniye)."
+  "shop-click":
+    name: "Tıklamalar arası bekleme"
+    info:
+    - "Bir mağazada iki tıklama"
+    - "arası milisaniye."
+  "editor-toolbar":
+    name: "Editör araçları"
+    info:
+    - "Oyunda menü düzenlerken"
+    - "envanterdeki araçlar."
+  "web-editor":
+    name: "Web editörü"
+    info:
+    - "/tokens web menüleri tarayıcıda"
+    - "düzenlemek için bir link verir."
+  "web-minutes":
+    name: "Link süresi"
+    info:
+    - "Bir web editörü linkinin"
+    - "çalışmaya devam ettiği dakika."
+  "daily-rewards":
+    name: "Ödüller"
+    info:
+    - "Her günün tokenleri, sırayla"
+    - "(10 15 20 ya da rastgele için 10-20)."
+  "daily-repeat":
+    name: "Sonuncuyu tekrarla"
+    info:
+    - "Son günden sonra son ödül kalır,"
+    - "baştan başlamaz."
+  "daily-remind":
+    name: "Girişte hatırlat"
+    info:
+    - "Bir oyuncu girince ve ödül hazırsa"
+    - "bir mesaj."
+  "daily-timezone":
+    name: "Saat dilimi"
+    info:
+    - "Yeni günün ne zaman başladığı (Europe/Rome)."
+    - "Boş: sunucununki."
+  "playtime-every":
+    name: "Her"
+    info:
+    - "Bir ödül için oyun dakikası."
+  "playtime-amount":
+    name: "Tokenler"
+    info:
+    - "Bir ödülün tokenleri (10 ya da"
+    - "rastgele için 5-15)."
+  "playtime-afk":
+    name: "Şundan sonra AFK"
+    info:
+    - "Bir oyuncu AFK sayılmadan önce"
+    - "hareketsiz dakika. 0 = kapalı."
+  "playtime-afk-check":
+    name: "AFK kontrolü"
+    info:
+    - "strict: suda ya da vagonda yürümek"
+    - "sayılmaz. simple: sayılır."
+  "playtime-message":
+    name: "Mesaj"
+    info:
+    - "Ödülün yazıldığı yer."
+  "votes-tokens":
+    name: "Oy başına token"
+    info:
+    - "Her oy için token (5 ya da"
+    - "rastgele için 3-8)."
+  "votes-bonus-votes":
+    name: "Bonus için oylar"
+    info:
+    - "Bonus için bir günde gereken oy."
+    - "0 = bonus yok."
+  "votes-bonus-tokens":
+    name: "Bonus"
+    info:
+    - "Günlük bonusun tokenleri."
+  "votes-broadcast":
+    name: "Herkese duyur"
+    info:
+    - "Biri oy verince"
+    - "herkese bir mesaj."
+  "votes-links":
+    name: "Oy linkleri"
+    info:
+    - "/tokens vote ile gösterilen linkler."
+  "booster-applies":
+    name: "Çarpar"
+    info:
+    - "Bir boosterın çarptığı şeyler:"
+    - "drop, günlük ödül, oyun süresi."
+  "booster-max":
+    name: "En yüksek çarpan"
+    info:
+    - "Bir boosterın alabileceği"
+    - "en büyük çarpan."
+  "booster-bar":
+    name: "Boss bar"
+    info:
+    - "Booster çalışırken ekranın"
+    - "üstündeki çubuk."
+  "booster-color":
+    name: "Çubuk rengi"
+    info:
+    - "Boss barın rengi."
+  "booster-style":
+    name: "Çubuk stili"
+    info:
+    - "Bütün ya da parçalı."
+  "title-quest":
+    name: "Görevden sonra"
+    info:
+    - "Bir görev bitince çıkan başlık."
+  "title-daily":
+    name: "Günlük ödülden sonra"
+    info:
+    - "Günlük ödül alınınca"
+    - "çıkan başlık."
+  "title-vote":
+    name: "Oydan sonra"
+    info:
+    - "Oy verince çıkan başlık."
+  "title-season":
+    name: "Sezondan sonra"
+    info:
+    - "Sezon ödüllerinin başlığı."
+  "title-playtime":
+    name: "Oyun süresinden sonra"
+    info:
+    - "Her oyun süresi ödülünün başlığı."
+  "title-fade-in":
+    name: "Belirme"
+    info:
+    - "Belirmesi için tick (20 = 1 saniye)."
+  "title-stay":
+    name: "Kalma"
+    info:
+    - "Ekranda kalacağı tick."
+  "title-fade-out":
+    name: "Kaybolma"
+    info:
+    - "Kaybolması için tick."
+  "season-name":
+    name: "Ad"
+    info:
+    - "Bir sezonun adı ({number})."
+  "season-mode":
+    name: "Nasıl biter"
+    info:
+    - "length: bir süre sonra · weekly ·"
+    - "monthly · date: belli bir günde."
+  "season-length":
+    name: "Süre"
+    info:
+    - "Bir sezonun ne kadar sürdüğü"
+    - "(30d, 2w, 12h)."
+  "season-start":
+    name: "İlk başlangıç"
+    info:
+    - "İlk sezonun başladığı gün"
+    - "(2026-12-01). Boş: şimdi."
+  "season-end":
+    name: "Son gün"
+    info:
+    - "date modunda: sezonun bittiği"
+    - "gün (2026-12-31)."
+  "season-ranking":
+    name: "Sıralama"
+    info:
+    - "earned: sezonda kazanılan token"
+    - "· balance: sonunda en zenginler."
+  "season-top":
+    name: "Tutulan sıralar"
+    info:
+    - "Arşivin kaç sırayı tuttuğu."
+  "season-announce":
+    name: "Herkese duyur"
+    info:
+    - "Sonunda herkese mesaj."
+  "season-history":
+    name: "Tutulan sezonlar"
+    info:
+    - "Arşivin kaç sezon"
+    - "tuttuğu."
+  "season-reset":
+    name: "Sonunda"
+    info:
+    - "none: bakiyeler kalır · balances:"
+    - "başa döner · percent: bir kısmı."
+  "season-keep":
+    name: "Tutulan kısım"
+    info:
+    - "percent ile: her bakiyenin"
+    - "kalan kısmı."
+  "reward-1":
+    name: "1. sıra"
+    info:
+    - "Birinci sıranın tokeni."
+  "reward-2":
+    name: "2. sıra"
+    info:
+    - "İkinci sıranın tokeni."
+  "reward-3":
+    name: "3. sıra"
+    info:
+    - "Üçüncü sıranın tokeni."
+  "reward-default":
+    name: "Diğer sıralar"
+    info:
+    - "Diğer sıraların tokeni,"
+    - "Tutulan sıralar'a kadar."
+  "participation-min":
+    name: "Katılmak için"
+    info:
+    - "Katılım ödülünü almak için sezonda"
+    - "kazanılacak token."
+  "participation-tokens":
+    name: "Katılım için"
+    info:
+    - "Katılan herkese token."
+    - "0 = yok."
+  "bounty-min":
+    name: "En küçük ödül"
+    info:
+    - "Bir ödülün en küçük miktarı."
+  "bounty-ip":
+    name: "Aynı adres"
+    info:
+    - "Öldüren kişinin adresi aynıysa"
+    - "(iki hesap) ödül yok."
+  "bounty-max":
+    name: "En yüksek ödül"
+    info:
+    - "Bir ödülün en yüksek"
+    - "miktarı. 0 = sınırsız."
+  "bounty-max-total":
+    name: "Bir oyuncuda en fazla"
+    info:
+    - "Bir oyuncudaki tokenler, tüm"
+    - "ödüller birlikte. 0 = sınırsız."
+  "bounty-max-active":
+    name: "Oyuncu başına ödül"
+    info:
+    - "Birinin aynı anda kaç oyuncuya"
+    - "ödül koyabileceği. 0 = sınırsız."
+  "bounty-cooldown":
+    name: "Ödüller arası bekleme"
+    info:
+    - "Aynı oyuncunun bir sonrakini"
+    - "koyabilmesi için süre."
+  "bounty-expire":
+    name: "Ödül süresi"
+    info:
+    - "Bu günlerden sonra tokenler"
+    - "koyana döner. 0 = asla."
+  "bounty-tax":
+    name: "Sunucu payı"
+    info:
+    - "Her ödülden sunucunun"
+    - "aldığı pay. 0 = hiç."
+  "bounty-online":
+    name: "Sadece çevrimiçi oyuncular"
+    info:
+    - "Ödüller sadece sunucuda"
+    - "olanlara konur."
+  "bounty-announce":
+    name: "Herkese duyur"
+    info:
+    - "Her yeni ödülde tüm sunucuya"
+    - "bir sohbet mesajı."
+  "bounty-tag":
+    name: "İsmin yanındaki yazı"
+    info:
+    - "%flaretokens_bounty_tag% yazısı"
+    - "TAB için: {amount} = 1,2k."
+  "lottery-price":
+    name: "Bilet fiyatı"
+    info:
+    - "Bir biletin tokeni."
+  "lottery-max":
+    name: "Oyuncu başına bilet"
+    info:
+    - "Bir oyuncunun tek çekilişteki"
+    - "en fazla bileti."
+  "lottery-times":
+    name: "Çekiliş saatleri"
+    info:
+    - "Çekilişlerin saati (20:00 08:00)."
+  "lottery-players":
+    name: "En az oyuncu"
+    info:
+    - "Çekiliş için gereken biletli"
+    - "oyuncu sayısı."
+  "lottery-pot":
+    name: "Başlangıç havuzu"
+    info:
+    - "Başlangıçta havuzdaki token."
+  "lottery-cut":
+    name: "Kasa payı"
+    info:
+    - "Havuzun kazanana verilmeyen"
+    - "kısmı."
+  "lottery-draw":
+    name: "Şimdi çek"
+    info:
+    - "Piyangoyu hemen çeker."
+  "top-open":
+    name: "Sıralamayı aç"
+    info:
+    - "En zengin oyuncuların menüsü."
+  "top-size":
+    name: "Sıralar"
+    info:
+    - "Sıralamada kaç sıra olduğu."
+  "top-refresh":
+    name: "Şu sıklıkta sayılır"
+    info:
+    - "Sıralamanın iki sayımı"
+    - "arası saniye."
+  "history-days":
+    name: "Saklama süresi"
+    info:
+    - "Geçmiş satırının saklandığı gün."
+  "history-logs":
+    name: "Log dosyaları"
+    info:
+    - "Her değişiklik ayrıca logs/"
+    - "içine yazılır (günde bir dosya)."
+  "toast-milestones":
+    name: "Kilometre taşları"
+    info:
+    - "Bakiye bir miktarı geçince"
+    - "toast çıkar."
+  "toast-amounts":
+    name: "Miktarlar"
+    info:
+    - "Kilometre taşlarının miktarları"
+    - "(1000 10000 100000)."
+  "toast-icon":
+    name: "Simge"
+    info:
+    - "Toasttaki eşya."
+  "toast-frame":
+    name: "Çerçeve"
+    info:
+    - "task ve goal: sarı çizgi ·"
+    - "challenge: mor çizgi."
+  "toast-text":
+    name: "Yazı"
+    info:
+    - "Bir kilometre taşının yazısı"
+    - "({milestone} {balance})."
+  "toast-header":
+    name: "Üst çizgi"
+    info:
+    - "Paketteki yazının üstündeki çizgi."
+    - "O çerçevenin her toastını değiştirir."
+  "toast-header-frame":
+    name: "Çizgi şunun için"
+    info:
+    - "Çizgisi değişen çerçeve"
+    - "(vanilla toastlar için de)."
+  "toast-test":
+    name: "Dene"
+    info:
+    - "Kilometre taşı toastını sana gösterir."
+  "tip-new":
+    name: "Yeni stil"
+    info:
+    - "Yeni adla bir cheque kopyası."
+  "tip-bg-top":
+    name: "Kutu, üst"
+    info:
+    - "Üstteki kutunun rengi."
+  "tip-bg-bottom":
+    name: "Kutu, alt"
+    info:
+    - "Alttaki kutunun rengi."
+  "tip-opacity":
+    name: "Kutu saydamsızlığı"
+    info:
+    - "100 = dolu, 0 = görünmez."
+  "tip-border-top":
+    name: "Çerçeve, üst"
+    info:
+    - "Üstteki çerçevenin rengi."
+  "tip-border-bottom":
+    name: "Çerçeve, alt"
+    info:
+    - "Alttaki çerçevenin rengi."
+  "tip-border-width":
+    name: "Çerçeve kalınlığı"
+    info:
+    - "1 ile 3 piksel."
+  "tip-inner":
+    name: "İç çizgi"
+    info:
+    - "Çerçevenin içinde ince bir çizgi."
+    - "Boş: yok."
+  "tip-inner-opacity":
+    name: "İç çizgi saydamsızlığı"
+    info:
+    - "100 = dolu, 0 = görünmez."
+  "tip-corners":
+    name: "Köşeler"
+    info:
+    - "Her köşede bir nokta."
+    - "Boş: yok."
+  "tip-delete":
+    name: "Stili sil"
+    info:
+    - "Onu kullanan eşyalar normal"
+    - "kutuya döner."
+  "pack-files":
+    name: "Kaynak paketi dosyaları"
+    info:
+    - "Resimleri ve zip'i yeniden yazar"
+    - "ve nerede olduklarını söyler."
+  "dialog-try":
+    name: "Dene"
+    info:
+    - "Ödeme penceresini senin için açar."
+  "d-title":
+    name: "Başlık"
+    info:
+    - "Pencerenin üstündeki başlık."
+  "d-show-item":
+    name: "Eşyayı göster"
+    info:
+    - "Penceredeki eşya ve"
+    - "ipucu kutusu."
+  "d-item-text":
+    name: "Eşya yazısı"
+    info:
+    - "Eşyanın yanındaki satırlar."
+  "d-body":
+    name: "Yazı"
+    info:
+    - "Pencerenin yazı satırları."
+  "d-width":
+    name: "Genişlik"
+    info:
+    - "Yazıların ve kutuların genişliği, piksel."
+  "d-player-label":
+    name: "Oyuncu kutusu"
+    info:
+    - "Oyuncu kutusunun etiketi."
+  "d-amount-label":
+    name: "Miktar"
+    info:
+    - "Miktarın etiketi."
+  "d-amount-input":
+    name: "Miktar nasıl seçilir"
+    info:
+    - "slider · box: yazılır · auto:"
+    - "bir sınıra kadar slider, üstü box."
+  "d-slider-max":
+    name: "Slider şuna kadar"
+    info:
+    - "balance: oyuncunun tüm"
+    - "tokenleri ya da bir sayı."
+  "d-slider-step":
+    name: "Slider adımı"
+    info:
+    - "Slider'ın bir adımının"
+    - "ne kadar gittiği."
+  "d-start":
+    name: "Slider şuradan başlar"
+    info:
+    - "Bir sayı ya da en yüksek"
+    - "değerin yüzdesi (10%)."
+  "d-yes":
+    name: "Evet butonu"
+    info:
+    - "Onaylayan butonun"
+    - "yazısı."
+  "d-yes-tooltip":
+    name: "Evet butonu ipucu"
+    info:
+    - "Fare üstündeyken gösterilen"
+    - "yazı. Boş: yok."
+  "d-no":
+    name: "Hayır butonu"
+    info:
+    - "Geri dönen butonun"
+    - "yazısı."
+  "d-no-tooltip":
+    name: "Hayır butonu ipucu"
+    info:
+    - "Fare üstündeyken gösterilen"
+    - "yazı. Boş: yok."
+  "d-button-width":
+    name: "Buton genişliği"
+    info:
+    - "Butonların genişliği, piksel."
+  "d-escape":
+    name: "Esc ile kapat"
+    info:
+    - "Pencere Esc tuşuyla"
+    - "kapatılabilir."
+  "lb-refresh":
+    name: "Şu sıklıkta oku"
+    info:
+    - "Panoların sıralamayı iki okuması"
+    - "arası saniye."
+  "lb-new":
+    name: "Burada yeni pano"
+    info:
+    - "Durduğun yerde, baktığın yöne"
+    - "bakan bir pano."
+  "board-ranking":
+    name: "Sıralama"
+    info:
+    - "Neyi saydığı: bakiye, bugün,"
+    - "bu hafta, bu ay, sezon."
+  "board-size":
+    name: "Sıralar"
+    info:
+    - "Kaç sıra gösterdiği."
+  "board-style":
+    name: "Stil"
+    info:
+    - "Kullandığı stil."
+  "board-move":
+    name: "Buraya taşı"
+    info:
+    - "Onu durduğun yere taşır."
+  "board-tp":
+    name: "Oraya git"
+    info:
+    - "Seni ona götürür."
+  "board-delete":
+    name: "Sil"
+    info:
+    - "Tamamen kaldırır."
+  "lb-layout":
+    name: "Düzen"
+    info:
+    - "columns: düz sütunlar ·"
+    - "lines: her sıra için ortalı bir satır."
+  "lb-scale":
+    name: "Boyut"
+    info:
+    - "Yazının büyüklüğü."
+  "lb-billboard":
+    name: "Dönüş"
+    info:
+    - "fixed: tabela gibi düz · vertical:"
+    - "sol ve sağ · center: hep."
+  "lb-background":
+    name: "Kutu rengi"
+    info:
+    - "Kutunun rengi."
+  "lb-opacity":
+    name: "Kutu saydamsızlığı"
+    info:
+    - "100 = dolu, 0 = görünmez."
+  "lb-border":
+    name: "Çerçeve rengi"
+    info:
+    - "Çerçevenin rengi."
+    - "Boş: çerçeve yok."
+  "lb-border-size":
+    name: "Çerçeve boyutu"
+    info:
+    - "Çerçevenin pikseli."
+  "lb-separator":
+    name: "Ayırıcı"
+    info:
+    - "Üst yazının altındaki ve alt yazının"
+    - "üstündeki çizgi. Boş: yok."
+  "lb-shadow":
+    name: "Yazı gölgesi"
+    info:
+    - "Harflerin altında bir gölge."
+  "lb-through":
+    name: "Bloklardan görünür"
+    info:
+    - "Pano duvarların arkasından"
+    - "görülebilir."
+  "lb-range":
+    name: "Şuradan görünür"
+    info:
+    - "1.0 ≈ 64 blok."
+  "lb-padding":
+    name: "İç boşluk"
+    info:
+    - "Yazı ile kutu kenarı"
+    - "arası piksel."
+  "lb-header":
+    name: "Üst yazı"
+    info:
+    - "Üstteki satırlar ({ranking}"
+    - "{size} {refresh})."
+  "lb-footer":
+    name: "Alt yazı"
+    info:
+    - "Alttaki satırlar."
+  "lb-rank":
+    name: "Sıra"
+    info:
+    - "Bir sıranın yazılışı (#{rank})."
+  "lb-name":
+    name: "Ad"
+    info:
+    - "Bir adın yazılışı ({name})."
+  "lb-amount":
+    name: "Miktar"
+    info:
+    - "Bir miktarın yazılışı"
+    - "({amount} {currency})."
+  "lb-amount-format":
+    name: "Miktar biçimi"
+    info:
+    - "full: 12,500 · short: 12.5k"
+  "lb-empty":
+    name: "Boş sıra"
+    info:
+    - "Oyuncusu olmayan bir sıranın"
+    - "gösterdiği."
+  "lb-line":
+    name: "Satır"
+    info:
+    - "lines düzeninde: bir sıranın"
+    - "yazılışı."
+  "lb-bold":
+    name: "Kalın sıralar"
+    info:
+    - "Kalın yazılan ilk sıralar."
+  "lb-rank-colors":
+    name: "Sıra renkleri"
+    info:
+    - "1, 2, 3... sıralarının renkleri."
+  "lb-other-rank":
+    name: "Diğer sıraların rengi"
+    info:
+    - "Sonraki sıraların rengi."
+  "lb-name-colors":
+    name: "Ad renkleri"
+    info:
+    - "1, 2, 3... sıralarının"
+    - "ad renkleri."
+  "lb-other-name":
+    name: "Diğer adların rengi"
+    info:
+    - "Sonraki adların rengi."
+  "lb-gap-name":
+    name: "Addan önce boşluk"
+    info:
+    - "Sıra ile ad arası piksel."
+  "lb-gap-amount":
+    name: "Miktardan önce boşluk"
+    info:
+    - "Ad ile miktar arası piksel."
+  "pd-new":
+    name: "Burada yeni podyum"
+    info:
+    - "Durduğun yerde birinci sıra,"
+    - "baktığın yöne bakar."
+  "pd-place":
+    name: "Buraya sıra koy"
+    info:
+    - "Sıra numarasını sorar ve"
+    - "durduğun yere koyar."
+  "pd-title-here":
+    name: "Başlık burada"
+    info:
+    - "Başlık bulunduğun yerde havada durur."
+  "pd-title-auto":
+    name: "Birincinin üstüne başlık"
+    info:
+    - "Başlık birinci sıranın"
+    - "üstüne döner."
+  "pd-statue":
+    name: "Heykel"
+    info:
+    - "auto: 1.21.9+ sürümünde manken ·"
+    - "armor-stand: her zaman armor stand."
+  "pd-title":
+    name: "Başlık"
+    info:
+    - "Podyumun üstündeki yazı."
+    - "Boş: başlık yok."
+  "pd-title-height":
+    name: "Başlık yüksekliği"
+    info:
+    - "Birinci sıranın üstündeki blok."
+  "pd-title-scale":
+    name: "Başlık boyutu"
+    info:
+    - "Başlığın büyüklüğü."
+  "pd-label-height":
+    name: "Etiket yüksekliği"
+    info:
+    - "Heykelin ayaklarının üstündeki"
+    - "blok."
+  "pd-label-scale":
+    name: "Etiket boyutu"
+    info:
+    - "Etiketlerin büyüklüğü."
+  "pd-label-background":
+    name: "Etiket kutusu"
+    info:
+    - "Etiketlerin kutusunun"
+    - "rengi."
+  "pd-label-opacity":
+    name: "Etiket kutusu saydamsızlığı"
+    info:
+    - "100 = dolu, 0 = görünmez."
+  "pd-label-shadow":
+    name: "Etiket gölgesi"
+    info:
+    - "Harflerin altında bir gölge."
+  "pd-empty":
+    name: "Boş sıralar"
+    info:
+    - "hide: heykel yok · steve: varsayılan"
+    - "skinli bir heykel."
+  "pd-armor":
+    name: "Zırh renkleri"
+    info:
+    - "1, 2, 3 sıralarının armor stand'lerinin"
+    - "deri zırhı."
+  "pd-hands":
+    name: "Eldeki eşyalar"
+    info:
+    - "1, 2, 3 sıralarının elindeki"
+    - "eşya (GOLDEN_SWORD)."
+  "pd-label-lines":
+    name: "Etiket"
+    info:
+    - "Her heykelin üstündeki satırlar"
+    - "({rank} {name} {amount})."
+  "pd-empty-label":
+    name: "Boş sıranın etiketi"
+    info:
+    - "Oyuncusu olmayan bir sıranın"
+    - "üstündeki satırlar."
+  "pd-rank-colors":
+    name: "Sıra renkleri"
+    info:
+    - "1, 2, 3... sıralarının renkleri."
+  "pd-other-rank":
+    name: "Diğer sıraların rengi"
+    info:
+    - "Sonraki sıraların rengi."
+  "install-papi":
+    name: "PlaceholderAPI"
+    info:
+    - "Eksikse PlaceholderAPI'yi"
+    - "indirir."
+  "install-vault":
+    name: "Vault"
+    info:
+    - "Eksikse Vault'u indirir"
+    - "(takas ve para fiyatları için)."
+  "storage-table":
+    name: "Tablo adı"
+    info:
+    - "Bakiyelerin tablosunun"
+    - "adı."
+  "storage-refresh":
+    name: "Şu sıklıkta yeniden oku"
+    info:
+    - "MySQL: çevrimiçi oyuncuların iki okuması"
+    - "arası saniye. 0 = kapalı."
+  "mysql-host":
+    name: "MySQL adresi"
+    info:
+    - "Veritabanının adresi."
+  "mysql-port":
+    name: "MySQL portu"
+    info:
+    - "Genelde 3306."
+  "mysql-database":
+    name: "Veritabanı"
+    info:
+    - "Veritabanının adı."
+  "mysql-user":
+    name: "Kullanıcı"
+    info:
+    - "Veritabanının kullanıcısı."
+  "mysql-password":
+    name: "Şifre"
+    info:
+    - "Asla gösterilmez. Sohbete yazdığın"
+    - "diğerlerinden gizlenir."
+  "mysql-flags":
+    name: "Bağlantı seçenekleri"
+    info:
+    - "Bağlantıya eklenen seçenekler."
+  "server-name":
+    name: "Sunucu adı"
+    info:
+    - "Bu sunucunun ağdaki"
+    - "adı. Boş: otomatik."
+  "network-sync":
+    name: "Şu sıklıkta eşitle"
+    info:
+    - "Diğer sunucuların değişikliklerinin"
+    - "iki kontrolü arası saniye."
+  "network-notify":
+    name: "Oyuncuya haber ver"
+    info:
+    - "Bakiye başka bir sunucuda"
+    - "değişince mesaj."
+  "discord-webhook":
+    name: "Webhook"
+    info:
+    - "Discord webhook linki."
+    - "Asla gösterilmez."
+  "discord-name":
+    name: "Gönderen adı"
+    info:
+    - "Discord'daki gönderenin adı."
+  "discord-color":
+    name: "Renk"
+    info:
+    - "Mesajın yanındaki"
+    - "çizginin rengi."
+  "discord-sale":
+    name: "İndirimler"
+    info:
+    - "Bir indirim başlayınca mesaj."
+  "discord-booster":
+    name: "Boosterlar"
+    info:
+    - "Bir booster başlayınca mesaj."
+  "discord-min":
+    name: "Şundan itibaren satın almalar"
+    info:
+    - "Bu fiyattan itibaren satın almalar gönderilir."
+    - "0 = yok."
+  "stats":
+    name: "Anonim istatistikler"
+    info:
+    - "Eklentiyi geliştirmek için anonim sayılar"
+    - "(sürüm, oyuncu) gönderir."
+  "daily-milestones":
+    name: "Kilometre taşları"
+    info:
+    - "Serinin bazı günlerinde ekstra ödüller"
+    - "(7. gün, 30. gün...)."
+  "toast-daily":
+    name: "Günlük kilometre taşları"
+    info:
+    - "Günlük ödülün hangi kilometre taşı"
+    - "günlerinde toast çıkar."
+  "dm-day":
+    name: "Kilometre taşı"
+    info:
+    - "Serinin bu gününün"
+    - "ödülleri."
+  "dm-actions":
+    name: "Ödüller"
+    info:
+    - "Günün eylemleri ([tokens_give] 500,"
+    - "[booster] 2 1h, [message] ...)."
+  "dm-broadcast":
+    name: "Herkese duyur"
+    info:
+    - "Biri bu güne ulaşınca"
+    - "herkese mesaj."
+  "dm-toast":
+    name: "Toast"
+    info:
+    - "Bu günde köşedeki küçük pencere."
+    - "Aynı anahtar Toastlar'da."
+  "dm-toast-text":
+    name: "Toast yazısı"
+    info:
+    - "Bu günün toastının kendi yazısı."
+    - "Boş: ortak yazı."
+  "dm-delete":
+    name: "Kilometre taşını sil"
+    info:
+    - "Bu gün artık ekstra"
+    - "ödül vermez."
+  "dm-new":
+    name: "Yeni kilometre taşı"
+    info:
+    - "Serinin gününü sorar ve"
+    - "oluşturur."
+  "toast-daily-icon":
+    name: "Simge"
+    info:
+    - "Günlük kilometre taşlarının"
+    - "toastındaki eşya."
+  "toast-daily-frame":
+    name: "Çerçeve"
+    info:
+    - "task ve goal: sarı çizgi ·"
+    - "challenge: mor çizgi."
+  "toast-daily-text":
+    name: "Ortak yazı"
+    info:
+    - "Toastın yazısı ({day})."
+    - "Bir günün kendi yazısı olabilir."
+  "board-columns":
+    name: "Sıra grupları"
+    info:
+    - "Uzun panolar yan yana gruplar halinde."
+    - "auto: 15'e kadar 1, 40'a kadar 2, sonra 3."
+  "lb-gap-groups":
+    name: "Gruplar arası boşluk"
+    info:
+    - "İki sıra grubu arası piksel."
+  "lbs-new":
+    name: "Yeni stil"
+    info:
+    - "Yeni adla default kopyası."
+  "pds-new":
+    name: "Yeni stil"
+    info:
+    - "Yeni adla default kopyası."
+  "lb-style":
+    name: "Stil"
+    info:
+    - "Onu kullanan panoların görünümü,"
+    - "yazıları ve renkleri."
+  "pd-style":
+    name: "Stil"
+    info:
+    - "Onu kullanan podyumların görünümü"
+    - "ve yazıları."
+  "style-copy":
+    name: "Kopyala"
+    info:
+    - "Bununla başlayan yeni bir stil."
+  "style-delete":
+    name: "Stili sil"
+    info:
+    - "Onu kullanan panolar default'a döner."
+  "tip-players":
+    name: "Kimler görür"
+    info:
+    - "auto: sunucunun paketini yükleyen"
+    - "oyuncular · always: herkes (proxy)."
+  "pd-tool":
+    name: "Podyum aracı"
+    info:
+    - "Bir bloğa sağ tık: sıradaki yer"
+    - "oraya gelir, sana bakar."
+  "pd-unplace":
+    name: "Bir sırayı kaldır"
+    info:
+    - "Numarayı sorar ve kaldırır."
+  "top-hide-zero":
+    name: "0 tokenleri gizle"
+    info:
+    - "0 tokeni olan oyuncular her"
+    - "sıralamadan çıkarılır."
+  "top-count-commands":
+    name: "/tokens give sayılsın"
+    info:
+    - "/tokens give ile verilen tokenler (yetkili,"
+    - "kasalar, oylar...) kazanılmış sayılır."
+  tip-try:
+    name: "Dene"
+    info:
+    - "Sana bu stilde bir kağıt verir."
+    sample: "&#FFC83Dİpucu stili: {style}"
+    sample-lore:
+    - "&7Stilin bir örneği."
+    - "&7Kaynak paketi dosyaları gerekli."
+codes:
+  code:
+    name: "{color}{code}"
+    lore:
+    - "&#9A95B0<sc>token</sc> &#F4F1FF{amount}"
+    - "&#9A95B0<sc>kullanim</sc> &#F4F1FF{uses}"
+    - "&#9A95B0<sc>kalan gun</sc> &#F4F1FF{days}"
+    - "&#9A95B0<sc>olusturan</sc> &#F4F1FF{by}"
+    - "&#7D7893[<sc>tikla – sil</sc>]"
+  new:
+    name: "{color}Yeni kod"
+    lore:
+    - "&#CFCADFSohbete yaz: CODE amount [uses] [days]"
+    - "&#7D7893[<sc>tikla – olustur</sc>]"
+delete-confirm:
+  title: "<sc>{name} silinsin mi?</sc>"
+  confirm:
+    name: "<gradient:#FF6B6B:#FF8A65><bold>SİL</bold></gradient>"
+    lore:
+    - "&#CFCADF{name} sonsuza dek gider."
+    - ""
+    - "&#7D7893[<sc>tikla – sil</sc>]"
+  cancel:
+    name: "<gradient:#3DDC97:#7EE787><bold>KALSIN</bold></gradient>"
+    lore:
+    - "&#CFCADFHiçbir şey değişmez."
+    - ""
+    - "&#7D7893[<sc>tikla – geri</sc>]"
+# ---- end of settings options
+
+# Settings → Resource pack → Drawn menus
+drawn:
+  title: "<sc>çizilmiş menüler</sc>"
+  versions-title: "<sc>sürümler</sc> &8({menu})"
+  copy-title: "<sc>çizim için</sc> &8{menu}"
+  help:
+    name: "{color}Çizilmiş menüler"
+    lore:
+      - "&#CFCADFHer menü, çizimiyle ya da çizimsiz."
+      - ""
+      - "&#CFCADFTıkla: editör o menüde açılır,"
+      - "&#CFCADFçiz ya da birini seç, Save to server,"
+      - "&#CFCADFsonra sohbette [Apply]."
+      - "&#CFCADFSağ tık: eski sürümler."
+      - "&#CFCADFShift + tık: başka menünün çizimi."
+  menu:
+    name: "{color}{menu}"
+    lore:
+      - "&#9A95B0<sc>çizim</sc> {state}"
+      - "&#9A95B0<sc>satır</sc> &#F4F1FF{rows}"
+      - ""
+      - "&#7D7893[<sc>tıkla – çevrimiçi düzenle</sc>]"
+      - "&#7D7893[<sc>sağ tık – sürümler</sc>]"
+      - "&#7D7893[<sc>shift + tık – başka menünün çizimi</sc>]"
+  source:
+    name: "{color}{menu}"
+    lore:
+      - "&#9A95B0<sc>satır</sc> &#F4F1FF{rows}"
+      - ""
+      - "&#7D7893[<sc>tıkla – bu çizimi kullan</sc>]"
+  version:
+    name: "{color}{when}"
+    lore:
+      - "&#9A95B0<sc>çizim</sc> {state}"
+      - "&#7D7893{name}"
+      - ""
+      - "&#7D7893[<sc>tıkla – geri koy</sc>]"
+  state-drawn: "&#5EE08Eçizimi var"
+  state-plain: "&#9A95B0yok"
+  state-newer: "&#FFB86Bdaha yeni FlareCore gerekiyor"
+  copy-none:
+    name: "{color}Kopyalanacak çizim yok"
+    lore:
+      - "&#CFCADFBaşka hiçbir menünün çizimi yok."
+  versions-none:
+    name: "{color}Eski sürüm yok"
+    lore:
+      - "&#CFCADFMenü editörden her değiştiğinde"
+      - "&#CFCADFbir kopya saklanır."
+
+adminlog:
+  title: "<sc>admin kaydi</sc>"
+  entry:
+    name: "{color}{admin} &#7D7893· &#F4F1FF{action}"
+    lore:
+      - "&#9A95B0<sc>oyuncu</sc> &#F4F1FF{target}"
+      - "&#9A95B0<sc>miktar</sc> &#F4F1FF{amount}"
+      - "&#9A95B0<sc>ayrinti</sc> &#CFCADF{detail}"
+      - "&#9A95B0<sc>ne zaman</sc> &#F4F1FF{time}"
+      - "&#9A95B0<sc>sunucu</sc> &#F4F1FF{server}"
+      - ""
+      - "&#7D7893[<sc>tikla – sadece bu admin</sc>]"
+  empty:
+    name: "{color}Henüz bir şey yok"
+    lore:
+      - "&#CFCADFAdminlerin işlemleri burada görünür:"
+      - "&#CFCADFverilen ve alınan tokenler, kodlar, ayarlar."
+  filter:
+    name: "{color}Filtre"
+    lore:
+      - "&#9A95B0<sc>goster</sc> &#F4F1FF{filter}"
+      - "&#9A95B0<sc>admin</sc> &#F4F1FF{admin}"
+      - "&#9A95B0<sc>kayit</sc> &#F4F1FF{count}"
+      - ""
+      - "&#7D7893[<sc>tikla – sonraki filtre</sc>]"
+      - "&#7D7893[<sc>sag tik – tum adminler</sc>]"
+  filters:
+    all: "hepsi"
+    tokens: "tokenler"
+    settings: "ayarlar ve editör"
+    codes: "kodlar"
+  everyone: "herkes"
+  act:
+    give: "token verdi"
+    remove: "token aldı"
+    set: "bakiye ayarladı"
+    give-all: "herkese token verdi"
+    remove-all: "herkesten token aldı"
+    undo: "bir satırı geri aldı"
+    code-create: "kod oluşturdu"
+    code-delete: "kod sildi"
+    import: "bakiyeleri içe aktardı"
+    migrate: "depolamayı taşıdı"
+    web-apply: "editör değişikliklerini uyguladı"
+    web-undo: "editör değişikliklerini geri aldı"
+    setting: "bir ayarı değiştirdi"
+
+help:
+  players: "oyuncular için"
+  admins: "yetkililer için"
+  placeholders: "placeholder'lar"
+  click: "tıkla – sohbette, kopyalamaya hazır"
+  chat-title: "komutlar ve placeholder'lar"
+  hover-write: "Yazmak için tıkla"
+  hover-copy: "Kopyalamak için tıkla"
+  args:
+    player: "oyuncu"
+    amount: "miktar"
+    tickets: "bilet"
+    levels: "seviye"
+    shop: "mağaza"
+    multiplier: "çarpan"
+    time: "süre"
+    name: "isim"
+  d:
+    pay: "bir oyuncuya token gönder"
+    paytoggle: "ödemeleri kabul et veya reddet"
+    withdraw:
+    - "tokenleri çeke çevir; bozdurmak"
+    - "için sağ tıkla"
+    request:
+    - "bir oyuncudan token iste,"
+    - "o tek tıkla öder"
+    exchange-buy: "parayı tokene"
+    exchange-sell: "tokeni paraya"
+    exchange-levels: "tokeni seviyeye"
+    sign:
+    - "tabelanın 1. satırına başlık, 2. satırına"
+    - "mağaza: sağ tık açar"
+    shop: "mağazayı aç"
+    daily: "günlük ödülü al"
+    playtime:
+    - "oynanan her birkaç dakikada token,"
+    - "AFK iken hiçbir şey"
+    vote: "oy linkleri, her oy için token"
+    booster-see: "aktif boosterları gör"
+    booster-give:
+    - "bir oyuncu ya da herkes (*) için"
+    - "booster başlat"
+    season: "şimdiki sezon ve kazananlar"
+    bounty-place:
+    - "bir oyuncunun başına token:"
+    - "onu öldüren alır"
+    bounty-list: "en yüksek ödüller"
+    bounty-show: "bir oyuncunun ödülü"
+    lottery-open: "ikramiye ve biletlerin"
+    lottery-buy: "bilet al"
+    top: "en zengin oyuncular"
+    history: "alınan ve harcanan tokenler"
+    lb-create: "burada havada bir sıralama"
+  p:
+    daily_streak: "üst üste gün"
+    daily_ready: "hazır ya da alındı"
+    daily_time: "sonrakine kalan süre"
+    playtime_next: "sonraki tokenlere dakika"
+    booster: "oyuncunun çarpanı"
+    booster_time: "boosterının kalan süresi"
+    booster_global: "herkesin çarpanı"
+    booster_global_time: "herkes için kalan süre"
+    bounty_tag:
+    - "TAB ya da isim için: ☠ 1,2k,"
+    - "ödül yoksa boş"
+    bounty: "oyuncudaki ödül"
+    bounty_formatted: "aynısı, kısa (1,2k)"
+    bounties: "ödülü olan oyuncular"
+    bounty_top_1_name: "en yüksek ödül: isim (1, 2, 3...)"
+    bounty_top_1_amount: "en yüksek ödül: token"
+    position: "sıralamadaki yeri"
+    top_1_name: "en zengin oyuncu (1, 2, 3...)"
+    top_1_tokens: "onun tokenleri"
+    top_weekly_1_name:
+    - "haftanın birincisi (ayrıca"
+    - "daily, monthly)"
+    tokens: "bakiye"
+    tokens_formatted: "kısa bakiye (1,2k)"
+    tokens_commas: "ayraçlı bakiye"
+
+# Settings > Players > Manage a player
+players:
+  title: "<sc>oyuncu</sc> &#8C8C8C{player}"
+  online: "&#5EE08Eçevrimiçi &#7D7893· {server}"
+  offline: "&#9A95B0çevrimdışı"
+  booster-hint: "çarpan ve süre, örn. 2 1h"
+  head:
+    name: "{color}{player}"
+    lore:
+    - "&#9A95B0<sc>token</sc> &#F4F1FF{tokens}"
+    - "&#9A95B0<sc>şimdi</sc> {state}"
+    - "&#9A95B0<sc>geçmiş</sc> &#F4F1FF{history}"
+    - "&#9A95B0<sc>günlük seri</sc> &#F4F1FF{streak}"
+    - "&#9A95B0<sc>ödül</sc> &#F4F1FF{bounty}"
+    - "&#9A95B0<sc>booster</sc> &#F4F1FF{booster}"
+  give:
+    name: "{color}Token ver"
+    lore:
+    - "&#CFCADF{player} oyuncusuna token ekler."
+    - ""
+    - "&#7D7893[<sc>tikla – miktarı yaz</sc>]"
+  take:
+    name: "{color}Token al"
+    lore:
+    - "&#CFCADF{player} oyuncusundan token alır."
+    - ""
+    - "&#7D7893[<sc>tikla – miktarı yaz</sc>]"
+  set:
+    name: "{color}Bakiyeyi ayarla"
+    lore:
+    - "&#CFCADFBakiye tam olarak yazdığın"
+    - "&#CFCADFmiktar olur."
+    - ""
+    - "&#9A95B0<sc>şimdi</sc> &#F4F1FF{tokens}"
+    - "&#7D7893[<sc>tikla – miktarı yaz</sc>]"
+  history:
+    name: "{color}Geçmiş"
+    lore:
+    - "&#CFCADFAlınan ve harcanan her token."
+    - ""
+    - "&#9A95B0<sc>kayıtlar</sc> &#F4F1FF{history}"
+    - "&#7D7893[<sc>tikla – ac</sc>]"
+  booster:
+    name: "{color}Kişisel booster"
+    lore:
+    - "&#CFCADFSadece {player} için daha fazla token."
+    - ""
+    - "&#9A95B0<sc>şimdi</sc> &#F4F1FF{booster}"
+    - "&#7D7893[<sc>tikla – ver</sc>] [<sc>sağ tık – durdur</sc>]"
+  bounty:
+    name: "{color}Ödül"
+    lore:
+    - "&#CFCADF{player} üzerindeki ödülü kaldırır:"
+    - "&#CFCADFtokenler koyan kişiye geri döner."
+    - ""
+    - "&#9A95B0<sc>üzerinde</sc> &#F4F1FF{bounty}"
+    - "&#7D7893[<sc>tikla – kaldır</sc>]"
+  daily:
+    name: "{color}Günlük seri"
+    lore:
+    - "&#CFCADFSeri 1. günden başlar ve bugünkü"
+    - "&#CFCADFödül yeniden alınabilir."
+    - ""
+    - "&#9A95B0<sc>şimdi</sc> &#F4F1FF{streak}"
+    - "&#7D7893[<sc>tikla – sıfırla</sc>]"
+  limits:
+    name: "{color}Satın alma limitleri"
+    lore:
+    - "&#CFCADF{player} oyuncu başı limitli"
+    - "&#CFCADFürünleri yeniden alabilir."
+    - ""
+    - "&#7D7893[<sc>tikla – sıfırla</sc>]"
+  quests:
+    name: "{color}Görevler"
+    lore:
+    - "&#CFCADF{player} oyuncusunun her görevi"
+    - "&#CFCADFsıfırdan başlar."
+    - ""
+    - "&#7D7893[<sc>tikla – sıfırla</sc>]"
+  refresh:
+    name: "{color}Yenile"
+    lore:
+    - "&#CFCADFVerileri yeniden okur."
+    - ""
+    - "&#7D7893[<sc>tikla – yenile</sc>]"
+  bounty-confirm:
+    title: "<sc>emin misin?</sc>"
+    confirm:
+      name: "<gradient:#FF6B6B:#FF8A65><bold>ONAYLA</bold></gradient>"
+      lore:
+      - "&#CFCADF{player} üzerindeki ödül kalkar"
+      - "&#CFCADFve tokenler geri döner."
+      - ""
+      - "&#7D7893[<sc>tikla – onayla</sc>]"
+    cancel:
+      name: "<gradient:#3DDC97:#7EE787><bold>İPTAL</bold></gradient>"
+      lore:
+      - "&#CFCADFHiçbir şey değişmez."
+      - ""
+      - "&#7D7893[<sc>tikla – geri</sc>]"
+  daily-confirm:
+    title: "<sc>emin misin?</sc>"
+    confirm:
+      name: "<gradient:#FF6B6B:#FF8A65><bold>ONAYLA</bold></gradient>"
+      lore:
+      - "&#CFCADF{player} oyuncusunun günlük serisi"
+      - "&#CFCADF1. günden başlar."
+      - ""
+      - "&#7D7893[<sc>tikla – onayla</sc>]"
+    cancel:
+      name: "<gradient:#3DDC97:#7EE787><bold>İPTAL</bold></gradient>"
+      lore:
+      - "&#CFCADFHiçbir şey değişmez."
+      - ""
+      - "&#7D7893[<sc>tikla – geri</sc>]"
+  limits-confirm:
+    title: "<sc>emin misin?</sc>"
+    confirm:
+      name: "<gradient:#FF6B6B:#FF8A65><bold>ONAYLA</bold></gradient>"
+      lore:
+      - "&#CFCADF{player} oyuncusunun satın alma"
+      - "&#CFCADFlimitleri yeniden başlar."
+      - ""
+      - "&#7D7893[<sc>tikla – onayla</sc>]"
+    cancel:
+      name: "<gradient:#3DDC97:#7EE787><bold>İPTAL</bold></gradient>"
+      lore:
+      - "&#CFCADFHiçbir şey değişmez."
+      - ""
+      - "&#7D7893[<sc>tikla – geri</sc>]"
+  quests-confirm:
+    title: "<sc>emin misin?</sc>"
+    confirm:
+      name: "<gradient:#FF6B6B:#FF8A65><bold>ONAYLA</bold></gradient>"
+      lore:
+      - "&#CFCADF{player} oyuncusunun görevleri"
+      - "&#CFCADFsıfırdan başlar."
+      - ""
+      - "&#7D7893[<sc>tikla – onayla</sc>]"
+    cancel:
+      name: "<gradient:#3DDC97:#7EE787><bold>İPTAL</bold></gradient>"
+      lore:
+      - "&#CFCADFHiçbir şey değişmez."
+      - ""
+      - "&#7D7893[<sc>tikla – geri</sc>]"
+  pick:
+    name: "Oyuncu yönet"
+    info:
+    - "Çevrimiçi bir oyuncuya tıkla ya da"
+    - "bir kez bile girmiş birini ara."
+    player:
+      name: "{color}{player}"
+      lore:
+      - "&#9A95B0<sc>token</sc> &#F4F1FF{tokens}"
+      - ""
+      - "&#7D7893[<sc>tikla – ac</sc>]"
+    nobody:
+      name: "{color}Kimse çevrimiçi değil"
+      lore:
+      - "&#CFCADFAdıyla bir oyuncu ara."
+    search:
+      name: "{color}Oyuncu ara"
+      lore:
+      - "&#CFCADFBir kez bile girmiş her oyuncu."
+      - ""
+      - "&#7D7893[<sc>tikla – adı yaz</sc>]"

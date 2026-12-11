@@ -1,0 +1,3571 @@
+#  Flare Tokens · lang/gui/id.yml · texts of the admin menus (/tokens settings, language, editor)
+#  They are bundled per language (lang/gui/<code>.yml) and follow "language" in config.yml.
+#  Placeholders {value} {menu} ... are filled by the plugin, keep them.
+#  <sc>text</sc> = small capitals (only a-z), &#rrggbb = colour, &l = bold.
+
+common:
+  "on": "&#3DDC97Aktif"
+  "off": "&#FF6B8BNonaktif"
+  back:
+    name: "&#FF6B8B&l← Kembali"
+    lore: []
+  close:
+    name: "&#FF6B8B&lTutup"
+    lore: []
+  previous:
+    name: "{color}← Halaman sebelumnya"
+    lore: []
+  next:
+    name: "{color}Halaman berikutnya →"
+    lore: []
+settings:
+  players-manage:
+    name: "{color}Kelola pemain"
+    lore:
+    - "&#CFCADFSaldo, riwayat, booster, hadiah buruan,"
+    - "&#CFCADFrentetan harian, batas, dan misi"
+    - "&#CFCADFsatu pemain."
+    - ""
+    - "&#9A95B0<sc>online</sc> &#F4F1FF{online}"
+    - "&#7D7893[<sc>klik – buka</sc>]"
+  title: "<sc>Pengaturan</sc> &#8C8C8C({page}/{pages})"
+  titles:
+    name: "{color}Judul"
+    lore:
+    - "&#CFCADFJudul di tengah layar"
+    - "&#CFCADFsaat pemain mendapat token (misi,"
+    - "&#CFCADFhadiah harian, vote, hadiah musim)."
+    - "&#CFCADFYang mana: titles.show di config.yml."
+    - ""
+    - "&#9A95B0<sc>status</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik – ganti</sc>]"
+  seasons:
+    name: "{color}Musim"
+    lore:
+    - "&#CFCADFPeringkat diulang setiap musim;"
+    - "&#CFCADFpemain terbaik mendapat hadiah."
+    - "&#CFCADFDurasi dan hadiah: seasons di config.yml."
+    - ""
+    - "&#9A95B0<sc>status</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik – ganti</sc>]"
+  quests:
+    name: "{color}Misi"
+    lore:
+    - "&#CFCADFMisi harian, mingguan dan musiman"
+    - "&#CFCADFyang memberi token (/tokens quests)."
+    - "&#CFCADFUbah di quests.yml."
+    - ""
+    - "&#9A95B0<sc>misi</sc> &#F4F1FF{count}"
+    - "&#9A95B0<sc>status</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik – ganti</sc>]"
+  sound:
+    name: "{color}{sound}"
+    lore:
+    - "&#CFCADF{info}"
+    - ""
+    - "&#9A95B0<sc>suara</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik – ubah</sc>]"
+    - "&#7D7893[<sc>klik kanan – dengarkan</sc>]"
+  sound-names:
+    receive: "Token diterima"
+    pay: "Pembayaran terkirim"
+    redeem: "Cek ditukar"
+    open-shop: "Toko dibuka"
+    buy: "Pembelian"
+    click: "Klik menu"
+    error: "Kesalahan"
+  sound-info:
+    receive: "Didengar pemain yang menerima token."
+    pay: "Didengar pemain yang mengirim pembayaran."
+    redeem: "Diputar saat cek ditukar."
+    open-shop: "Diputar saat menu toko dibuka."
+    buy: "Diputar setelah pembelian di toko."
+    click: "Diputar setiap klik di menu."
+    error: "Diputar saat sesuatu gagal, mis. token tidak cukup."
+  language:
+    name: "{color}Bahasa"
+    lore:
+    - "&#CFCADFBahasa pesan chat."
+    - "&#CFCADFTeks menu diedit di menus/."
+    - ""
+    - "&#9A95B0<sc>saat ini</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik – pilih</sc>]"
+  info-hook-on: "&#5EE08E✔ &#F4F1FF{hook}"
+  info-hook-off: "&#5F5A70✘ {hook}"
+  info-network: "&#7D7893(jaringan)"
+  info-update-latest: "&#5EE08Eversi terbaru"
+  info-update-new: "&#FFC83D{latest} tersedia"
+  info-update-off: "&#7D7893cek dimatikan"
+  info-update-unknown: "&#7D7893belum dicek"
+  info:
+    name: "<gradient:#B388FF:#E07BFF><bold>FlareTokens</bold></gradient> &#9A95B0v{version}"
+    lore:
+    - "&#9A95B0<sc>minecraft</sc> &#F4F1FF{minecraft} &#7D7893({software})"
+    - "&#9A95B0<sc>java</sc> &#F4F1FF{java}"
+    - ""
+    - "&#9A95B0<sc>penyimpanan</sc> &#F4F1FF{storage}"
+    - "&#9A95B0<sc>akun</sc> &#F4F1FF{accounts}"
+    - "&#9A95B0<sc>toko</sc> &#F4F1FF{shops}"
+    - "&#9A95B0<sc>bahasa</sc> &#F4F1FF{language}"
+    - "&#9A95B0<sc>server ini</sc> &#F4F1FF{server}"
+    - ""
+    - "&#9A95B0<sc>plugin</sc> {hooks}"
+    - "&#9A95B0<sc>pembaruan</sc> {update}"
+    - ""
+    - "&#7D7893[<sc>klik – buka wiki</sc>]"
+  pay:
+    name: "{color}Pembayaran"
+    lore:
+    - "&#CFCADFPemain bisa saling mengirim token"
+    - "&#CFCADFdengan /tokens pay."
+    - "&#CFCADFNonaktif: perintah diblokir."
+    - ""
+    - "&#9A95B0<sc>status</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik – ubah</sc>]"
+  pay-offline:
+    name: "{color}Bayar pemain offline"
+    lore:
+    - "&#CFCADF/tokens pay juga berlaku untuk"
+    - "&#CFCADFpemain yang sedang offline."
+    - "&#CFCADFNonaktif: keduanya harus online."
+    - ""
+    - "&#9A95B0<sc>status</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik – ubah</sc>]"
+  cheques:
+    name: "{color}Cek"
+    lore:
+    - "&#CFCADFPemain mengubah token menjadi item cek"
+    - "&#CFCADFdengan /tokens withdraw dan bisa"
+    - "&#CFCADFmemberikannya: yang menguangkan dapat tokennya."
+    - ""
+    - "&#9A95B0<sc>status</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik – ubah</sc>]"
+  shop:
+    name: "{color}Toko"
+    lore:
+    - "&#CFCADFPemain bisa membuka toko di"
+    - "&#CFCADFfolder shops/. Admin selalu bisa membukanya."
+    - "&#CFCADFNonaktif: toko ditutup untuk pemain."
+    - ""
+    - "&#9A95B0<sc>status</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik – ubah</sc>]"
+  drops:
+    name: "{color}Drop mob"
+    lore:
+    - "&#CFCADFPemain dapat token dari membunuh mob."
+    - "&#CFCADFMob apa dan berapa banyak: drops.yml."
+    - ""
+    - "&#9A95B0<sc>status</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik – ubah</sc>]"
+  sounds:
+    name: "{color}Suara"
+    lore:
+    - "&#CFCADFMemutar suara saat klik menu,"
+    - "&#CFCADFpembayaran dan pembelian."
+    - ""
+    - "&#9A95B0<sc>status</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik – ubah</sc>]"
+  update-check:
+    name: "{color}Periksa pembaruan"
+    lore:
+    - "&#CFCADFMemberi tahu admin saat masuk"
+    - "&#CFCADFbahwa versi baru sudah rilis."
+    - ""
+    - "&#9A95B0<sc>status</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik – ubah</sc>]"
+  first-join:
+    name: "{color}Token masuk pertama"
+    lore:
+    - "&#CFCADFToken yang didapat pemain baru"
+    - "&#CFCADFsaat pertama kali masuk. 0 = tidak ada."
+    - ""
+    - "&#9A95B0<sc>saat ini</sc> &#F4F1FF{value} token"
+    - "&#7D7893[<sc>klik – ganti</sc>]"
+  look-aliases:
+    name: "{color}Nama perintah"
+    lore:
+    - "&#CFCADFNama tambahan untuk perintah,"
+    - "&#CFCADFmisalnya coins atau gems."
+    - "&#CFCADF/tokens yang biasa tetap berfungsi."
+    - ""
+    - "&#9A95B0<sc>saat ini</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik – ubah</sc>]"
+    - "&#7D7893[<sc>klik kanan – hapus semua</sc>]"
+  look-currency:
+    name: "{color}Nama mata uang"
+    lore:
+    - "&#CFCADFKata yang ditampilkan untuk mata uang di"
+    - "&#CFCADFsemua pesan dan menu, misalnya"
+    - "&#CFCADFCoins. Kosong = kata bawaan."
+    - ""
+    - "&#9A95B0<sc>saat ini</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik – ubah</sc>]"
+    - "&#7D7893[<sc>klik kanan – bawaan</sc>]"
+  look-currency-one:
+    name: "{color}Nama untuk satu"
+    lore:
+    - "&#CFCADFKata untuk satu unit, misalnya"
+    - "&#CFCADFCoin. Kosong = nama tanpa"
+    - "&#CFCADFhuruf s di akhir."
+    - ""
+    - "&#9A95B0<sc>saat ini</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik – ubah</sc>]"
+    - "&#7D7893[<sc>klik kanan – otomatis</sc>]"
+  look-prefix:
+    name: "{color}Prefix chat"
+    lore:
+    - "&#CFCADFAwal dari setiap pesan chat."
+    - "&#CFCADFKode warna dengan & dan &#hex bisa dipakai."
+    - ""
+    - "&#9A95B0<sc>saat ini</sc> {value}"
+    - "&#7D7893[<sc>klik – ubah</sc>]"
+  look-title:
+    name: "{color}Judul plugin"
+    lore:
+    - "&#CFCADFMenggantikan nama plugin di"
+    - "&#CFCADFbantuan dan halaman tentang."
+    - "&#CFCADFKosong = biarkan."
+    - ""
+    - "&#9A95B0<sc>saat ini</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik – ubah</sc>]"
+    - "&#7D7893[<sc>klik kanan – bawaan</sc>]"
+  look-import:
+    name: "&#5BC8FFImpor saldo"
+    lore:
+    - "&#CFCADFSalin saldo dari plugin lain"
+    - "&#CFCADFatau dari file ke plugin ini."
+    - "&#CFCADFTokenManager, PlayerPoints, CoinsEngine,"
+    - "&#CFCADFBeastTokens, TokenEnchant, Vault..."
+    - ""
+    - "&#7D7893[<sc>klik – mulai</sc>]"
+  look-migrate:
+    name: "&#5BC8FFPindahkan penyimpanan"
+    lore:
+    - "&#CFCADFSalin semua saldo ke jenis"
+    - "&#CFCADFpenyimpanan lain: yaml, sqlite atau mysql."
+    - "&#CFCADFSetelah itu atur tipe baru di config.yml."
+    - ""
+    - "&#9A95B0<sc>sekarang</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik – mulai</sc>]"
+  look-reset:
+    name: "&#FF6B8BReset menu"
+    lore:
+    - "&#CFCADFMengganti menu dan toko bawaan"
+    - "&#CFCADFdengan versi plugin ini."
+    - "&#CFCADFFilemu disimpan dulu di folder"
+    - "&#CFCADFcadangan."
+    - ""
+    - "&#7D7893[<sc>klik – minta konfirmasi</sc>]"
+  look-info:
+    name: "{color}Tampilan dan alat"
+    lore:
+    - "&#CFCADFNama, prefix dan judul"
+    - "&#CFCADFplugin, serta alat yang hanya"
+    - "&#CFCADFsesekali dipakai."
+  requests:
+    name: "{color}Permintaan pembayaran"
+    lore:
+    - "&#CFCADFPemain saling meminta token"
+    - "&#CFCADFdengan /tokens request; yang diminta"
+    - "&#CFCADFbayar dengan satu klik."
+    - ""
+    - "&#9A95B0<sc>status</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik – ganti</sc>]"
+  max-balance:
+    name: "{color}Saldo maksimum"
+    lore:
+    - "&#CFCADFJumlah token terbanyak yang bisa dimiliki pemain."
+    - "&#CFCADFPembayaran dan cek yang tidak"
+    - "&#CFCADFmuat akan ditolak."
+    - ""
+    - "&#9A95B0<sc>saat ini</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik – ubah, 0 = mati</sc>]"
+  earn-limit:
+    name: "{color}Batas pendapatan harian"
+    lore:
+    - "&#CFCADFToken yang bisa didapat pemain per hari"
+    - "&#CFCADFdari drop, waktu bermain, misi, vote."
+    - "&#CFCADFPembelian dan pembayaran tidak dihitung."
+    - ""
+    - "&#9A95B0<sc>saat ini</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik – ubah, 0 = mati</sc>]"
+  pay-limit:
+    name: "{color}Batas kirim harian"
+    lore:
+    - "&#CFCADFToken yang bisa dikirim pemain per hari"
+    - "&#CFCADFdengan /tokens pay."
+    - ""
+    - "&#9A95B0<sc>saat ini</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik – ubah, 0 = mati</sc>]"
+  bounty:
+    name: "{color}Hadiah buruan"
+    lore:
+    - "&#CFCADFToken di kepala pemain dengan"
+    - "&#CFCADF/tokens bounty: yang membunuhnya"
+    - "&#CFCADFmengambil token itu."
+    - ""
+    - "&#9A95B0<sc>status</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik – ganti</sc>]"
+  economy-today:
+    name: "{color}Ekonomi hari ini"
+    lore:
+    - "&#CFCADFSiapa yang paling banyak dapat token hari ini"
+    - "&#CFCADFdan apa yang tampak aneh."
+    - ""
+    - "&#7D7893[<sc>klik – buka</sc>]"
+  interest:
+    name: "{color}Bunga"
+    lore:
+    - "&#CFCADFSekali sehari hadiah {percent} dari"
+    - "&#CFCADFsaldo, paling banyak {max} token."
+    - ""
+    - "&#9A95B0<sc>status</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik kiri – ganti</sc>]"
+    - "&#7D7893[<sc>klik kanan – persen</sc>]"
+  wealth-tax:
+    name: "{color}Pajak kekayaan"
+    lore:
+    - "&#CFCADFSekali sehari {percent} dari bagian saldo"
+    - "&#CFCADFdi atas {above} diambil."
+    - ""
+    - "&#9A95B0<sc>status</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik kiri – ganti</sc>]"
+    - "&#7D7893[<sc>klik kanan – persen</sc>]"
+    - "&#7D7893[<sc>shift + klik kanan – batasnya</sc>]"
+  lottery:
+    name: "{color}Lotre"
+    lore:
+    - "&#CFCADFPemain membeli tiket seharga {price} token;"
+    - "&#CFCADFsetiap undian satu tiket memenangkan hadiah."
+    - ""
+    - "&#9A95B0<sc>status</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik kiri – ganti</sc>]"
+    - "&#7D7893[<sc>klik kanan – harga tiket</sc>]"
+  pay-min:
+    name: "{color}Pembayaran minimum"
+    lore:
+    - "&#CFCADFJumlah terkecil yang bisa"
+    - "&#CFCADFdikirim dengan /tokens pay."
+    - ""
+    - "&#9A95B0<sc>saat ini</sc> &#F4F1FF{value} token"
+    - "&#7D7893[<sc>klik – ganti</sc>]"
+  pay-cooldown:
+    name: "{color}Jeda pembayaran"
+    lore:
+    - "&#CFCADFDetik yang harus ditunggu pemain"
+    - "&#CFCADFantara dua pembayaran. 0 = tanpa jeda."
+    - ""
+    - "&#9A95B0<sc>saat ini</sc> &#F4F1FF{value} detik"
+    - "&#7D7893[<sc>klik – ganti</sc>]"
+  confirm-above:
+    name: "{color}Minta konfirmasi mulai"
+    lore:
+    - "&#CFCADFPembelian dengan harga sebesar ini"
+    - "&#CFCADFatau lebih membuka menu konfirmasi dulu."
+    - "&#CFCADF0 = hanya produk yang ditandai konfirmasi."
+    - ""
+    - "&#9A95B0<sc>saat ini</sc> &#F4F1FF{value} token"
+    - "&#7D7893[<sc>klik – ganti</sc>]"
+  history:
+    name: "{color}Riwayat"
+    lore:
+    - "&#CFCADFMenyimpan setiap perubahan saldo, agar"
+    - "&#CFCADFpemain bisa melihatnya dengan /tokens history."
+    - "&#CFCADFKlik kanan untuk mengatur lama penyimpanan."
+    - ""
+    - "&#9A95B0<sc>status</sc> &#F4F1FF{value}"
+    - "&#9A95B0<sc>disimpan</sc> &#F4F1FF{days} hari"
+    - "&#7D7893[<sc>klik kiri – ubah</sc>]"
+    - "&#7D7893[<sc>klik kanan – hari</sc>]"
+  sale:
+    name: "{color}Diskon kilat"
+    lore:
+    - "&#CFCADFMenurunkan harga toko untuk waktu"
+    - "&#CFCADFterbatas, misalnya 20% selama 2 jam."
+    - "&#CFCADFSetelah klik tulis: 20 2h (persen, waktu)."
+    - ""
+    - "&#9A95B0<sc>sekarang</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik kiri – mulai</sc>]"
+    - "&#7D7893[<sc>klik kanan – akhiri sekarang</sc>]"
+  main-shop:
+    name: "{color}Toko utama"
+    lore:
+    - "&#CFCADFToko yang dibuka oleh /tokens shop."
+    - "&#CFCADFTulis nama file, tanpa .yml."
+    - ""
+    - "&#9A95B0<sc>saat ini</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik – ganti</sc>]"
+  menus:
+    name: "{color}Menu dan toko"
+    lore:
+    - "&#CFCADFEdit semua menu dengan seret dan lepas:"
+    - "&#CFCADFikon, slot, harga dan teks."
+    - "&#CFCADF{shops} toko + menu bawaan plugin."
+    - ""
+    - "&#7D7893[<sc>klik – buka</sc>]"
+  access:
+    name: "{color}Akses pemain"
+    lore:
+    - "&#CFCADFPilih perintah yang boleh dipakai"
+    - "&#CFCADFpemain biasa: menu, shop, top, history,"
+    - "&#CFCADFpay dan withdraw."
+    - ""
+    - "&#7D7893[<sc>klik – buka</sc>]"
+  top:
+    name: "{color}Pemain teratas"
+    lore:
+    - "&#CFCADFMembuka peringkat persis seperti"
+    - "&#CFCADFyang dilihat pemain."
+    - ""
+    - "&#7D7893[<sc>klik – buka</sc>]"
+  extras:
+    name: "{color}Hadiah dan ekstra"
+    lore:
+    - "&#CFCADFHadiah harian, token waktu bermain,"
+    - "&#CFCADFpenukaran, booster dan Discord."
+    - ""
+    - "&#7D7893[<sc>klik – buka</sc>]"
+  menu-skins:
+    name: "{color}Skin menu"
+    lore:
+    - "&#CFCADFMenu bergambar dari editor.tmstudio.dev:"
+    - "&#CFCADFsebuah gambar sebagai latar menu,"
+    - "&#CFCADFdibawa oleh resource pack."
+    - "&#CFCADFPemain tanpa pack melihat menu biasa."
+    - ""
+    - "&#9A95B0<sc>status</sc> &#F4F1FF{value}"
+    - "&#9A95B0<sc>flarecore</sc> {core}"
+    - "&#9A95B0<sc>pack</sc> {pack}"
+    - "&#9A95B0<sc>kamu melihat</sc> {you}"
+    - "&#9A95B0<sc>menu dengan skin</sc> &#F4F1FF{count}"
+    - ""
+    - "&#7D7893[<sc>klik – nyala/mati</sc>] [<sc>klik kanan – apa yang kurang</sc>]"
+    core-ready: "&#3DDC97terpasang &#7D7893{version}"
+    core-missing: "&#FF6B8Bbelum terpasang &#7D7893(FlareCore.jar)"
+    core-disabled: "&#FF6B8Bterpasang, tapi nonaktif"
+    core-too-old: "&#FFB86Bperbarui &#7D7893{version}"
+    core-error: "&#FF6B8Btidak berjalan &#7D7893(lihat konsol)"
+    pack-external: "&#F4F1FFdikirim oleh servermu"
+    pack-managed: "&#F4F1FFdikirim oleh FlareCore"
+    pack-problem: "&#FFB86Bperlu pengaturan &#7D7893(klik kanan)"
+    pack-none: "&#7D7893-"
+    you-drawn: "&#3DDC97menu bergambar"
+    you-plain: "&#F4F1FFmenu biasa &#7D7893(pack: {state})"
+    pack-state:
+      unknown: "belum ada jawaban dari client"
+      accepted: "diterima, sedang mengunduh"
+      downloaded: "terunduh"
+      successfully_loaded: "termuat"
+      declined: "ditolak"
+      failed_download: "unduhan gagal"
+      failed_reload: "gagal memuat"
+      invalid_url: "tautan salah"
+      discarded: "dihapus"
+    core-update: "&#FFB86Bpembaruan siap &#7D7893{version}"
+    core-restart: "&#FFB86B{version} terunduh &#7D7893(restart server)"
+    install-hint:
+    - "&#7D7893[<sc>shift + klik – pasang FlareCore</sc>]"
+    update-hint:
+    - "&#7D7893[<sc>shift + klik – perbarui FlareCore</sc>]"
+  reload:
+    name: "{color!}Muat ulang file"
+    lore:
+    - "&#CFCADFMembaca ulang semua file: config,"
+    - "&#CFCADFlang, menu dan toko."
+    - "&#CFCADFPakai setelah mengedit file manual."
+    - ""
+    - "&#7D7893[<sc>klik – muat ulang</sc>]"
+  # one word per page, shown in the title after the page number (keep it short: it must fit the menu)
+  sections:
+    visuals:
+      name: "{color!}Tampilan"
+      lore:
+      - "&#CFCADFToast, gaya tooltip, jendela dialog,"
+      - "&#CFCADFpapan peringkat dan podium."
+      - ""
+      - "&#7D7893[<sc>klik – buka</sc>]"
+    events:
+      name: "{color!}Event"
+      lore:
+      - "&#CFCADFMusim, hadiah buruan, lotre"
+      - "&#CFCADFdan kode tukar."
+      - ""
+      - "&#7D7893[<sc>klik – buka</sc>]"
+    payments:
+      name: "{color!}Pembayaran"
+      lore:
+      - "&#CFCADFPembayaran antar pemain, cek,"
+      - "&#CFCADFpermintaan, penukaran, papan toko."
+      - ""
+      - "&#7D7893[<sc>klik – buka</sc>]"
+    economy:
+      name: "{color!}Ekonomi"
+      lore:
+      - "&#CFCADFPembayaran antar pemain, cek"
+      - "&#CFCADFdan token saat pertama masuk."
+      - ""
+      - "&#7D7893[<sc>klik – buka</sc>]"
+    shops:
+      name: "{color!}Toko dan menu"
+      lore:
+      - "&#CFCADFToko, toko utama, diskon,"
+      - "&#CFCADFmenu dan editor web."
+      - ""
+      - "&#7D7893[<sc>klik – buka</sc>]"
+    pack:
+      name: "{color!}Paket sumber daya"
+      lore:
+      - "&#CFCADFMenu bergambar dari paket sumber"
+      - "&#CFCADFdaya, dan FlareCore yang mengirimnya."
+      - ""
+      - "&#7D7893[<sc>klik – buka</sc>]"
+    rewards:
+      name: "{color!}Hadiah"
+      lore:
+      - "&#CFCADFMisi, musim, gelar, drop mob,"
+      - "&#CFCADFhadiah harian, waktu main dan booster."
+      - ""
+      - "&#7D7893[<sc>klik – buka</sc>]"
+    players:
+      name: "{color!}Pemain"
+      lore:
+      - "&#CFCADFApa yang boleh dipakai pemain,"
+      - "&#CFCADFperingkat dan riwayat."
+      - ""
+      - "&#7D7893[<sc>klik – buka</sc>]"
+    look:
+      name: "{color!}Tampilan dan teks"
+      lore:
+      - "&#CFCADFNama perintah, mata uang, prefix"
+      - "&#CFCADFchat, judul plugin dan bahasa."
+      - ""
+      - "&#7D7893[<sc>klik – buka</sc>]"
+    sounds:
+      name: "{color!}Suara"
+      lore:
+      - "&#CFCADFSuara setiap kejadian:"
+      - "&#CFCADFpembayaran, pembelian, klik..."
+      - ""
+      - "&#7D7893[<sc>klik – buka</sc>]"
+    system:
+      name: "{color!}Sistem"
+      lore:
+      - "&#CFCADFCek pembaruan, impor saldo,"
+      - "&#CFCADFpindah penyimpanan, reset menu."
+      - ""
+      - "&#7D7893[<sc>klik – buka</sc>]"
+    adminlog:
+      name: "{color!}Log admin"
+      lore:
+      - "&#CFCADFSiapa yang memberi, mengambil atau mengatur token,"
+      - "&#CFCADFmembuat kode atau mengubah pengaturan."
+      - ""
+      - "&#7D7893[<sc>klik – buka</sc>]"
+  pack:
+    auto:
+      name: "{color}Atur otomatis"
+      lore:
+        - "&#CFCADFFlareCore mencari sendiri bagaimana paket"
+        - "&#CFCADFsampai ke pemain, lalu mengirimnya."
+        - ""
+        - "&#9A95B0<sc>sekarang</sc> &#F4F1FF{pack}"
+        - "&#7D7893[<sc>klik – atur</sc>]"
+        - "&#7D7893[<sc>klik kanan – bantuan</sc>]"
+    mode-itemsadder: "di dalam paket ItemsAdder"
+    mode-nexo: "di dalam paket Nexo"
+    mode-shared: "salinan siap di tmstudio.dev"
+    mode-self: "diberikan server ini"
+    mode-upload: "diunggah ke tmstudio.dev"
+    mode-none: "tidak sampai ke pemain"
+    mode-empty: "belum ada yang dikirim"
+    mode-managed: "tautanmu sendiri"
+    mode-external: "paket servermu"
+    toggle:
+      name: "{color}Skin menu"
+      lore:
+      - "&#CFCADFMenu bergambar dari editor.tmstudio.dev:"
+      - "&#CFCADFsebuah gambar sebagai latar menu,"
+      - "&#CFCADFdibawa oleh resource pack."
+      - "&#CFCADFPemain tanpa pack melihat menu biasa."
+      - ""
+      - "&#9A95B0<sc>status</sc> &#F4F1FF{value}"
+      - "&#7D7893[<sc>klik – ubah</sc>]"
+    core:
+      name: "{color}FlareCore"
+      lore:
+      - "&#CFCADFPlugin gratis yang mengirim paket"
+      - "&#CFCADFdan memasang gambar di menu."
+      - ""
+      - "&#9A95B0<sc>flarecore</sc> {core}"
+    help-hint:
+    - "&#7D7893[<sc>klik – yang kurang</sc>]"
+    state:
+      name: "{color}Paket sumber daya"
+      lore:
+      - "&#CFCADFCara paket sampai ke pemain."
+      - ""
+      - "&#9A95B0<sc>pack</sc> {pack}"
+      - "&#7D7893[<sc>klik – yang kurang</sc>]"
+    you:
+      name: "{color}Yang kamu lihat"
+      lore:
+      - "&#CFCADFMenumu sekarang: untuk membandingkan"
+      - "&#CFCADFmenu bergambar dan menu biasa."
+      - ""
+      - "&#9A95B0<sc>kamu melihat</sc> {you}"
+      - "&#7D7893[<sc>klik – bergambar / biasa</sc>]"
+    menus:
+      name: "{color}Menu dengan skin"
+      lore:
+      - "&#CFCADFMenu dengan gambar sebagai latar."
+      - "&#CFCADFBuka satu untuk mengganti skin."
+      - ""
+      - "&#9A95B0<sc>menu dengan skin</sc> &#F4F1FF{count}"
+      - "&#7D7893[<sc>klik – buka</sc>]"
+    guide:
+      name: "{color}Panduan dan editor"
+      lore:
+      - "&#CFCADFCara menggambar menu dan mengirim"
+      - "&#CFCADFpaket, langkah demi langkah."
+      - ""
+      - "&#7D7893[<sc>klik – link di chat</sc>]"
+  web:
+    name: "{color}Editor web"
+    lore:
+    - "&#CFCADFEdit menu dan toko di"
+    - "&#CFCADFbrowser, di editor.tmstudio.dev."
+    - ""
+    - "&#7D7893[<sc>klik – ambil link</sc>]"
+  page-names:
+    p1: "Fitur"
+    p2: "Nilai"
+    p3: "Tampilan"
+    p4: "Suara"
+extras:
+  title: "<sc>Hadiah dan ekstra</sc>"
+  webhook-set: "&#3DDC97sudah diatur"
+  webhook-missing: "&#FF6B8Bbelum ada (config.yml discord.webhook-url)"
+  daily:
+    name: "{color}Hadiah harian"
+    lore:
+    - "&#CFCADF/tokens daily, lebih banyak setiap"
+    - "&#CFCADFhari berturut-turut (&#F4F1FF{days} &#CFCADFhari)."
+    - ""
+    - "&#9A95B0<sc>status</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik – ubah</sc>]"
+  playtime:
+    name: "{color}Token waktu bermain"
+    lore:
+    - "&#CFCADF&#F4F1FF{amount} &#CFCADFtoken setiap &#F4F1FF{minutes} &#CFCADFmenit"
+    - "&#CFCADFonline (pemain AFK tidak dapat)."
+    - ""
+    - "&#9A95B0<sc>status</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik kiri – ubah</sc>]"
+    - "&#7D7893[<sc>klik kanan – menit</sc>]"
+  exchange:
+    name: "{color}Penukaran"
+    lore:
+    - "&#CFCADF/tokens exchange: uang <-> token."
+    - "&#9A95B0<sc>beli</sc> &#F4F1FF{buy} &#CFCADF· Jual: &#F4F1FF{sell}"
+    - ""
+    - "&#9A95B0<sc>status</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik kiri – ubah</sc>]"
+    - "&#7D7893[<sc>klik kanan – harga beli</sc>]"
+  paytoggle:
+    name: "{color}Tolak pembayaran"
+    lore:
+    - "&#CFCADFPemain bisa menolak pembayaran masuk"
+    - "&#CFCADFdengan /tokens paytoggle."
+    - ""
+    - "&#9A95B0<sc>status</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik – ubah</sc>]"
+  boosters:
+    name: "{color}Booster"
+    lore:
+    - "&#CFCADFMelipatgandakan drop, hadiah harian dan"
+    - "&#CFCADFtoken waktu bermain untuk sementara."
+    - "&#9A95B0<sc>untuk semua sekarang</sc> &#F4F1FF{active}"
+    - ""
+    - "&#9A95B0<sc>status</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik kiri – ubah</sc>]"
+    - "&#7D7893[<sc>klik kanan – mulai / hentikan</sc>]"
+  bossbar:
+    name: "{color}Boss bar booster"
+    lore:
+    - "&#CFCADFMenampilkan booster aktif dan"
+    - "&#CFCADFsisa waktunya (1.9+). Warna: &#F4F1FF{color}"
+    - ""
+    - "&#9A95B0<sc>status</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik – ubah</sc>]"
+  discord:
+    name: "{color}Pesan Discord"
+    lore:
+    - "&#CFCADFDiskon, booster dan pembelian mulai"
+    - "&#CFCADF&#F4F1FF{min} &#CFCADFtoken dikirim ke Discord."
+    - "&#9A95B0<sc>webhook</sc> &#F4F1FF{webhook}"
+    - ""
+    - "&#9A95B0<sc>status</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik kiri – ubah</sc>]"
+    - "&#7D7893[<sc>klik kanan – batas pembelian</sc>]"
+
+access:
+  title: "<sc>Akses pemain</sc>"
+  menu:
+    name: "{color}/tokens menu"
+    lore:
+    - "&#CFCADFMenu token."
+    - ""
+    - "&#9A95B0<sc>status</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik – ubah</sc>]"
+  shop:
+    name: "{color}Toko"
+    lore:
+    - "&#CFCADF/tokens shop, /tokenshop dan"
+    - "&#CFCADFperintah toko."
+    - ""
+    - "&#9A95B0<sc>status</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik – ubah</sc>]"
+  top:
+    name: "{color}Pemain teratas"
+    lore:
+    - "&#CFCADF/tokens top dan menu peringkat."
+    - ""
+    - "&#9A95B0<sc>status</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik – ubah</sc>]"
+  history:
+    name: "{color}Riwayat sendiri"
+    lore:
+    - "&#CFCADF/tokens history."
+    - ""
+    - "&#9A95B0<sc>status</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik – ubah</sc>]"
+  pay:
+    name: "{color}Pembayaran"
+    lore:
+    - "&#CFCADF/tokens pay."
+    - ""
+    - "&#9A95B0<sc>status</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik – ubah</sc>]"
+  withdraw:
+    name: "{color}Cek"
+    lore:
+    - "&#CFCADF/tokens withdraw."
+    - ""
+    - "&#9A95B0<sc>status</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik – ubah</sc>]"
+language:
+  title: "<sc>Bahasa</sc>"
+  help:
+    name: "{color}Bahasa chat"
+    lore:
+    - "&#CFCADFMengubah pesan chat plugin."
+    - "&#CFCADFTeks menu diedit di menus/ dan shops/."
+    - ""
+    - "&#9A95B0<sc>saat ini</sc> &#F4F1FF{value}"
+  entry:
+    name: "{color}{name}"
+    lore:
+    - "&#9A95B0<sc>file</sc> &#F4F1FFlang/{code}.yml"
+    - ""
+    - "&#7D7893[<sc>klik – pakai</sc>]"
+    current:
+    - "&#9A95B0<sc>file</sc> &#F4F1FFlang/{code}.yml"
+    - ""
+    - "&#3DDC97✔ &#3DDC97<sc>dipakai</sc>"
+menus:
+  title: "<sc>Menu dan toko</sc>"
+  help:
+    name: "{color}Cara kerja"
+    lore:
+    - "&#9A95B0<sc>atas</sc> &#F4F1FFmenu bawaan plugin."
+    - "&#9A95B0<sc>bawah</sc> &#F4F1FFtokomu (shops/*.yml)."
+    - ""
+    - "&#7D7893[<sc>klik kiri – edit dengan seret dan lepas</sc>]"
+    - "&#7D7893[<sc>klik kanan – buka seperti pemain</sc>]"
+  builtin:
+    name: "{color}{menu}"
+    lore:
+    - "&#CFCADF{description}"
+    - "&#9A95B0<sc>status</sc> &#F4F1FF{state}"
+    - ""
+    - "&#7D7893[<sc>klik kiri – edit</sc>]"
+    - "&#7D7893[<sc>klik kanan – buka</sc>]"
+  shop:
+    name: "{color}{menu}"
+    lore:
+    - "&#9A95B0<sc>item</sc> &#F4F1FF{items} &#7D7893· &#9A95B0<sc>produk</sc> &#F4F1FF{products}"
+    - "&#9A95B0<sc>perintah</sc> &#F4F1FF{commands}"
+    - "&#9A95B0<sc>status</sc> &#F4F1FF{state}"
+    - ""
+    - "&#7D7893[<sc>klik kiri – edit</sc>]"
+    - "&#7D7893[<sc>klik kanan – buka</sc>]"
+  new:
+    name: "{color}+ Menu baru"
+    lore:
+    - "&#CFCADFToko atau kategori baru yang kosong."
+    - ""
+    - "&#7D7893[<sc>klik – lalu tulis namanya</sc>]"
+  descriptions:
+    tokens: "Menu /tokens: saldo, toko, top, riwayat"
+    top: "Pemain dengan token terbanyak"
+    history: "Token yang didapat dan dipakai"
+    confirm: "Terbuka sebelum pembelian"
+    quests: "Misi yang memberi token"
+editor:
+  title: "<sc>Mengedit</sc> &#8C8C8C({menu})"
+  page: "&#8C8C8C· <sc>halaman</sc> {page}/{pages}"
+  example:
+  - "&#7D7893Nilai contoh: nilai asli"
+  - "&#7D7893diisi saat pemain membukanya."
+  admin-only-tag:
+  - "&#FF6B8B● khusus admin"
+  actions-tag:
+  - "&#7D7893» {actions}"
+  more-tag:
+  - "&#7D7893+{count} item lagi di slot ini"
+  product-tag:
+  - "&#7D7893» harga {price}"
+  list-slot:
+    name: "{color}Slot daftar #{number}"
+    lore:
+    - "&#CFCADFIsi daftar ditempatkan di sini."
+    - "&#CFCADFPindahkan, atau ambil untuk menghapus slot."
+  product-slot:
+    name: "{color}Produk yang dibeli"
+    lore:
+    - "&#CFCADFProduk dari pembelian"
+    - "&#CFCADFditampilkan di sini."
+  # the tools that sit in your inventory while you edit a menu in game (/tokens editor)
+  tools:
+    selected: "&#B388FFAlat: &#F4F1FF{tool} &#7D7893· klik slot di menu"
+    click-an-item: "&#FF6B8BKlik item di menu."
+    not-here: "&#FF6B8BAlat ini tidak bisa dipakai pada item ini."
+    copied: "&#3DDC97Disalin. &#CFCADFKlik slot tujuannya (klik kanan = salin yang lain)."
+    nothing-to-undo: "&#CFCADFTidak ada yang bisa dibatalkan."
+    undone: "&#3DDC97Dibatalkan. &#7D7893({count} lagi)"
+    rows-now: "&#3DDC97Menu sekarang punya {rows} baris."
+    rows-max: "&#CFCADFMenu paling banyak 6 baris."
+    rows-min: "&#CFCADFMenu paling sedikit 1 baris."
+    amount-now: "&#3DDC97Jumlah: {amount}"
+    glow-on: "&#3DDC97Sekarang berkilau."
+    glow-off: "&#CFCADFTidak berkilau lagi."
+    admin-only-on: "&#3DDC97Sekarang hanya admin yang melihatnya."
+    admin-only-off: "&#CFCADFSekarang semua orang melihatnya."
+    move:
+      name: "{color}Pindahkan"
+      lore:
+      - "&#CFCADFAmbil item dari menu dan"
+      - "&#CFCADFtaruh di mana saja."
+      - ""
+      - "&#7D7893[<sc>klik – pakai</sc>]"
+    copy:
+      name: "{color}Salin"
+      lore:
+      - "&#CFCADFKlik, lalu klik slot"
+      - "&#CFCADFtempat salinannya."
+      - ""
+      - "&#7D7893[<sc>klik – salin</sc>]"
+    delete:
+      name: "&#FF6B8BHapus"
+      lore:
+      - "&#CFCADFMelepasnya dari menu."
+      - "&#CFCADFUrungkan mengembalikannya."
+      - ""
+      - "&#7D7893[<sc>klik – hapus</sc>]"
+    undo:
+      name: "{color}Batalkan"
+      lore:
+      - "&#CFCADFMundur satu perubahan."
+      - "&#7D7893{count} perubahan bisa dibatalkan."
+      - ""
+      - "&#7D7893[<sc>klik – batalkan</sc>]"
+    preview:
+      name: "{color}Pratinjau"
+      lore:
+      - "&#CFCADFMembuka menu seperti dilihat pemain."
+      - "&#CFCADFTutup untuk kembali ke sini."
+      - ""
+      - "&#7D7893[<sc>klik – pratinjau</sc>]"
+    rows:
+      name: "{color}Baris: {rows}"
+      lore:
+      - "&#CFCADFSeberapa tinggi menunya."
+      - ""
+      - "&#7D7893[<sc>klik kiri – tambah satu</sc>]"
+      - "&#7D7893[<sc>klik kanan – kurangi satu</sc>]"
+    page:
+      name: "{color}Halaman {page}/{pages}"
+      lore:
+      - ""
+      - "&#7D7893[<sc>klik kiri – halaman berikutnya</sc>]"
+      - "&#7D7893[<sc>klik kanan – halaman sebelumnya</sc>]"
+    help:
+      name: "{color}Cara kerjanya"
+      lore:
+      - "&#CFCADFKlik kiri: ambil item dan pindahkan."
+      - "&#CFCADFKlik kanan item: ubah di bawah."
+      - "&#CFCADFKlik kanan slot kosong: tambah sesuatu."
+      - ""
+      - "&#CFCADFItem milikmu disimpan dengan aman dan"
+      - "&#CFCADFkembali saat kamu menutup editor."
+    exit:
+      name: "&#3DDC97&lSimpan dan tutup"
+      lore:
+      - "&#CFCADFMenutup editor &#F4F1FF{menu}&#CFCADF."
+      - "&#CFCADFItemmu kembali."
+      - ""
+      - "&#7D7893[<sc>klik – tutup</sc>]"
+    tab-add:
+      name: "{color}Tambah"
+      lore:
+      - "&#CFCADFTombol: tutup, kembali, halaman,"
+      - "&#CFCADFmenu lain, perintah, teks."
+      - ""
+      - "&#7D7893[<sc>klik – tampilkan</sc>]"
+    tab-edit:
+      name: "{color}Edit"
+      lore:
+      - "&#CFCADFNama, deskripsi, material,"
+      - "&#CFCADFjumlah, kilau, aksi, harga."
+      - ""
+      - "&#7D7893[<sc>klik – tampilkan</sc>]"
+    tab-fill:
+      name: "{color}Warna"
+      lore:
+      - "&#CFCADFPanel kaca, isi slot kosong"
+      - "&#CFCADFatau hanya tepinya."
+      - ""
+      - "&#7D7893[<sc>klik – tampilkan</sc>]"
+    tab-items:
+      name: "{color}Item milikku"
+      lore:
+      - "&#CFCADFItem milikmu: taruh salinannya di"
+      - "&#CFCADFmenu atau jual di toko."
+      - ""
+      - "&#7D7893[<sc>klik – tampilkan</sc>]"
+    items-previous:
+      name: "{color}← Item milikku {page}/{pages}"
+      lore: []
+    items-next:
+      name: "{color}Item milikku {page}/{pages} →"
+      lore: []
+    items-empty:
+      name: "&#CFCADFInventarismu kosong"
+      lore:
+      - "&#7D7893Tutup editor, ambil item yang"
+      - "&#7D7893ingin dipakai, lalu buka lagi."
+    item:
+      lore:
+      - ""
+      - "&#7D7893[<sc>klik – taruh salinan di sini</sc>]"
+      - "&#7D7893[<sc>shift + klik – jual di sini</sc>]"
+      lore-menu:
+      - ""
+      - "&#7D7893[<sc>klik – taruh salinan di sini</sc>]"
+    add-close:
+      name: "{color}Tombol tutup"
+      lore:
+      - "&#CFCADFMenutup menu."
+      - ""
+      - "&#7D7893[<sc>klik – taruh di sini</sc>]"
+    add-back:
+      name: "{color}Tombol kembali"
+      lore:
+      - "&#CFCADFKe menu yang dibuka sebelumnya."
+      - ""
+      - "&#7D7893[<sc>klik – taruh di sini</sc>]"
+    add-previous:
+      name: "{color}Tombol halaman sebelumnya"
+      item: "&#F4F1FF&l← Halaman sebelumnya"
+      lore:
+      - ""
+      - "&#7D7893[<sc>klik – taruh di sini</sc>]"
+    add-next:
+      name: "{color}Tombol halaman berikutnya"
+      item: "&#F4F1FF&lHalaman berikutnya →"
+      lore:
+      - ""
+      - "&#7D7893[<sc>klik – taruh di sini</sc>]"
+    add-link:
+      name: "{color}Tombol ke menu lain"
+      lore:
+      - "&#CFCADFMembuka toko atau menu."
+      - ""
+      - "&#7D7893[<sc>klik – taruh di sini</sc>]"
+    add-command:
+      name: "{color}Tombol perintah"
+      item-lore:
+      - "&#7D7893[<sc>klik</sc>]"
+      lore:
+      - "&#CFCADFPemain menjalankan perintah"
+      - "&#CFCADF(kamu tulis di chat)."
+      - ""
+      - "&#7D7893[<sc>klik – taruh di sini</sc>]"
+    add-message:
+      name: "{color}Tombol pesan"
+      item: "&#F4F1FF&lInfo"
+      lore:
+      - "&#CFCADFMengirim pesan di chat"
+      - "&#CFCADF(kamu tulis di chat)."
+      - ""
+      - "&#7D7893[<sc>klik – taruh di sini</sc>]"
+    add-head:
+      name: "{color}Kepala pemain dengan saldo"
+      lore:
+      - "&#CFCADFKepala orang yang membuka menu."
+      - ""
+      - "&#7D7893[<sc>klik – taruh di sini</sc>]"
+    add-text:
+      name: "{color}Teks"
+      lore:
+      - "&#CFCADFPapan dengan tulisan, tidak terjadi"
+      - "&#CFCADFapa-apa saat diklik (kamu tulis di chat)."
+      - ""
+      - "&#7D7893[<sc>klik – taruh di sini</sc>]"
+    add-element:
+      name: "{color}{element}"
+      lore:
+      - "&#CFCADFBagian dari menu ini."
+      - ""
+      - "&#7D7893[<sc>klik – taruh di sini</sc>]"
+    edit-name:
+      name: "{color}Nama"
+      lore:
+      - "&#CFCADFTulis nama baru di chat."
+      - ""
+      - "&#7D7893[<sc>klik – ganti</sc>]"
+    edit-lore:
+      name: "{color}Deskripsi"
+      lore:
+      - "&#CFCADFTulis baris-barisnya di chat."
+      - ""
+      - "&#7D7893[<sc>klik – ganti</sc>]"
+    edit-material:
+      name: "{color}Material"
+      lore:
+      - "&#CFCADFTulis material di chat"
+      - "&#CFCADF(DIAMOND, head:Notch...)."
+      - ""
+      - "&#7D7893[<sc>klik – ganti</sc>]"
+    edit-amount:
+      name: "{color}Jumlah"
+      lore:
+      - "&#7D7893[<sc>klik kiri – tambah satu</sc>]"
+      - "&#7D7893[<sc>klik kanan – kurangi satu</sc>]"
+      - "&#7D7893[<sc>shift – sepuluh sekaligus</sc>]"
+    edit-glow:
+      name: "{color}Kilau"
+      lore:
+      - "&#CFCADFMenyalakan atau mematikan kilau."
+      - ""
+      - "&#7D7893[<sc>klik – ubah</sc>]"
+    edit-admin:
+      name: "{color}Hanya admin"
+      lore:
+      - "&#CFCADFHanya admin yang melihat item ini."
+      - ""
+      - "&#7D7893[<sc>klik – ubah</sc>]"
+    edit-actions:
+      name: "{color}Aksi"
+      lore:
+      - "&#CFCADFMenambah apa yang terjadi saat diklik,"
+      - "&#CFCADFmisalnya [console] say halo."
+      - ""
+      - "&#7D7893[<sc>klik – ganti</sc>]"
+    edit-sell:
+      name: "&#3DDC97Harga"
+      lore:
+      - "&#CFCADFMenjadikan item produk, atau"
+      - "&#CFCADFmembuka pengaturan produk."
+      - ""
+      - "&#7D7893[<sc>klik – ganti</sc>]"
+    fill-color:
+      name: "{color}Panel kaca"
+      lore:
+      - "&#7D7893[<sc>klik – pilih warna ini</sc>]"
+    fill-empty:
+      name: "{color}Isi slot kosong"
+      lore:
+      - "&#CFCADFDengan warna yang terakhir dipilih."
+      - ""
+      - "&#7D7893[<sc>klik – isi</sc>]"
+    fill-border:
+      name: "{color}Tepi"
+      lore:
+      - "&#CFCADFMengisi slot kosong di tepi"
+      - "&#CFCADFdengan warna yang terakhir dipilih."
+      - ""
+      - "&#7D7893[<sc>klik – isi</sc>]"
+    fill-clear:
+      name: "&#FF6B8BLepas kaca"
+      lore:
+      - "&#CFCADFMelepas setiap panel kaca"
+      - "&#CFCADFtanpa nama."
+      - ""
+      - "&#7D7893[<sc>klik – lepas</sc>]"
+    start:
+      name: "{color}Klik kanan sebuah slot menu"
+      lore:
+      - "&#CFCADFItem: ubah, salin atau hapus."
+      - "&#CFCADFSlot kosong: tambah tombol, teks,"
+      - "&#CFCADFkaca atau salah satu itemmu."
+      - ""
+      - "&#CFCADFDi bawah: kaca untuk seluruh menu."
+    slot-header:
+      name: "{color}Slot kosong {slot}"
+      lore:
+      - "&#CFCADFPilih di bawah apa yang ditaruh di sini."
+      - ""
+      - "&#7D7893[<sc>klik – batal pilih</sc>]"
+    item-header:
+      lore:
+      - "&#3DDC97Dipilih · slot {slot}"
+      - "&#7D7893[<sc>klik – batal pilih</sc>]"
+      - ""
+    part-info:
+      name: "{color}Bagian menu ini"
+      lore:
+      - "&#CFCADFBisa dipindah, disalin atau dihapus."
+      - "&#CFCADFTeksnya ada di file menu."
+    view-items:
+      name: "{color}Item milikku"
+      lore:
+      - "&#CFCADFSalinan salah satu itemmu."
+      - ""
+      - "&#7D7893[<sc>klik – tampilkan</sc>]"
+    view-parts:
+      name: "{color}Bagian menu ini ({count})"
+      lore:
+      - "&#CFCADFKembalikan bagian yang kamu lepas."
+      - ""
+      - "&#7D7893[<sc>klik – tampilkan</sc>]"
+    view-back:
+      name: "&#FF6B8B← Kembali"
+      lore: []
+    add-glass:
+      name: "{color}Panel kaca"
+      lore:
+      - "&#CFCADFDengan warna terakhir dipilih."
+      - ""
+      - "&#7D7893[<sc>klik – taruh di sini</sc>]"
+      - "&#7D7893[<sc>klik kanan – warna berikutnya</sc>]"
+    unselected: "&#CFCADFTidak ada yang dipilih."
+    picked-slot: "&#F4F1FFSlot {slot} dipilih &#7D7893· pilih di bawah apa yang ditaruh"
+    picked-item: "&#F4F1FF{name} dipilih &#7D7893· pilih di bawah apa yang diubah"
+    copy-where: "&#CFCADFKlik slot tempat salinannya."
+    deleted: "&#CFCADFDihapus. Urungkan mengembalikannya."
+palette:
+  title: "<sc>Tambah ke slot {slot}</sc>"
+  page-previous:
+    name: "{color}← Halaman sebelumnya"
+    lore:
+    - "&#CFCADFKamu mengedit halaman &#F4F1FF{page}&#CFCADF dari &#F4F1FF{pages}&#CFCADF."
+    - ""
+    - "&#7D7893[<sc>klik – ke halaman sebelumnya</sc>]"
+  page-next:
+    name: "{color}Halaman berikutnya →"
+    lore:
+    - "&#CFCADFKamu mengedit halaman &#F4F1FF{page}&#CFCADF dari &#F4F1FF{pages}&#CFCADF."
+    - ""
+    - "&#7D7893[<sc>klik – ke halaman berikutnya</sc>]"
+  help:
+    name: "{color}Palet"
+    lore:
+    - "&#CFCADFPilih apa yang ditaruh di slot."
+    - "&#CFCADFItem dari inventarismu juga bisa"
+    - "&#CFCADFlangsung diseret ke editor."
+  element:
+    lore:
+    - "&#CFCADFDi &#F4F1FF{amount} &#CFCADFslot"
+    - ""
+    - "&#7D7893[<sc>klik – taruh di sini</sc>]"
+  glass:
+    name: "{color}Panel kaca"
+    lore:
+    - "&#7D7893[<sc>klik – taruh di sini</sc>]"
+  link:
+    name: "{color}Tombol ke menu lain"
+    lore:
+    - "&#CFCADFMembuka toko atau menu"
+    - "&#CFCADF([back] di sana kembali ke sini)."
+    - ""
+    - "&#7D7893[<sc>klik – buka</sc>]"
+  back-button:
+    name: "{color}Tombol kembali"
+    lore:
+    - "&#CFCADFKembali ke menu sebelumnya."
+    item: "&#F4F1FF&l← Kembali"
+  close-button:
+    name: "{color}Tombol tutup"
+    lore:
+    - "&#CFCADFMenutup menu."
+    item: "&#FF6B8B&lTutup"
+  balance:
+    name: "{color}Kepala saldo"
+    lore:
+    - "&#CFCADFKepala pemain"
+    - "&#CFCADFdengan jumlah tokennya."
+    item: "&#F4F1FF&l{player}"
+    item-lore:
+    - "&#9A95B0<sc>saldo</sc> &#B388FF{tokens_commas} token"
+  sell-hand:
+    name: "{color}+ Jual item di tanganmu"
+    lore:
+    - "&#CFCADFPersis item itu (enchantment,"
+    - "&#CFCADFnama, semuanya)."
+    - ""
+    - "&#7D7893[<sc>klik – lalu tulis harganya</sc>]"
+picker:
+  title: "<sc>Tombol ke menu mana?</sc>"
+  entry:
+    lore:
+    - "&#CFCADF{title}"
+    - ""
+    - "&#7D7893[<sc>klik – pilih</sc>]"
+  button-lore:
+  - ""
+  - "&#7D7893[<sc>klik – buka</sc>]"
+product:
+  title: "<sc>Edit » {item}</sc>"
+  for-sale: "&#3DDC97dijual"
+  not-for-sale: "&#9A95B0tidak dijual (hanya tombol)"
+  info:
+    name: "{color}{item}"
+    lore:
+    - "&#CFCADF{state}"
+    - "&#9A95B0<sc>nama</sc> &#F4F1FF{name}"
+  price:
+    name: "{color}Harga"
+    lore:
+    - "&#CFCADFToken yang dibutuhkan."
+    - ""
+    - "&#9A95B0<sc>saat ini</sc> &#B388FF{value}"
+    - "&#7D7893[<sc>klik kiri – ganti</sc>]"
+    - "&#7D7893[<sc>klik kanan – tidak dijual</sc>]"
+  confirm:
+    name: "{color}Menu konfirmasi"
+    lore:
+    - "&#CFCADFMenu konfirmasi terbuka lebih dulu."
+    - ""
+    - "&#9A95B0<sc>status</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik – ubah</sc>]"
+  limit:
+    name: "{color}Batas per pemain"
+    lore:
+    - "&#CFCADFBerapa kali tiap pemain bisa membelinya."
+    - ""
+    - "&#9A95B0<sc>saat ini</sc> &#F4F1FF{value} &#7D7893· &#9A95B0<sc>reset</sc> &#F4F1FF{reset}"
+    - "&#7D7893[<sc>klik kiri – ganti</sc>]"
+    - "&#7D7893[<sc>klik kanan – waktu reset</sc>]"
+  stock:
+    name: "{color}Stok"
+    lore:
+    - "&#CFCADFJumlah untuk seluruh server"
+    - "&#CFCADF(semua server dengan MySQL)."
+    - ""
+    - "&#9A95B0<sc>saat ini</sc> &#F4F1FF{value} &#7D7893· &#9A95B0<sc>reset</sc> &#F4F1FF{reset}"
+    - "&#7D7893[<sc>klik kiri – ganti</sc>]"
+    - "&#7D7893[<sc>klik kanan – waktu reset</sc>]"
+  permission:
+    name: "{color}Izin untuk membeli"
+    lore:
+    - ""
+    - "&#9A95B0<sc>saat ini</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik kiri – ganti</sc>]"
+    - "&#7D7893[<sc>klik kanan – hapus</sc>]"
+  dynamic:
+    name: "{color}Harga dinamis"
+    lore:
+    - "&#CFCADFHarga berubah dengan sendirinya:"
+    - "&#CFCADFdemand = naik saat dibeli, lalu turun pelan"
+    - "&#CFCADFrandom = harga baru setiap jam"
+    - "&#CFCADFschedule = hari dan jam di file."
+    - ""
+    - "&#9A95B0<sc>mode</sc> &#F4F1FF{value}"
+    - "&#9A95B0<sc>batas</sc> &#F4F1FF{min}% &#7D7893– &#F4F1FF{max}%"
+    - "&#7D7893[<sc>klik kiri – mode berikut</sc>]"
+    - "&#7D7893[<sc>klik kanan – terendah dan tertinggi</sc>]"
+    - "&#7D7893[<sc>shift klik – kecepatan</sc>]"
+  sale:
+    name: "{color}Sedang diskon"
+    lore:
+    - "&#CFCADF/tokens sale menurunkan harganya."
+    - ""
+    - "&#9A95B0<sc>status</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik – ubah</sc>]"
+  admin-only:
+    name: "{color}Khusus admin"
+    lore:
+    - "&#CFCADFPemain biasa tidak melihatnya."
+    - ""
+    - "&#9A95B0<sc>status</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik – ubah</sc>]"
+  name:
+    name: "{color}Nama"
+    lore:
+    - "&#CFCADFWarna dan gradasi bisa dipakai."
+    - ""
+    - "&#9A95B0<sc>saat ini</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik – ganti</sc>]"
+  commands:
+    name: "{color}Perintah"
+    lore:
+    - "&#CFCADFPerintah konsol dijalankan saat dibeli."
+    - ""
+    - "&#9A95B0<sc>perintah</sc> &#F4F1FF{value}"
+    - "&#9A95B0<sc>terakhir</sc> &#F4F1FF{last}"
+    - "&#7D7893[<sc>klik kiri – tambah</sc>]"
+    - "&#7D7893[<sc>klik kanan – hapus yang terakhir</sc>]"
+  give:
+    name: "{color}Item yang diberikan"
+    lore:
+    - ""
+    - "&#9A95B0<sc>item</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>klik kiri – tambah item di tanganmu</sc>]"
+    - "&#7D7893[<sc>klik kanan – hapus yang terakhir</sc>]"
+  delete:
+    name: "&#FF6B8BHapus"
+    lore:
+    - "&#CFCADFMenghapus item dari menu."
+    - ""
+    - "&#7D7893[<sc>shift klik – hapus</sc>]"
+  resets:
+    never: "tidak pernah"
+    daily: "setiap hari"
+    weekly: "setiap minggu"
+    monthly: "setiap bulan"
+sound-menu:
+  # settings, page 4: pick the sound of an event by ear ({event} and {where} can be used in the title too)
+  title: "<sc>Suara</sc> &#8C8C8C({page}/{pages})"
+  help:
+    name: "{color}{event}"
+    lore:
+    - "&#CFCADFPilih suara untuk kejadian ini."
+    - ""
+    - "&#9A95B0<sc>sekarang</sc> &#F4F1FF{value}"
+    - ""
+    - "&#7D7893[<sc>klik kiri – dengarkan</sc>]"
+    - "&#7D7893[<sc>klik kanan – pakai</sc>]"
+  category:
+    name: "{color}{name}"
+    lore:
+    - "&#9A95B0<sc>suara</sc> &#F4F1FF{count}"
+    - ""
+    - "&#7D7893[<sc>klik – buka</sc>]"
+  categories:
+    suggested: "Disarankan"
+    entity: "Mob dan pemain"
+    block: "Blok"
+    item: "Item"
+    ui: "Antarmuka"
+    ambient: "Suasana"
+    music: "Musik"
+    other: "Lainnya"
+  sound:
+    name: "&#B388FF{name}"
+    lore:
+    - "&#7D7893{key}"
+    used:
+    - "&#3DDC97✔ <sc>dipakai</sc>"
+    - ""
+  none:
+    name: "&#FF6B8BTanpa suara"
+    lore:
+    - "&#CFCADFKejadian ini tetap senyap."
+    - ""
+    - "&#7D7893[<sc>klik – pakai</sc>]"
+  type:
+    name: "{color}Tulis namanya"
+    lore:
+    - "&#CFCADFKetik nama suara di chat."
+    - ""
+    - "&#7D7893[<sc>klik – tulis</sc>]"
+
+import:
+  title: "<sc>Impor saldo</sc>"
+  running: "Plugin terdeteksi"
+  files: "Data ditemukan, plugin mati"
+  missing: "Tidak ada di server ini"
+  missing-message: "{plugin} tidak ada di server ini: tidak ada yang bisa diimpor."
+  info:
+    name: "{color}Cara kerja impor"
+    lore:
+    - "&#CFCADFSaldo dari plugin lain menggantikan"
+    - "&#CFCADFyang ada di sini, untuk semua pemain."
+    - "&#CFCADFTidak ada yang ditulis ke plugin lain."
+  file:
+    name: "{color}Dari file"
+    lore:
+    - "&#CFCADFFile .yml apa saja di plugins/ berisi"
+    - "&#CFCADFpemain dan jumlahnya."
+    - ""
+    - "&#7D7893[<sc>klik – tulis nama file</sc>]"
+  tokenmanager:
+    name: "{color}{plugin}"
+    lore:
+    - "&#CFCADFToken dari TokenManager, dari"
+    - "&#CFCADFfile atau MySQL-nya."
+    - ""
+    - "&#9A95B0<sc>status</sc> {value}"
+    - "&#7D7893[<sc>{hint}</sc>]"
+  playerpoints:
+    name: "{color}{plugin}"
+    lore:
+    - "&#CFCADFPoin dari PlayerPoints."
+    - ""
+    - "&#9A95B0<sc>status</sc> {value}"
+    - "&#7D7893[<sc>{hint}</sc>]"
+  coinsengine:
+    name: "{color}{plugin}"
+    lore:
+    - "&#CFCADFMata uang token, coin, atau gem"
+    - "&#CFCADFdari CoinsEngine."
+    - ""
+    - "&#9A95B0<sc>status</sc> {value}"
+    - "&#7D7893[<sc>{hint}</sc>]"
+  beasttokens:
+    name: "{color}{plugin}"
+    lore:
+    - "&#CFCADFToken dari BeastTokens, dari"
+    - "&#CFCADFdatabase atau file-nya."
+    - ""
+    - "&#9A95B0<sc>status</sc> {value}"
+    - "&#7D7893[<sc>{hint}</sc>]"
+  tokenenchant:
+    name: "{color}{plugin}"
+    lore:
+    - "&#CFCADFToken dari TokenEnchant."
+    - ""
+    - "&#9A95B0<sc>status</sc> {value}"
+    - "&#7D7893[<sc>{hint}</sc>]"
+  gemseconomy:
+    name: "{color}{plugin}"
+    lore:
+    - "&#CFCADFGem dari GemsEconomy."
+    - ""
+    - "&#9A95B0<sc>status</sc> {value}"
+    - "&#7D7893[<sc>{hint}</sc>]"
+  hint-ok: "klik – baca, lalu konfirmasi"
+  hint-no: "tidak ada di server ini"
+
+economy:
+  title: "<sc>Ekonomi hari ini</sc>"
+  today: "hari ini"
+  week: "minggu ini"
+  info:
+    name: "{color!}Didapat {period}"
+    lore:
+    - "&#CFCADFToken yang dibuat server untuk"
+    - "&#CFCADFpemain: drop, waktu bermain, misi, vote..."
+    - "&#CFCADFPembelian, pembayaran dan perintah admin"
+    - "&#CFCADFbukan pendapatan."
+    - ""
+    - "&#9A95B0<sc>didapat</sc> &#F4F1FF{total} token"
+    - "&#9A95B0<sc>pemain</sc> &#F4F1FF{players}"
+    - "&#9A95B0<sc>aneh</sc> &#F4F1FF{strange}"
+  player:
+    name: "{color}#{place} {player}"
+    lore:
+    - ""
+    - "&#9A95B0<sc>didapat</sc> &#F4F1FF{amount} token"
+    - "&#7D7893[<sc>klik – riwayat</sc>]"
+  player-odd:
+    name: "&#FF6B6B#{place} {player} ⚠"
+    lore:
+    - ""
+    - "&#CFCADFJauh lebih banyak dari yang lain: periksa"
+    - "&#CFCADFriwayatnya."
+    - ""
+    - "&#9A95B0<sc>didapat</sc> &#FF6B6B{amount} token"
+    - "&#7D7893[<sc>klik – riwayat</sc>]"
+  empty:
+    name: "{color}Belum ada yang didapat"
+    lore: []
+  show-week:
+    name: "{color}Minggu ini"
+    lore:
+    - "&#7D7893[<sc>klik – ubah</sc>]"
+  show-today:
+    name: "{color}Hari ini"
+    lore:
+    - "&#7D7893[<sc>klik – ubah</sc>]"
+need:
+  pack-lang: "&#FFB86B⚠ &#CFCADFButuh resource pack (file bahasanya)"
+  version: "&#FF6B6B✖ &#CFCADFButuh Minecraft &f{version}+ &#9A95B0(server ini: {server})"
+  paper: "&#FF6B6B✖ &#CFCADFButuh Paper &f{version}+ &#9A95B0(server ini: {software} {server})"
+  pack: "&#FFB86B⚠ &#CFCADFButuh gambar di resource pack-mu"
+  fallback-toast:
+  - "&#9A95B0Sampai saat itu: teks di action bar."
+  fallback-display:
+  - "&#9A95B0Sampai saat itu: baris melayang, tanpa kotak."
+  fallback-tooltip:
+  - "&#9A95B0Sampai saat itu: tooltip biasa."
+  fallback-mannequin:
+  - "&#9A95B0Sampai saat itu: armor stand dengan kepala."
+  fallback-dialog:
+  - "&#9A95B0Sampai saat itu: menu peti dan perintah chat."
+undo-confirm:
+  title: "<sc>batalkan baris ini?</sc>"
+  item:
+    name: "&f{line}"
+    lore:
+    - "&#9A95B0<sc>pemain</sc> &#F4F1FF{target}"
+    - "&#9A95B0<sc>tanggal</sc> &#F4F1FF{date}"
+    - ""
+    - "&#CFCADFPembayaran dibatalkan untuk kedua pemain."
+    - "&#FF6B6BSatu baris hanya bisa dibatalkan sekali."
+  confirm:
+    name: "<gradient:#FF6B6B:#FF8A65><bold>BATALKAN</bold></gradient>"
+    lore:
+    - "&#CFCADFMengembalikan atau mengambil token ini."
+    - ""
+    - "&#7D7893[<sc>klik – batalkan</sc>]"
+  cancel:
+    name: "<gradient:#3DDC97:#7EE787><bold>BIARKAN</bold></gradient>"
+    lore:
+    - "&#CFCADFTidak ada yang berubah. Kembali ke riwayat."
+    - ""
+    - "&#7D7893[<sc>klik – kembali</sc>]"
+
+# ---- generated: settings options
+opt-common:
+  all: "Semua"
+  status: "status"
+  current: "saat ini"
+  hidden: "disembunyikan"
+  lines: "{n} baris"
+  restart: "&#FFB86B⟳ &#CFCADFBerlaku setelah restart"
+  click-toggle: "klik – ganti"
+  click-change: "klik – ubah"
+  right-reset: "klik kanan – bawaan"
+  click-next: "klik – berikutnya"
+  right-previous: "klik kanan – sebelumnya"
+  click-open: "klik – buka"
+  click-do: "klik – jalankan"
+  hint-number: "bilangan bulat dari {min} sampai {max}"
+  hint-percent: "persen dari 0 sampai 100, mis. 1.5"
+  hint-decimal: "angka, desimal dengan titik, mis. 1.5"
+  hint-list: "kata-kata dipisah spasi, - untuk kosong"
+  hint-lines: "baris-baris dipisah |, - untuk kosong"
+  hint-text: "teks baru, - untuk kosong"
+  line: "{n} baris"
+  day: "Hari ke-{n}"
+  toasts-off: "&#FFB86B⚠ &#CFCADFToast mati: nyalakan di Toasts"
+  hint-color: "warna seperti #FFC83D"
+  hint-color-list: "warna dipisah spasi: #FFC83D #E4E4EE"
+  hint-item: "item seperti DIAMOND"
+  hint-item-list: "item dipisah spasi: DIAMOND GOLD_INGOT"
+  hint-date: "tanggal seperti 2026-12-31"
+  hint-duration: "waktu seperti 30d, 2w atau 12h"
+  hint-or-none: ", - untuk kosong"
+  gone:
+    name: "{color}Tidak ditemukan"
+    lore:
+    - "&#CFCADFMenu ini sudah tidak ada."
+  unit:
+    quests: "{n} misi"
+    tokens: "{n} token"
+    seconds: "{n} dtk"
+    minutes: "{n} mnt"
+    days: "{n} hari"
+    ticks: "{n} tick"
+    ms: "{n} ms"
+    pixels: "{n} px"
+    percent: "{n}%"
+    places: "{n} posisi"
+    times: "{n}x"
+    blocks: "{n} blok"
+    xp: "{n} xp"
+    money: "{n} uang"
+    votes: "{n} vote"
+    tickets: "{n} tiket"
+    players: "{n} pemain"
+    players-one: "{n} pemain"
+    seasons: "{n} musim"
+    tokens-one: "{n} token"
+  choice:
+    "auto": "Otomatis"
+    "none": "Tidak ada"
+    "space": "Spasi"
+    "before": "Sebelum"
+    "after": "Sesudah"
+    "true": "Selalu"
+    "false": "Tidak pernah"
+    "strict": "Ketat"
+    "simple": "Sederhana"
+    "actionbar": "Action bar"
+    "chat": "Chat"
+    "length": "Setelah beberapa waktu"
+    "weekly": "Minggu ini"
+    "monthly": "Bulan ini"
+    "date": "Pada suatu hari"
+    "earned": "Didapat"
+    "balance": "Saldo"
+    "balances": "Kembali ke awal"
+    "percent": "Simpan sebagian"
+    "task": "Tugas"
+    "goal": "Target"
+    "challenge": "Tantangan"
+    "columns": "Kolom"
+    "lines": "Baris"
+    "fixed": "Tetap"
+    "vertical": "Vertikal"
+    "center": "Selalu menghadap"
+    "full": "Penuh"
+    "short": "Singkat"
+    "slider": "Slider"
+    "box": "Kotak"
+    "hide": "Sembunyikan"
+    "steve": "Skin bawaan"
+    "armor-stand": "Armor stand"
+    "daily": "Hari ini"
+    "season": "Musim"
+    "yesterday": "Kemarin"
+    "last-week": "Minggu lalu"
+    "last-month": "Bulan lalu"
+    "yearly": "Tahun ini"
+    "last-year": "Tahun lalu"
+    "alltime": "Sepanjang masa"
+    "always": "Selalu"
+opt:
+  "quests":
+    name: "Misi"
+    info:
+    - "Misi harian, mingguan, dan musim"
+    - "yang memberi token (/tokens quests)."
+  "q-rotation-daily":
+    name: "Misi harian sekaligus"
+    info:
+    - "Berapa misi harian yang aktif"
+    - "setiap hari, dipilih acak."
+  "q-rotation-weekly":
+    name: "Misi mingguan sekaligus"
+    info:
+    - "Berapa misi mingguan yang aktif"
+    - "setiap minggu, dipilih acak."
+  "q-rotation-monthly":
+    name: "Misi bulanan sekaligus"
+    info:
+    - "Berapa misi bulanan yang aktif"
+    - "setiap bulan, dipilih acak."
+  "quest-list":
+    name: "Semua misi"
+    info:
+    - "Setiap misi: buka satu untuk"
+    - "mengubahnya, atau buat yang baru."
+  "q-new":
+    name: "Misi baru"
+    info:
+    - "Menanyakan id pendek (huruf, angka,"
+    - "- dan _) lalu membuat misinya."
+  "q-one":
+    name: "Misi"
+    info:
+    - "Apa yang harus dilakukan pemain, berapa"
+    - "kali, dan apa yang mereka dapat."
+  "q-name":
+    name: "Nama"
+    info:
+    - "Ditampilkan di menu dan chat."
+  "q-description":
+    name: "Deskripsi"
+    info:
+    - "Baris di bawah nama."
+  "q-icon":
+    name: "Ikon"
+    info:
+    - "Sebuah item (DIAMOND_SWORD), head:Nama"
+    - "atau texture:<nilai>."
+  "q-type":
+    name: "Yang dilakukan"
+    info:
+    - "Bunuh, hancurkan, pasang, memancing,"
+    - "craft, bermain, vote, dapatkan..."
+    choice:
+      kill: "Bunuh mob"
+      break: "Hancurkan blok"
+      place: "Pasang blok"
+      fish: "Memancing"
+      craft: "Craft item"
+      play: "Bermain (menit)"
+      vote: "Vote"
+      earn: "Dapatkan token"
+      spend: "Belanjakan token"
+      buy: "Beli di toko"
+      login: "Masuk ke server"
+      chat: "Tulis di chat"
+      command: "Pakai perintah"
+  "q-targets":
+    name: "Target"
+    info:
+    - "Mob, blok, atau item yang dihitung"
+    - "(ZOMBIE STONE). - = apa saja."
+  "q-amount":
+    name: "Berapa kali"
+    info:
+    - "Jumlah yang harus dilakukan."
+  "q-cycle":
+    name: "Berulang"
+    info:
+    - "Kapan dimulai lagi."
+    choice:
+      daily: "Setiap hari"
+      weekly: "Setiap minggu"
+      monthly: "Setiap bulan"
+      season: "Setiap musim"
+      once: "Hanya sekali"
+  "q-tokens":
+    name: "Token"
+    info:
+    - "Token yang diberikan."
+  "q-commands":
+    name: "Perintah"
+    info:
+    - "Perintah konsol saat selesai."
+    - "{player} {quest} {tokens}"
+  "q-message":
+    name: "Pesan"
+    info:
+    - "Pesan chat saat selesai."
+    - "Kosong = pesan bawaan."
+  "q-claim":
+    name: "Hadiah"
+    info:
+    - "Dibayar langsung, atau diambil"
+    - "dengan klik di menu."
+    choice:
+      auto: "Dibayar langsung"
+      click: "Klik untuk ambil"
+  "q-worlds":
+    name: "Dunia"
+    info:
+    - "Hanya di dunia ini."
+    - "- = di mana saja."
+  "q-permission":
+    name: "Izin"
+    info:
+    - "Hanya pemain dengan izin ini yang"
+    - "melihatnya. Kosong = semua."
+  "q-delete":
+    name: "Hapus misi"
+    info:
+    - "Pemain kehilangan progresnya."
+  "drops":
+    name: "Token dari mob"
+    info:
+    - "Token untuk membunuh mob, menambang,"
+    - "bertani, dan memancing (drops.yml)."
+  "drop-mobs":
+    name: "Mob"
+    info:
+    - "Mob mana yang memberi token, seberapa"
+    - "sering, dan berapa banyak."
+  "drop-blocks":
+    name: "Blok"
+    info:
+    - "Token untuk menambang bijih dan"
+    - "blok lain."
+  "drop-farming":
+    name: "Tanaman"
+    info:
+    - "Token untuk memanen tanaman"
+    - "yang sudah tumbuh penuh."
+  "drop-fishing":
+    name: "Memancing"
+    info:
+    - "Token saat menangkap sesuatu."
+  "drop-one":
+    name: "Drop"
+    info:
+    - "Seberapa sering dan berapa token."
+  "drop-chance":
+    name: "Peluang"
+    info:
+    - "Persentase kali memberi token"
+    - "(100 = selalu)."
+  "drop-amount":
+    name: "Token"
+    info:
+    - "Berapa (5, atau 2-8 acak)."
+  "drop-actions":
+    name: "Aksi"
+    info:
+    - "Dijalankan saat memberi token"
+    - "([ACTIONBAR] +{amount} token)."
+  "drop-delete":
+    name: "Hapus"
+    info:
+    - "Tidak memberi token lagi."
+  "drop-multipliers":
+    name: "Pengali per izin"
+    info:
+    - "Lebih banyak token dengan izin"
+    - "(vip 1.5 = flaretokens.multiplier.vip)."
+    hint: "nama dan angka, koma di antara pasangan: vip 1.5, mvp 2"
+  "drop-worlds":
+    name: "Dunia tanpa drop"
+    info:
+    - "Tidak ada token di dunia ini."
+  "drop-spawners":
+    name: "Abaikan mob spawner"
+    info:
+    - "Mob dari spawner dan telur"
+    - "tidak memberi apa-apa."
+  "drop-reasons":
+    name: "Alasan spawn yang diabaikan"
+    info:
+    - "Mob yang lahir begini tidak memberi"
+    - "apa-apa (SPAWNER SPAWNER_EGG...)."
+  "drop-silk":
+    name: "Abaikan silk touch"
+    info:
+    - "Blok yang ditambang dengan silk"
+    - "touch tidak memberi apa-apa."
+  "de-new":
+    name: "Tambah mob"
+    info:
+    - "Menanyakan mob (ZOMBIE, BLAZE...)."
+    hint: "mob seperti ZOMBIE"
+  "db-new":
+    name: "Tambah blok"
+    info:
+    - "Menanyakan blok (COAL_ORE...)."
+  "df-new":
+    name: "Tambah tanaman"
+    info:
+    - "Menanyakan tanaman (WHEAT, CARROTS...)."
+  "sr-new":
+    name: "Tambah peringkat"
+    info:
+    - "Menanyakan peringkat (4, 5...) dan"
+    - "memberinya hadiah sendiri."
+  "sr-place":
+    name: "Hadiah musim"
+    info:
+    - "Yang didapat peringkat ini di akhir"
+    - "musim."
+    place: "Peringkat {n}"
+    default: "Semua yang lain"
+  "sr-tokens":
+    name: "Token"
+    info:
+    - "Token peringkat ini."
+  "sr-commands":
+    name: "Perintah"
+    info:
+    - "Perintah konsol untuk pemenang"
+    - "(rank, peti...). {player} {place}"
+  "sr-message":
+    name: "Pesan"
+    info:
+    - "Pesan chat untuk pemenang."
+    - "{season} {place} {reward}"
+  "sr-delete":
+    name: "Hapus peringkat"
+    info:
+    - "Peringkat ini mendapat hadiah"
+    - "semua yang lain."
+  "cheque-material":
+    name: "Item cek"
+    info:
+    - "Sebuah item (PAPER), head:Nama atau"
+    - "[head] <nilai tekstur>."
+    head: "Kepala kustom"
+  "cheque-lore":
+    name: "Deskripsi cek"
+    info:
+    - "Baris di bawah nama."
+    - "{amount_commas} {player}"
+  "playtime-ranks":
+    name: "Token per rank"
+    info:
+    - "Lebih banyak token dengan izin"
+    - "flaretokens.playtime.<rank>."
+    hint: "rank dan token, koma di antara pasangan: vip 15, mvp 25"
+  "admin-log":
+    name: "Log admin"
+    info:
+    - "Mencatat apa yang dilakukan admin."
+  "interest":
+    name: "Bunga"
+    info:
+    - "Sekali sehari pemain mendapat sebagian"
+    - "dari saldonya sebagai hadiah."
+  "wealth-tax":
+    name: "Pajak kekayaan"
+    info:
+    - "Sekali sehari sebagian saldo di atas"
+    - "sebuah batas diambil."
+  "format":
+    name: "Format angka"
+    info:
+    - "Cara jumlah ditulis:"
+    - "1,000 · 1.000 · 1k · 100 ⛃"
+  "pay":
+    name: "Pembayaran"
+    info:
+    - "Pemain saling mengirim token"
+    - "dengan /tokens pay."
+  "cheques":
+    name: "Cek"
+    info:
+    - "Token diubah menjadi item"
+    - "yang bisa diberikan atau ditukar."
+  "requests":
+    name: "Permintaan pembayaran"
+    info:
+    - "Pemain meminta token ke yang lain:"
+    - "yang diminta klik untuk membayar."
+  "exchange":
+    name: "Penukaran"
+    info:
+    - "Beli dan jual token dengan uang"
+    - "(Vault) atau pengalaman."
+  "signs":
+    name: "Papan toko"
+    info:
+    - "Papan dengan judul di baris"
+    - "pertama membuka toko."
+  "shop-more":
+    name: "Pengaturan toko lain"
+    info:
+    - "Perintah, kecepatan menu"
+    - "dan editor."
+  "daily":
+    name: "Hadiah harian"
+    info:
+    - "Token sekali sehari, lebih banyak untuk"
+    - "setiap hari beruntun."
+  "playtime":
+    name: "Waktu bermain"
+    info:
+    - "Token untuk waktu bermain,"
+    - "bukan untuk berdiri AFK."
+  "votes":
+    name: "Vote"
+    info:
+    - "Token untuk setiap vote di daftar"
+    - "server (Votifier)."
+  "boosters":
+    name: "Booster"
+    info:
+    - "Pengali hadiah selama"
+    - "beberapa waktu, dengan boss bar."
+  "titles":
+    name: "Judul"
+    info:
+    - "Teks besar di tengah layar"
+    - "setelah mendapat hadiah."
+  "seasons":
+    name: "Musim"
+    info:
+    - "Peringkat yang dimulai lagi setiap"
+    - "beberapa waktu, dengan hadiah untuk yang terbaik."
+  "season-rewards":
+    name: "Hadiah musim"
+    info:
+    - "Token untuk juara teratas dan"
+    - "untuk semua yang ikut."
+  "bounty":
+    name: "Hadiah buruan"
+    info:
+    - "Token di kepala pemain:"
+    - "yang membunuhnya mengambil token."
+  "lottery":
+    name: "Lotre"
+    info:
+    - "Pemain membeli tiket; setiap"
+    - "undian satu tiket memenangkan hadiah."
+  "codes":
+    name: "Kode tukar"
+    info:
+    - "Kode yang ditulis pemain dengan /tokens"
+    - "redeem. Klik kode untuk menghapusnya."
+  "top":
+    name: "Peringkat"
+    info:
+    - "Menu pemain terkaya"
+    - "dan seberapa sering dihitung."
+  "history":
+    name: "Riwayat"
+    info:
+    - "Setiap perubahan saldo, dibaca"
+    - "dengan /tokens history."
+  "toasts":
+    name: "Toast"
+    info:
+    - "Jendela kecil di pojok kanan atas:"
+    - "pencapaian dan event."
+  "tooltips":
+    name: "Gaya tooltip"
+    info:
+    - "Kotak di sekitar nama dan lore"
+    - "item, seperti cek."
+  "tip-style":
+    name: "Gaya tooltip"
+    info:
+    - "Warna kotaknya. Gambar"
+    - "dibuat dari warna itu."
+  "dialogs":
+    name: "Jendela dialog"
+    info:
+    - "Jendela dengan kotak, slider dan"
+    - "tombol, bukan chat dan peti."
+  "dialog-pay":
+    name: "Jendela bayar"
+    info:
+    - "Terbuka dengan /tokens pay tanpa"
+    - "jumlah."
+  "dialog-buy":
+    name: "Jendela pembelian"
+    info:
+    - "Meminta konfirmasi pembelian di"
+    - "toko."
+  "leaderboards":
+    name: "Papan peringkat"
+    info:
+    - "Papan pemain terkaya"
+    - "yang melayang di dunia."
+  "podiums":
+    name: "Podium"
+    info:
+    - "Patung pemain terbaik"
+    - "dengan skin mereka."
+  "lb-board":
+    name: "Papan peringkat"
+    info:
+    - "Satu papan: di mana, apa yang"
+    - "dihitung dan berapa posisi."
+  "pd-board":
+    name: "Podium"
+    info:
+    - "Satu podium: posisinya, judulnya"
+    - "dan apa yang dihitung."
+  "lbs-look":
+    name: "Tampilan papan"
+    info:
+    - "Kotak, bingkai, ukuran dan cara"
+    - "papan berputar."
+  "lbs-text":
+    name: "Teks papan"
+    info:
+    - "Judul atas, bawah dan cara setiap"
+    - "posisi ditulis."
+  "lbs-color":
+    name: "Warna dan jarak"
+    info:
+    - "Warna posisi dan nama,"
+    - "jarak antar kolom."
+  "pds-look":
+    name: "Tampilan podium"
+    info:
+    - "Patung, judul, label dan"
+    - "ukurannya."
+  "pds-text":
+    name: "Teks podium"
+    info:
+    - "Label di atas patung"
+    - "dan warnanya."
+  "auto-install":
+    name: "Pasang plugin"
+    info:
+    - "Saat mulai, plugin yang"
+    - "belum ada diunduh."
+  "storage":
+    name: "Pengaturan penyimpanan"
+    info:
+    - "Tabel dan MySQL. Untuk memindahkan"
+    - "data pakai Pindahkan penyimpanan."
+  "network":
+    name: "Jaringan"
+    info:
+    - "Beberapa server di MySQL"
+    - "yang sama: nama dan sinkron."
+  "discord":
+    name: "Discord"
+    info:
+    - "Pesan di channel Discord:"
+    - "penjualan, booster, pembelian."
+  "on":
+    name: "Status"
+    info:
+    - "Nyala: berfungsi. Mati: dimatikan"
+    - "untuk semua."
+  "alert-earned":
+    name: "Peringatan ke staf"
+    info:
+    - "Pesan ke staf saat pemain"
+    - "mendapat lebih banyak dalam sehari."
+  "interest-percent":
+    name: "Persen"
+    info:
+    - "Bagian saldo yang diberikan"
+    - "setiap hari."
+  "interest-max":
+    name: "Paling banyak sehari"
+    info:
+    - "Bunga sehari tidak pernah melebihi"
+    - "ini. 0 = tanpa batas."
+  "interest-min":
+    name: "Saldo terkecil"
+    info:
+    - "Di bawah saldo ini tidak ada"
+    - "bunga."
+  "wealth-above":
+    name: "Batas"
+    info:
+    - "Hanya bagian saldo di atas"
+    - "jumlah ini yang dipajaki."
+  "wealth-percent":
+    name: "Persen"
+    info:
+    - "Bagian yang diambil setiap hari."
+  "format-thousands":
+    name: "Ribuan"
+    info:
+    - "Tanda di antara ribuan."
+    - "auto: dari bahasa."
+  "format-symbol":
+    name: "Simbol"
+    info:
+    - "Simbol pengganti kata di samping"
+    - "jumlah (⛃). Kosong: kata."
+  "format-position":
+    name: "Posisi simbol"
+    info:
+    - "Sebelum (⛃ 100) atau sesudah"
+    - "(100 ⛃) angka."
+  "format-suffixes":
+    name: "Jumlah singkat"
+    info:
+    - "Huruf pada 1k, 1M, 1B..."
+  "format-small-caps":
+    name: "Huruf kapital kecil"
+    info:
+    - "Teks yang ditulis sebagai <sc>teks</sc>"
+    - "dalam ꜱᴍᴀʟʟ ᴄᴀᴘɪᴛᴀʟꜱ."
+  "pay-offline":
+    name: "Pemain offline"
+    info:
+    - "Token bisa dikirim ke pemain"
+    - "yang tidak online."
+  "pay-min":
+    name: "Pembayaran terkecil"
+    info:
+    - "Jumlah terkecil dari"
+    - "sebuah pembayaran."
+  "pay-cooldown":
+    name: "Jeda antar pembayaran"
+    info:
+    - "Detik antara dua pembayaran"
+    - "seorang pemain. 0 = tidak ada."
+  "pay-tax":
+    name: "Pajak"
+    info:
+    - "Bagian dari setiap pembayaran"
+    - "yang diambil."
+  "pay-toggle":
+    name: "Tolak pembayaran"
+    info:
+    - "Pemain bisa mematikan"
+    - "pembayaran yang mereka terima."
+  "cheque-min":
+    name: "Cek terkecil"
+    info:
+    - "Jumlah terkecil dari"
+    - "sebuah cek."
+  "cheque-name":
+    name: "Nama cek"
+    info:
+    - "Nama item."
+  "cheque-glow":
+    name: "Kilau"
+    info:
+    - "Cek bersinar seperti"
+    - "item yang di-enchant."
+  "cheque-style":
+    name: "Gaya tooltip"
+    info:
+    - "Kotak cek: sebuah gaya dari"
+    - "Gaya tooltip. Kosong: biasa."
+  "request-expire":
+    name: "Kedaluwarsa setelah"
+    info:
+    - "Detik sebelum sebuah permintaan"
+    - "hilang."
+  "exchange-buy":
+    name: "Harga beli"
+    info:
+    - "Uang untuk satu token."
+  "exchange-sell":
+    name: "Harga jual"
+    info:
+    - "Uang yang diberikan untuk satu token."
+    - "0 = token tidak bisa dijual."
+  "exchange-min":
+    name: "Penukaran terkecil"
+    info:
+    - "Jumlah terkecil dari sebuah"
+    - "penukaran."
+  "xp-to-tokens":
+    name: "Pengalaman per token"
+    info:
+    - "Poin pengalaman untuk satu"
+    - "token. 0 = mati."
+  "tokens-to-xp":
+    name: "Pengalaman untuk token"
+    info:
+    - "Poin pengalaman yang diberikan untuk"
+    - "satu token. 0 = mati."
+  "sign-header":
+    name: "Judul"
+    info:
+    - "Baris pertama papan toko."
+  "shop-commands":
+    name: "Perintah toko"
+    info:
+    - "Perintah yang membuka toko"
+    - "utama (tokenshop)."
+  "shop-update":
+    name: "Penyegaran menu"
+    info:
+    - "Tick di antara dua penyegaran"
+    - "menu yang terbuka (20 = 1 detik)."
+  "shop-click":
+    name: "Jeda antar klik"
+    info:
+    - "Milidetik di antara dua klik"
+    - "di toko."
+  "editor-toolbar":
+    name: "Alat editor"
+    info:
+    - "Alat di inventaris saat"
+    - "mengedit menu di dalam game."
+  "web-editor":
+    name: "Editor web"
+    info:
+    - "/tokens web memberi tautan untuk mengedit"
+    - "menu di browser."
+  "web-minutes":
+    name: "Tautan berlaku"
+    info:
+    - "Menit tautan editor web"
+    - "tetap berfungsi."
+  "daily-rewards":
+    name: "Hadiah"
+    info:
+    - "Token setiap hari, berurutan"
+    - "(10 15 20 atau 10-20 untuk acak)."
+  "daily-repeat":
+    name: "Ulangi yang terakhir"
+    info:
+    - "Setelah hari terakhir hadiah terakhir"
+    - "tetap, tidak mulai dari awal."
+  "daily-remind":
+    name: "Ingatkan saat masuk"
+    info:
+    - "Pesan saat pemain masuk dan"
+    - "hadiah sudah siap."
+  "daily-timezone":
+    name: "Zona waktu"
+    info:
+    - "Kapan hari baru dimulai (Europe/Rome)."
+    - "Kosong: milik server."
+  "playtime-every":
+    name: "Setiap"
+    info:
+    - "Menit bermain untuk satu hadiah."
+  "playtime-amount":
+    name: "Token"
+    info:
+    - "Token untuk satu hadiah (10, atau"
+    - "5-15 untuk acak)."
+  "playtime-afk":
+    name: "AFK setelah"
+    info:
+    - "Menit tanpa bergerak sebelum pemain"
+    - "dihitung AFK. 0 = mati."
+  "playtime-afk-check":
+    name: "Cek AFK"
+    info:
+    - "strict: jalan di air atau minecart"
+    - "tidak dihitung. simple: dihitung."
+  "playtime-message":
+    name: "Pesan"
+    info:
+    - "Tempat hadiah ditulis."
+  "votes-tokens":
+    name: "Token per vote"
+    info:
+    - "Token untuk setiap vote (5, atau"
+    - "3-8 untuk acak)."
+  "votes-bonus-votes":
+    name: "Vote untuk bonus"
+    info:
+    - "Vote dalam sehari untuk bonus."
+    - "0 = tanpa bonus."
+  "votes-bonus-tokens":
+    name: "Bonus"
+    info:
+    - "Token bonus harian."
+  "votes-broadcast":
+    name: "Beri tahu semua orang"
+    info:
+    - "Pesan ke semua orang saat seseorang"
+    - "vote."
+  "votes-links":
+    name: "Tautan vote"
+    info:
+    - "Tautan yang ditampilkan /tokens vote."
+  "booster-applies":
+    name: "Mengalikan"
+    info:
+    - "Yang dikalikan booster:"
+    - "drop, harian, waktu bermain."
+  "booster-max":
+    name: "Pengali tertinggi"
+    info:
+    - "Pengali terbesar yang bisa dimiliki"
+    - "sebuah booster."
+  "booster-bar":
+    name: "Boss bar"
+    info:
+    - "Bar di atas layar"
+    - "saat booster berjalan."
+  "booster-color":
+    name: "Warna bar"
+    info:
+    - "Warna boss bar."
+  "booster-style":
+    name: "Gaya bar"
+    info:
+    - "Utuh atau terpotong-potong."
+  "title-quest":
+    name: "Setelah misi"
+    info:
+    - "Judul saat misi selesai."
+  "title-daily":
+    name: "Setelah hadiah harian"
+    info:
+    - "Judul saat hadiah harian"
+    - "diambil."
+  "title-vote":
+    name: "Setelah vote"
+    info:
+    - "Judul setelah vote."
+  "title-season":
+    name: "Setelah musim"
+    info:
+    - "Judul hadiah musim."
+  "title-playtime":
+    name: "Setelah waktu bermain"
+    info:
+    - "Judul setiap hadiah waktu bermain."
+  "title-fade-in":
+    name: "Muncul"
+    info:
+    - "Tick untuk muncul (20 = 1 detik)."
+  "title-stay":
+    name: "Bertahan"
+    info:
+    - "Tick tampil di layar."
+  "title-fade-out":
+    name: "Menghilang"
+    info:
+    - "Tick untuk menghilang."
+  "season-name":
+    name: "Nama"
+    info:
+    - "Nama sebuah musim ({number})."
+  "season-mode":
+    name: "Cara berakhir"
+    info:
+    - "length: setelah beberapa waktu · weekly ·"
+    - "monthly · date: pada suatu hari."
+  "season-length":
+    name: "Lama"
+    info:
+    - "Berapa lama satu musim"
+    - "(30d, 2w, 12h)."
+  "season-start":
+    name: "Mulai pertama"
+    info:
+    - "Hari musim pertama dimulai"
+    - "(2026-12-01). Kosong: sekarang."
+  "season-end":
+    name: "Hari terakhir"
+    info:
+    - "Dengan mode date: hari musim"
+    - "berakhir (2026-12-31)."
+  "season-ranking":
+    name: "Peringkat"
+    info:
+    - "earned: token yang didapat di musim"
+    - "· balance: terkaya di akhir."
+  "season-top":
+    name: "Posisi disimpan"
+    info:
+    - "Berapa posisi yang disimpan arsip."
+  "season-announce":
+    name: "Beri tahu semua orang"
+    info:
+    - "Pesan ke semua orang di akhir."
+  "season-history":
+    name: "Musim disimpan"
+    info:
+    - "Berapa musim yang disimpan"
+    - "arsip."
+  "season-reset":
+    name: "Di akhir"
+    info:
+    - "none: saldo tetap · balances:"
+    - "kembali ke awal · percent: sebagian."
+  "season-keep":
+    name: "Bagian disimpan"
+    info:
+    - "Dengan percent: bagian dari setiap"
+    - "saldo yang tetap."
+  "reward-1":
+    name: "Juara 1"
+    info:
+    - "Token juara pertama."
+  "reward-2":
+    name: "Juara 2"
+    info:
+    - "Token juara kedua."
+  "reward-3":
+    name: "Juara 3"
+    info:
+    - "Token juara ketiga."
+  "reward-default":
+    name: "Posisi lainnya"
+    info:
+    - "Token posisi lainnya sampai"
+    - "Posisi disimpan."
+  "participation-min":
+    name: "Untuk ikut serta"
+    info:
+    - "Token yang harus didapat di musim untuk"
+    - "mendapat hadiah ikut serta."
+  "participation-tokens":
+    name: "Karena ikut serta"
+    info:
+    - "Token untuk semua yang ikut."
+    - "0 = tidak ada."
+  "bounty-min":
+    name: "Hadiah buruan terkecil"
+    info:
+    - "Jumlah terkecil sebuah hadiah buruan."
+  "bounty-ip":
+    name: "Alamat sama"
+    info:
+    - "Tidak ada hadiah jika pembunuh punya"
+    - "alamat yang sama (dua akun)."
+  "bounty-max":
+    name: "Hadiah terbesar"
+    info:
+    - "Jumlah terbesar satu"
+    - "hadiah. 0 = tanpa batas."
+  "bounty-max-total":
+    name: "Paling banyak di satu pemain"
+    info:
+    - "Token di satu pemain, semua"
+    - "hadiah. 0 = tanpa batas."
+  "bounty-max-active":
+    name: "Hadiah per pemain"
+    info:
+    - "Pada berapa pemain seseorang bisa"
+    - "memasang sekaligus. 0 = tanpa batas."
+  "bounty-cooldown":
+    name: "Jeda antar hadiah"
+    info:
+    - "Waktu sebelum pemain yang sama"
+    - "bisa memasang lagi."
+  "bounty-expire":
+    name: "Hadiah berakhir"
+    info:
+    - "Setelah hari ini token kembali"
+    - "ke pemasangnya. 0 = tidak pernah."
+  "bounty-tax":
+    name: "Bagian server"
+    info:
+    - "Bagian tiap hadiah yang"
+    - "disimpan server. 0 = tidak ada."
+  "bounty-online":
+    name: "Hanya pemain online"
+    info:
+    - "Hadiah hanya untuk yang"
+    - "ada di server."
+  "bounty-announce":
+    name: "Beri tahu semua"
+    info:
+    - "Pesan chat ke seluruh server"
+    - "untuk tiap hadiah baru."
+  "bounty-tag":
+    name: "Teks di samping nama"
+    info:
+    - "Teks %flaretokens_bounty_tag%"
+    - "untuk TAB: {amount} = 1,2k."
+  "lottery-price":
+    name: "Harga tiket"
+    info:
+    - "Token untuk satu tiket."
+  "lottery-max":
+    name: "Tiket per pemain"
+    info:
+    - "Tiket terbanyak seorang pemain dalam"
+    - "satu undian."
+  "lottery-times":
+    name: "Jam undian"
+    info:
+    - "Kapan undian dilakukan (20:00 08:00)."
+  "lottery-players":
+    name: "Pemain paling sedikit"
+    info:
+    - "Pemain bertiket yang dibutuhkan untuk"
+    - "sebuah undian."
+  "lottery-pot":
+    name: "Hadiah awal"
+    info:
+    - "Token di hadiah saat mulai."
+  "lottery-cut":
+    name: "Potongan rumah"
+    info:
+    - "Bagian hadiah yang tidak"
+    - "diberikan ke pemenang."
+  "lottery-draw":
+    name: "Undi sekarang"
+    info:
+    - "Langsung mengundi lotre."
+  "top-open":
+    name: "Buka peringkat"
+    info:
+    - "Menu pemain terkaya."
+  "top-size":
+    name: "Posisi"
+    info:
+    - "Berapa posisi di peringkat."
+  "top-refresh":
+    name: "Dihitung setiap"
+    info:
+    - "Detik antara dua perhitungan"
+    - "peringkat."
+  "history-days":
+    name: "Disimpan selama"
+    info:
+    - "Hari satu baris riwayat disimpan."
+  "history-logs":
+    name: "File log"
+    info:
+    - "Setiap perubahan juga ditulis di"
+    - "logs/ (satu file per hari)."
+  "toast-milestones":
+    name: "Pencapaian"
+    info:
+    - "Toast saat saldo melewati"
+    - "sebuah jumlah."
+  "toast-amounts":
+    name: "Jumlah"
+    info:
+    - "Jumlah pencapaian"
+    - "(1000 10000 100000)."
+  "toast-icon":
+    name: "Ikon"
+    info:
+    - "Item di toast."
+  "toast-frame":
+    name: "Bingkai"
+    info:
+    - "task dan goal: garis kuning ·"
+    - "challenge: garis ungu."
+  "toast-text":
+    name: "Teks"
+    info:
+    - "Teks sebuah pencapaian"
+    - "({milestone} {balance})."
+  "toast-header":
+    name: "Garis di atas"
+    info:
+    - "Garis di atas teks, di pack. Ini"
+    - "mengubah setiap toast bingkai itu."
+  "toast-header-frame":
+    name: "Garis untuk"
+    info:
+    - "Bingkai yang garisnya berubah"
+    - "(juga untuk toast vanilla)."
+  "toast-test":
+    name: "Coba"
+    info:
+    - "Menampilkan toast pencapaian untukmu."
+  "tip-new":
+    name: "Gaya baru"
+    info:
+    - "Salinan cheque dengan nama baru."
+  "tip-bg-top":
+    name: "Kotak, atas"
+    info:
+    - "Warna kotak di atas."
+  "tip-bg-bottom":
+    name: "Kotak, bawah"
+    info:
+    - "Warna kotak di bawah."
+  "tip-opacity":
+    name: "Opasitas kotak"
+    info:
+    - "100 = padat, 0 = tak terlihat."
+  "tip-border-top":
+    name: "Bingkai, atas"
+    info:
+    - "Warna bingkai di atas."
+  "tip-border-bottom":
+    name: "Bingkai, bawah"
+    info:
+    - "Warna bingkai di bawah."
+  "tip-border-width":
+    name: "Lebar bingkai"
+    info:
+    - "1 sampai 3 piksel."
+  "tip-inner":
+    name: "Garis dalam"
+    info:
+    - "Garis tipis di dalam bingkai."
+    - "Kosong: tidak ada."
+  "tip-inner-opacity":
+    name: "Opasitas garis dalam"
+    info:
+    - "100 = padat, 0 = tak terlihat."
+  "tip-corners":
+    name: "Sudut"
+    info:
+    - "Titik di setiap sudut."
+    - "Kosong: tidak ada."
+  "tip-delete":
+    name: "Hapus gaya"
+    info:
+    - "Item yang memakainya kembali ke"
+    - "kotak biasa."
+  "pack-files":
+    name: "File resource pack"
+    info:
+    - "Menulis ulang gambar dan zip,"
+    - "dan memberi tahu lokasinya."
+  "dialog-try":
+    name: "Coba"
+    info:
+    - "Membuka jendela bayar untukmu."
+  "d-title":
+    name: "Judul"
+    info:
+    - "Judul di atas jendela."
+  "d-show-item":
+    name: "Tampilkan item"
+    info:
+    - "Item dengan tooltip-nya di"
+    - "jendela."
+  "d-item-text":
+    name: "Teks item"
+    info:
+    - "Baris di samping item."
+  "d-body":
+    name: "Teks"
+    info:
+    - "Baris teks jendela."
+  "d-width":
+    name: "Lebar"
+    info:
+    - "Lebar teks dan kotak, dalam piksel."
+  "d-player-label":
+    name: "Kotak pemain"
+    info:
+    - "Label kotak pemain."
+  "d-amount-label":
+    name: "Jumlah"
+    info:
+    - "Label jumlah."
+  "d-amount-input":
+    name: "Cara jumlah dipilih"
+    info:
+    - "slider · box: ditulis · auto:"
+    - "slider sampai batas, box di atasnya."
+  "d-slider-max":
+    name: "Slider sampai"
+    info:
+    - "balance: semua token"
+    - "pemain, atau sebuah angka."
+  "d-slider-step":
+    name: "Langkah slider"
+    info:
+    - "Seberapa jauh satu langkah"
+    - "slider bergerak."
+  "d-start":
+    name: "Slider mulai dari"
+    info:
+    - "Sebuah angka, atau persen dari"
+    - "maksimum (10%)."
+  "d-yes":
+    name: "Tombol Ya"
+    info:
+    - "Teks tombol yang"
+    - "mengonfirmasi."
+  "d-yes-tooltip":
+    name: "Petunjuk tombol Ya"
+    info:
+    - "Teks yang tampil saat mouse"
+    - "di atasnya. Kosong: tidak ada."
+  "d-no":
+    name: "Tombol Tidak"
+    info:
+    - "Teks tombol yang"
+    - "kembali."
+  "d-no-tooltip":
+    name: "Petunjuk tombol Tidak"
+    info:
+    - "Teks yang tampil saat mouse"
+    - "di atasnya. Kosong: tidak ada."
+  "d-button-width":
+    name: "Lebar tombol"
+    info:
+    - "Lebar tombol, dalam piksel."
+  "d-escape":
+    name: "Tutup dengan Esc"
+    info:
+    - "Jendela bisa ditutup dengan"
+    - "tombol Esc."
+  "lb-refresh":
+    name: "Baca setiap"
+    info:
+    - "Detik antara dua pembacaan"
+    - "peringkat oleh papan."
+  "lb-new":
+    name: "Papan baru di sini"
+    info:
+    - "Papan di tempat kamu berdiri, menghadap"
+    - "ke arah pandanganmu."
+  "board-ranking":
+    name: "Peringkat"
+    info:
+    - "Yang dihitung: saldo, hari ini,"
+    - "minggu ini, bulan ini, musim."
+  "board-size":
+    name: "Posisi"
+    info:
+    - "Berapa posisi yang ditampilkan."
+  "board-style":
+    name: "Gaya"
+    info:
+    - "Gaya yang dipakai."
+  "board-move":
+    name: "Pindah ke sini"
+    info:
+    - "Memindahkannya ke tempat kamu berdiri."
+  "board-tp":
+    name: "Pergi ke sana"
+    info:
+    - "Membawamu ke sana."
+  "board-delete":
+    name: "Hapus"
+    info:
+    - "Menghapusnya selamanya."
+  "lb-layout":
+    name: "Tata letak"
+    info:
+    - "columns: kolom lurus ·"
+    - "lines: satu baris di tengah per posisi."
+  "lb-scale":
+    name: "Ukuran"
+    info:
+    - "Seberapa besar teksnya."
+  "lb-billboard":
+    name: "Berputar"
+    info:
+    - "fixed: datar seperti papan · vertical:"
+    - "kiri dan kanan · center: selalu."
+  "lb-background":
+    name: "Warna kotak"
+    info:
+    - "Warna kotak."
+  "lb-opacity":
+    name: "Opasitas kotak"
+    info:
+    - "100 = padat, 0 = tak terlihat."
+  "lb-border":
+    name: "Warna bingkai"
+    info:
+    - "Warna bingkai."
+    - "Kosong: tanpa bingkai."
+  "lb-border-size":
+    name: "Ukuran bingkai"
+    info:
+    - "Piksel bingkai."
+  "lb-separator":
+    name: "Pemisah"
+    info:
+    - "Garis di bawah judul atas dan di atas"
+    - "judul bawah. Kosong: tidak ada."
+  "lb-shadow":
+    name: "Bayangan teks"
+    info:
+    - "Bayangan di bawah huruf."
+  "lb-through":
+    name: "Terlihat tembus blok"
+    info:
+    - "Papan bisa dilihat menembus"
+    - "dinding."
+  "lb-range":
+    name: "Terlihat dari"
+    info:
+    - "1.0 ≈ 64 blok."
+  "lb-padding":
+    name: "Jarak dalam"
+    info:
+    - "Piksel antara teks dan"
+    - "tepi kotak."
+  "lb-header":
+    name: "Judul atas"
+    info:
+    - "Baris di bagian atas ({ranking}"
+    - "{size} {refresh})."
+  "lb-footer":
+    name: "Judul bawah"
+    info:
+    - "Baris di bagian bawah."
+  "lb-rank":
+    name: "Posisi"
+    info:
+    - "Cara sebuah posisi ditulis (#{rank})."
+  "lb-name":
+    name: "Nama"
+    info:
+    - "Cara sebuah nama ditulis ({name})."
+  "lb-amount":
+    name: "Jumlah"
+    info:
+    - "Cara sebuah jumlah ditulis"
+    - "({amount} {currency})."
+  "lb-amount-format":
+    name: "Format jumlah"
+    info:
+    - "full: 12,500 · short: 12.5k"
+  "lb-empty":
+    name: "Posisi kosong"
+    info:
+    - "Yang ditampilkan posisi tanpa"
+    - "pemain."
+  "lb-line":
+    name: "Baris"
+    info:
+    - "Dengan layout lines: cara sebuah posisi"
+    - "ditulis."
+  "lb-bold":
+    name: "Posisi tebal"
+    info:
+    - "Posisi teratas ditulis tebal."
+  "lb-rank-colors":
+    name: "Warna posisi"
+    info:
+    - "Warna posisi 1, 2, 3..."
+  "lb-other-rank":
+    name: "Warna posisi lainnya"
+    info:
+    - "Warna posisi selanjutnya."
+  "lb-name-colors":
+    name: "Warna nama"
+    info:
+    - "Warna nama posisi"
+    - "1, 2, 3..."
+  "lb-other-name":
+    name: "Warna nama lainnya"
+    info:
+    - "Warna nama selanjutnya."
+  "lb-gap-name":
+    name: "Jarak sebelum nama"
+    info:
+    - "Piksel antara posisi dan nama."
+  "lb-gap-amount":
+    name: "Jarak sebelum jumlah"
+    info:
+    - "Piksel antara nama dan jumlah."
+  "pd-new":
+    name: "Podium baru di sini"
+    info:
+    - "Juara pertama di tempat kamu berdiri,"
+    - "menghadap ke arah pandanganmu."
+  "pd-place":
+    name: "Pasang posisi di sini"
+    info:
+    - "Menanyakan nomor posisi dan"
+    - "memasangnya di tempat kamu berdiri."
+  "pd-title-here":
+    name: "Judul di sini"
+    info:
+    - "Judul melayang di tempatmu."
+  "pd-title-auto":
+    name: "Judul di atas juara pertama"
+    info:
+    - "Judul kembali ke atas juara"
+    - "pertama."
+  "pd-statue":
+    name: "Patung"
+    info:
+    - "auto: manekin di 1.21.9+ ·"
+    - "armor-stand: selalu armor stand."
+  "pd-title":
+    name: "Judul"
+    info:
+    - "Teks di atas podium."
+    - "Kosong: tanpa judul."
+  "pd-title-height":
+    name: "Tinggi judul"
+    info:
+    - "Blok di atas juara pertama."
+  "pd-title-scale":
+    name: "Ukuran judul"
+    info:
+    - "Seberapa besar judulnya."
+  "pd-label-height":
+    name: "Tinggi label"
+    info:
+    - "Blok di atas kaki"
+    - "patung."
+  "pd-label-scale":
+    name: "Ukuran label"
+    info:
+    - "Seberapa besar labelnya."
+  "pd-label-background":
+    name: "Kotak label"
+    info:
+    - "Warna kotak"
+    - "label."
+  "pd-label-opacity":
+    name: "Opasitas kotak label"
+    info:
+    - "100 = padat, 0 = tak terlihat."
+  "pd-label-shadow":
+    name: "Bayangan label"
+    info:
+    - "Bayangan di bawah huruf."
+  "pd-empty":
+    name: "Posisi kosong"
+    info:
+    - "hide: tanpa patung · steve: patung"
+    - "dengan skin bawaan."
+  "pd-armor":
+    name: "Warna armor"
+    info:
+    - "Armor kulit dari armor stand"
+    - "posisi 1, 2, 3."
+  "pd-hands":
+    name: "Item di tangan"
+    info:
+    - "Item di tangan posisi"
+    - "1, 2, 3 (GOLDEN_SWORD)."
+  "pd-label-lines":
+    name: "Label"
+    info:
+    - "Baris di atas setiap patung"
+    - "({rank} {name} {amount})."
+  "pd-empty-label":
+    name: "Label posisi kosong"
+    info:
+    - "Baris di atas posisi tanpa"
+    - "pemain."
+  "pd-rank-colors":
+    name: "Warna posisi"
+    info:
+    - "Warna posisi 1, 2, 3..."
+  "pd-other-rank":
+    name: "Warna posisi lainnya"
+    info:
+    - "Warna posisi selanjutnya."
+  "install-papi":
+    name: "PlaceholderAPI"
+    info:
+    - "Mengunduh PlaceholderAPI jika"
+    - "belum ada."
+  "install-vault":
+    name: "Vault"
+    info:
+    - "Mengunduh Vault jika belum ada"
+    - "(untuk penukaran dan harga uang)."
+  "storage-table":
+    name: "Nama tabel"
+    info:
+    - "Nama tabel untuk"
+    - "saldo."
+  "storage-refresh":
+    name: "Baca ulang setiap"
+    info:
+    - "MySQL: detik antara dua pembacaan"
+    - "pemain online. 0 = mati."
+  "mysql-host":
+    name: "Alamat MySQL"
+    info:
+    - "Alamat database."
+  "mysql-port":
+    name: "Port MySQL"
+    info:
+    - "Biasanya 3306."
+  "mysql-database":
+    name: "Database"
+    info:
+    - "Nama database."
+  "mysql-user":
+    name: "Pengguna"
+    info:
+    - "Pengguna database."
+  "mysql-password":
+    name: "Kata sandi"
+    info:
+    - "Tidak pernah ditampilkan. Yang kamu tulis di"
+    - "chat disembunyikan dari yang lain."
+  "mysql-flags":
+    name: "Opsi koneksi"
+    info:
+    - "Opsi yang ditambahkan ke koneksi."
+  "server-name":
+    name: "Nama server"
+    info:
+    - "Nama server ini di"
+    - "jaringan. Kosong: otomatis."
+  "network-sync":
+    name: "Sinkron setiap"
+    info:
+    - "Detik antara dua pengecekan"
+    - "perubahan dari server lain."
+  "network-notify":
+    name: "Beri tahu pemain"
+    info:
+    - "Pesan saat saldo berubah"
+    - "di server lain."
+  "discord-webhook":
+    name: "Webhook"
+    info:
+    - "Tautan webhook Discord."
+    - "Tidak pernah ditampilkan."
+  "discord-name":
+    name: "Nama pengirim"
+    info:
+    - "Nama pengirim di Discord."
+  "discord-color":
+    name: "Warna"
+    info:
+    - "Warna garis di samping"
+    - "pesan."
+  "discord-sale":
+    name: "Diskon"
+    info:
+    - "Pesan saat diskon dimulai."
+  "discord-booster":
+    name: "Booster"
+    info:
+    - "Pesan saat booster dimulai."
+  "discord-min":
+    name: "Pembelian mulai dari"
+    info:
+    - "Pembelian dari harga ini dikirim."
+    - "0 = tidak ada."
+  "stats":
+    name: "Statistik anonim"
+    info:
+    - "Mengirim angka anonim (versi,"
+    - "pemain) untuk memperbaiki plugin."
+  "daily-milestones":
+    name: "Pencapaian"
+    info:
+    - "Hadiah tambahan di beberapa hari"
+    - "beruntun (hari 7, hari 30...)."
+  "toast-daily":
+    name: "Pencapaian harian"
+    info:
+    - "Hari pencapaian hadiah harian"
+    - "mana yang menampilkan toast."
+  "dm-day":
+    name: "Pencapaian"
+    info:
+    - "Hadiah hari beruntun"
+    - "ini."
+  "dm-actions":
+    name: "Hadiah"
+    info:
+    - "Aksi hari itu ([tokens_give] 500,"
+    - "[booster] 2 1h, [message] ...)."
+  "dm-broadcast":
+    name: "Beri tahu semua orang"
+    info:
+    - "Pesan ke semua orang saat seseorang"
+    - "mencapai hari ini."
+  "dm-toast":
+    name: "Toast"
+    info:
+    - "Jendela kecil di pojok pada hari ini."
+    - "Saklar yang sama di Toast."
+  "dm-toast-text":
+    name: "Teks toast"
+    info:
+    - "Teks sendiri untuk toast hari ini."
+    - "Kosong: teks umum."
+  "dm-delete":
+    name: "Hapus pencapaian"
+    info:
+    - "Hari ini tidak memberi hadiah"
+    - "tambahan lagi."
+  "dm-new":
+    name: "Pencapaian baru"
+    info:
+    - "Menanyakan hari beruntun dan"
+    - "membuatnya."
+  "toast-daily-icon":
+    name: "Ikon"
+    info:
+    - "Item di toast pencapaian"
+    - "harian."
+  "toast-daily-frame":
+    name: "Bingkai"
+    info:
+    - "task dan goal: garis kuning ·"
+    - "challenge: garis ungu."
+  "toast-daily-text":
+    name: "Teks umum"
+    info:
+    - "Teks toast ({day})."
+    - "Sebuah hari bisa punya sendiri."
+  "board-columns":
+    name: "Kelompok posisi"
+    info:
+    - "Papan panjang dalam kelompok berdampingan."
+    - "auto: 1 sampai 15, 2 sampai 40, lalu 3."
+  "lb-gap-groups":
+    name: "Jarak antar kelompok"
+    info:
+    - "Piksel antara dua kelompok posisi."
+  "lbs-new":
+    name: "Gaya baru"
+    info:
+    - "Salinan default dengan nama baru."
+  "pds-new":
+    name: "Gaya baru"
+    info:
+    - "Salinan default dengan nama baru."
+  "lb-style":
+    name: "Gaya"
+    info:
+    - "Tampilan, teks dan warna papan"
+    - "yang memakainya."
+  "pd-style":
+    name: "Gaya"
+    info:
+    - "Tampilan dan teks podium yang"
+    - "memakainya."
+  "style-copy":
+    name: "Salin"
+    info:
+    - "Gaya baru yang dimulai seperti ini."
+  "style-delete":
+    name: "Hapus gaya"
+    info:
+    - "Papan yang memakainya kembali ke default."
+  "tip-players":
+    name: "Siapa yang melihat"
+    info:
+    - "auto: pemain yang memuat pack"
+    - "server · always: semua orang (proxy)."
+  "pd-tool":
+    name: "Alat podium"
+    info:
+    - "Klik kanan sebuah blok: posisi berikutnya"
+    - "dipasang di sana, menghadap kamu."
+  "pd-unplace":
+    name: "Hapus posisi"
+    info:
+    - "Menanyakan nomor dan menghapusnya."
+  "top-hide-zero":
+    name: "Sembunyikan 0 token"
+    info:
+    - "Pemain dengan 0 token tidak"
+    - "masuk peringkat mana pun."
+  "top-count-commands":
+    name: "Hitung /tokens give"
+    info:
+    - "Token yang diberi dengan /tokens give (staf,"
+    - "peti, vote...) dihitung sebagai didapat."
+  tip-try:
+    name: "Coba"
+    info:
+    - "Memberimu kertas dengan gaya ini."
+    sample: "&#FFC83DGaya tooltip: {style}"
+    sample-lore:
+    - "&7Contoh gayanya."
+    - "&7Butuh file resource pack."
+codes:
+  code:
+    name: "{color}{code}"
+    lore:
+    - "&#9A95B0<sc>token</sc> &#F4F1FF{amount}"
+    - "&#9A95B0<sc>pemakaian</sc> &#F4F1FF{uses}"
+    - "&#9A95B0<sc>sisa hari</sc> &#F4F1FF{days}"
+    - "&#9A95B0<sc>dibuat oleh</sc> &#F4F1FF{by}"
+    - "&#7D7893[<sc>klik – hapus</sc>]"
+  new:
+    name: "{color}Kode baru"
+    lore:
+    - "&#CFCADFTulis di chat: CODE amount [uses] [days]"
+    - "&#7D7893[<sc>klik – buat</sc>]"
+delete-confirm:
+  title: "<sc>hapus {name}?</sc>"
+  confirm:
+    name: "<gradient:#FF6B6B:#FF8A65><bold>HAPUS</bold></gradient>"
+    lore:
+    - "&#CFCADF{name} hilang selamanya."
+    - ""
+    - "&#7D7893[<sc>klik – hapus</sc>]"
+  cancel:
+    name: "<gradient:#3DDC97:#7EE787><bold>BIARKAN</bold></gradient>"
+    lore:
+    - "&#CFCADFTidak ada yang berubah."
+    - ""
+    - "&#7D7893[<sc>klik – kembali</sc>]"
+# ---- end of settings options
+
+# Settings → Resource pack → Drawn menus
+drawn:
+  title: "<sc>menu gambar</sc>"
+  versions-title: "<sc>versi</sc> &8({menu})"
+  copy-title: "<sc>gambar untuk</sc> &8{menu}"
+  help:
+    name: "{color}Menu gambar"
+    lore:
+      - "&#CFCADFSetiap menu dengan gambarnya atau tanpa."
+      - ""
+      - "&#CFCADFKlik: editor terbuka di menu itu,"
+      - "&#CFCADFgambar atau pilih satu, Save to server,"
+      - "&#CFCADFlalu [Apply] di chat."
+      - "&#CFCADFKlik kanan: versi lama."
+      - "&#CFCADFShift + klik: gambar menu lain."
+  menu:
+    name: "{color}{menu}"
+    lore:
+      - "&#9A95B0<sc>gambar</sc> {state}"
+      - "&#9A95B0<sc>baris</sc> &#F4F1FF{rows}"
+      - ""
+      - "&#7D7893[<sc>klik – edit online</sc>]"
+      - "&#7D7893[<sc>klik kanan – versi</sc>]"
+      - "&#7D7893[<sc>shift + klik – gambar menu lain</sc>]"
+  source:
+    name: "{color}{menu}"
+    lore:
+      - "&#9A95B0<sc>baris</sc> &#F4F1FF{rows}"
+      - ""
+      - "&#7D7893[<sc>klik – pakai gambar ini</sc>]"
+  version:
+    name: "{color}{when}"
+    lore:
+      - "&#9A95B0<sc>gambar</sc> {state}"
+      - "&#7D7893{name}"
+      - ""
+      - "&#7D7893[<sc>klik – kembalikan</sc>]"
+  state-drawn: "&#5EE08Epunya gambar"
+  state-plain: "&#9A95B0tidak ada"
+  state-newer: "&#FFB86Bbutuh FlareCore lebih baru"
+  copy-none:
+    name: "{color}Tidak ada gambar untuk disalin"
+    lore:
+      - "&#CFCADFBelum ada menu lain yang punya gambar."
+  versions-none:
+    name: "{color}Tidak ada versi lama"
+    lore:
+      - "&#CFCADFSalinan disimpan setiap kali menu"
+      - "&#CFCADFberubah dari editor."
+
+adminlog:
+  title: "<sc>log admin</sc>"
+  entry:
+    name: "{color}{admin} &#7D7893· &#F4F1FF{action}"
+    lore:
+      - "&#9A95B0<sc>pemain</sc> &#F4F1FF{target}"
+      - "&#9A95B0<sc>jumlah</sc> &#F4F1FF{amount}"
+      - "&#9A95B0<sc>detail</sc> &#CFCADF{detail}"
+      - "&#9A95B0<sc>kapan</sc> &#F4F1FF{time}"
+      - "&#9A95B0<sc>server</sc> &#F4F1FF{server}"
+      - ""
+      - "&#7D7893[<sc>klik – hanya admin ini</sc>]"
+  empty:
+    name: "{color}Belum ada"
+    lore:
+      - "&#CFCADFTindakan admin muncul di sini:"
+      - "&#CFCADFtoken diberi dan diambil, kode, pengaturan."
+  filter:
+    name: "{color}Filter"
+    lore:
+      - "&#9A95B0<sc>tampil</sc> &#F4F1FF{filter}"
+      - "&#9A95B0<sc>admin</sc> &#F4F1FF{admin}"
+      - "&#9A95B0<sc>entri</sc> &#F4F1FF{count}"
+      - ""
+      - "&#7D7893[<sc>klik – filter berikutnya</sc>]"
+      - "&#7D7893[<sc>klik kanan – semua admin</sc>]"
+  filters:
+    all: "semua"
+    tokens: "token"
+    settings: "pengaturan dan editor"
+    codes: "kode"
+  everyone: "semua orang"
+  act:
+    give: "memberi token"
+    remove: "mengambil token"
+    set: "mengatur saldo"
+    give-all: "memberi semua token"
+    remove-all: "mengambil token dari semua"
+    undo: "membatalkan satu baris"
+    code-create: "membuat kode"
+    code-delete: "menghapus kode"
+    import: "mengimpor saldo"
+    migrate: "memindahkan penyimpanan"
+    web-apply: "menerapkan perubahan editor"
+    web-undo: "membatalkan perubahan editor"
+    setting: "mengubah pengaturan"
+
+help:
+  players: "untuk pemain"
+  admins: "untuk staf"
+  placeholders: "placeholder"
+  click: "klik – di chat, siap disalin"
+  chat-title: "perintah dan placeholder"
+  hover-write: "Klik untuk menulisnya"
+  hover-copy: "Klik untuk menyalin"
+  args:
+    player: "pemain"
+    amount: "jumlah"
+    tickets: "tiket"
+    levels: "level"
+    shop: "toko"
+    multiplier: "pengali"
+    time: "waktu"
+    name: "nama"
+  d:
+    pay: "kirim token ke pemain"
+    paytoggle: "terima atau tolak pembayaran"
+    withdraw:
+    - "token jadi cek; klik kanan"
+    - "untuk mencairkannya"
+    request:
+    - "minta token ke pemain,"
+    - "dia bayar dengan satu klik"
+    exchange-buy: "uang jadi token"
+    exchange-sell: "token jadi uang"
+    exchange-levels: "token jadi level"
+    sign:
+    - "judul di baris 1 papan, toko di"
+    - "baris 2: klik kanan membukanya"
+    shop: "buka toko"
+    daily: "ambil hadiah harian"
+    playtime:
+    - "token tiap beberapa menit bermain,"
+    - "tidak ada saat AFK"
+    vote: "link vote, token tiap vote"
+    booster-see: "lihat booster aktif"
+    booster-give:
+    - "mulai booster untuk pemain"
+    - "atau semua (*)"
+    season: "musim sekarang dan pemenangnya"
+    bounty-place:
+    - "token di kepala pemain:"
+    - "yang membunuhnya mengambilnya"
+    bounty-list: "hadiah terbesar"
+    bounty-show: "hadiah pada satu pemain"
+    lottery-open: "pot dan tiketmu"
+    lottery-buy: "beli tiket"
+    top: "pemain terkaya"
+    history: "token diterima dan dipakai"
+    lb-create: "papan peringkat melayang di sini"
+  p:
+    daily_streak: "hari berturut-turut"
+    daily_ready: "siap atau sudah diambil"
+    daily_time: "waktu ke hadiah berikutnya"
+    playtime_next: "menit ke token berikutnya"
+    booster: "pengali pemain"
+    booster_time: "sisa waktu boosternya"
+    booster_global: "pengali untuk semua"
+    booster_global_time: "sisa waktu untuk semua"
+    bounty_tag:
+    - "untuk TAB atau nama: ☠ 1,2k,"
+    - "kosong tanpa hadiah"
+    bounty: "hadiah pada pemain"
+    bounty_formatted: "sama, pendek (1,2k)"
+    bounties: "pemain dengan hadiah"
+    bounty_top_1_name: "hadiah terbesar: nama (1, 2, 3...)"
+    bounty_top_1_amount: "hadiah terbesar: token"
+    position: "posisi di peringkat"
+    top_1_name: "pemain terkaya (1, 2, 3...)"
+    top_1_tokens: "tokennya"
+    top_weekly_1_name:
+    - "juara minggu ini (juga"
+    - "daily, monthly)"
+    tokens: "saldo"
+    tokens_formatted: "saldo pendek (1,2k)"
+    tokens_commas: "saldo dengan pemisah"
+
+# Settings > Players > Manage a player
+players:
+  title: "<sc>pemain</sc> &#8C8C8C{player}"
+  online: "&#5EE08Eonline &#7D7893· {server}"
+  offline: "&#9A95B0offline"
+  booster-hint: "pengali dan waktu, mis. 2 1h"
+  head:
+    name: "{color}{player}"
+    lore:
+    - "&#9A95B0<sc>token</sc> &#F4F1FF{tokens}"
+    - "&#9A95B0<sc>sekarang</sc> {state}"
+    - "&#9A95B0<sc>riwayat</sc> &#F4F1FF{history}"
+    - "&#9A95B0<sc>rentetan harian</sc> &#F4F1FF{streak}"
+    - "&#9A95B0<sc>hadiah buruan</sc> &#F4F1FF{bounty}"
+    - "&#9A95B0<sc>booster</sc> &#F4F1FF{booster}"
+  give:
+    name: "{color}Beri token"
+    lore:
+    - "&#CFCADFMenambah token ke {player}."
+    - ""
+    - "&#7D7893[<sc>klik – tulis jumlahnya</sc>]"
+  take:
+    name: "{color}Ambil token"
+    lore:
+    - "&#CFCADFMengambil token dari {player}."
+    - ""
+    - "&#7D7893[<sc>klik – tulis jumlahnya</sc>]"
+  set:
+    name: "{color}Atur saldo"
+    lore:
+    - "&#CFCADFSaldo menjadi persis jumlah"
+    - "&#CFCADFyang kamu tulis."
+    - ""
+    - "&#9A95B0<sc>sekarang</sc> &#F4F1FF{tokens}"
+    - "&#7D7893[<sc>klik – tulis jumlahnya</sc>]"
+  history:
+    name: "{color}Riwayat"
+    lore:
+    - "&#CFCADFSetiap token yang didapat dan dipakai."
+    - ""
+    - "&#9A95B0<sc>entri</sc> &#F4F1FF{history}"
+    - "&#7D7893[<sc>klik – buka</sc>]"
+  booster:
+    name: "{color}Booster pribadi"
+    lore:
+    - "&#CFCADFLebih banyak token hanya untuk {player}."
+    - ""
+    - "&#9A95B0<sc>sekarang</sc> &#F4F1FF{booster}"
+    - "&#7D7893[<sc>klik – beri</sc>] [<sc>klik kanan – hentikan</sc>]"
+  bounty:
+    name: "{color}Hadiah buruan"
+    lore:
+    - "&#CFCADFMencabut hadiah buruan {player}: token"
+    - "&#CFCADFkembali ke yang memasangnya."
+    - ""
+    - "&#9A95B0<sc>padanya</sc> &#F4F1FF{bounty}"
+    - "&#7D7893[<sc>klik – cabut</sc>]"
+  daily:
+    name: "{color}Rentetan harian"
+    lore:
+    - "&#CFCADFRentetan mulai lagi dari hari 1 dan"
+    - "&#CFCADFhadiah hari ini bisa diambil."
+    - ""
+    - "&#9A95B0<sc>sekarang</sc> &#F4F1FF{streak}"
+    - "&#7D7893[<sc>klik – reset</sc>]"
+  limits:
+    name: "{color}Batas pembelian"
+    lore:
+    - "&#CFCADF{player} bisa membeli lagi produk"
+    - "&#CFCADFdengan batas per pemain."
+    - ""
+    - "&#7D7893[<sc>klik – reset</sc>]"
+  quests:
+    name: "{color}Misi"
+    lore:
+    - "&#CFCADFSetiap misi {player}"
+    - "&#CFCADFmulai lagi dari nol."
+    - ""
+    - "&#7D7893[<sc>klik – reset</sc>]"
+  refresh:
+    name: "{color}Muat ulang"
+    lore:
+    - "&#CFCADFMembaca data lagi."
+    - ""
+    - "&#7D7893[<sc>klik – muat ulang</sc>]"
+  bounty-confirm:
+    title: "<sc>yakin?</sc>"
+    confirm:
+      name: "<gradient:#FF6B6B:#FF8A65><bold>KONFIRMASI</bold></gradient>"
+      lore:
+      - "&#CFCADFHadiah buruan {player} hilang"
+      - "&#CFCADFdan token dikembalikan."
+      - ""
+      - "&#7D7893[<sc>klik – konfirmasi</sc>]"
+    cancel:
+      name: "<gradient:#3DDC97:#7EE787><bold>BATAL</bold></gradient>"
+      lore:
+      - "&#CFCADFTidak ada yang berubah."
+      - ""
+      - "&#7D7893[<sc>klik – kembali</sc>]"
+  daily-confirm:
+    title: "<sc>yakin?</sc>"
+    confirm:
+      name: "<gradient:#FF6B6B:#FF8A65><bold>KONFIRMASI</bold></gradient>"
+      lore:
+      - "&#CFCADFRentetan harian {player}"
+      - "&#CFCADFmulai lagi dari hari 1."
+      - ""
+      - "&#7D7893[<sc>klik – konfirmasi</sc>]"
+    cancel:
+      name: "<gradient:#3DDC97:#7EE787><bold>BATAL</bold></gradient>"
+      lore:
+      - "&#CFCADFTidak ada yang berubah."
+      - ""
+      - "&#7D7893[<sc>klik – kembali</sc>]"
+  limits-confirm:
+    title: "<sc>yakin?</sc>"
+    confirm:
+      name: "<gradient:#FF6B6B:#FF8A65><bold>KONFIRMASI</bold></gradient>"
+      lore:
+      - "&#CFCADFBatas pembelian {player}"
+      - "&#CFCADFmulai dari awal."
+      - ""
+      - "&#7D7893[<sc>klik – konfirmasi</sc>]"
+    cancel:
+      name: "<gradient:#3DDC97:#7EE787><bold>BATAL</bold></gradient>"
+      lore:
+      - "&#CFCADFTidak ada yang berubah."
+      - ""
+      - "&#7D7893[<sc>klik – kembali</sc>]"
+  quests-confirm:
+    title: "<sc>yakin?</sc>"
+    confirm:
+      name: "<gradient:#FF6B6B:#FF8A65><bold>KONFIRMASI</bold></gradient>"
+      lore:
+      - "&#CFCADFMisi {player}"
+      - "&#CFCADFmulai lagi dari nol."
+      - ""
+      - "&#7D7893[<sc>klik – konfirmasi</sc>]"
+    cancel:
+      name: "<gradient:#3DDC97:#7EE787><bold>BATAL</bold></gradient>"
+      lore:
+      - "&#CFCADFTidak ada yang berubah."
+      - ""
+      - "&#7D7893[<sc>klik – kembali</sc>]"
+  pick:
+    name: "Kelola pemain"
+    info:
+    - "Klik pemain yang online, atau cari"
+    - "siapa saja yang pernah masuk."
+    player:
+      name: "{color}{player}"
+      lore:
+      - "&#9A95B0<sc>token</sc> &#F4F1FF{tokens}"
+      - ""
+      - "&#7D7893[<sc>klik – buka</sc>]"
+    nobody:
+      name: "{color}Tidak ada yang online"
+      lore:
+      - "&#CFCADFCari pemain berdasarkan nama."
+    search:
+      name: "{color}Cari pemain"
+      lore:
+      - "&#CFCADFSiapa saja yang pernah masuk."
+      - ""
+      - "&#7D7893[<sc>klik – tulis namanya</sc>]"

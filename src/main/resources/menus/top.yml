@@ -1,5 +1,5 @@
 #  Flare Tokens · menu 'top' (/tokens top)
-#  In-game: /tokens editor top   (drag & drop · close = save)
+#  In-game: /tokens editor top   (the tools sit in your inventory · close = save)
 #
 #  enabled         false = menu off for everyone
 #  rows            size of the menu: 1-6 rows (9-54 slots)
@@ -21,27 +21,105 @@
 #  Tip       always write texts between "quotes"
 
 enabled: true
-title: "<gradient:#8e2de2:#c471f5><bold>TOP TOKENS</bold></gradient>"
+title: "<sc>top players</sc> &#8C8C8C({period})"
 rows: 5
 open-commands: []
 open-permission: ""
 elements:
   entries:
-    slots: "11-15,20-24"
+    slots: "4,11,15,28-34"
     admin-only: false
     material: "head:{name}"
-    name: "&#b57bff#{position} &f{name}"
+    name: "&#FFC145&l#{position} &r&#F4F1FF&l{name}"
     lore:
-      - "&7Tokens: &f{amount_commas}"
-  back:
+      - "&#7D7893<sc>leaderboard</sc>"
+      - ""
+      - "&#B388FF✦ &#9A95B0<sc>tokens</sc>: &#B388FF&l{amount_commas}"
+  me:
     slots: "40"
     admin-only: false
-    material: "ARROW"
-    name: "&c← Back"
-    lore: []
+    material: "head:{player}"
+    name: "<gradient:#B388FF:#E07BFF><bold>YOUR WALLET</bold></gradient>"
+    lore:
+      - "&#7D7893<sc>{player}</sc>"
+      - ""
+      - "&#B388FF✦ &#9A95B0<sc>balance</sc>: &#B388FF&l{tokens_commas} &r&#F4F1FFtokens"
+    update: true
+  period:
+    slots: "38"
+    admin-only: false
+    material: "BEACON"
+    name: "<gradient:#5BC8FF:#8FE3FF><bold>{period}</bold></gradient>"
+    lore:
+      - "&#7D7893<sc>top players</sc>"
+      - ""
+      - "&#5BC8FF⌛ &#7D7893│ &#CFCADFChoose which period the"
+      - "      &#CFCADFranking covers."
+      - ""
+      - "&#7D7893[<sc>click</sc> – <sc>change period</sc>]"
+    glow: true
+  back:
+    slots: "36"
+    admin-only: false
+    material: "DARK_OAK_DOOR"
+    name: "&#F4F1FF&lBACK"
+    lore:
+      - "&#7D7893[<sc>click</sc> – <sc>go back</sc>]"
+  shop:
+    slots: "37"
+    admin-only: false
+    material: "EMERALD"
+    name: "<gradient:#3DDC97:#7EE787><bold>SHOP</bold></gradient>"
+    lore:
+      - "&#7D7893<sc>shop</sc>"
+      - ""
+      - "&#3DDC97✦ &#7D7893│ &#CFCADFRanks and items,"
+      - "      &#CFCADFpaid with tokens."
+      - ""
+      - "&#7D7893[<sc>click</sc> – <sc>open shop</sc>]"
+  history:
+    slots: "42"
+    admin-only: false
+    material: "WRITABLE_BOOK"
+    name: "<gradient:#B388FF:#E07BFF><bold>HISTORY</bold></gradient>"
+    lore:
+      - "&#7D7893<sc>ledger</sc>"
+      - ""
+      - "&#B388FF♦ &#7D7893│ &#CFCADFYour latest earnings"
+      - "      &#CFCADFand spending."
+      - ""
+      - "&#7D7893[<sc>click</sc> – <sc>open history</sc>]"
+  home:
+    slots: "43"
+    admin-only: false
+    material: "NETHER_STAR"
+    name: "<gradient:#B388FF:#E07BFF><bold>MAIN MENU</bold></gradient>"
+    lore:
+      - "&#7D7893<sc>tokens</sc>"
+      - ""
+      - "&#B388FF✦ &#7D7893│ &#CFCADFYour wallet and"
+      - "      &#CFCADFdaily reward."
+      - ""
+      - "&#7D7893[<sc>click</sc> – <sc>open menu</sc>]"
+    actions:
+      - "[open] tokens"
+  close:
+    slots: "44"
+    admin-only: false
+    material: "BARRIER"
+    name: "<gradient:#FF6B8B:#FF8A65><bold>CLOSE</bold></gradient>"
+    lore:
+      - "&#7D7893[<sc>click</sc> – <sc>close menu</sc>]"
 decorations:
-  - slots: "0-9,17,18,26,27,35-39,41-44"
-    material: "PURPLE_STAINED_GLASS_PANE"
+  - slots: "18-26"
+    material: "GRAY_STAINED_GLASS_PANE"
+    name: " "
+    lore: []
+    glow: false
+    admin-only: false
+    actions: []
+  - slots: "13"
+    material: "YELLOW_STAINED_GLASS_PANE"
     name: " "
     lore: []
     glow: false
@@ -50,7 +128,24 @@ decorations:
 
 # ── Texts of this menu ──
 texts:
+  # {period} in the title and in the "period" element
+  periods:
+    all: "RICHEST"
+    daily: "TODAY"
+    weekly: "THIS WEEK"
+    monthly: "THIS MONTH"
+    yesterday: "YESTERDAY"
+    last-week: "LAST WEEK"
+    last-month: "LAST MONTH"
+    yearly: "THIS YEAR"
+    last-year: "LAST YEAR"
+    alltime: "EARNED EVER"
+    season: "{season}"
   empty:
-    material: "BARRIER"
-    name: "&7Nobody has tokens yet"
-    lore: []
+    material: "head:MHF_Question"
+    name: "&#F4F1FF&l<sc>nobody yet</sc>"
+    lore:
+      - "&#CFCADFNobody has earned tokens"
+      - "&#CFCADFin this period."
+      - ""
+      - "&#7D7893[<sc>earn tokens - be the first</sc>]"

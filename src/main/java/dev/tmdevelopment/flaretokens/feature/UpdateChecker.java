@@ -1,13 +1,7 @@
 package dev.tmdevelopment.flaretokens.feature;
 
 import dev.tmdevelopment.flaretokens.FlareTokens;
-import org.bukkit.Bukkit;
-import org.bukkit.entity.Player;
-import org.bukkit.event.EventHandler;
-import org.bukkit.event.EventPriority;
-import org.bukkit.event.Listener;
-import org.bukkit.event.player.PlayerJoinEvent;
-
+import dev.tmdevelopment.flaretokens.util.Sched;
 import java.io.ByteArrayOutputStream;
 import java.io.InputStream;
 import java.net.HttpURLConnection;
@@ -19,182 +13,273 @@ import java.util.concurrent.TimeUnit;
 import java.util.function.Consumer;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
+import org.bukkit.entity.Player;
+import org.bukkit.event.EventHandler;
+import org.bukkit.event.EventPriority;
+import org.bukkit.event.Listener;
+import org.bukkit.event.player.PlayerJoinEvent;
 
-/**
- * Looks for a newer FlareTokens release on GitHub (read only, nothing is sent).
- * Pre-releases are never suggested. The answer is kept for 6 hours.
- */
 public final class UpdateChecker implements Listener {
+   public static final String REPO = "numachiamatinu/FlareTokens";
+   public static final String PAGE = "https://github.com/numachiamatinu/FlareTokens/releases/latest";
+   private static final String API = "https://api.github.com/repos/numachiamatinu/FlareTokens/releases/latest";
+   private static final long CACHE_MS = TimeUnit.HOURS.toMillis(6L);
+   private static final long SHORT_MS = TimeUnit.MINUTES.toMillis(10L);
+   private static final Pattern TAG = Pattern.compile("\"tag_name\"\\s*:\\s*\"([^\"]+)\"");
+   private final FlareTokens plugin;
+   private volatile String latest;
+   private volatile long checkedAt;
+   private volatile boolean failed;
+   private boolean running;
+   private final List<Consumer<UpdateChecker.State>> waiting = new ArrayList<>();
+   private boolean announced;
 
-    public static final String REPO = "numachiamatinu/FlareTokens";
-    public static final String PAGE = "https://github.com/" + REPO + "/releases/latest";
-    private static final String API = "https://api.github.com/repos/" + REPO + "/releases/latest";
-    private static final long CACHE_MS = TimeUnit.HOURS.toMillis(6);
-    private static final long SHORT_MS = TimeUnit.MINUTES.toMillis(10);
-    private static final Pattern TAG = Pattern.compile("\"tag_name\"\\s*:\\s*\"([^\"]+)\"");
+   public UpdateChecker(FlareTokens plugin) {
+      this.plugin = plugin;
+   }
 
-    public enum State { LATEST, AVAILABLE, FAILED, OFF }
+   public boolean enabled() {
+      return this.plugin.getConfig().getBoolean("update-check", true);
+   }
 
-    private final FlareTokens plugin;
-    private volatile String latest;
-    private volatile long checkedAt;
-    private volatile boolean failed;
-    private boolean running;
-    private final List<Consumer<State>> waiting = new ArrayList<>();
-    private boolean announced;
+   public String current() {
+      return this.plugin.getDescription().getVersion();
+   }
 
-    public UpdateChecker(FlareTokens plugin) {
-        this.plugin = plugin;
-    }
+   public String latest() {
+      return this.latest;
+   }
 
-    public boolean enabled() {
-        return plugin.getConfig().getBoolean("update-check", true);
-    }
-
-    public String current() {
-        return plugin.getDescription().getVersion();
-    }
-
-    /** Latest released version, or null if unknown. */
-    public String latest() {
-        return latest;
-    }
-
-    /** Startup check: one line in the console when a newer version is out. */
-    public void checkAtStartup() {
-        if (!enabled()) return;
-        check(false, state -> {
-            if (state == State.AVAILABLE && !announced) {
-                announced = true;
-                plugin.getLogger().info("A new version is available: " + latest + " (you have " + current() + "). Download: " + PAGE);
+   public void checkAtStartup() {
+      if (this.enabled()) {
+         this.check(
+            false,
+            state -> {
+               if (state == UpdateChecker.State.AVAILABLE && !this.announced) {
+                  this.announced = true;
+                  this.plugin
+                     .getLogger()
+                     .info(
+                        "A new version is available: "
+                           + this.latest
+                           + " (you have "
+                           + this.current()
+                           + "). Download: "
+                           + "https://github.com/numachiamatinu/FlareTokens/releases/latest"
+                     );
+               }
             }
-        });
-    }
+         );
+      }
+   }
 
-    /**
-     * Calls back on the main thread. Uses the saved answer if it is less than 6 hours old
-     * (10 minutes with fresh = true, or when the last check failed).
-     */
-    public void check(boolean fresh, Consumer<State> callback) {
-        if (!enabled()) {
-            callback.accept(State.OFF);
-            return;
-        }
-        long maxAge = fresh || failed ? SHORT_MS : CACHE_MS;
-        if (checkedAt > 0 && System.currentTimeMillis() - checkedAt < maxAge) {
-            callback.accept(state());
-            return;
-        }
-        synchronized (waiting) {
-            waiting.add(callback);
-            if (running) return;
-            running = true;
-        }
-        Bukkit.getScheduler().runTaskAsynchronously(plugin, () -> {
-            String found = null;
-            try {
-                found = fetch();
-            } catch (Throwable ignored) {
+   public void check(boolean fresh, Consumer<UpdateChecker.State> callback) {
+      if (!this.enabled()) {
+         callback.accept(UpdateChecker.State.OFF);
+      } else {
+         long maxAge = !fresh && !this.failed ? CACHE_MS : SHORT_MS;
+         if (this.checkedAt > 0L && System.currentTimeMillis() - this.checkedAt < maxAge) {
+            callback.accept(this.state());
+         } else {
+            synchronized (this.waiting) {
+               this.waiting.add(callback);
+               if (this.running) {
+                  return;
+               }
+
+               this.running = true;
             }
-            String result = found;
-            if (!plugin.isEnabled()) return;
-            Bukkit.getScheduler().runTask(plugin, () -> {
-                if (result != null) {
-                    latest = result;
-                    failed = false;
-                } else {
-                    failed = true;
-                }
-                checkedAt = System.currentTimeMillis();
-                List<Consumer<State>> list;
-                synchronized (waiting) {
-                    list = new ArrayList<>(waiting);
-                    waiting.clear();
-                    running = false;
-                }
-                State s = state();
-                for (Consumer<State> c : list) {
-                    try {
-                        c.accept(s);
-                    } catch (Throwable t) {
-                        plugin.getLogger().warning("Update check: " + t.getMessage());
-                    }
-                }
+
+            Sched.async(() -> {
+               String found = null;
+
+               try {
+                  found = this.fetch();
+               } catch (Throwable var3x) {
+               }
+
+               String result = found;
+               if (this.plugin.isEnabled()) {
+                  Sched.globalNext(() -> {
+                     if (result != null) {
+                        this.latest = result;
+                        this.failed = false;
+                     } else {
+                        this.failed = true;
+                     }
+
+                     this.checkedAt = System.currentTimeMillis();
+                     List<Consumer<UpdateChecker.State>> list;
+                     synchronized (this.waiting) {
+                        list = new ArrayList<>(this.waiting);
+                        this.waiting.clear();
+                        this.running = false;
+                     }
+
+                     UpdateChecker.State s = this.state();
+
+                     for (Consumer<UpdateChecker.State> c : list) {
+                        try {
+                           c.accept(s);
+                        } catch (Throwable var7) {
+                           this.plugin.getLogger().warning("Update check: " + var7.getMessage());
+                        }
+                     }
+                  });
+               }
             });
-        });
-    }
+         }
+      }
+   }
 
-    private State state() {
-        if (failed || latest == null) return State.FAILED;
-        return newer(latest, current()) ? State.AVAILABLE : State.LATEST;
-    }
+   private UpdateChecker.State state() {
+      if (!this.failed && this.latest != null) {
+         return newer(this.latest, this.current()) ? UpdateChecker.State.AVAILABLE : UpdateChecker.State.LATEST;
+      } else {
+         return UpdateChecker.State.FAILED;
+      }
+   }
 
-    @EventHandler(priority = EventPriority.MONITOR)
-    public void onJoin(PlayerJoinEvent e) {
-        Player p = e.getPlayer();
-        if (!enabled() || !p.hasPermission("flaretokens.admin")) return;
-        Bukkit.getScheduler().runTaskLater(plugin, () -> {
-            if (!p.isOnline()) return;
-            check(false, state -> {
-                if (state == State.AVAILABLE && p.isOnline()) {
-                    plugin.lang().send(p, "update.available", "{latest}", latest, "{url}", PAGE);
-                }
-            });
-        }, 60L);
-    }
-
-    private String fetch() throws Exception {
-        HttpURLConnection con = (HttpURLConnection) new URL(API).openConnection();
-        con.setConnectTimeout(5000);
-        con.setReadTimeout(5000);
-        con.setRequestProperty("Accept", "application/vnd.github+json");
-        con.setRequestProperty("User-Agent", "TMDevelopment/FlareTokens/" + current());
-        try {
-            if (con.getResponseCode() != 200) return null;
-            try (InputStream in = con.getInputStream()) {
-                ByteArrayOutputStream out = new ByteArrayOutputStream();
-                byte[] buf = new byte[8192];
-                int n;
-                while ((n = in.read(buf)) > 0 && out.size() < 512 * 1024) out.write(buf, 0, n);
-                Matcher m = TAG.matcher(new String(out.toByteArray(), StandardCharsets.UTF_8));
-                if (!m.find()) return null;
-                String tag = m.group(1).trim();
-                if (tag.startsWith("v") || tag.startsWith("V")) tag = tag.substring(1);
-                return tag.matches("[0-9][0-9A-Za-z.+-]{0,39}") ? tag : null;
+   @EventHandler(
+      priority = EventPriority.MONITOR
+   )
+   public void onJoin(PlayerJoinEvent e) {
+      Player p = e.getPlayer();
+      if (this.enabled() && p.hasPermission("flaretokens.admin")) {
+         Sched.globalLater(
+            60L,
+            () -> {
+               if (p.isOnline()) {
+                  this.check(
+                     false,
+                     state -> {
+                        if (state == UpdateChecker.State.AVAILABLE && p.isOnline()) {
+                           this.plugin
+                              .lang()
+                              .send(p, "update.available", "{latest}", this.latest, "{url}", "https://github.com/numachiamatinu/FlareTokens/releases/latest");
+                        }
+                     }
+                  );
+               }
             }
-        } finally {
-            con.disconnect();
-        }
-    }
+         );
+      }
+   }
 
-    /** true if a is a higher version than b (4.0.10 > 4.0.9, 4.1 > 4.0.5, 4.0.0 = 4.0). */
-    public static boolean newer(String a, String b) {
-        int[] x = numbers(a);
-        int[] y = numbers(b);
-        for (int i = 0; i < Math.max(x.length, y.length); i++) {
-            int p = i < x.length ? x[i] : 0;
-            int q = i < y.length ? y[i] : 0;
-            if (p != q) return p > q;
-        }
-        return false;
-    }
+   private String fetch() throws Exception {
+      HttpURLConnection con = (HttpURLConnection)new URL("https://api.github.com/repos/numachiamatinu/FlareTokens/releases/latest").openConnection();
+      con.setConnectTimeout(5000);
+      con.setReadTimeout(5000);
+      con.setRequestProperty("Accept", "application/vnd.github+json");
+      con.setRequestProperty("User-Agent", "TMDevelopment/FlareTokens/" + this.current());
 
-    private static int[] numbers(String v) {
-        String s = v == null ? "" : v;
-        int cut = s.indexOf('-');
-        if (cut >= 0) s = s.substring(0, cut);
-        cut = s.indexOf('+');
-        if (cut >= 0) s = s.substring(0, cut);
-        String[] parts = s.split("\\.");
-        int[] out = new int[parts.length];
-        for (int i = 0; i < parts.length; i++) {
-            String d = parts[i].replaceAll("\\D.*$", "");
-            try {
-                out[i] = d.isEmpty() ? 0 : Integer.parseInt(d);
-            } catch (NumberFormatException e) {
-                out[i] = 0;
+      try {
+         if (con.getResponseCode() != 200) {
+            return null;
+         } else {
+            InputStream in = con.getInputStream();
+
+            String tag;
+            label158: {
+               String var8;
+               try {
+                  ByteArrayOutputStream out = new ByteArrayOutputStream();
+                  byte[] buf = new byte[8192];
+
+                  int n;
+                  while ((n = in.read(buf)) > 0 && out.size() < 524288) {
+                     out.write(buf, 0, n);
+                  }
+
+                  Matcher m = TAG.matcher(new String(out.toByteArray(), StandardCharsets.UTF_8));
+                  if (!m.find()) {
+                     tag = null;
+                     break label158;
+                  }
+
+                  tag = m.group(1).trim();
+                  if (tag.startsWith("v") || tag.startsWith("V")) {
+                     tag = tag.substring(1);
+                  }
+
+                  var8 = tag.matches("[0-9][0-9A-Za-z.+-]{0,39}") ? tag : null;
+               } catch (Throwable var14) {
+                  if (in != null) {
+                     try {
+                        in.close();
+                     } catch (Throwable var13) {
+                        var14.addSuppressed(var13);
+                     }
+                  }
+
+                  throw var14;
+               }
+
+               if (in != null) {
+                  in.close();
+               }
+
+               return var8;
             }
-        }
-        return out;
-    }
+
+            if (in != null) {
+               in.close();
+            }
+
+            return tag;
+         }
+      } finally {
+         con.disconnect();
+      }
+   }
+
+   public static boolean newer(String a, String b) {
+      int[] x = numbers(a);
+      int[] y = numbers(b);
+
+      for (int i = 0; i < Math.max(x.length, y.length); i++) {
+         int p = i < x.length ? x[i] : 0;
+         int q = i < y.length ? y[i] : 0;
+         if (p != q) {
+            return p > q;
+         }
+      }
+
+      return false;
+   }
+
+   private static int[] numbers(String v) {
+      String s = v == null ? "" : v;
+      int cut = s.indexOf(45);
+      if (cut >= 0) {
+         s = s.substring(0, cut);
+      }
+
+      cut = s.indexOf(43);
+      if (cut >= 0) {
+         s = s.substring(0, cut);
+      }
+
+      String[] parts = s.split("\\.");
+      int[] out = new int[parts.length];
+
+      for (int i = 0; i < parts.length; i++) {
+         String d = parts[i].replaceAll("\\D.*$", "");
+
+         try {
+            out[i] = d.isEmpty() ? 0 : Integer.parseInt(d);
+         } catch (NumberFormatException var8) {
+            out[i] = 0;
+         }
+      }
+
+      return out;
+   }
+
+   public static enum State {
+      LATEST,
+      AVAILABLE,
+      FAILED,
+      OFF;
+   }
 }

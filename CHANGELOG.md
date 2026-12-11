@@ -1,5 +1,72 @@
 # Changelog — FlareTokens
 
+## 4.2.0
+
+The biggest FlareTokens update so far: 16 languages, Folia, eight ways to earn tokens, seasons, floating leaderboards and podiums, a player economy, a new settings menu, a new look for the menus and a web editor. Every new feature that changes the game starts off, so nothing changes on your server until you turn it on.
+
+### Updating from 4.1.x
+- Replace the jar and restart. Balances, history, shops and your menu files are kept as they are.
+- New options are added to `config.yml` with their comments. Comments you never changed are updated to the new texts; your own values and comments stay.
+- `lang/en.yml`: lines you changed stay yours, lines you never touched get the new texts.
+- Your menu files are not replaced. New buttons (like Missions in `/tokens menu`) are added only on a free slot inside the menu, and a button you removed is never added back. For the new look, `/tokens menus reset confirm` replaces the default menus and shops (your files are saved first).
+- **Command names:** the plugin now registers only `/tokens` and `/flaretokens`. The old aliases `/token`, `/ftokens`, `/ftoken`, `/ft`, `/tmtokens` and `/coins` are gone: if your players use one, add it to `command.aliases` in `config.yml` (or Settings > Look and texts), for example `[coins]`.
+
+### Added
+**Platforms and languages**
+- **Folia** support in the same jar (1.8.8 to 26.x, Java 8 or newer, Spigot, Paper, Purpur and Folia).
+- **16 languages** for chat and menus: `language` in `config.yml` (en, de, es, fr, id, it, ja, ko, nl, pl, pt, ro, ru, tr, uk, zh).
+- **Your own names**: extra command names (`command.aliases`), the word of the currency (`currency.name`, for example Coins) and the title of the help (`branding.title`).
+
+**Earning tokens**
+- **Votes** with Votifier or NuVotifier (`votes`): tokens per vote, a daily bonus, `/tokens vote` with your vote links. Players who are offline get the tokens too.
+- **Missions** (`quests.yml`, `/tokens quests`): 13 types (kill, break, place, fish, craft, play, vote, earn, spend, buy, login, chat, command), daily, weekly, monthly, per season or once, with rotation.
+- **Seasons** (`seasons`): a ranking of tokens earned (or balances) for a length, every week, every month or until a date; rewards per place with commands, an archive (`/tokens season history`) and an optional reset of the balances.
+- **Drops** also for blocks, ripe crops and fishing (`drops.yml`), and more spawn reasons ignored (spawner eggs, trial spawners).
+- **Exchange** of experience levels (`exchange.xp-to-tokens`), no Vault needed.
+- **Redeem codes**: `/tokens code create|delete|list`, `/tokens redeem <code>`, with uses and an end date, on every server of a MySQL network.
+- **Interest and wealth tax** (`economy.interest`, `economy.wealth-tax`), once a day.
+- **Daily milestones** editable in Settings, with a toast for each day.
+- **Titles on screen** when a player gets tokens from a mission, daily reward, vote or season (`titles`).
+
+**Player economy**
+- **Requests**: `/tokens request <player> <amount>`, paid with one click (`requests`).
+- **Bounties**: `/tokens bounty <player> <amount>`, limits, expiry, server cut, protection against alt accounts and placeholders for TAB (`bounty`). Permission `flaretokens.bounty.exempt`.
+- **Lottery**: `/tokens lottery`, tickets, draws at your times, a pot that grows (`lottery`).
+- **Economy limits**: maximum balance, daily earn limit, daily pay limit and an alert to staff (`economy`), with bypass permissions.
+- **Shop signs**: `[Tokens]` on the first line and the shop name on the second (`signs`).
+
+**Shops and menus**
+- **Dynamic prices**, **pages** in shops, **quantities** (`bulk`), **limits by hours** and **offers of the day** (rotating items, the same on every server).
+- **New look** for the default menus and shops, and menus as small windows (hopper, dropper, furnace, crafting table, brewing stand, anvil).
+- **In-game editor** with tools in your inventory (move, copy, delete, undo, preview, rows, add, colours, your own items); your inventory is kept in a file and always comes back (`editor.toolbar`).
+- **Web editor**: `/tokens web` gives a link to editor.tmstudio.dev; changes are applied in game with `/tokens web apply <code>` after a backup, `/tokens web try` lets you see them first, `/tokens web undo` takes them back.
+- **Drawn menus** (`menu-skins`): a picture behind a menu, made on editor.tmstudio.dev and shown with the free FlareCore plugin. Settings can install FlareCore for you.
+
+**Visuals** (`visuals.yml`, all off by default, each with a fallback for older servers)
+- **Floating leaderboards**: `/tokens leaderboard create <name>`, five ready styles (1.19.4+), never saved in the world.
+- **Podiums**: `/tokens podium create <name>`, statues of the first players.
+- **Toasts** (1.12+) for balance milestones and daily streaks.
+- **Tooltip styles** (1.21.2+), drawn into the plugin's own resource pack.
+- **Dialog windows** (Paper 1.21.7+) for `/tokens pay` and purchases that ask to confirm.
+
+**Rankings**
+- Rankings for today, yesterday, this and last week, this and last month, this year and all time, with up to 100 places, and an option to hide balances of 0.
+- Placeholders `%flaretokens_top_daily_<n>_name%` (also `weekly`, `monthly`), `%flaretokens_bounty%`, `%flaretokens_bounty_formatted%`, `%flaretokens_bounty_commas%`, `%flaretokens_bounty_tag%`, `%flaretokens_bounties%`, `%flaretokens_bounty_top_<n>_name%`, `%flaretokens_bounty_top_<n>_amount%`.
+
+**Admin tools**
+- **Settings** (`/tokens settings`) in 12 sections: Economy, Payments, Shops and menus, Rewards, Events, Players, Visuals, Look and texts, Sounds, Resource pack, System, Admin log. Every option is a button and is written to your files with its comment.
+- **Manage a player** from Settings: balance, history, booster, bounty, daily streak, purchase limits and missions.
+- **Economy today**: top earners of the day, unusual ones marked.
+- **Admin log** (`admin-log`): who gave, took or set tokens and who changed what; shared on a MySQL network.
+- **Undo** lines of the history (shift + right click in the history menu, permission `flaretokens.command.undo`).
+- **Import** balances with `/tokens import` from TokenManager, PlayerPoints, CoinsEngine (ExcellentEconomy), BeastTokens, TokenEnchant, GemsEconomy or a file.
+- **Help** in groups, with the full usage when you hover a line.
+
+### Improved
+- `/tokens migrate` also copies history, daily streaks, earnings, shop limits and stock, not only balances.
+- With MySQL, players online on another server of the network count as online.
+- The cheque item and its lore can be changed from Settings.
+
 ## 4.1.1
 
 ### Added

@@ -1,0 +1,3570 @@
+#  Flare Tokens · lang/gui/zh.yml · texts of the admin menus (/tokens settings, language, editor)
+#  They are bundled per language (lang/gui/<code>.yml) and follow "language" in config.yml.
+#  Placeholders {value} {menu} ... are filled by the plugin, keep them.
+#  <sc>text</sc> = small capitals (only a-z), &#rrggbb = colour, &l = bold.
+
+common:
+  "on": "&#3DDC97已开启"
+  "off": "&#FF6B8B已关闭"
+  back:
+    name: "&#FF6B8B&l← 返回"
+    lore: []
+  close:
+    name: "&#FF6B8B&l关闭"
+    lore: []
+  previous:
+    name: "{color}← 上一页"
+    lore: []
+  next:
+    name: "{color}下一页 →"
+    lore: []
+settings:
+  players-manage:
+    name: "{color}管理玩家"
+    lore:
+    - "&#CFCADF一名玩家的余额、记录、加成、"
+    - "&#CFCADF悬赏、每日连续、限购和任务。"
+    - ""
+    - "&#9A95B0<sc>在线</sc> &#F4F1FF{online}"
+    - "&#7D7893[<sc>点击 – 打开</sc>]"
+  title: "<sc>设置</sc> &#8C8C8C({page}/{pages})"
+  titles:
+    name: "{color}标题"
+    lore:
+    - "&#CFCADF玩家获得代币时，"
+    - "&#CFCADF在屏幕中央显示标题"
+    - "&#CFCADF（任务、每日奖励、投票、赛季奖励）。"
+    - "&#CFCADF显示哪些：config.yml 中的 titles.show。"
+    - ""
+    - "&#9A95B0<sc>状态</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>点击 – 切换</sc>]"
+  seasons:
+    name: "{color}赛季"
+    lore:
+    - "&#CFCADF排行榜每个赛季重置，"
+    - "&#CFCADF排名靠前的玩家可获得奖励。"
+    - "&#CFCADF时长和奖励：config.yml 中的 seasons。"
+    - ""
+    - "&#9A95B0<sc>状态</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>点击 – 切换</sc>]"
+  quests:
+    name: "{color}任务"
+    lore:
+    - "&#CFCADF可获得代币的每日、每周"
+    - "&#CFCADF和赛季任务（/tokens quests）。"
+    - "&#CFCADF在 quests.yml 中编辑。"
+    - ""
+    - "&#9A95B0<sc>任务数</sc> &#F4F1FF{count}"
+    - "&#9A95B0<sc>状态</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>点击 – 切换</sc>]"
+  sound:
+    name: "{color}{sound}"
+    lore:
+    - "&#CFCADF{info}"
+    - ""
+    - "&#9A95B0<sc>音效</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>点击 – 修改</sc>]"
+    - "&#7D7893[<sc>右键 – 试听</sc>]"
+  sound-names:
+    receive: "收到代币"
+    pay: "已发送付款"
+    redeem: "兑换支票"
+    open-shop: "打开商店"
+    buy: "购买"
+    click: "菜单点击"
+    error: "错误"
+  sound-info:
+    receive: "获得代币的玩家会听到。"
+    pay: "发送付款的玩家会听到。"
+    redeem: "兑换支票时播放。"
+    open-shop: "打开商店菜单时播放。"
+    buy: "在商店购买后播放。"
+    click: "在菜单中每次点击时播放。"
+    error: "出错时播放，例如代币不足。"
+  language:
+    name: "{color}语言"
+    lore:
+    - "&#CFCADF聊天消息的语言。"
+    - "&#CFCADF菜单文本请在 menus/ 中编辑。"
+    - ""
+    - "&#9A95B0<sc>当前</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>点击 – 选择</sc>]"
+  info-hook-on: "&#5EE08E✔ &#F4F1FF{hook}"
+  info-hook-off: "&#5F5A70✘ {hook}"
+  info-network: "&#7D7893（网络）"
+  info-update-latest: "&#5EE08E最新版本"
+  info-update-new: "&#FFC83D{latest} 可用"
+  info-update-off: "&#7D7893检查已关闭"
+  info-update-unknown: "&#7D7893尚未检查"
+  info:
+    name: "<gradient:#B388FF:#E07BFF><bold>FlareTokens</bold></gradient> &#9A95B0v{version}"
+    lore:
+    - "&#9A95B0Minecraft &#F4F1FF{minecraft} &#7D7893({software})"
+    - "&#9A95B0Java &#F4F1FF{java}"
+    - ""
+    - "&#9A95B0存储 &#F4F1FF{storage}"
+    - "&#9A95B0账户 &#F4F1FF{accounts}"
+    - "&#9A95B0商店 &#F4F1FF{shops}"
+    - "&#9A95B0语言 &#F4F1FF{language}"
+    - "&#9A95B0本服务器 &#F4F1FF{server}"
+    - ""
+    - "&#9A95B0插件 {hooks}"
+    - "&#9A95B0更新 {update}"
+    - ""
+    - "&#7D7893[点击 – 打开 Wiki]"
+  pay:
+    name: "{color}付款"
+    lore:
+    - "&#CFCADF玩家可以用 /tokens pay"
+    - "&#CFCADF互相发送代币。"
+    - "&#CFCADF关闭：该命令被禁用。"
+    - ""
+    - "&#9A95B0<sc>状态</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>点击 – 切换</sc>]"
+  pay-offline:
+    name: "{color}向离线玩家付款"
+    lore:
+    - "&#CFCADF/tokens pay 也可用于"
+    - "&#CFCADF不在线的玩家。"
+    - "&#CFCADF关闭：双方都必须在线。"
+    - ""
+    - "&#9A95B0<sc>状态</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>点击 – 切换</sc>]"
+  cheques:
+    name: "{color}支票"
+    lore:
+    - "&#CFCADF玩家用 /tokens withdraw 把代币"
+    - "&#CFCADF变成支票物品，并可转交给他人："
+    - "&#CFCADF兑现支票的人获得代币。"
+    - ""
+    - "&#9A95B0<sc>状态</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>点击 – 切换</sc>]"
+  shop:
+    name: "{color}商店"
+    lore:
+    - "&#CFCADF允许玩家打开 shops/ 文件夹中的"
+    - "&#CFCADF商店。管理员始终可以打开。"
+    - "&#CFCADF关闭：玩家无法使用商店。"
+    - ""
+    - "&#9A95B0<sc>状态</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>点击 – 切换</sc>]"
+  drops:
+    name: "{color}怪物掉落"
+    lore:
+    - "&#CFCADF玩家击杀怪物可获得代币。"
+    - "&#CFCADF哪些怪物、多少数量：drops.yml。"
+    - ""
+    - "&#9A95B0<sc>状态</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>点击 – 切换</sc>]"
+  sounds:
+    name: "{color}音效"
+    lore:
+    - "&#CFCADF在点击菜单、付款和"
+    - "&#CFCADF购买时播放音效。"
+    - ""
+    - "&#9A95B0<sc>状态</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>点击 – 切换</sc>]"
+  update-check:
+    name: "{color}更新检查"
+    lore:
+    - "&#CFCADF管理员进服时提示"
+    - "&#CFCADF有新版本发布。"
+    - ""
+    - "&#9A95B0<sc>状态</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>点击 – 切换</sc>]"
+  first-join:
+    name: "{color}首次进服代币"
+    lore:
+    - "&#CFCADF新玩家第一次进入时"
+    - "&#CFCADF获得的代币。0 = 不给。"
+    - ""
+    - "&#9A95B0<sc>当前</sc> &#F4F1FF{value} 个代币"
+    - "&#7D7893[<sc>点击 – 修改</sc>]"
+  look-aliases:
+    name: "{color}指令名称"
+    lore:
+    - "&#CFCADF指令的额外名称，"
+    - "&#CFCADF例如 coins 或 gems。"
+    - "&#CFCADF原来的 /tokens 仍然可用。"
+    - ""
+    - "&#9A95B0<sc>当前</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>点击 – 修改</sc>]"
+    - "&#7D7893[<sc>右键 – 全部移除</sc>]"
+  look-currency:
+    name: "{color}货币名称"
+    lore:
+    - "&#CFCADF在所有消息和菜单中"
+    - "&#CFCADF显示的货币名称，例如"
+    - "&#CFCADFCoins。留空 = 默认名称。"
+    - ""
+    - "&#9A95B0<sc>当前</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>点击 – 修改</sc>]"
+    - "&#7D7893[<sc>右键 – 恢复默认</sc>]"
+  look-currency-one:
+    name: "{color}单数名称"
+    lore:
+    - "&#CFCADF单个单位的名称，例如"
+    - "&#CFCADFCoin。留空 = 去掉"
+    - "&#CFCADF名称末尾的 s。"
+    - ""
+    - "&#9A95B0<sc>当前</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>点击 – 修改</sc>]"
+    - "&#7D7893[<sc>右键 – 自动</sc>]"
+  look-prefix:
+    name: "{color}聊天前缀"
+    lore:
+    - "&#CFCADF每条聊天消息的开头。"
+    - "&#CFCADF支持 & 和 &#hex 颜色代码。"
+    - ""
+    - "&#9A95B0<sc>当前</sc> {value}"
+    - "&#7D7893[<sc>点击 – 修改</sc>]"
+  look-title:
+    name: "{color}插件标题"
+    lore:
+    - "&#CFCADF在帮助和关于页面中"
+    - "&#CFCADF替换插件名称。"
+    - "&#CFCADF留空 = 保持不变。"
+    - ""
+    - "&#9A95B0<sc>当前</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>点击 – 修改</sc>]"
+    - "&#7D7893[<sc>右键 – 恢复默认</sc>]"
+  look-import:
+    name: "&#5BC8FF导入余额"
+    lore:
+    - "&#CFCADF将其他插件或文件中的"
+    - "&#CFCADF余额复制到本插件。"
+    - "&#CFCADFTokenManager, PlayerPoints, CoinsEngine,"
+    - "&#CFCADFBeastTokens, TokenEnchant, Vault..."
+    - ""
+    - "&#7D7893[<sc>点击 – 开始</sc>]"
+  look-migrate:
+    name: "&#5BC8FF迁移存储"
+    lore:
+    - "&#CFCADF将所有余额复制到另一种"
+    - "&#CFCADF存储方式：yaml、sqlite 或 mysql。"
+    - "&#CFCADF之后请在 config.yml 中设置新类型。"
+    - ""
+    - "&#9A95B0<sc>现在</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>点击 – 开始</sc>]"
+  look-reset:
+    name: "&#FF6B8B重置菜单"
+    lore:
+    - "&#CFCADF用本版本自带的菜单和商店"
+    - "&#CFCADF替换默认菜单和商店。"
+    - "&#CFCADF你的文件会先保存到"
+    - "&#CFCADF备份文件夹。"
+    - ""
+    - "&#7D7893[<sc>点击 – 需要确认</sc>]"
+  look-info:
+    name: "{color}外观与工具"
+    lore:
+    - "&#CFCADF插件的名称、前缀和标题，"
+    - "&#CFCADF以及只偶尔使用的"
+    - "&#CFCADF工具。"
+  requests:
+    name: "{color}付款请求"
+    lore:
+    - "&#CFCADF玩家用 /tokens request 互相"
+    - "&#CFCADF索要代币，对方点击一下"
+    - "&#CFCADF就能支付。"
+    - ""
+    - "&#9A95B0<sc>状态</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>点击 – 切换</sc>]"
+  max-balance:
+    name: "{color}最大余额"
+    lore:
+    - "&#CFCADF玩家最多能持有的代币数。"
+    - "&#CFCADF超出的付款和支票"
+    - "&#CFCADF会被拒绝。"
+    - ""
+    - "&#9A95B0<sc>当前</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>点击 – 修改，0 = 关闭</sc>]"
+  earn-limit:
+    name: "{color}每日获得上限"
+    lore:
+    - "&#CFCADF玩家每天通过掉落、在线时长、"
+    - "&#CFCADF任务、投票最多能获得的代币数。"
+    - "&#CFCADF购买和付款不计入。"
+    - ""
+    - "&#9A95B0<sc>当前</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>点击 – 修改，0 = 关闭</sc>]"
+  pay-limit:
+    name: "{color}每日付款上限"
+    lore:
+    - "&#CFCADF玩家每天用 /tokens pay"
+    - "&#CFCADF最多能发送的代币数。"
+    - ""
+    - "&#9A95B0<sc>当前</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>点击 – 修改，0 = 关闭</sc>]"
+  bounty:
+    name: "{color}悬赏"
+    lore:
+    - "&#CFCADF用 /tokens bounty 给玩家头上"
+    - "&#CFCADF加代币：击杀他的人"
+    - "&#CFCADF可以拿走。"
+    - ""
+    - "&#9A95B0<sc>状态</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>点击 – 切换</sc>]"
+  economy-today:
+    name: "{color}今日经济"
+    lore:
+    - "&#CFCADF今天谁获得的代币最多，"
+    - "&#CFCADF以及哪些看起来不正常。"
+    - ""
+    - "&#7D7893[<sc>点击 – 打开</sc>]"
+  interest:
+    name: "{color}利息"
+    lore:
+    - "&#CFCADF每天一次，送出余额的 {percent}"
+    - "&#CFCADF(最多 {max} 代币)。"
+    - ""
+    - "&#9A95B0<sc>状态</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>左键 – 切换</sc>]"
+    - "&#7D7893[<sc>右键 – 百分比</sc>]"
+  wealth-tax:
+    name: "{color}财富税"
+    lore:
+    - "&#CFCADF每天一次，对余额中超过"
+    - "&#CFCADF{above} 的部分收取 {percent}。"
+    - ""
+    - "&#9A95B0<sc>状态</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>左键 – 切换</sc>]"
+    - "&#7D7893[<sc>右键 – 百分比</sc>]"
+    - "&#7D7893[<sc>shift + 右键 – 起征线</sc>]"
+  lottery:
+    name: "{color}抽奖"
+    lore:
+    - "&#CFCADF玩家以每张 {price} 代币购买奖券；"
+    - "&#CFCADF每次开奖由一张奖券赢得奖池。"
+    - ""
+    - "&#9A95B0<sc>状态</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>左键 – 切换</sc>]"
+    - "&#7D7893[<sc>右键 – 券价</sc>]"
+  pay-min:
+    name: "{color}最低付款额"
+    lore:
+    - "&#CFCADF玩家用 /tokens pay"
+    - "&#CFCADF可发送的最小数量。"
+    - ""
+    - "&#9A95B0<sc>当前</sc> &#F4F1FF{value} 个代币"
+    - "&#7D7893[<sc>点击 – 修改</sc>]"
+  pay-cooldown:
+    name: "{color}付款冷却"
+    lore:
+    - "&#CFCADF两次付款之间玩家"
+    - "&#CFCADF必须等待的秒数。0 = 不等待。"
+    - ""
+    - "&#9A95B0<sc>当前</sc> &#F4F1FF{value} 秒"
+    - "&#7D7893[<sc>点击 – 修改</sc>]"
+  confirm-above:
+    name: "{color}达到此价格需确认"
+    lore:
+    - "&#CFCADF价格不低于此数值的购买"
+    - "&#CFCADF会先打开确认菜单。"
+    - "&#CFCADF0 = 仅限标记为需确认的商品。"
+    - ""
+    - "&#9A95B0<sc>当前</sc> &#F4F1FF{value} 个代币"
+    - "&#7D7893[<sc>点击 – 修改</sc>]"
+  history:
+    name: "{color}历史记录"
+    lore:
+    - "&#CFCADF记录每次余额变动，玩家可用"
+    - "&#CFCADF/tokens history 查看。"
+    - "&#CFCADF右键设置保留时长。"
+    - ""
+    - "&#9A95B0<sc>状态</sc> &#F4F1FF{value}"
+    - "&#9A95B0<sc>保留</sc> &#F4F1FF{days} 天"
+    - "&#7D7893[<sc>左键 – 切换</sc>]"
+    - "&#7D7893[<sc>右键 – 天数</sc>]"
+  sale:
+    name: "{color}限时促销"
+    lore:
+    - "&#CFCADF在限定时间内降低商店价格，"
+    - "&#CFCADF例如 2 小时 8 折 (-20%)。"
+    - "&#CFCADF点击后输入：20 2h (百分比 时间)。"
+    - ""
+    - "&#9A95B0<sc>现在</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>左键 – 开始</sc>]"
+    - "&#7D7893[<sc>右键 – 立即结束</sc>]"
+  main-shop:
+    name: "{color}主商店"
+    lore:
+    - "&#CFCADF/tokens shop 打开的商店。"
+    - "&#CFCADF请输入文件名，不含 .yml。"
+    - ""
+    - "&#9A95B0<sc>当前</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>点击 – 修改</sc>]"
+  menus:
+    name: "{color}菜单和商店"
+    lore:
+    - "&#CFCADF用拖放编辑所有菜单："
+    - "&#CFCADF图标、格子、价格和文本。"
+    - "&#CFCADF{shops} 个商店 + 插件自带菜单。"
+    - ""
+    - "&#7D7893[<sc>点击 – 打开</sc>]"
+  access:
+    name: "{color}玩家权限"
+    lore:
+    - "&#CFCADF选择普通玩家可使用的命令："
+    - "&#CFCADF菜单、商店、排行、历史、"
+    - "&#CFCADF付款和支票。"
+    - ""
+    - "&#7D7893[<sc>点击 – 打开</sc>]"
+  top:
+    name: "{color}玩家排行"
+    lore:
+    - "&#CFCADF按玩家看到的样子"
+    - "&#CFCADF打开排行榜。"
+    - ""
+    - "&#7D7893[<sc>点击 – 打开</sc>]"
+  extras:
+    name: "{color}奖励和扩展"
+    lore:
+    - "&#CFCADF每日奖励、在线时长代币、"
+    - "&#CFCADF兑换、加成和 Discord。"
+    - ""
+    - "&#7D7893[<sc>点击 – 打开</sc>]"
+  menu-skins:
+    name: "{color}菜单皮肤"
+    lore:
+    - "&#CFCADF在 editor.tmstudio.dev 绘制的菜单："
+    - "&#CFCADF用一张图片作为菜单背景，"
+    - "&#CFCADF由资源包送到玩家。"
+    - "&#CFCADF没有资源包的玩家看到普通菜单。"
+    - ""
+    - "&#9A95B0<sc>状态</sc> &#F4F1FF{value}"
+    - "&#9A95B0<sc>flarecore</sc> {core}"
+    - "&#9A95B0<sc>资源包</sc> {pack}"
+    - "&#9A95B0<sc>你看到</sc> {you}"
+    - "&#9A95B0<sc>带皮肤的菜单</sc> &#F4F1FF{count}"
+    - ""
+    - "&#7D7893[<sc>点击 – 开关</sc>] [<sc>右键 – 缺少什么</sc>]"
+    core-ready: "&#3DDC97已安装 &#7D7893{version}"
+    core-missing: "&#FF6B8B未安装 &#7D7893(FlareCore.jar)"
+    core-disabled: "&#FF6B8B已安装，但已停用"
+    core-too-old: "&#FFB86B需要更新 &#7D7893{version}"
+    core-error: "&#FF6B8B无法运行 &#7D7893(查看控制台)"
+    pack-external: "&#F4F1FF由你的服务器发送"
+    pack-managed: "&#F4F1FF由 FlareCore 发送"
+    pack-problem: "&#FFB86B需要设置 &#7D7893(右键)"
+    pack-none: "&#7D7893-"
+    you-drawn: "&#3DDC97绘制的菜单"
+    you-plain: "&#F4F1FF普通菜单 &#7D7893(资源包：{state})"
+    pack-state:
+      unknown: "客户端尚未回应"
+      accepted: "已接受，下载中"
+      downloaded: "已下载"
+      successfully_loaded: "已加载"
+      declined: "已拒绝"
+      failed_download: "下载失败"
+      failed_reload: "加载失败"
+      invalid_url: "链接错误"
+      discarded: "已移除"
+    core-update: "&#FFB86B有更新 &#7D7893{version}"
+    core-restart: "&#FFB86B{version} 已下载 &#7D7893(请重启服务器)"
+    install-hint:
+    - "&#7D7893[<sc>Shift+点击 – 安装 FlareCore</sc>]"
+    update-hint:
+    - "&#7D7893[<sc>Shift+点击 – 更新 FlareCore</sc>]"
+  reload:
+    name: "{color!}重新加载文件"
+    lore:
+    - "&#CFCADF重新读取所有文件：config、"
+    - "&#CFCADFlang、菜单和商店。"
+    - "&#CFCADF手动修改文件后使用。"
+    - ""
+    - "&#7D7893[<sc>点击 – 重新加载</sc>]"
+  # one word per page, shown in the title after the page number (keep it short: it must fit the menu)
+  sections:
+    visuals:
+      name: "{color!}视觉"
+      lore:
+      - "&#CFCADF弹窗通知、提示框样式、对话窗口、"
+      - "&#CFCADF排行榜和领奖台。"
+      - ""
+      - "&#7D7893[<sc>点击 – 打开</sc>]"
+    events:
+      name: "{color!}活动"
+      lore:
+      - "&#CFCADF赛季、悬赏、抽奖"
+      - "&#CFCADF和兑换码。"
+      - ""
+      - "&#7D7893[<sc>点击 – 打开</sc>]"
+    payments:
+      name: "{color!}付款"
+      lore:
+      - "&#CFCADF玩家之间的付款、支票、"
+      - "&#CFCADF请求、兑换、商店告示牌。"
+      - ""
+      - "&#7D7893[<sc>点击 – 打开</sc>]"
+    economy:
+      name: "{color!}经济"
+      lore:
+      - "&#CFCADF玩家之间的付款、支票"
+      - "&#CFCADF以及首次加入的代币。"
+      - ""
+      - "&#7D7893[<sc>点击 – 打开</sc>]"
+    shops:
+      name: "{color!}商店和菜单"
+      lore:
+      - "&#CFCADF商店、主商店、限时折扣、"
+      - "&#CFCADF菜单和网页编辑器。"
+      - ""
+      - "&#7D7893[<sc>点击 – 打开</sc>]"
+    pack:
+      name: "{color!}资源包"
+      lore:
+      - "&#CFCADF由资源包提供的绘制菜单，"
+      - "&#CFCADF以及发送资源包的 FlareCore。"
+      - ""
+      - "&#7D7893[<sc>点击 – 打开</sc>]"
+    rewards:
+      name: "{color!}奖励"
+      lore:
+      - "&#CFCADF任务、赛季、称号、生物掉落、"
+      - "&#CFCADF每日奖励、在线时长和加成。"
+      - ""
+      - "&#7D7893[<sc>点击 – 打开</sc>]"
+    players:
+      name: "{color!}玩家"
+      lore:
+      - "&#CFCADF玩家可以使用的功能、"
+      - "&#CFCADF排行榜和记录。"
+      - ""
+      - "&#7D7893[<sc>点击 – 打开</sc>]"
+    look:
+      name: "{color!}外观和文字"
+      lore:
+      - "&#CFCADF命令名称、货币、聊天前缀、"
+      - "&#CFCADF插件标题和语言。"
+      - ""
+      - "&#7D7893[<sc>点击 – 打开</sc>]"
+    sounds:
+      name: "{color!}声音"
+      lore:
+      - "&#CFCADF每个事件的声音："
+      - "&#CFCADF付款、购买、点击..."
+      - ""
+      - "&#7D7893[<sc>点击 – 打开</sc>]"
+    system:
+      name: "{color!}系统"
+      lore:
+      - "&#CFCADF检查更新、导入余额、"
+      - "&#CFCADF迁移存储、重置菜单。"
+      - ""
+      - "&#7D7893[<sc>点击 – 打开</sc>]"
+    adminlog:
+      name: "{color!}管理员日志"
+      lore:
+      - "&#CFCADF谁给予、扣除或设置了代币，"
+      - "&#CFCADF创建了兑换码或更改了设置。"
+      - ""
+      - "&#7D7893[<sc>点击 – 打开</sc>]"
+  pack:
+    auto:
+      name: "{color}自动设置"
+      lore:
+        - "&#CFCADFFlareCore 会自己找出资源包"
+        - "&#CFCADF怎样送到玩家那里，然后发送。"
+        - ""
+        - "&#9A95B0<sc>当前</sc> &#F4F1FF{pack}"
+        - "&#7D7893[<sc>点击 – 设置</sc>]"
+        - "&#7D7893[<sc>右键 – 帮助</sc>]"
+    mode-itemsadder: "在 ItemsAdder 的资源包里"
+    mode-nexo: "在 Nexo 的资源包里"
+    mode-shared: "tmstudio.dev 上的现成副本"
+    mode-self: "由本服务器提供"
+    mode-upload: "已上传到 tmstudio.dev"
+    mode-none: "没有送到玩家"
+    mode-empty: "还没有可发送的内容"
+    mode-managed: "你自己的链接"
+    mode-external: "你服务器的资源包"
+    toggle:
+      name: "{color}菜单皮肤"
+      lore:
+      - "&#CFCADF在 editor.tmstudio.dev 绘制的菜单："
+      - "&#CFCADF用一张图片作为菜单背景，"
+      - "&#CFCADF由资源包送到玩家。"
+      - "&#CFCADF没有资源包的玩家看到普通菜单。"
+      - ""
+      - "&#9A95B0<sc>状态</sc> &#F4F1FF{value}"
+      - "&#7D7893[<sc>点击 – 切换</sc>]"
+    core:
+      name: "{color}FlareCore"
+      lore:
+      - "&#CFCADF发送资源包并把图片"
+      - "&#CFCADF放到菜单上的免费插件。"
+      - ""
+      - "&#9A95B0<sc>flarecore</sc> {core}"
+    help-hint:
+    - "&#7D7893[<sc>点击 – 缺少什么</sc>]"
+    state:
+      name: "{color}资源包"
+      lore:
+      - "&#CFCADF资源包如何送达玩家。"
+      - ""
+      - "&#9A95B0<sc>资源包</sc> {pack}"
+      - "&#7D7893[<sc>点击 – 缺少什么</sc>]"
+    you:
+      name: "{color}你看到的"
+      lore:
+      - "&#CFCADF你现在的菜单：用来比较"
+      - "&#CFCADF绘制菜单和普通菜单。"
+      - ""
+      - "&#9A95B0<sc>你看到</sc> {you}"
+      - "&#7D7893[<sc>点击 – 绘制 / 普通</sc>]"
+    menus:
+      name: "{color}有皮肤的菜单"
+      lore:
+      - "&#CFCADF以图片为背景的菜单。"
+      - "&#CFCADF打开一个来更换皮肤。"
+      - ""
+      - "&#9A95B0<sc>带皮肤的菜单</sc> &#F4F1FF{count}"
+      - "&#7D7893[<sc>点击 – 打开</sc>]"
+    guide:
+      name: "{color}指南和编辑器"
+      lore:
+      - "&#CFCADF如何绘制菜单并发送"
+      - "&#CFCADF资源包，一步一步。"
+      - ""
+      - "&#7D7893[<sc>点击 – 链接发到聊天</sc>]"
+  web:
+    name: "{color}网页编辑器"
+    lore:
+    - "&#CFCADF在浏览器中编辑菜单和商店，"
+    - "&#CFCADF网址 editor.tmstudio.dev。"
+    - ""
+    - "&#7D7893[<sc>点击 – 获取链接</sc>]"
+  page-names:
+    p1: "功能"
+    p2: "数值"
+    p3: "外观"
+    p4: "声音"
+extras:
+  title: "<sc>奖励和扩展</sc>"
+  webhook-set: "&#3DDC97已设置"
+  webhook-missing: "&#FF6B8B未设置 (config.yml discord.webhook-url)"
+  daily:
+    name: "{color}每日奖励"
+    lore:
+    - "&#CFCADF/tokens daily，连续领取的"
+    - "&#CFCADF天数越多奖励越多 (&#F4F1FF{days} &#CFCADF天)。"
+    - ""
+    - "&#9A95B0<sc>状态</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>点击 – 切换</sc>]"
+  playtime:
+    name: "{color}在线时长代币"
+    lore:
+    - "&#CFCADF在线每 &#F4F1FF{minutes} &#CFCADF分钟获得 &#F4F1FF{amount} &#CFCADF个代币"
+    - "&#CFCADF(挂机玩家没有奖励)。"
+    - ""
+    - "&#9A95B0<sc>状态</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>左键 – 切换</sc>]"
+    - "&#7D7893[<sc>右键 – 分钟数</sc>]"
+  exchange:
+    name: "{color}兑换"
+    lore:
+    - "&#CFCADF/tokens exchange：金钱 <-> 代币。"
+    - "&#9A95B0<sc>购买</sc> &#F4F1FF{buy} &#CFCADF· 出售：&#F4F1FF{sell}"
+    - ""
+    - "&#9A95B0<sc>状态</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>左键 – 切换</sc>]"
+    - "&#7D7893[<sc>右键 – 购买价格</sc>]"
+  paytoggle:
+    name: "{color}拒收付款"
+    lore:
+    - "&#CFCADF玩家可用 /tokens paytoggle"
+    - "&#CFCADF关闭收到的付款。"
+    - ""
+    - "&#9A95B0<sc>状态</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>点击 – 切换</sc>]"
+  boosters:
+    name: "{color}加成"
+    lore:
+    - "&#CFCADF在一段时间内提高掉落、每日"
+    - "&#CFCADF和在线时长的代币数量。"
+    - "&#9A95B0<sc>当前全服</sc> &#F4F1FF{active}"
+    - ""
+    - "&#9A95B0<sc>状态</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>左键 – 切换</sc>]"
+    - "&#7D7893[<sc>右键 – 开始 / 停止</sc>]"
+  bossbar:
+    name: "{color}加成 Boss 血条"
+    lore:
+    - "&#CFCADF显示生效中的加成和"
+    - "&#CFCADF剩余时间 (1.9+)。颜色：&#F4F1FF{color}"
+    - ""
+    - "&#9A95B0<sc>状态</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>点击 – 切换</sc>]"
+  discord:
+    name: "{color}Discord 消息"
+    lore:
+    - "&#CFCADF促销、加成和商店购买"
+    - "&#CFCADF达到 &#F4F1FF{min} &#CFCADF个代币时发送到 Discord。"
+    - "&#9A95B0<sc>webhook</sc> &#F4F1FF{webhook}"
+    - ""
+    - "&#9A95B0<sc>状态</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>左键 – 切换</sc>]"
+    - "&#7D7893[<sc>右键 – 最低代币数</sc>]"
+
+access:
+  title: "<sc>玩家权限</sc>"
+  menu:
+    name: "{color}/tokens menu"
+    lore:
+    - "&#CFCADF代币菜单。"
+    - ""
+    - "&#9A95B0<sc>状态</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>点击 – 切换</sc>]"
+  shop:
+    name: "{color}商店"
+    lore:
+    - "&#CFCADF/tokens shop、/tokenshop 以及"
+    - "&#CFCADF各商店的命令。"
+    - ""
+    - "&#9A95B0<sc>状态</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>点击 – 切换</sc>]"
+  top:
+    name: "{color}玩家排行"
+    lore:
+    - "&#CFCADF/tokens top 和排行菜单。"
+    - ""
+    - "&#9A95B0<sc>状态</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>点击 – 切换</sc>]"
+  history:
+    name: "{color}个人历史"
+    lore:
+    - "&#CFCADF/tokens history。"
+    - ""
+    - "&#9A95B0<sc>状态</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>点击 – 切换</sc>]"
+  pay:
+    name: "{color}付款"
+    lore:
+    - "&#CFCADF/tokens pay。"
+    - ""
+    - "&#9A95B0<sc>状态</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>点击 – 切换</sc>]"
+  withdraw:
+    name: "{color}支票"
+    lore:
+    - "&#CFCADF/tokens withdraw。"
+    - ""
+    - "&#9A95B0<sc>状态</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>点击 – 切换</sc>]"
+language:
+  title: "<sc>语言</sc>"
+  help:
+    name: "{color}聊天语言"
+    lore:
+    - "&#CFCADF更改插件的聊天消息语言。"
+    - "&#CFCADF菜单文本请在 menus/ 和 shops/ 中编辑。"
+    - ""
+    - "&#9A95B0<sc>当前</sc> &#F4F1FF{value}"
+  entry:
+    name: "{color}{name}"
+    lore:
+    - "&#9A95B0<sc>文件</sc> &#F4F1FFlang/{code}.yml"
+    - ""
+    - "&#7D7893[<sc>点击 – 使用</sc>]"
+    current:
+    - "&#9A95B0<sc>文件</sc> &#F4F1FFlang/{code}.yml"
+    - ""
+    - "&#3DDC97✔ &#3DDC97<sc>使用中</sc>"
+menus:
+  title: "<sc>菜单和商店</sc>"
+  help:
+    name: "{color}使用说明"
+    lore:
+    - "&#9A95B0<sc>上方</sc> &#F4F1FF插件自带菜单。"
+    - "&#9A95B0<sc>下方</sc> &#F4F1FF你的商店 (shops/*.yml)。"
+    - ""
+    - "&#7D7893[<sc>左键 – 拖放编辑</sc>]"
+    - "&#7D7893[<sc>右键 – 以玩家身份打开</sc>]"
+  builtin:
+    name: "{color}{menu}"
+    lore:
+    - "&#CFCADF{description}"
+    - "&#9A95B0<sc>状态</sc> &#F4F1FF{state}"
+    - ""
+    - "&#7D7893[<sc>左键 – 编辑</sc>]"
+    - "&#7D7893[<sc>右键 – 打开</sc>]"
+  shop:
+    name: "{color}{menu}"
+    lore:
+    - "&#9A95B0<sc>物品</sc> &#F4F1FF{items} &#7D7893· &#9A95B0<sc>商品</sc> &#F4F1FF{products}"
+    - "&#9A95B0<sc>命令</sc> &#F4F1FF{commands}"
+    - "&#9A95B0<sc>状态</sc> &#F4F1FF{state}"
+    - ""
+    - "&#7D7893[<sc>左键 – 编辑</sc>]"
+    - "&#7D7893[<sc>右键 – 打开</sc>]"
+  new:
+    name: "{color}+ 新建菜单"
+    lore:
+    - "&#CFCADF新的空商店或分类。"
+    - ""
+    - "&#7D7893[<sc>点击 – 然后输入名称</sc>]"
+  descriptions:
+    tokens: "/tokens menu：余额、商店、排行、历史"
+    top: "代币最多的玩家"
+    history: "获得和花费的代币"
+    confirm: "购买前打开"
+    quests: "奖励代币的任务"
+editor:
+  title: "<sc>编辑中</sc> &#8C8C8C({menu})"
+  page: "&#8C8C8C· <sc>页</sc> {page}/{pages}"
+  example:
+  - "&#7D7893示例数值：真实数值"
+  - "&#7D7893会在玩家打开时填入。"
+  admin-only-tag:
+  - "&#FF6B8B● 仅限管理员"
+  actions-tag:
+  - "&#7D7893» {actions}"
+  more-tag:
+  - "&#7D7893此格还有 +{count} 个物品"
+  product-tag:
+  - "&#7D7893» 价格 {price}"
+  list-slot:
+    name: "{color}列表格 #{number}"
+    lore:
+    - "&#CFCADF列表条目会放在这里。"
+    - "&#CFCADF可移动它，拿走则删除此格。"
+  product-slot:
+    name: "{color}被购买的商品"
+    lore:
+    - "&#CFCADF购买的商品"
+    - "&#CFCADF显示在这里。"
+  # the tools that sit in your inventory while you edit a menu in game (/tokens editor)
+  tools:
+    selected: "&#B388FF工具：&#F4F1FF{tool} &#7D7893· 点击菜单中的一个格子"
+    click-an-item: "&#FF6B8B点击菜单中的一个物品。"
+    not-here: "&#FF6B8B这个工具不能用在这个物品上。"
+    copied: "&#3DDC97已复制。&#CFCADF点击要放置的格子（右键 = 复制另一个）。"
+    nothing-to-undo: "&#CFCADF没有可撤销的操作。"
+    undone: "&#3DDC97已撤销。&#7D7893（还剩 {count}）"
+    rows-now: "&#3DDC97菜单现在有 {rows} 行。"
+    rows-max: "&#CFCADF菜单最多 6 行。"
+    rows-min: "&#CFCADF菜单至少 1 行。"
+    amount-now: "&#3DDC97数量：{amount}"
+    glow-on: "&#3DDC97现在会发光。"
+    glow-off: "&#CFCADF不再发光。"
+    admin-only-on: "&#3DDC97现在只有管理员能看到。"
+    admin-only-off: "&#CFCADF现在所有人都能看到。"
+    move:
+      name: "{color}移动"
+      lore:
+      - "&#CFCADF拿起菜单中的物品，"
+      - "&#CFCADF放到你想要的位置。"
+      - ""
+      - "&#7D7893[<sc>点击 – 使用</sc>]"
+    copy:
+      name: "{color}复制"
+      lore:
+      - "&#CFCADF点击它，然后点击"
+      - "&#CFCADF副本要放的格子。"
+      - ""
+      - "&#7D7893[<sc>点击 – 复制</sc>]"
+    delete:
+      name: "&#FF6B8B删除"
+      lore:
+      - "&#CFCADF把它从菜单中移除。"
+      - "&#CFCADF撤销可以恢复。"
+      - ""
+      - "&#7D7893[<sc>点击 – 删除</sc>]"
+    undo:
+      name: "{color}撤销"
+      lore:
+      - "&#CFCADF撤回一次修改。"
+      - "&#7D7893可撤销 {count} 次修改。"
+      - ""
+      - "&#7D7893[<sc>点击 – 撤销</sc>]"
+    preview:
+      name: "{color}预览"
+      lore:
+      - "&#CFCADF以玩家看到的样子打开菜单。"
+      - "&#CFCADF关闭后回到这里。"
+      - ""
+      - "&#7D7893[<sc>点击 – 预览</sc>]"
+    rows:
+      name: "{color}行数：{rows}"
+      lore:
+      - "&#CFCADF菜单的高度。"
+      - ""
+      - "&#7D7893[<sc>左键 – 加一行</sc>]"
+      - "&#7D7893[<sc>右键 – 减一行</sc>]"
+    page:
+      name: "{color}第 {page}/{pages} 页"
+      lore:
+      - ""
+      - "&#7D7893[<sc>左键 – 下一页</sc>]"
+      - "&#7D7893[<sc>右键 – 上一页</sc>]"
+    help:
+      name: "{color}使用方法"
+      lore:
+      - "&#CFCADF左键：拿起物品并移动。"
+      - "&#CFCADF右键物品：在下方修改它。"
+      - "&#CFCADF右键空格：添加内容。"
+      - ""
+      - "&#CFCADF你自己的物品会被安全保存，"
+      - "&#CFCADF关闭编辑器后会还给你。"
+    exit:
+      name: "&#3DDC97&l保存并关闭"
+      lore:
+      - "&#CFCADF关闭 &#F4F1FF{menu}&#CFCADF 的编辑器。"
+      - "&#CFCADF你的物品会回来。"
+      - ""
+      - "&#7D7893[<sc>点击 – 关闭</sc>]"
+    tab-add:
+      name: "{color}添加"
+      lore:
+      - "&#CFCADF按钮：关闭、返回、翻页、"
+      - "&#CFCADF其他菜单、命令、文字。"
+      - ""
+      - "&#7D7893[<sc>点击 – 显示</sc>]"
+    tab-edit:
+      name: "{color}编辑"
+      lore:
+      - "&#CFCADF名称、描述、材料、"
+      - "&#CFCADF数量、发光、动作、价格。"
+      - ""
+      - "&#7D7893[<sc>点击 – 显示</sc>]"
+    tab-fill:
+      name: "{color}颜色"
+      lore:
+      - "&#CFCADF玻璃板，填满空格子"
+      - "&#CFCADF或只填边框。"
+      - ""
+      - "&#7D7893[<sc>点击 – 显示</sc>]"
+    tab-items:
+      name: "{color}我的物品"
+      lore:
+      - "&#CFCADF你自己的物品：在菜单中放一份"
+      - "&#CFCADF副本，或在商店中出售。"
+      - ""
+      - "&#7D7893[<sc>点击 – 显示</sc>]"
+    items-previous:
+      name: "{color}← 我的物品 {page}/{pages}"
+      lore: []
+    items-next:
+      name: "{color}我的物品 {page}/{pages} →"
+      lore: []
+    items-empty:
+      name: "&#CFCADF你的背包是空的"
+      lore:
+      - "&#7D7893关闭编辑器，拿上想用的物品，"
+      - "&#7D7893然后重新打开。"
+    item:
+      lore:
+      - ""
+      - "&#7D7893[<sc>点击 – 在这里放副本</sc>]"
+      - "&#7D7893[<sc>shift + 点击 – 在这里出售</sc>]"
+      lore-menu:
+      - ""
+      - "&#7D7893[<sc>点击 – 在这里放副本</sc>]"
+    add-close:
+      name: "{color}关闭按钮"
+      lore:
+      - "&#CFCADF关闭菜单。"
+      - ""
+      - "&#7D7893[<sc>点击 – 放在这里</sc>]"
+    add-back:
+      name: "{color}返回按钮"
+      lore:
+      - "&#CFCADF回到之前打开的菜单。"
+      - ""
+      - "&#7D7893[<sc>点击 – 放在这里</sc>]"
+    add-previous:
+      name: "{color}上一页按钮"
+      item: "&#F4F1FF&l← 上一页"
+      lore:
+      - ""
+      - "&#7D7893[<sc>点击 – 放在这里</sc>]"
+    add-next:
+      name: "{color}下一页按钮"
+      item: "&#F4F1FF&l下一页 →"
+      lore:
+      - ""
+      - "&#7D7893[<sc>点击 – 放在这里</sc>]"
+    add-link:
+      name: "{color}前往其他菜单的按钮"
+      lore:
+      - "&#CFCADF打开一个商店或菜单。"
+      - ""
+      - "&#7D7893[<sc>点击 – 放在这里</sc>]"
+    add-command:
+      name: "{color}命令按钮"
+      item-lore:
+      - "&#7D7893[<sc>点击</sc>]"
+      lore:
+      - "&#CFCADF玩家执行一个命令"
+      - "&#CFCADF（在聊天中输入）。"
+      - ""
+      - "&#7D7893[<sc>点击 – 放在这里</sc>]"
+    add-message:
+      name: "{color}消息按钮"
+      item: "&#F4F1FF&l信息"
+      lore:
+      - "&#CFCADF在聊天中发送一条消息"
+      - "&#CFCADF（在聊天中输入）。"
+      - ""
+      - "&#7D7893[<sc>点击 – 放在这里</sc>]"
+    add-head:
+      name: "{color}带余额的玩家头颅"
+      lore:
+      - "&#CFCADF打开菜单的玩家的头。"
+      - ""
+      - "&#7D7893[<sc>点击 – 放在这里</sc>]"
+    add-text:
+      name: "{color}文字"
+      lore:
+      - "&#CFCADF一个写字的告示牌，点击后"
+      - "&#CFCADF什么也不会发生（在聊天中输入）。"
+      - ""
+      - "&#7D7893[<sc>点击 – 放在这里</sc>]"
+    add-element:
+      name: "{color}{element}"
+      lore:
+      - "&#CFCADF这个菜单的一部分。"
+      - ""
+      - "&#7D7893[<sc>点击 – 放在这里</sc>]"
+    edit-name:
+      name: "{color}名称"
+      lore:
+      - "&#CFCADF在聊天中输入新名称。"
+      - ""
+      - "&#7D7893[<sc>点击 – 修改</sc>]"
+    edit-lore:
+      name: "{color}描述"
+      lore:
+      - "&#CFCADF在聊天中输入各行文字。"
+      - ""
+      - "&#7D7893[<sc>点击 – 修改</sc>]"
+    edit-material:
+      name: "{color}材料"
+      lore:
+      - "&#CFCADF在聊天中输入一个材料"
+      - "&#CFCADF（DIAMOND、head:Notch...）。"
+      - ""
+      - "&#7D7893[<sc>点击 – 修改</sc>]"
+    edit-amount:
+      name: "{color}数量"
+      lore:
+      - "&#7D7893[<sc>左键 – 加一行</sc>]"
+      - "&#7D7893[<sc>右键 – 减一行</sc>]"
+      - "&#7D7893[<sc>shift – 一次十个</sc>]"
+    edit-glow:
+      name: "{color}发光"
+      lore:
+      - "&#CFCADF打开或关闭发光。"
+      - ""
+      - "&#7D7893[<sc>点击 – 切换</sc>]"
+    edit-admin:
+      name: "{color}仅管理员"
+      lore:
+      - "&#CFCADF只有管理员能看到这个物品。"
+      - ""
+      - "&#7D7893[<sc>点击 – 切换</sc>]"
+    edit-actions:
+      name: "{color}动作"
+      lore:
+      - "&#CFCADF添加点击时发生的事，"
+      - "&#CFCADF例如 [console] say hi。"
+      - ""
+      - "&#7D7893[<sc>点击 – 修改</sc>]"
+    edit-sell:
+      name: "&#3DDC97价格"
+      lore:
+      - "&#CFCADF把物品变成商品，或打开"
+      - "&#CFCADF商品的设置。"
+      - ""
+      - "&#7D7893[<sc>点击 – 修改</sc>]"
+    fill-color:
+      name: "{color}玻璃板"
+      lore:
+      - "&#7D7893[<sc>点击 – 选择此颜色</sc>]"
+    fill-empty:
+      name: "{color}填满空格子"
+      lore:
+      - "&#CFCADF使用最后选择的颜色。"
+      - ""
+      - "&#7D7893[<sc>点击 – 填满</sc>]"
+    fill-border:
+      name: "{color}边框"
+      lore:
+      - "&#CFCADF用最后选择的颜色填满"
+      - "&#CFCADF边缘的空格子。"
+      - ""
+      - "&#7D7893[<sc>点击 – 填满</sc>]"
+    fill-clear:
+      name: "&#FF6B8B移除玻璃"
+      lore:
+      - "&#CFCADF移除所有没有名称的"
+      - "&#CFCADF玻璃板。"
+      - ""
+      - "&#7D7893[<sc>点击 – 移除</sc>]"
+    start:
+      name: "{color}右键菜单中的一个格子"
+      lore:
+      - "&#CFCADF物品：修改、复制或删除。"
+      - "&#CFCADF空格：添加按钮、文字、"
+      - "&#CFCADF玻璃或你自己的物品。"
+      - ""
+      - "&#CFCADF下方：整个菜单的玻璃。"
+    slot-header:
+      name: "{color}空格 {slot}"
+      lore:
+      - "&#CFCADF在下方选择要放的内容。"
+      - ""
+      - "&#7D7893[<sc>点击 – 取消选择</sc>]"
+    item-header:
+      lore:
+      - "&#3DDC97已选择 · 格子 {slot}"
+      - "&#7D7893[<sc>点击 – 取消选择</sc>]"
+      - ""
+    part-info:
+      name: "{color}此菜单的组成部分"
+      lore:
+      - "&#CFCADF可以移动、复制或删除。"
+      - "&#CFCADF文字在菜单文件中。"
+    view-items:
+      name: "{color}我的物品"
+      lore:
+      - "&#CFCADF你的某个物品的副本。"
+      - ""
+      - "&#7D7893[<sc>点击 – 显示</sc>]"
+    view-parts:
+      name: "{color}此菜单的部分 ({count})"
+      lore:
+      - "&#CFCADF放回你移除的部分。"
+      - ""
+      - "&#7D7893[<sc>点击 – 显示</sc>]"
+    view-back:
+      name: "&#FF6B8B← 返回"
+      lore: []
+    add-glass:
+      name: "{color}玻璃板"
+      lore:
+      - "&#CFCADF使用最后选择的颜色。"
+      - ""
+      - "&#7D7893[<sc>点击 – 放在这里</sc>]"
+      - "&#7D7893[<sc>右键 – 下一个颜色</sc>]"
+    unselected: "&#CFCADF未选择任何内容。"
+    picked-slot: "&#F4F1FF已选择格子 {slot} &#7D7893· 在下方选择要放的内容"
+    picked-item: "&#F4F1FF已选择 {name} &#7D7893· 在下方选择要修改的内容"
+    copy-where: "&#CFCADF点击副本要放的格子。"
+    deleted: "&#CFCADF已删除。撤销可以恢复。"
+palette:
+  title: "<sc>添加到格子 {slot}</sc>"
+  page-previous:
+    name: "{color}← 上一页"
+    lore:
+    - "&#CFCADF正在编辑第 &#F4F1FF{page}&#CFCADF 页，共 &#F4F1FF{pages}&#CFCADF 页。"
+    - ""
+    - "&#7D7893[<sc>点击 – 上一页</sc>]"
+  page-next:
+    name: "{color}下一页 →"
+    lore:
+    - "&#CFCADF正在编辑第 &#F4F1FF{page}&#CFCADF 页，共 &#F4F1FF{pages}&#CFCADF 页。"
+    - ""
+    - "&#7D7893[<sc>点击 – 下一页</sc>]"
+  help:
+    name: "{color}选择面板"
+    lore:
+    - "&#CFCADF选择要放入格子的内容。"
+    - "&#CFCADF背包中的物品也可以"
+    - "&#CFCADF直接拖进编辑器。"
+  element:
+    lore:
+    - "&#CFCADF位于 &#F4F1FF{amount} &#CFCADF个格子"
+    - ""
+    - "&#7D7893[<sc>点击 – 放到这里</sc>]"
+  glass:
+    name: "{color}玻璃板"
+    lore:
+    - "&#7D7893[<sc>点击 – 放到这里</sc>]"
+  link:
+    name: "{color}跳转其他菜单的按钮"
+    lore:
+    - "&#CFCADF打开商店或菜单"
+    - "&#CFCADF(那里的 [返回] 会回到这里)。"
+    - ""
+    - "&#7D7893[<sc>点击 – 打开</sc>]"
+  back-button:
+    name: "{color}返回按钮"
+    lore:
+    - "&#CFCADF返回上一个菜单。"
+    item: "&#F4F1FF&l← 返回"
+  close-button:
+    name: "{color}关闭按钮"
+    lore:
+    - "&#CFCADF关闭菜单。"
+    item: "&#FF6B8B&l关闭"
+  balance:
+    name: "{color}余额头颅"
+    lore:
+    - "&#CFCADF玩家的头颅，"
+    - "&#CFCADF并显示其代币。"
+    item: "&#F4F1FF&l{player}"
+    item-lore:
+    - "&#9A95B0<sc>余额</sc> &#B388FF{tokens_commas} 个代币"
+  sell-hand:
+    name: "{color}+ 出售手中物品"
+    lore:
+    - "&#CFCADF完全相同的物品 (附魔、"
+    - "&#CFCADF名称等一切属性)。"
+    - ""
+    - "&#7D7893[<sc>点击 – 然后输入价格</sc>]"
+picker:
+  title: "<sc>按钮跳转到哪个菜单？</sc>"
+  entry:
+    lore:
+    - "&#CFCADF{title}"
+    - ""
+    - "&#7D7893[<sc>点击 – 选择</sc>]"
+  button-lore:
+  - ""
+  - "&#7D7893[<sc>点击 – 打开</sc>]"
+product:
+  title: "<sc>编辑 » {item}</sc>"
+  for-sale: "&#3DDC97出售中"
+  not-for-sale: "&#9A95B0非卖品 (仅是按钮)"
+  info:
+    name: "{color}{item}"
+    lore:
+    - "&#CFCADF{state}"
+    - "&#9A95B0<sc>名称</sc> &#F4F1FF{name}"
+  price:
+    name: "{color}价格"
+    lore:
+    - "&#CFCADF所需代币数量。"
+    - ""
+    - "&#9A95B0<sc>当前</sc> &#B388FF{value}"
+    - "&#7D7893[<sc>左键 – 修改</sc>]"
+    - "&#7D7893[<sc>右键 – 设为非卖品</sc>]"
+  confirm:
+    name: "{color}确认菜单"
+    lore:
+    - "&#CFCADF先打开确认菜单。"
+    - ""
+    - "&#9A95B0<sc>状态</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>点击 – 切换</sc>]"
+  limit:
+    name: "{color}每人限购"
+    lore:
+    - "&#CFCADF每位玩家可购买的次数。"
+    - ""
+    - "&#9A95B0<sc>当前</sc> &#F4F1FF{value} &#7D7893· &#9A95B0<sc>重置</sc> &#F4F1FF{reset}"
+    - "&#7D7893[<sc>左键 – 修改</sc>]"
+    - "&#7D7893[<sc>右键 – 重置时间</sc>]"
+  stock:
+    name: "{color}库存"
+    lore:
+    - "&#CFCADF全服共享的数量"
+    - "&#CFCADF(使用 MySQL 时所有服务器共享)。"
+    - ""
+    - "&#9A95B0<sc>当前</sc> &#F4F1FF{value} &#7D7893· &#9A95B0<sc>重置</sc> &#F4F1FF{reset}"
+    - "&#7D7893[<sc>左键 – 修改</sc>]"
+    - "&#7D7893[<sc>右键 – 重置时间</sc>]"
+  permission:
+    name: "{color}购买权限"
+    lore:
+    - ""
+    - "&#9A95B0<sc>当前</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>左键 – 修改</sc>]"
+    - "&#7D7893[<sc>右键 – 移除</sc>]"
+  dynamic:
+    name: "{color}浮动价格"
+    lore:
+    - "&#CFCADF价格会自动变化："
+    - "&#CFCADF需求 = 购买后涨价，之后慢慢回落"
+    - "&#CFCADF随机 = 每小时一个新价格"
+    - "&#CFCADF计划 = 按文件中的日期和时间。"
+    - ""
+    - "&#9A95B0<sc>模式</sc> &#F4F1FF{value}"
+    - "&#9A95B0<sc>范围</sc> &#F4F1FF{min}% &#7D7893– &#F4F1FF{max}%"
+    - "&#7D7893[<sc>左键 – 下一个模式</sc>]"
+    - "&#7D7893[<sc>右键 – 最低价和最高价</sc>]"
+    - "&#7D7893[<sc>Shift 点击 – 速度</sc>]"
+  sale:
+    name: "{color}参与限时促销"
+    lore:
+    - "&#CFCADF/tokens sale 会降低其价格。"
+    - ""
+    - "&#9A95B0<sc>状态</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>点击 – 切换</sc>]"
+  admin-only:
+    name: "{color}仅限管理员"
+    lore:
+    - "&#CFCADF普通玩家看不到它。"
+    - ""
+    - "&#9A95B0<sc>状态</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>点击 – 切换</sc>]"
+  name:
+    name: "{color}名称"
+    lore:
+    - "&#CFCADF支持颜色和渐变。"
+    - ""
+    - "&#9A95B0<sc>当前</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>点击 – 修改</sc>]"
+  commands:
+    name: "{color}命令"
+    lore:
+    - "&#CFCADF购买时执行的控制台命令。"
+    - ""
+    - "&#9A95B0<sc>命令</sc> &#F4F1FF{value}"
+    - "&#9A95B0<sc>最后一条</sc> &#F4F1FF{last}"
+    - "&#7D7893[<sc>左键 – 添加</sc>]"
+    - "&#7D7893[<sc>右键 – 移除最后一条</sc>]"
+  give:
+    name: "{color}给予的物品"
+    lore:
+    - ""
+    - "&#9A95B0<sc>物品</sc> &#F4F1FF{value}"
+    - "&#7D7893[<sc>左键 – 添加手中物品</sc>]"
+    - "&#7D7893[<sc>右键 – 移除最后一个</sc>]"
+  delete:
+    name: "&#FF6B8B删除"
+    lore:
+    - "&#CFCADF从菜单中移除该物品。"
+    - ""
+    - "&#7D7893[<sc>Shift 点击 – 删除</sc>]"
+  resets:
+    never: "从不"
+    daily: "每天"
+    weekly: "每周"
+    monthly: "每月"
+sound-menu:
+  # settings, page 4: pick the sound of an event by ear ({event} and {where} can be used in the title too)
+  title: "<sc>声音</sc> &#8C8C8C({page}/{pages})"
+  help:
+    name: "{color}{event}"
+    lore:
+    - "&#CFCADF为这个事件选择声音。"
+    - ""
+    - "&#9A95B0<sc>当前</sc> &#F4F1FF{value}"
+    - ""
+    - "&#7D7893[<sc>左键 – 试听</sc>]"
+    - "&#7D7893[<sc>右键 – 使用</sc>]"
+  category:
+    name: "{color}{name}"
+    lore:
+    - "&#9A95B0<sc>声音数</sc> &#F4F1FF{count}"
+    - ""
+    - "&#7D7893[<sc>点击 – 打开</sc>]"
+  categories:
+    suggested: "推荐"
+    entity: "生物和玩家"
+    block: "方块"
+    item: "物品"
+    ui: "界面"
+    ambient: "环境"
+    music: "音乐"
+    other: "其他"
+  sound:
+    name: "&#B388FF{name}"
+    lore:
+    - "&#7D7893{key}"
+    used:
+    - "&#3DDC97✔ <sc>使用中</sc>"
+    - ""
+  none:
+    name: "&#FF6B8B无声音"
+    lore:
+    - "&#CFCADF这个事件将保持静音。"
+    - ""
+    - "&#7D7893[<sc>点击 – 使用</sc>]"
+  type:
+    name: "{color}输入名称"
+    lore:
+    - "&#CFCADF在聊天中输入声音名称。"
+    - ""
+    - "&#7D7893[<sc>点击 – 输入</sc>]"
+
+import:
+  title: "<sc>导入余额</sc>"
+  running: "已检测到插件"
+  files: "找到数据，插件未启用"
+  missing: "此服务器上没有"
+  missing-message: "此服务器上没有 {plugin}：没有可导入的内容。"
+  info:
+    name: "{color}导入的方式"
+    lore:
+    - "&#CFCADF其他插件的余额会替换"
+    - "&#CFCADF所有玩家在这里的余额。"
+    - "&#CFCADF不会向其他插件写入任何内容。"
+  file:
+    name: "{color}从文件导入"
+    lore:
+    - "&#CFCADFplugins/ 里任何包含玩家和"
+    - "&#CFCADF数额的 .yml 文件。"
+    - ""
+    - "&#7D7893[<sc>点击 – 输入文件名</sc>]"
+  tokenmanager:
+    name: "{color}{plugin}"
+    lore:
+    - "&#CFCADFTokenManager 的代币 (来自它的"
+    - "&#CFCADF文件或 MySQL)。"
+    - ""
+    - "&#9A95B0<sc>状态</sc> {value}"
+    - "&#7D7893[<sc>{hint}</sc>]"
+  playerpoints:
+    name: "{color}{plugin}"
+    lore:
+    - "&#CFCADFPlayerPoints 的点数。"
+    - ""
+    - "&#9A95B0<sc>状态</sc> {value}"
+    - "&#7D7893[<sc>{hint}</sc>]"
+  coinsengine:
+    name: "{color}{plugin}"
+    lore:
+    - "&#CFCADFCoinsEngine 的代币、金币"
+    - "&#CFCADF或宝石货币。"
+    - ""
+    - "&#9A95B0<sc>状态</sc> {value}"
+    - "&#7D7893[<sc>{hint}</sc>]"
+  beasttokens:
+    name: "{color}{plugin}"
+    lore:
+    - "&#CFCADFBeastTokens 的代币 (来自它的"
+    - "&#CFCADF数据库或文件)。"
+    - ""
+    - "&#9A95B0<sc>状态</sc> {value}"
+    - "&#7D7893[<sc>{hint}</sc>]"
+  tokenenchant:
+    name: "{color}{plugin}"
+    lore:
+    - "&#CFCADFTokenEnchant 的代币。"
+    - ""
+    - "&#9A95B0<sc>状态</sc> {value}"
+    - "&#7D7893[<sc>{hint}</sc>]"
+  gemseconomy:
+    name: "{color}{plugin}"
+    lore:
+    - "&#CFCADFGemsEconomy 的宝石。"
+    - ""
+    - "&#9A95B0<sc>状态</sc> {value}"
+    - "&#7D7893[<sc>{hint}</sc>]"
+  hint-ok: "点击 – 读取后确认"
+  hint-no: "此服务器上没有"
+
+economy:
+  title: "<sc>今日经济</sc>"
+  today: "今天"
+  week: "本周"
+  info:
+    name: "{color!}{period}获得"
+    lore:
+    - "&#CFCADF服务器发给玩家的代币："
+    - "&#CFCADF掉落、在线时长、任务、投票等。"
+    - "&#CFCADF购买、付款和管理员命令"
+    - "&#CFCADF不算收益。"
+    - ""
+    - "&#9A95B0<sc>获得</sc> &#F4F1FF{total} 代币"
+    - "&#9A95B0<sc>玩家</sc> &#F4F1FF{players}"
+    - "&#9A95B0<sc>异常</sc> &#F4F1FF{strange}"
+  player:
+    name: "{color}#{place} {player}"
+    lore:
+    - ""
+    - "&#9A95B0<sc>获得</sc> &#F4F1FF{amount} 代币"
+    - "&#7D7893[<sc>点击 – 历史</sc>]"
+  player-odd:
+    name: "&#FF6B6B#{place} {player} ⚠"
+    lore:
+    - ""
+    - "&#CFCADF比其他人多得多："
+    - "&#CFCADF请查看其历史记录。"
+    - ""
+    - "&#9A95B0<sc>获得</sc> &#FF6B6B{amount} 代币"
+    - "&#7D7893[<sc>点击 – 历史</sc>]"
+  empty:
+    name: "{color}还没有获得代币"
+    lore: []
+  show-week:
+    name: "{color}本周"
+    lore:
+    - "&#7D7893[<sc>点击 – 修改</sc>]"
+  show-today:
+    name: "{color}今天"
+    lore:
+    - "&#7D7893[<sc>点击 – 修改</sc>]"
+need:
+  pack-lang: "&#FFB86B⚠ &#CFCADF需要资源包 (其语言文件)"
+  version: "&#FF6B6B✖ &#CFCADF需要 Minecraft &f{version}+ &#9A95B0(此服务器：{server})"
+  paper: "&#FF6B6B✖ &#CFCADF需要 Paper &f{version}+ &#9A95B0(此服务器：{software} {server})"
+  pack: "&#FFB86B⚠ &#CFCADF需要资源包里的图片"
+  fallback-toast:
+  - "&#9A95B0在此之前：用动作栏显示文字。"
+  fallback-display:
+  - "&#9A95B0在此之前：用没有边框的悬浮文字。"
+  fallback-tooltip:
+  - "&#9A95B0在此之前：用普通提示框。"
+  fallback-mannequin:
+  - "&#9A95B0在此之前：用带头颅的盔甲架。"
+  fallback-dialog:
+  - "&#9A95B0在此之前：用箱子菜单和聊天命令。"
+undo-confirm:
+  title: "<sc>撤销这一行？</sc>"
+  item:
+    name: "&f{line}"
+    lore:
+    - "&#9A95B0<sc>玩家</sc> &#F4F1FF{target}"
+    - "&#9A95B0<sc>日期</sc> &#F4F1FF{date}"
+    - ""
+    - "&#CFCADF付款会为双方玩家一起撤销。"
+    - "&#FF6B6B每一行只能撤销一次。"
+  confirm:
+    name: "<gradient:#FF6B6B:#FF8A65><bold>撤销</bold></gradient>"
+    lore:
+    - "&#CFCADF归还或收回这些代币。"
+    - ""
+    - "&#7D7893[<sc>点击 – 撤销</sc>]"
+  cancel:
+    name: "<gradient:#3DDC97:#7EE787><bold>保留</bold></gradient>"
+    lore:
+    - "&#CFCADF什么都不会改变。返回历史记录。"
+    - ""
+    - "&#7D7893[<sc>点击 – 返回</sc>]"
+
+# ---- generated: settings options
+opt-common:
+  all: "全部"
+  status: "状态"
+  current: "当前"
+  hidden: "隐藏"
+  lines: "{n} 行"
+  restart: "&#FFB86B⟳ &#CFCADF重启后生效"
+  click-toggle: "点击 – 切换"
+  click-change: "点击 – 修改"
+  right-reset: "右键 – 默认值"
+  click-next: "点击 – 下一个"
+  right-previous: "右键 – 上一个"
+  click-open: "点击 – 打开"
+  click-do: "点击 – 执行"
+  hint-number: "从 {min} 到 {max} 的整数"
+  hint-percent: "0 到 100 的百分比，例如 1.5"
+  hint-decimal: "数字，小数用点，例如 1.5"
+  hint-list: "用空格分隔的词，- 表示没有"
+  hint-lines: "用 | 分隔的行，- 表示没有"
+  hint-text: "新的文本，- 表示留空"
+  line: "{n} 行"
+  day: "第 {n} 天"
+  toasts-off: "&#FFB86B⚠ &#CFCADF弹窗通知已关闭：请在“弹窗通知”中开启"
+  hint-color: "像 #FFC83D 这样的颜色"
+  hint-color-list: "用空格分隔的颜色：#FFC83D #E4E4EE"
+  hint-item: "像 DIAMOND 这样的物品"
+  hint-item-list: "用空格分隔的物品：DIAMOND GOLD_INGOT"
+  hint-date: "像 2026-12-31 这样的日期"
+  hint-duration: "像 30d、2w 或 12h 这样的时间"
+  hint-or-none: "，- 表示没有"
+  gone:
+    name: "{color}未找到"
+    lore:
+    - "&#CFCADF这个菜单已经不存在了。"
+  unit:
+    quests: "{n} 个"
+    tokens: "{n} 代币"
+    seconds: "{n} 秒"
+    minutes: "{n} 分钟"
+    days: "{n} 天"
+    ticks: "{n} 刻"
+    ms: "{n} 毫秒"
+    pixels: "{n} 像素"
+    percent: "{n}%"
+    places: "{n} 个名次"
+    times: "{n}x"
+    blocks: "{n} 个方块"
+    xp: "{n} 经验"
+    money: "{n} 金币"
+    votes: "{n} 票"
+    tickets: "{n} 张"
+    players: "{n} 名玩家"
+    players-one: "{n} 名玩家"
+    seasons: "{n} 个赛季"
+    tokens-one: "{n} 代币"
+  choice:
+    "auto": "自动"
+    "none": "无"
+    "space": "空格"
+    "before": "前面"
+    "after": "后面"
+    "true": "总是"
+    "false": "从不"
+    "strict": "严格"
+    "simple": "简单"
+    "actionbar": "动作栏"
+    "chat": "聊天"
+    "length": "一段时间后"
+    "weekly": "本周"
+    "monthly": "本月"
+    "date": "指定日期"
+    "earned": "获得"
+    "balance": "余额"
+    "balances": "重置"
+    "percent": "保留一部分"
+    "task": "任务"
+    "goal": "目标"
+    "challenge": "挑战"
+    "columns": "列"
+    "lines": "行"
+    "fixed": "固定"
+    "vertical": "垂直"
+    "center": "始终面向玩家"
+    "full": "完整"
+    "short": "简短"
+    "slider": "滑块"
+    "box": "输入框"
+    "hide": "隐藏"
+    "steve": "默认皮肤"
+    "armor-stand": "盔甲架"
+    "daily": "今天"
+    "season": "赛季"
+    "yesterday": "昨天"
+    "last-week": "上周"
+    "last-month": "上月"
+    "yearly": "今年"
+    "last-year": "去年"
+    "alltime": "全部时间"
+    "always": "总是"
+opt:
+  "quests":
+    name: "任务"
+    info:
+    - "发放代币的每日、每周和赛季"
+    - "任务（/tokens quests）。"
+  "q-rotation-daily":
+    name: "同时开放的每日任务"
+    info:
+    - "每天开放几个每日任务，"
+    - "随机挑选。"
+  "q-rotation-weekly":
+    name: "同时开放的每周任务"
+    info:
+    - "每周开放几个每周任务，"
+    - "随机挑选。"
+  "q-rotation-monthly":
+    name: "同时开放的每月任务"
+    info:
+    - "每月开放几个每月任务，"
+    - "随机挑选。"
+  "quest-list":
+    name: "全部任务"
+    info:
+    - "打开一个任务进行修改，"
+    - "或新建一个。"
+  "q-new":
+    name: "新任务"
+    info:
+    - "询问一个简短 id（字母、数字、"
+    - "- 和 _）并创建任务。"
+  "q-one":
+    name: "任务"
+    info:
+    - "玩家要做什么、几次、"
+    - "能得到什么。"
+  "q-name":
+    name: "名称"
+    info:
+    - "显示在菜单和聊天中。"
+  "q-description":
+    name: "描述"
+    info:
+    - "名称下方的文字。"
+  "q-icon":
+    name: "图标"
+    info:
+    - "物品（DIAMOND_SWORD）、head:名字"
+    - "或 texture:<值>。"
+  "q-type":
+    name: "要做什么"
+    info:
+    - "击杀、破坏、放置、钓鱼、"
+    - "合成、游玩、投票、赚取…"
+    choice:
+      kill: "击杀生物"
+      break: "破坏方块"
+      place: "放置方块"
+      fish: "钓鱼"
+      craft: "合成物品"
+      play: "游玩（分钟）"
+      vote: "投票"
+      earn: "赚取代币"
+      spend: "花费代币"
+      buy: "在商店购买"
+      login: "进入服务器"
+      chat: "在聊天中发言"
+      command: "使用命令"
+  "q-targets":
+    name: "目标"
+    info:
+    - "计入的生物、方块或物品"
+    - "（ZOMBIE STONE）。- = 任意。"
+  "q-amount":
+    name: "次数"
+    info:
+    - "需要完成的次数。"
+  "q-cycle":
+    name: "重复"
+    info:
+    - "何时重新开始。"
+    choice:
+      daily: "每天"
+      weekly: "每周"
+      monthly: "每月"
+      season: "每个赛季"
+      once: "仅一次"
+  "q-tokens":
+    name: "代币"
+    info:
+    - "发放的代币。"
+  "q-commands":
+    name: "命令"
+    info:
+    - "完成时执行的控制台命令。"
+    - "{player} {quest} {tokens}"
+  "q-message":
+    name: "消息"
+    info:
+    - "完成时的聊天消息。"
+    - "留空 = 默认消息。"
+  "q-claim":
+    name: "奖励"
+    info:
+    - "立即发放，或在菜单中"
+    - "点击领取。"
+    choice:
+      auto: "立即发放"
+      click: "点击领取"
+  "q-worlds":
+    name: "世界"
+    info:
+    - "仅限这些世界。"
+    - "- = 所有地方。"
+  "q-permission":
+    name: "权限"
+    info:
+    - "只有拥有此权限的玩家能看到。"
+    - "留空 = 所有人。"
+  "q-delete":
+    name: "删除任务"
+    info:
+    - "玩家会失去进度。"
+  "drops":
+    name: "生物代币"
+    info:
+    - "击杀生物、挖矿、种田和钓鱼"
+    - "获得的代币（drops.yml）。"
+  "drop-mobs":
+    name: "生物"
+    info:
+    - "哪些生物掉代币、"
+    - "概率和数量。"
+  "drop-blocks":
+    name: "方块"
+    info:
+    - "挖矿石等方块"
+    - "获得的代币。"
+  "drop-farming":
+    name: "作物"
+    info:
+    - "收获成熟作物"
+    - "获得的代币。"
+  "drop-fishing":
+    name: "钓鱼"
+    info:
+    - "钓到东西时获得的代币。"
+  "drop-one":
+    name: "掉落"
+    info:
+    - "概率和代币数量。"
+  "drop-chance":
+    name: "概率"
+    info:
+    - "给代币的次数百分比"
+    - "（100 = 每次）。"
+  "drop-amount":
+    name: "代币"
+    info:
+    - "数量（5，或随机 2-8）。"
+  "drop-actions":
+    name: "动作"
+    info:
+    - "给代币时执行"
+    - "（[ACTIONBAR] +{amount} 代币）。"
+  "drop-delete":
+    name: "删除"
+    info:
+    - "不再给代币。"
+  "drop-multipliers":
+    name: "按权限的倍率"
+    info:
+    - "拥有权限时代币更多"
+    - "（vip 1.5 = flaretokens.multiplier.vip）。"
+    hint: "名称和数字，每组用逗号分隔：vip 1.5, mvp 2"
+  "drop-worlds":
+    name: "无掉落的世界"
+    info:
+    - "这些世界里没有代币。"
+  "drop-spawners":
+    name: "忽略刷怪笼生物"
+    info:
+    - "来自刷怪笼和刷怪蛋的生物"
+    - "不给任何东西。"
+  "drop-reasons":
+    name: "忽略的生成原因"
+    info:
+    - "这样生成的生物不给任何东西"
+    - "（SPAWNER SPAWNER_EGG…）。"
+  "drop-silk":
+    name: "忽略精准采集"
+    info:
+    - "用精准采集挖的方块"
+    - "不给任何东西。"
+  "de-new":
+    name: "添加生物"
+    info:
+    - "询问生物（ZOMBIE、BLAZE…）。"
+    hint: "例如 ZOMBIE 的生物"
+  "db-new":
+    name: "添加方块"
+    info:
+    - "询问方块（COAL_ORE…）。"
+  "df-new":
+    name: "添加作物"
+    info:
+    - "询问作物（WHEAT、CARROTS…）。"
+  "sr-new":
+    name: "添加名次"
+    info:
+    - "询问名次（4、5…）并给它"
+    - "单独的奖励。"
+  "sr-place":
+    name: "赛季奖励"
+    info:
+    - "这个名次在赛季结束时"
+    - "获得的奖励。"
+    place: "第 {n} 名"
+    default: "其他所有人"
+  "sr-tokens":
+    name: "代币"
+    info:
+    - "这个名次的代币。"
+  "sr-commands":
+    name: "命令"
+    info:
+    - "给胜者执行的控制台命令"
+    - "（头衔、箱子…）。{player} {place}"
+  "sr-message":
+    name: "消息"
+    info:
+    - "发给胜者的聊天消息。"
+    - "{season} {place} {reward}"
+  "sr-delete":
+    name: "删除名次"
+    info:
+    - "这个名次改为获得"
+    - "其他所有人的奖励。"
+  "cheque-material":
+    name: "支票物品"
+    info:
+    - "物品（PAPER）、head:名字 或"
+    - "[head] <材质值>。"
+    head: "自定义头颅"
+  "cheque-lore":
+    name: "支票描述"
+    info:
+    - "名称下方的文字。"
+    - "{amount_commas} {player}"
+  "playtime-ranks":
+    name: "按等级的代币"
+    info:
+    - "拥有 flaretokens.playtime.<等级>"
+    - "权限时代币更多。"
+    hint: "等级和代币，每组用逗号分隔：vip 15, mvp 25"
+  "admin-log":
+    name: "管理员日志"
+    info:
+    - "记录管理员做了什么。"
+  "interest":
+    name: "利息"
+    info:
+    - "每天一次，玩家会收到一部分"
+    - "余额作为礼物。"
+  "wealth-tax":
+    name: "财富税"
+    info:
+    - "每天一次，对余额中超过起征线"
+    - "的部分收取一定比例。"
+  "format":
+    name: "数字格式"
+    info:
+    - "金额的写法："
+    - "1,000 · 1.000 · 1k · 100 ⛃"
+  "pay":
+    name: "付款"
+    info:
+    - "玩家用 /tokens pay"
+    - "互相发送代币。"
+  "cheques":
+    name: "支票"
+    info:
+    - "把代币变成物品，"
+    - "可以送人或交易。"
+  "requests":
+    name: "付款请求"
+    info:
+    - "玩家向别人索要代币："
+    - "对方点击一下即可支付。"
+  "exchange":
+    name: "兑换"
+    info:
+    - "用金钱 (Vault) 或经验"
+    - "买卖代币。"
+  "signs":
+    name: "商店告示牌"
+    info:
+    - "第一行写有标题的告示牌"
+    - "可以打开商店。"
+  "shop-more":
+    name: "更多商店设置"
+    info:
+    - "命令、菜单速度"
+    - "和编辑器。"
+  "daily":
+    name: "每日奖励"
+    info:
+    - "每天一次代币，连续登录"
+    - "天数越多奖励越多。"
+  "playtime":
+    name: "在线时长"
+    info:
+    - "按游玩时间获得代币，"
+    - "挂机 (AFK) 不算。"
+  "votes":
+    name: "投票"
+    info:
+    - "在服务器列表 (Votifier)"
+    - "每投一票获得代币。"
+  "boosters":
+    name: "加成"
+    info:
+    - "一段时间内奖励翻倍，"
+    - "并显示 Boss 血条。"
+  "titles":
+    name: "标题"
+    info:
+    - "领取奖励后在屏幕中央"
+    - "显示的大字。"
+  "seasons":
+    name: "赛季"
+    info:
+    - "每隔一段时间重新开始的排名，"
+    - "前几名有奖励。"
+  "season-rewards":
+    name: "赛季奖励"
+    info:
+    - "给前几名和所有"
+    - "参与者的代币。"
+  "bounty":
+    name: "悬赏"
+    info:
+    - "给玩家头上加的代币："
+    - "击杀他的人可以拿走。"
+  "lottery":
+    name: "抽奖"
+    info:
+    - "玩家购买奖券；每次开奖"
+    - "由一张奖券赢得奖池。"
+  "codes":
+    name: "兑换码"
+    info:
+    - "玩家用 /tokens redeem 输入的"
+    - "兑换码。点击兑换码可删除。"
+  "top":
+    name: "排行"
+    info:
+    - "最富有玩家的菜单，"
+    - "以及统计的频率。"
+  "history":
+    name: "历史记录"
+    info:
+    - "余额的每次变动，用"
+    - "/tokens history 查看。"
+  "toasts":
+    name: "弹窗通知"
+    info:
+    - "右上角的小窗口："
+    - "里程碑和活动提示。"
+  "tooltips":
+    name: "提示框样式"
+    info:
+    - "物品名称和描述周围的框，"
+    - "比如支票。"
+  "tip-style":
+    name: "提示框样式"
+    info:
+    - "框的颜色。图片"
+    - "会按这些颜色绘制。"
+  "dialogs":
+    name: "对话窗口"
+    info:
+    - "带输入框、滑块和按钮的窗口，"
+    - "代替聊天和箱子菜单。"
+  "dialog-pay":
+    name: "付款窗口"
+    info:
+    - "不带金额使用 /tokens pay"
+    - "时打开。"
+  "dialog-buy":
+    name: "购买窗口"
+    info:
+    - "在商店里让玩家"
+    - "确认购买。"
+  "leaderboards":
+    name: "排行榜"
+    info:
+    - "最富有玩家的榜单"
+    - "悬浮在世界里。"
+  "podiums":
+    name: "领奖台"
+    info:
+    - "前几名玩家的雕像，"
+    - "带有他们的皮肤。"
+  "lb-board":
+    name: "排行榜"
+    info:
+    - "一个榜单：位置、统计内容"
+    - "和显示的名次数。"
+  "pd-board":
+    name: "领奖台"
+    info:
+    - "一个领奖台：名次、标题"
+    - "和统计内容。"
+  "lbs-look":
+    name: "排行榜外观"
+    info:
+    - "框、边框、大小，以及榜单"
+    - "如何转向。"
+  "lbs-text":
+    name: "排行榜文字"
+    info:
+    - "页眉、页脚，以及每个"
+    - "名次的写法。"
+  "lbs-color":
+    name: "颜色和间距"
+    info:
+    - "名次和名字的颜色，"
+    - "列之间的间距。"
+  "pds-look":
+    name: "领奖台外观"
+    info:
+    - "雕像、标题、标签及"
+    - "它们的大小。"
+  "pds-text":
+    name: "领奖台文字"
+    info:
+    - "雕像上方的标签"
+    - "及其颜色。"
+  "auto-install":
+    name: "安装插件"
+    info:
+    - "启动时会下载"
+    - "缺少的插件。"
+  "storage":
+    name: "存储设置"
+    info:
+    - "数据表和 MySQL。要迁移数据，"
+    - "请使用“迁移存储”。"
+  "network":
+    name: "网络"
+    info:
+    - "多个服务器共用同一个"
+    - "MySQL：名称和同步。"
+  "discord":
+    name: "Discord"
+    info:
+    - "发送到 Discord 频道的消息："
+    - "促销、加成、购买。"
+  "on":
+    name: "状态"
+    info:
+    - "开：正常工作。关：对所有人"
+    - "关闭。"
+  "alert-earned":
+    name: "通知管理员"
+    info:
+    - "玩家一天内获得过多时，"
+    - "给管理员发消息。"
+  "interest-percent":
+    name: "百分比"
+    info:
+    - "每天发放的余额"
+    - "比例。"
+  "interest-max":
+    name: "每日最多"
+    info:
+    - "每天的利息不会超过"
+    - "这个数。0 = 不限制。"
+  "interest-min":
+    name: "最低余额"
+    info:
+    - "余额低于这个数时"
+    - "没有利息。"
+  "wealth-above":
+    name: "起征线"
+    info:
+    - "只对余额中超过这个数额"
+    - "的部分收税。"
+  "wealth-percent":
+    name: "百分比"
+    info:
+    - "每天收取的比例。"
+  "format-thousands":
+    name: "千位分隔"
+    info:
+    - "千位之间的符号。"
+    - "auto：跟随语言。"
+  "format-symbol":
+    name: "符号"
+    info:
+    - "金额旁边用来代替文字的"
+    - "符号 (⛃)。留空：用文字。"
+  "format-position":
+    name: "符号位置"
+    info:
+    - "在数字前 (⛃ 100) 或后"
+    - "(100 ⛃)。"
+  "format-suffixes":
+    name: "简写金额"
+    info:
+    - "1k、1M、1B... 的字母。"
+  "format-small-caps":
+    name: "小型大写"
+    info:
+    - "写成 <sc>text</sc> 的文字"
+    - "显示为 ꜱᴍᴀʟʟ ᴄᴀᴘɪᴛᴀʟꜱ。"
+  "pay-offline":
+    name: "离线玩家"
+    info:
+    - "可以向不在线的玩家"
+    - "发送代币。"
+  "pay-min":
+    name: "最低付款额"
+    info:
+    - "一次付款的"
+    - "最低数额。"
+  "pay-cooldown":
+    name: "付款间隔"
+    info:
+    - "同一玩家两次付款之间的"
+    - "秒数。0 = 无。"
+  "pay-tax":
+    name: "手续费"
+    info:
+    - "每次付款中被扣除的"
+    - "比例。"
+  "pay-toggle":
+    name: "拒收付款"
+    info:
+    - "玩家可以关闭"
+    - "接收付款。"
+  "cheque-min":
+    name: "最低支票额"
+    info:
+    - "一张支票的"
+    - "最低数额。"
+  "cheque-name":
+    name: "支票名称"
+    info:
+    - "物品的名称。"
+  "cheque-glow":
+    name: "发光"
+    info:
+    - "支票像附魔物品"
+    - "一样发光。"
+  "cheque-style":
+    name: "提示框样式"
+    info:
+    - "支票的框：来自提示框样式的"
+    - "一种样式。留空：普通。"
+  "request-expire":
+    name: "过期时间"
+    info:
+    - "请求消失之前的"
+    - "秒数。"
+  "exchange-buy":
+    name: "购买价格"
+    info:
+    - "一个代币的金额。"
+  "exchange-sell":
+    name: "出售价格"
+    info:
+    - "卖出一个代币得到的金额。"
+    - "0 = 代币不能出售。"
+  "exchange-min":
+    name: "最低兑换额"
+    info:
+    - "一次兑换的"
+    - "最低数额。"
+  "xp-to-tokens":
+    name: "每代币所需经验"
+    info:
+    - "兑换一个代币所需的"
+    - "经验点数。0 = 关闭。"
+  "tokens-to-xp":
+    name: "每代币给予经验"
+    info:
+    - "一个代币换得的"
+    - "经验点数。0 = 关闭。"
+  "sign-header":
+    name: "标题行"
+    info:
+    - "商店告示牌的第一行。"
+  "shop-commands":
+    name: "商店命令"
+    info:
+    - "打开主商店的"
+    - "命令 (tokenshop)。"
+  "shop-update":
+    name: "菜单刷新间隔"
+    info:
+    - "已打开菜单两次刷新之间的"
+    - "刻数 (20 = 1 秒)。"
+  "shop-click":
+    name: "点击间隔"
+    info:
+    - "在商店里两次点击之间的"
+    - "毫秒数。"
+  "editor-toolbar":
+    name: "编辑器工具"
+    info:
+    - "在游戏中编辑菜单时"
+    - "背包里的工具。"
+  "web-editor":
+    name: "网页编辑器"
+    info:
+    - "/tokens web 会给出一个链接，"
+    - "可在浏览器里编辑菜单。"
+  "web-minutes":
+    name: "链接有效时间"
+    info:
+    - "网页编辑器链接"
+    - "可用的分钟数。"
+  "daily-rewards":
+    name: "奖励"
+    info:
+    - "每天的代币，按顺序"
+    - "(10 15 20，或 10-20 表示随机)。"
+  "daily-repeat":
+    name: "重复最后一个"
+    info:
+    - "最后一天之后保持最后的奖励，"
+    - "而不是重新开始。"
+  "daily-remind":
+    name: "进服提醒"
+    info:
+    - "玩家进服且奖励可领取时"
+    - "发送消息。"
+  "daily-timezone":
+    name: "时区"
+    info:
+    - "新的一天何时开始 (Europe/Rome)。"
+    - "留空：使用服务器时区。"
+  "playtime-every":
+    name: "每隔"
+    info:
+    - "获得一次奖励所需的游玩分钟数。"
+  "playtime-amount":
+    name: "代币"
+    info:
+    - "一次奖励的代币 (10，或"
+    - "5-15 表示随机)。"
+  "playtime-afk":
+    name: "挂机判定时间"
+    info:
+    - "不动多少分钟后，"
+    - "玩家算作挂机。0 = 关闭。"
+  "playtime-afk-check":
+    name: "挂机检测"
+    info:
+    - "strict：在水里或矿车里移动"
+    - "不算。simple：算。"
+  "playtime-message":
+    name: "消息"
+    info:
+    - "奖励显示的位置。"
+  "votes-tokens":
+    name: "每票代币"
+    info:
+    - "每次投票的代币 (5，或"
+    - "3-8 表示随机)。"
+  "votes-bonus-votes":
+    name: "奖励所需票数"
+    info:
+    - "一天内获得额外奖励所需的票数。"
+    - "0 = 没有额外奖励。"
+  "votes-bonus-tokens":
+    name: "额外奖励"
+    info:
+    - "每日额外奖励的代币。"
+  "votes-broadcast":
+    name: "通知所有人"
+    info:
+    - "有人投票时向"
+    - "所有人发送消息。"
+  "votes-links":
+    name: "投票链接"
+    info:
+    - "/tokens vote 显示的链接。"
+  "booster-applies":
+    name: "加成对象"
+    info:
+    - "加成会乘以什么："
+    - "掉落、每日奖励、在线时长。"
+  "booster-max":
+    name: "最高倍数"
+    info:
+    - "加成最大"
+    - "可以有多少倍。"
+  "booster-bar":
+    name: "Boss 血条"
+    info:
+    - "加成生效期间"
+    - "屏幕上方显示的条。"
+  "booster-color":
+    name: "条的颜色"
+    info:
+    - "Boss 血条的颜色。"
+  "booster-style":
+    name: "条的样式"
+    info:
+    - "整条或分段。"
+  "title-quest":
+    name: "任务完成后"
+    info:
+    - "完成任务时显示的标题。"
+  "title-daily":
+    name: "每日奖励后"
+    info:
+    - "领取每日奖励时显示的"
+    - "标题。"
+  "title-vote":
+    name: "投票后"
+    info:
+    - "投票之后显示的标题。"
+  "title-season":
+    name: "赛季结束后"
+    info:
+    - "赛季奖励的标题。"
+  "title-playtime":
+    name: "在线时长奖励后"
+    info:
+    - "每次在线时长奖励的标题。"
+  "title-fade-in":
+    name: "淡入"
+    info:
+    - "出现所需的刻数 (20 = 1 秒)。"
+  "title-stay":
+    name: "停留"
+    info:
+    - "在屏幕上停留的刻数。"
+  "title-fade-out":
+    name: "淡出"
+    info:
+    - "消失所需的刻数。"
+  "season-name":
+    name: "名称"
+    info:
+    - "赛季的名称 ({number})。"
+  "season-mode":
+    name: "结束方式"
+    info:
+    - "length：一段时间后 · weekly ·"
+    - "monthly · date：指定的一天。"
+  "season-length":
+    name: "时长"
+    info:
+    - "一个赛季持续多久"
+    - "(30d, 2w, 12h)。"
+  "season-start":
+    name: "首次开始"
+    info:
+    - "第一个赛季开始的日期"
+    - "(2026-12-01)。留空：现在。"
+  "season-end":
+    name: "最后一天"
+    info:
+    - "date 模式下：结束的日期"
+    - "(2026-12-31)。"
+  "season-ranking":
+    name: "排名依据"
+    info:
+    - "earned：赛季中获得的代币"
+    - "· balance：最后最富有的人。"
+  "season-top":
+    name: "保留名次"
+    info:
+    - "存档保留多少个名次。"
+  "season-announce":
+    name: "通知所有人"
+    info:
+    - "结束时向所有人发送消息。"
+  "season-history":
+    name: "保留赛季"
+    info:
+    - "存档保留"
+    - "多少个赛季。"
+  "season-reset":
+    name: "结束时"
+    info:
+    - "none：余额不变 · balances："
+    - "重置 · percent：保留一部分。"
+  "season-keep":
+    name: "保留比例"
+    info:
+    - "percent 模式下：每个余额"
+    - "保留的比例。"
+  "reward-1":
+    name: "第 1 名"
+    info:
+    - "第一名的代币。"
+  "reward-2":
+    name: "第 2 名"
+    info:
+    - "第二名的代币。"
+  "reward-3":
+    name: "第 3 名"
+    info:
+    - "第三名的代币。"
+  "reward-default":
+    name: "其他名次"
+    info:
+    - "其他名次的代币，直到"
+    - "保留名次为止。"
+  "participation-min":
+    name: "参与条件"
+    info:
+    - "要获得参与奖，在赛季中"
+    - "需要获得的代币。"
+  "participation-tokens":
+    name: "参与奖"
+    info:
+    - "给所有参与者的代币。"
+    - "0 = 没有。"
+  "bounty-min":
+    name: "最低悬赏"
+    info:
+    - "一次悬赏的最低数额。"
+  "bounty-ip":
+    name: "相同地址"
+    info:
+    - "如果击杀者与被击杀者地址相同 (两个账号)，"
+    - "则没有奖励。"
+  "bounty-max":
+    name: "最高悬赏"
+    info:
+    - "单次悬赏的最高金额。"
+    - "0 = 不限。"
+  "bounty-max-total":
+    name: "单个玩家上限"
+    info:
+    - "一个玩家身上所有悬赏"
+    - "的总额。0 = 不限。"
+  "bounty-max-active":
+    name: "每人悬赏数"
+    info:
+    - "一个玩家同时能悬赏的"
+    - "人数。0 = 不限。"
+  "bounty-cooldown":
+    name: "悬赏间隔"
+    info:
+    - "同一玩家再次悬赏前"
+    - "需要等待的时间。"
+  "bounty-expire":
+    name: "悬赏期限"
+    info:
+    - "过了这些天后代币退回"
+    - "给发起人。0 = 永不。"
+  "bounty-tax":
+    name: "服务器抽成"
+    info:
+    - "每笔悬赏服务器留下的"
+    - "比例。0 = 不抽。"
+  "bounty-online":
+    name: "仅限在线玩家"
+    info:
+    - "只能悬赏当前在"
+    - "服务器上的玩家。"
+  "bounty-announce":
+    name: "通知所有人"
+    info:
+    - "每个新悬赏都在聊天中"
+    - "通知整个服务器。"
+  "bounty-tag":
+    name: "名字旁的文字"
+    info:
+    - "%flaretokens_bounty_tag% 的文字"
+    - "（用于 TAB）：{amount} = 1.2k"
+  "lottery-price":
+    name: "奖券价格"
+    info:
+    - "一张奖券的代币。"
+  "lottery-max":
+    name: "每人奖券数"
+    info:
+    - "一次开奖中每个玩家"
+    - "最多能买的张数。"
+  "lottery-times":
+    name: "开奖时间"
+    info:
+    - "开奖的时间 (20:00 08:00)。"
+  "lottery-players":
+    name: "最少人数"
+    info:
+    - "开奖所需的持有奖券的"
+    - "玩家人数。"
+  "lottery-pot":
+    name: "初始奖池"
+    info:
+    - "一开始奖池里的代币。"
+  "lottery-cut":
+    name: "服务器抽成"
+    info:
+    - "奖池中不发给"
+    - "获奖者的比例。"
+  "lottery-draw":
+    name: "立即开奖"
+    info:
+    - "马上进行抽奖。"
+  "top-open":
+    name: "打开排行"
+    info:
+    - "最富有玩家的菜单。"
+  "top-size":
+    name: "名次数量"
+    info:
+    - "排行有多少个名次。"
+  "top-refresh":
+    name: "统计间隔"
+    info:
+    - "两次统计排行之间的"
+    - "秒数。"
+  "history-days":
+    name: "保留时间"
+    info:
+    - "历史记录的一行保留多少天。"
+  "history-logs":
+    name: "日志文件"
+    info:
+    - "每次变动也会写入"
+    - "logs/ (每天一个文件)。"
+  "toast-milestones":
+    name: "里程碑"
+    info:
+    - "余额超过某个数额时"
+    - "显示弹窗通知。"
+  "toast-amounts":
+    name: "数额"
+    info:
+    - "里程碑的数额"
+    - "(1000 10000 100000)。"
+  "toast-icon":
+    name: "图标"
+    info:
+    - "弹窗通知里的物品。"
+  "toast-frame":
+    name: "边框"
+    info:
+    - "task 和 goal：黄线 ·"
+    - "challenge：紫线。"
+  "toast-text":
+    name: "文本"
+    info:
+    - "里程碑的文字"
+    - "({milestone} {balance})。"
+  "toast-header":
+    name: "上方线条"
+    info:
+    - "资源包里文字上方的线条。它会"
+    - "改变该边框的所有弹窗通知。"
+  "toast-header-frame":
+    name: "线条所属边框"
+    info:
+    - "线条会改变的边框"
+    - "(原版弹窗通知也包括)。"
+  "toast-test":
+    name: "试一下"
+    info:
+    - "给你显示里程碑弹窗通知。"
+  "tip-new":
+    name: "新样式"
+    info:
+    - "复制 cheque 并起一个新名字。"
+  "tip-bg-top":
+    name: "背景，上"
+    info:
+    - "上方背景的颜色。"
+  "tip-bg-bottom":
+    name: "背景，下"
+    info:
+    - "下方背景的颜色。"
+  "tip-opacity":
+    name: "背景不透明度"
+    info:
+    - "100 = 不透明，0 = 透明。"
+  "tip-border-top":
+    name: "边框，上"
+    info:
+    - "上方边框的颜色。"
+  "tip-border-bottom":
+    name: "边框，下"
+    info:
+    - "下方边框的颜色。"
+  "tip-border-width":
+    name: "边框宽度"
+    info:
+    - "1 到 3 像素。"
+  "tip-inner":
+    name: "内线"
+    info:
+    - "边框里面的一条细线。"
+    - "留空：没有。"
+  "tip-inner-opacity":
+    name: "内线不透明度"
+    info:
+    - "100 = 不透明，0 = 透明。"
+  "tip-corners":
+    name: "边角"
+    info:
+    - "每个角上的一个点。"
+    - "留空：没有。"
+  "tip-delete":
+    name: "删除样式"
+    info:
+    - "使用它的物品会回到"
+    - "普通的框。"
+  "pack-files":
+    name: "资源包文件"
+    info:
+    - "重新写出图片和 zip，"
+    - "并告诉你它们在哪。"
+  "dialog-try":
+    name: "试一下"
+    info:
+    - "给你打开付款窗口。"
+  "d-title":
+    name: "标题"
+    info:
+    - "窗口顶部的标题。"
+  "d-show-item":
+    name: "显示物品"
+    info:
+    - "在窗口中显示带提示框的"
+    - "物品。"
+  "d-item-text":
+    name: "物品文字"
+    info:
+    - "物品旁边的几行。"
+  "d-body":
+    name: "文本"
+    info:
+    - "窗口的文字行。"
+  "d-width":
+    name: "宽度"
+    info:
+    - "文字和输入框的宽度，单位像素。"
+  "d-player-label":
+    name: "玩家输入框"
+    info:
+    - "玩家输入框的标签。"
+  "d-amount-label":
+    name: "数额"
+    info:
+    - "数额的标签。"
+  "d-amount-input":
+    name: "数额的选择方式"
+    info:
+    - "slider · box：手写 · auto："
+    - "上限内用滑块，超过用输入框。"
+  "d-slider-max":
+    name: "滑块上限"
+    info:
+    - "balance：玩家的全部代币，"
+    - "或一个数字。"
+  "d-slider-step":
+    name: "滑块步长"
+    info:
+    - "滑块每一格"
+    - "移动的量。"
+  "d-start":
+    name: "滑块起点"
+    info:
+    - "一个数字，或最大值的"
+    - "百分比 (10%)。"
+  "d-yes":
+    name: "“是”按钮"
+    info:
+    - "确认按钮上的"
+    - "文字。"
+  "d-yes-tooltip":
+    name: "“是”按钮提示"
+    info:
+    - "鼠标放上去时显示的文字。"
+    - "留空：没有。"
+  "d-no":
+    name: "“否”按钮"
+    info:
+    - "返回按钮上的"
+    - "文字。"
+  "d-no-tooltip":
+    name: "“否”按钮提示"
+    info:
+    - "鼠标放上去时显示的文字。"
+    - "留空：没有。"
+  "d-button-width":
+    name: "按钮宽度"
+    info:
+    - "按钮的宽度，单位像素。"
+  "d-escape":
+    name: "按 Esc 关闭"
+    info:
+    - "可以用 Esc 键"
+    - "关闭窗口。"
+  "lb-refresh":
+    name: "刷新间隔"
+    info:
+    - "排行榜两次读取排行之间的"
+    - "秒数。"
+  "lb-new":
+    name: "在这里新建榜单"
+    info:
+    - "在你站的位置建一个榜单，"
+    - "朝向你看的方向。"
+  "board-ranking":
+    name: "排行类型"
+    info:
+    - "统计的内容：余额、今天、"
+    - "本周、本月、赛季。"
+  "board-size":
+    name: "名次数量"
+    info:
+    - "显示多少个名次。"
+  "board-style":
+    name: "样式"
+    info:
+    - "使用的样式。"
+  "board-move":
+    name: "移到这里"
+    info:
+    - "移到你站的位置。"
+  "board-tp":
+    name: "传送过去"
+    info:
+    - "把你传送到它那里。"
+  "board-delete":
+    name: "删除"
+    info:
+    - "彻底删除。"
+  "lb-layout":
+    name: "布局"
+    info:
+    - "columns：整齐的列 ·"
+    - "lines：每个名次一行居中。"
+  "lb-scale":
+    name: "大小"
+    info:
+    - "文字有多大。"
+  "lb-billboard":
+    name: "朝向"
+    info:
+    - "fixed：像告示牌一样平放 · vertical："
+    - "左右转 · center：始终面向你。"
+  "lb-background":
+    name: "背景颜色"
+    info:
+    - "背景的颜色。"
+  "lb-opacity":
+    name: "背景不透明度"
+    info:
+    - "100 = 不透明，0 = 透明。"
+  "lb-border":
+    name: "边框颜色"
+    info:
+    - "边框的颜色。"
+    - "留空：没有边框。"
+  "lb-border-size":
+    name: "边框大小"
+    info:
+    - "边框的像素。"
+  "lb-separator":
+    name: "分隔线"
+    info:
+    - "页眉下方和页脚上方的线。"
+    - "留空：没有。"
+  "lb-shadow":
+    name: "文字阴影"
+    info:
+    - "字母下面的阴影。"
+  "lb-through":
+    name: "可透过方块看到"
+    info:
+    - "隔着墙也能看到"
+    - "榜单。"
+  "lb-range":
+    name: "可见距离"
+    info:
+    - "1.0 ≈ 64 个方块。"
+  "lb-padding":
+    name: "内边距"
+    info:
+    - "文字和框边缘之间的"
+    - "像素。"
+  "lb-header":
+    name: "页眉"
+    info:
+    - "顶部的行 ({ranking}"
+    - "{size} {refresh})。"
+  "lb-footer":
+    name: "页脚"
+    info:
+    - "底部的行。"
+  "lb-rank":
+    name: "名次"
+    info:
+    - "名次的写法 (#{rank})。"
+  "lb-name":
+    name: "名字"
+    info:
+    - "名字的写法 ({name})。"
+  "lb-amount":
+    name: "数额"
+    info:
+    - "数额的写法"
+    - "({amount} {currency})。"
+  "lb-amount-format":
+    name: "数额格式"
+    info:
+    - "full：12,500 · short：12.5k"
+  "lb-empty":
+    name: "空位"
+    info:
+    - "没有玩家的名次"
+    - "显示的内容。"
+  "lb-line":
+    name: "行"
+    info:
+    - "布局为 lines 时：名次的"
+    - "写法。"
+  "lb-bold":
+    name: "名次加粗"
+    info:
+    - "前几名用粗体显示。"
+  "lb-rank-colors":
+    name: "名次颜色"
+    info:
+    - "第 1、2、3... 名的颜色。"
+  "lb-other-rank":
+    name: "其他名次颜色"
+    info:
+    - "之后名次的颜色。"
+  "lb-name-colors":
+    name: "名字颜色"
+    info:
+    - "第 1、2、3... 名"
+    - "名字的颜色。"
+  "lb-other-name":
+    name: "其他名字颜色"
+    info:
+    - "之后名字的颜色。"
+  "lb-gap-name":
+    name: "名字前的间距"
+    info:
+    - "名次和名字之间的像素。"
+  "lb-gap-amount":
+    name: "数额前的间距"
+    info:
+    - "名字和数额之间的像素。"
+  "pd-new":
+    name: "在这里新建领奖台"
+    info:
+    - "第一名在你站的位置，"
+    - "朝向你看的方向。"
+  "pd-place":
+    name: "在这里放置名次"
+    info:
+    - "询问名次的数字，"
+    - "并放在你站的位置。"
+  "pd-title-here":
+    name: "标题放这里"
+    info:
+    - "标题悬浮在你所在的位置。"
+  "pd-title-auto":
+    name: "标题放在第一名上方"
+    info:
+    - "让标题回到第一名"
+    - "上方。"
+  "pd-statue":
+    name: "雕像"
+    info:
+    - "auto：1.21.9+ 用人偶 ·"
+    - "armor-stand：始终用盔甲架。"
+  "pd-title":
+    name: "标题"
+    info:
+    - "领奖台上方的文字。"
+    - "留空：没有标题。"
+  "pd-title-height":
+    name: "标题高度"
+    info:
+    - "在第一名上方的方块数。"
+  "pd-title-scale":
+    name: "标题大小"
+    info:
+    - "标题有多大。"
+  "pd-label-height":
+    name: "标签高度"
+    info:
+    - "在雕像脚下方向上的"
+    - "方块数。"
+  "pd-label-scale":
+    name: "标签大小"
+    info:
+    - "标签有多大。"
+  "pd-label-background":
+    name: "标签背景"
+    info:
+    - "标签背景的"
+    - "颜色。"
+  "pd-label-opacity":
+    name: "标签背景不透明度"
+    info:
+    - "100 = 不透明，0 = 透明。"
+  "pd-label-shadow":
+    name: "标签阴影"
+    info:
+    - "字母下面的阴影。"
+  "pd-empty":
+    name: "空位"
+    info:
+    - "hide：没有雕像 · steve：用"
+    - "默认皮肤的雕像。"
+  "pd-armor":
+    name: "盔甲颜色"
+    info:
+    - "第 1、2、3 名盔甲架的"
+    - "皮革盔甲颜色。"
+  "pd-hands":
+    name: "手持物品"
+    info:
+    - "第 1、2、3 名手里拿的"
+    - "物品 (GOLDEN_SWORD)。"
+  "pd-label-lines":
+    name: "标签"
+    info:
+    - "每个雕像上方的行"
+    - "({rank} {name} {amount})。"
+  "pd-empty-label":
+    name: "空位标签"
+    info:
+    - "没有玩家的名次上方的"
+    - "行。"
+  "pd-rank-colors":
+    name: "名次颜色"
+    info:
+    - "第 1、2、3... 名的颜色。"
+  "pd-other-rank":
+    name: "其他名次颜色"
+    info:
+    - "之后名次的颜色。"
+  "install-papi":
+    name: "PlaceholderAPI"
+    info:
+    - "缺少 PlaceholderAPI 时"
+    - "自动下载。"
+  "install-vault":
+    name: "Vault"
+    info:
+    - "缺少 Vault 时自动下载"
+    - "(用于兑换和金钱价格)。"
+  "storage-table":
+    name: "数据表名称"
+    info:
+    - "余额数据表的"
+    - "名称。"
+  "storage-refresh":
+    name: "重新读取间隔"
+    info:
+    - "MySQL：两次读取在线玩家之间的"
+    - "秒数。0 = 关闭。"
+  "mysql-host":
+    name: "MySQL 地址"
+    info:
+    - "数据库的地址。"
+  "mysql-port":
+    name: "MySQL 端口"
+    info:
+    - "通常是 3306。"
+  "mysql-database":
+    name: "数据库"
+    info:
+    - "数据库的名称。"
+  "mysql-user":
+    name: "用户"
+    info:
+    - "数据库的用户。"
+  "mysql-password":
+    name: "密码"
+    info:
+    - "不会显示。你在聊天里输入的内容"
+    - "不会被其他人看到。"
+  "mysql-flags":
+    name: "连接选项"
+    info:
+    - "添加到连接上的选项。"
+  "server-name":
+    name: "服务器名称"
+    info:
+    - "此服务器在网络中的"
+    - "名称。留空：自动。"
+  "network-sync":
+    name: "同步间隔"
+    info:
+    - "两次检查其他服务器"
+    - "变动之间的秒数。"
+  "network-notify":
+    name: "通知玩家"
+    info:
+    - "在其他服务器上余额变化时"
+    - "发送消息。"
+  "discord-webhook":
+    name: "Webhook"
+    info:
+    - "Discord Webhook 的链接。"
+    - "不会显示。"
+  "discord-name":
+    name: "发送者名称"
+    info:
+    - "Discord 里发送者的名称。"
+  "discord-color":
+    name: "颜色"
+    info:
+    - "消息旁边那条线的"
+    - "颜色。"
+  "discord-sale":
+    name: "促销"
+    info:
+    - "促销开始时发送的消息。"
+  "discord-booster":
+    name: "加成"
+    info:
+    - "加成开始时发送的消息。"
+  "discord-min":
+    name: "购买额起点"
+    info:
+    - "达到这个价格的购买会被发送。"
+    - "0 = 无。"
+  "stats":
+    name: "匿名统计"
+    info:
+    - "发送匿名数据 (版本、玩家数)"
+    - "以改进插件。"
+  "daily-milestones":
+    name: "里程碑奖励"
+    info:
+    - "连续登录某些天的"
+    - "额外奖励 (第 7 天、第 30 天...)。"
+  "toast-daily":
+    name: "每日里程碑通知"
+    info:
+    - "每日奖励的哪些里程碑日"
+    - "会显示弹窗通知。"
+  "dm-day":
+    name: "里程碑"
+    info:
+    - "连续登录的这一天的"
+    - "奖励。"
+  "dm-actions":
+    name: "奖励"
+    info:
+    - "当天的动作 ([tokens_give] 500、"
+    - "[booster] 2 1h、[message] ...)。"
+  "dm-broadcast":
+    name: "通知所有人"
+    info:
+    - "有人达到这一天时"
+    - "向所有人发送消息。"
+  "dm-toast":
+    name: "弹窗通知"
+    info:
+    - "这一天在角落显示的小窗口。"
+    - "开关与“弹窗通知”相同。"
+  "dm-toast-text":
+    name: "弹窗文字"
+    info:
+    - "这一天专属的弹窗文字。"
+    - "留空：使用通用文字。"
+  "dm-delete":
+    name: "删除里程碑"
+    info:
+    - "这一天不再给"
+    - "额外奖励。"
+  "dm-new":
+    name: "新建里程碑"
+    info:
+    - "询问连续登录的天数，"
+    - "然后创建。"
+  "toast-daily-icon":
+    name: "图标"
+    info:
+    - "每日里程碑弹窗通知中的"
+    - "物品。"
+  "toast-daily-frame":
+    name: "边框"
+    info:
+    - "task 和 goal：黄线 ·"
+    - "challenge：紫线。"
+  "toast-daily-text":
+    name: "通用文字"
+    info:
+    - "弹窗通知的文字 ({day})。"
+    - "每一天也可以有自己的。"
+  "board-columns":
+    name: "名次分组"
+    info:
+    - "把长榜单分成并排的几组。"
+    - "auto：15 名内 1 组，40 名内 2 组，之后 3 组。"
+  "lb-gap-groups":
+    name: "分组间距"
+    info:
+    - "两组名次之间的像素。"
+  "lbs-new":
+    name: "新样式"
+    info:
+    - "复制 default 并起一个新名字。"
+  "pds-new":
+    name: "新样式"
+    info:
+    - "复制 default 并起一个新名字。"
+  "lb-style":
+    name: "样式"
+    info:
+    - "使用它的榜单的外观、"
+    - "文字和颜色。"
+  "pd-style":
+    name: "样式"
+    info:
+    - "使用它的领奖台的外观"
+    - "和文字。"
+  "style-copy":
+    name: "复制"
+    info:
+    - "以此样式为起点的新样式。"
+  "style-delete":
+    name: "删除样式"
+    info:
+    - "使用它的榜单会回到 default。"
+  "tip-players":
+    name: "谁能看到"
+    info:
+    - "auto：加载了服务器资源包的"
+    - "玩家 · always：所有人 (代理端)。"
+  "pd-tool":
+    name: "领奖台工具"
+    info:
+    - "右键点击方块：下一个名次"
+    - "会放在那里，面向你。"
+  "pd-unplace":
+    name: "移除名次"
+    info:
+    - "询问数字并移除它。"
+  "top-hide-zero":
+    name: "隐藏 0 代币"
+    info:
+    - "拥有 0 代币的玩家不会"
+    - "出现在任何排行中。"
+  "top-count-commands":
+    name: "计入 /tokens give"
+    info:
+    - "用 /tokens give 给的代币（管理员、"
+    - "箱子、投票等）也算作获得。"
+  tip-try:
+    name: "试一下"
+    info:
+    - "给你一张带此样式的纸。"
+    sample: "&#FFC83D提示框样式：{style}"
+    sample-lore:
+    - "&7样式示例。"
+    - "&7需要资源包文件。"
+codes:
+  code:
+    name: "{color}{code}"
+    lore:
+    - "&#9A95B0<sc>代币</sc> &#F4F1FF{amount}"
+    - "&#9A95B0<sc>可用次数</sc> &#F4F1FF{uses}"
+    - "&#9A95B0<sc>剩余天数</sc> &#F4F1FF{days}"
+    - "&#9A95B0<sc>创建者</sc> &#F4F1FF{by}"
+    - "&#7D7893[<sc>点击 – 删除</sc>]"
+  new:
+    name: "{color}新兑换码"
+    lore:
+    - "&#CFCADF在聊天中输入：CODE amount [uses] [days]"
+    - "&#7D7893[<sc>点击 – 创建</sc>]"
+delete-confirm:
+  title: "<sc>删除 {name}？</sc>"
+  confirm:
+    name: "<gradient:#FF6B6B:#FF8A65><bold>删除</bold></gradient>"
+    lore:
+    - "&#CFCADF{name} 将被永久删除。"
+    - ""
+    - "&#7D7893[<sc>点击 – 删除</sc>]"
+  cancel:
+    name: "<gradient:#3DDC97:#7EE787><bold>保留</bold></gradient>"
+    lore:
+    - "&#CFCADF什么都不会改变。"
+    - ""
+    - "&#7D7893[<sc>点击 – 返回</sc>]"
+# ---- end of settings options
+
+# Settings → Resource pack → Drawn menus
+drawn:
+  title: "<sc>绘制菜单</sc>"
+  versions-title: "<sc>版本</sc> &8({menu})"
+  copy-title: "<sc>绘图选择</sc> &8{menu}"
+  help:
+    name: "{color}绘制菜单"
+    lore:
+      - "&#CFCADF每个菜单，有绘图或没有。"
+      - ""
+      - "&#CFCADF点击：编辑器会在该菜单上打开，"
+      - "&#CFCADF绘制或选一个，Save to server，"
+      - "&#CFCADF然后在聊天里点 [Apply]。"
+      - "&#CFCADF右键：旧版本。"
+      - "&#CFCADFShift + 点击：另一个菜单的绘图。"
+  menu:
+    name: "{color}{menu}"
+    lore:
+      - "&#9A95B0<sc>绘图</sc> {state}"
+      - "&#9A95B0<sc>行数</sc> &#F4F1FF{rows}"
+      - ""
+      - "&#7D7893[<sc>点击 – 在线编辑</sc>]"
+      - "&#7D7893[<sc>右键 – 版本</sc>]"
+      - "&#7D7893[<sc>shift + 点击 – 另一个菜单的绘图</sc>]"
+  source:
+    name: "{color}{menu}"
+    lore:
+      - "&#9A95B0<sc>行数</sc> &#F4F1FF{rows}"
+      - ""
+      - "&#7D7893[<sc>点击 – 使用这个绘图</sc>]"
+  version:
+    name: "{color}{when}"
+    lore:
+      - "&#9A95B0<sc>绘图</sc> {state}"
+      - "&#7D7893{name}"
+      - ""
+      - "&#7D7893[<sc>点击 – 放回去</sc>]"
+  state-drawn: "&#5EE08E有绘图"
+  state-plain: "&#9A95B0无"
+  state-newer: "&#FFB86B需要更新的 FlareCore"
+  copy-none:
+    name: "{color}没有可复制的绘图"
+    lore:
+      - "&#CFCADF还没有其他菜单有绘图。"
+  versions-none:
+    name: "{color}没有旧版本"
+    lore:
+      - "&#CFCADF每次在编辑器里修改菜单，"
+      - "&#CFCADF都会保存一份副本。"
+
+adminlog:
+  title: "<sc>管理员日志</sc>"
+  entry:
+    name: "{color}{admin} &#7D7893· &#F4F1FF{action}"
+    lore:
+      - "&#9A95B0<sc>玩家</sc> &#F4F1FF{target}"
+      - "&#9A95B0<sc>数量</sc> &#F4F1FF{amount}"
+      - "&#9A95B0<sc>详情</sc> &#CFCADF{detail}"
+      - "&#9A95B0<sc>时间</sc> &#F4F1FF{time}"
+      - "&#9A95B0<sc>服务器</sc> &#F4F1FF{server}"
+      - ""
+      - "&#7D7893[<sc>点击 – 只看此管理员</sc>]"
+  empty:
+    name: "{color}暂无记录"
+    lore:
+      - "&#CFCADF管理员的操作会显示在这里："
+      - "&#CFCADF给予和扣除的代币、兑换码、设置。"
+  filter:
+    name: "{color}筛选"
+    lore:
+      - "&#9A95B0<sc>显示</sc> &#F4F1FF{filter}"
+      - "&#9A95B0<sc>管理员</sc> &#F4F1FF{admin}"
+      - "&#9A95B0<sc>条</sc> &#F4F1FF{count}"
+      - ""
+      - "&#7D7893[<sc>点击 – 下一个筛选</sc>]"
+      - "&#7D7893[<sc>右键 – 所有管理员</sc>]"
+  filters:
+    all: "全部"
+    tokens: "代币"
+    settings: "设置和编辑器"
+    codes: "兑换码"
+  everyone: "所有人"
+  act:
+    give: "给予了代币"
+    remove: "扣除了代币"
+    set: "设置了余额"
+    give-all: "给所有人代币"
+    remove-all: "扣除所有人的代币"
+    undo: "撤销了一条记录"
+    code-create: "创建了兑换码"
+    code-delete: "删除了兑换码"
+    import: "导入了余额"
+    migrate: "迁移了存储"
+    web-apply: "应用了编辑器修改"
+    web-undo: "撤销了编辑器修改"
+    setting: "更改了设置"
+
+help:
+  players: "给玩家"
+  admins: "给管理组"
+  placeholders: "变量"
+  click: "点击 – 在聊天中复制"
+  chat-title: "命令和变量"
+  hover-write: "点击输入"
+  hover-copy: "点击复制"
+  args:
+    player: "玩家"
+    amount: "数量"
+    tickets: "彩票"
+    levels: "等级"
+    shop: "商店"
+    multiplier: "倍率"
+    time: "时间"
+    name: "名称"
+  d:
+    pay: "给玩家发送代币"
+    paytoggle: "接受或拒绝付款"
+    withdraw:
+    - "把代币变成支票；右键"
+    - "兑现"
+    request:
+    - "向玩家请求代币，"
+    - "对方一键支付"
+    exchange-buy: "金钱换代币"
+    exchange-sell: "代币换金钱"
+    exchange-levels: "代币换等级"
+    sign:
+    - "告示牌第 1 行写标题，第 2 行写"
+    - "商店：右键打开"
+    shop: "打开商店"
+    daily: "领取每日奖励"
+    playtime:
+    - "每玩几分钟得代币，"
+    - "挂机时没有"
+    vote: "投票链接，每票得代币"
+    booster-see: "查看生效的加成"
+    booster-give:
+    - "为玩家或所有人（*）"
+    - "开启加成"
+    season: "当前赛季和获胜者"
+    bounty-place:
+    - "在玩家头上悬赏代币："
+    - "击杀他的人拿走"
+    bounty-list: "最高的悬赏"
+    bounty-show: "某个玩家的悬赏"
+    lottery-open: "奖池和你的彩票"
+    lottery-buy: "购买彩票"
+    top: "最富有的玩家"
+    history: "获得和花费的代币"
+    lb-create: "在这里放置浮空排行榜"
+  p:
+    daily_streak: "连续天数"
+    daily_ready: "可领取或已领取"
+    daily_time: "距下次奖励的时间"
+    playtime_next: "距下次代币的分钟"
+    booster: "玩家的倍率"
+    booster_time: "其加成剩余时间"
+    booster_global: "全体倍率"
+    booster_global_time: "全体剩余时间"
+    bounty_tag:
+    - "用于 TAB 或名字：☠ 1.2k，"
+    - "没有悬赏时为空"
+    bounty: "玩家身上的悬赏"
+    bounty_formatted: "同上，简写（1.2k）"
+    bounties: "有悬赏的玩家数"
+    bounty_top_1_name: "最高悬赏：名字（1, 2, 3...）"
+    bounty_top_1_amount: "最高悬赏：代币"
+    position: "排行榜名次"
+    top_1_name: "最富有的玩家（1, 2, 3...）"
+    top_1_tokens: "他的代币"
+    top_weekly_1_name:
+    - "本周第一（也可"
+    - "daily、monthly）"
+    tokens: "余额"
+    tokens_formatted: "简写余额（1.2k）"
+    tokens_commas: "带分隔符的余额"
+
+# Settings > Players > Manage a player
+players:
+  title: "<sc>玩家</sc> &#8C8C8C{player}"
+  online: "&#5EE08E在线 &#7D7893· {server}"
+  offline: "&#9A95B0离线"
+  booster-hint: "倍率和时间，例如 2 1h"
+  head:
+    name: "{color}{player}"
+    lore:
+    - "&#9A95B0<sc>代币</sc> &#F4F1FF{tokens}"
+    - "&#9A95B0<sc>状态</sc> {state}"
+    - "&#9A95B0<sc>记录</sc> &#F4F1FF{history}"
+    - "&#9A95B0<sc>每日连续</sc> &#F4F1FF{streak}"
+    - "&#9A95B0<sc>悬赏</sc> &#F4F1FF{bounty}"
+    - "&#9A95B0<sc>加成</sc> &#F4F1FF{booster}"
+  give:
+    name: "{color}给予代币"
+    lore:
+    - "&#CFCADF给 {player} 增加代币。"
+    - ""
+    - "&#7D7893[<sc>点击 – 输入数量</sc>]"
+  take:
+    name: "{color}扣除代币"
+    lore:
+    - "&#CFCADF从 {player} 扣除代币。"
+    - ""
+    - "&#7D7893[<sc>点击 – 输入数量</sc>]"
+  set:
+    name: "{color}设置余额"
+    lore:
+    - "&#CFCADF余额变为你输入的"
+    - "&#CFCADF确切数量。"
+    - ""
+    - "&#9A95B0<sc>当前</sc> &#F4F1FF{tokens}"
+    - "&#7D7893[<sc>点击 – 输入数量</sc>]"
+  history:
+    name: "{color}记录"
+    lore:
+    - "&#CFCADF每一笔获得和花费的代币。"
+    - ""
+    - "&#9A95B0<sc>条目</sc> &#F4F1FF{history}"
+    - "&#7D7893[<sc>点击 – 打开</sc>]"
+  booster:
+    name: "{color}个人加成"
+    lore:
+    - "&#CFCADF只给 {player} 更多代币。"
+    - ""
+    - "&#9A95B0<sc>当前</sc> &#F4F1FF{booster}"
+    - "&#7D7893[<sc>点击 – 给予</sc>] [<sc>右键 – 停止</sc>]"
+  bounty:
+    name: "{color}悬赏"
+    lore:
+    - "&#CFCADF撤销 {player} 身上的悬赏："
+    - "&#CFCADF代币退还给发布者。"
+    - ""
+    - "&#9A95B0<sc>悬赏金额</sc> &#F4F1FF{bounty}"
+    - "&#7D7893[<sc>点击 – 撤销</sc>]"
+  daily:
+    name: "{color}每日连续"
+    lore:
+    - "&#CFCADF连续天数回到第 1 天，"
+    - "&#CFCADF今天的奖励可以再领一次。"
+    - ""
+    - "&#9A95B0<sc>当前</sc> &#F4F1FF{streak}"
+    - "&#7D7893[<sc>点击 – 重置</sc>]"
+  limits:
+    name: "{color}限购"
+    lore:
+    - "&#CFCADF{player} 可以再次购买"
+    - "&#CFCADF每人限购的商品。"
+    - ""
+    - "&#7D7893[<sc>点击 – 重置</sc>]"
+  quests:
+    name: "{color}任务"
+    lore:
+    - "&#CFCADF{player} 的所有任务"
+    - "&#CFCADF从零开始。"
+    - ""
+    - "&#7D7893[<sc>点击 – 重置</sc>]"
+  refresh:
+    name: "{color}刷新"
+    lore:
+    - "&#CFCADF重新读取数据。"
+    - ""
+    - "&#7D7893[<sc>点击 – 刷新</sc>]"
+  bounty-confirm:
+    title: "<sc>确定吗？</sc>"
+    confirm:
+      name: "<gradient:#FF6B6B:#FF8A65><bold>确认</bold></gradient>"
+      lore:
+      - "&#CFCADF{player} 身上的悬赏消失，"
+      - "&#CFCADF代币会退还。"
+      - ""
+      - "&#7D7893[<sc>点击 – 确认</sc>]"
+    cancel:
+      name: "<gradient:#3DDC97:#7EE787><bold>取消</bold></gradient>"
+      lore:
+      - "&#CFCADF什么都不会改变。"
+      - ""
+      - "&#7D7893[<sc>点击 – 返回</sc>]"
+  daily-confirm:
+    title: "<sc>确定吗？</sc>"
+    confirm:
+      name: "<gradient:#FF6B6B:#FF8A65><bold>确认</bold></gradient>"
+      lore:
+      - "&#CFCADF{player} 的每日连续"
+      - "&#CFCADF回到第 1 天。"
+      - ""
+      - "&#7D7893[<sc>点击 – 确认</sc>]"
+    cancel:
+      name: "<gradient:#3DDC97:#7EE787><bold>取消</bold></gradient>"
+      lore:
+      - "&#CFCADF什么都不会改变。"
+      - ""
+      - "&#7D7893[<sc>点击 – 返回</sc>]"
+  limits-confirm:
+    title: "<sc>确定吗？</sc>"
+    confirm:
+      name: "<gradient:#FF6B6B:#FF8A65><bold>确认</bold></gradient>"
+      lore:
+      - "&#CFCADF{player} 的限购"
+      - "&#CFCADF重新开始。"
+      - ""
+      - "&#7D7893[<sc>点击 – 确认</sc>]"
+    cancel:
+      name: "<gradient:#3DDC97:#7EE787><bold>取消</bold></gradient>"
+      lore:
+      - "&#CFCADF什么都不会改变。"
+      - ""
+      - "&#7D7893[<sc>点击 – 返回</sc>]"
+  quests-confirm:
+    title: "<sc>确定吗？</sc>"
+    confirm:
+      name: "<gradient:#FF6B6B:#FF8A65><bold>确认</bold></gradient>"
+      lore:
+      - "&#CFCADF{player} 的任务"
+      - "&#CFCADF从零开始。"
+      - ""
+      - "&#7D7893[<sc>点击 – 确认</sc>]"
+    cancel:
+      name: "<gradient:#3DDC97:#7EE787><bold>取消</bold></gradient>"
+      lore:
+      - "&#CFCADF什么都不会改变。"
+      - ""
+      - "&#7D7893[<sc>点击 – 返回</sc>]"
+  pick:
+    name: "管理玩家"
+    info:
+    - "点击一名在线玩家，或搜索"
+    - "任何来过的玩家。"
+    player:
+      name: "{color}{player}"
+      lore:
+      - "&#9A95B0<sc>代币</sc> &#F4F1FF{tokens}"
+      - ""
+      - "&#7D7893[<sc>点击 – 打开</sc>]"
+    nobody:
+      name: "{color}没有人在线"
+      lore:
+      - "&#CFCADF按名字搜索玩家。"
+    search:
+      name: "{color}搜索玩家"
+      lore:
+      - "&#CFCADF任何来过的玩家。"
+      - ""
+      - "&#7D7893[<sc>点击 – 输入名字</sc>]"

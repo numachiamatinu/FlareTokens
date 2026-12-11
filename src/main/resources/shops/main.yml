@@ -1,5 +1,5 @@
 #  Flare Tokens · shops/ · every .yml file here is a menu (a shop, a category, a hub ...)
-#  In-game: /tokens editor <name>   (drag & drop · close = save · shift + left click on an item = product settings)
+#  In-game: /tokens editor <name>   (the tools sit in your inventory: move, copy, buttons, colours, prices · close = save)
 #  Open it: /tokens shop <name>, its open-commands, or [open] <name> from another menu ([back] goes back)
 #
 #  ── Menu ────────────────────────────────────────────────
@@ -25,6 +25,8 @@
 #  limit            times each player can buy it, limit-reset: never / daily / weekly / monthly
 #  stock            pieces for the whole server (all servers with MySQL), stock-reset like limit-reset
 #  permission       needed to buy it
+#  rotating         true = an offer of the day: only some of them are shown, in rotation > slots, and they change
+#                   by themselves (rotation: {slots: "11,13,15", reset: daily}; reset: daily / weekly / 12h ...)
 #  Texts: {price} {original_price} {sale} {limit} {bought} {left} {stock} {stock_left} {missing} {tokens}
 #  The lines added under every product (price, click to buy ...) are in "texts" at the end of the file.
 #
@@ -35,57 +37,72 @@
 #  FlareTokens 3.x shops (menu_title, size, click_commands, [buy(tokens)] ...) work as they are.
 
 enabled: true
-title: "<gradient:#8e2de2:#c471f5><bold>TOKENS SHOP</bold></gradient>"
-rows: 4
+title: "<sc>token shop</sc>"
+rows: 3
 open-commands: []
 open-permission: ""
 items:
   balance:
     slots: "4"
     material: "head:{player}"
-    name: "&f{player}"
+    name: "<gradient:#B388FF:#E07BFF><bold>YOUR WALLET</bold></gradient>"
     lore:
-      - "&7Balance: &#b57bff{tokens_commas} tokens"
+      - "&#7D7893<sc>{player}</sc>"
+      - ""
+      - "&#B388FF✦ &#9A95B0<sc>balance</sc>: &#B388FF&l{tokens_commas} &r&#F4F1FFtokens"
+      - "&#B388FF⚡ &#9A95B0<sc>streak</sc>: &#F4F1FF{daily_streak}"
+      - "&#B388FF⌛ &#9A95B0<sc>daily reward</sc>: &#F4F1FF{daily_status}"
     update: true
   ranks:
     slots: "11"
     material: "DIAMOND"
-    name: "&#b57bff&lRanks"
+    name: "<gradient:#5BC8FF:#8FE3FF><bold>RANKS</bold></gradient>"
     lore:
-      - "&7VIP and MVP with tokens"
+      - "&#7D7893<sc>shop</sc>"
       - ""
-      - "&#b57bffClick to open"
+      - "&#5BC8FF★ &#7D7893│ &#CFCADFPermanent ranks, with all"
+      - "      &#CFCADFtheir perks and commands."
+      - ""
+      - "&#7D7893[<sc>click</sc> – <sc>browse ranks</sc>]"
     actions:
       - "[open] ranks"
   items:
     slots: "13"
     material: "GOLDEN_APPLE"
-    name: "&#b57bff&lItems"
+    name: "<gradient:#3DDC97:#7EE787><bold>ITEMS</bold></gradient>"
     lore:
-      - "&7Food, blocks and the daily deal"
+      - "&#7D7893<sc>shop</sc>"
       - ""
-      - "&#b57bffClick to open"
+      - "&#3DDC97✦ &#7D7893│ &#CFCADFUseful items, ready to"
+      - "      &#CFCADFuse as soon as you buy."
+      - ""
+      - "&#7D7893[<sc>click</sc> – <sc>browse items</sc>]"
     actions:
       - "[open] items"
   history:
     slots: "15"
     material: "WRITABLE_BOOK"
-    name: "&#b57bff&lYour history"
+    name: "<gradient:#B388FF:#E07BFF><bold>HISTORY</bold></gradient>"
     lore:
-      - "&7Every token you got and spent"
+      - "&#7D7893<sc>ledger</sc>"
       - ""
-      - "&#b57bffClick to open"
+      - "&#B388FF♦ &#7D7893│ &#CFCADFYour latest earnings and"
+      - "      &#CFCADFspending, newest first."
+      - ""
+      - "&#7D7893[<sc>click</sc> – <sc>open history</sc>]"
     actions:
       - "[player] tokens history"
   close:
-    slots: "31"
+    slots: "22"
     material: "BARRIER"
-    name: "&cClose"
+    name: "<gradient:#FF6B8B:#FF8A65><bold>CLOSE</bold></gradient>"
+    lore:
+      - "&#7D7893[<sc>click</sc> – <sc>close menu</sc>]"
     actions:
       - "[close]"
 decorations:
-  - slots: "0-3,5-9,17,18,26-30,32-35"
-    material: "PURPLE_STAINED_GLASS_PANE"
+  - slots: "10,12,14,16"
+    material: "GRAY_STAINED_GLASS_PANE"
     name: " "
     lore: []
     glow: false
@@ -96,25 +113,32 @@ texts:
   product:
     info:
       - ""
-      - "&7Price: &#b57bff{price} tokens"
+      - "&#B388FF✦ &#9A95B0<sc>price</sc>: &#B388FF&l{price} &r&#F4F1FFtokens"
+    dynamic:
+      - "&#FFC145{trend} &#9A95B0<sc>market</sc>: &#F4F1FF{price_change}% &#7D7893· <sc>normal</sc> {base_price}"
+    dynamic-timed:
+      - "&#FFC145{trend} &#9A95B0<sc>market</sc>: &#F4F1FF{price_change}% &#7D7893· <sc>normal</sc> {base_price}"
+      - "&#5BC8FF⌛ &#9A95B0<sc>changes in</sc> &#F4F1FF{next_change}"
     sale:
-      - "&a&l-{sale}% &8(&7&m{original_price}&8) &7ends in &f{sale_ends}"
+      - "&#3DDC97⚡ &#9A95B0<sc>sale</sc>: &#3DDC97&l-{sale}% &r&#7D7893&m{original_price}&r &#7D7893· &#9A95B0<sc>ends in</sc> &#F4F1FF{sale_ends}"
+    bulk:
+      - "&#5BC8FF› &#9A95B0<sc>shift click</sc>: &#F4F1FF{bulk} &#9A95B0for &#F4F1FF{bulk_price}"
     limit:
-      - "&7Bought: &f{bought}&7/&f{limit}"
+      - "&#FFC145⌛ &#9A95B0<sc>bought</sc>: &#F4F1FF{bought}/{limit}"
     stock:
-      - "&7Left: &f{stock_left}&7/&f{stock}"
+      - "&#5BC8FF› &#9A95B0<sc>left</sc>: &#F4F1FF{stock_left}/{stock}"
     can-buy:
       - ""
-      - "&#b57bffClick to buy"
+      - "&#7D7893[<sc>click</sc> – <sc>buy</sc>]"
     not-enough:
       - ""
-      - "&cYou need &f{missing} &cmore tokens"
+      - "&#FF6B8B✖ &#FF6B8B<sc>you need</sc> &#F4F1FF{missing} &#FF6B8B<sc>more tokens</sc>"
     no-permission:
       - ""
-      - "&cYou can't buy this"
+      - "&#FF6B8B✖ &#FF6B8B<sc>you cannot buy this</sc>"
     limit-reached:
       - ""
-      - "&cYou already bought this"
+      - "&#3DDC97✔ &#3DDC97<sc>already bought</sc>"
     sold-out:
       - ""
-      - "&cSold out"
+      - "&#FF6B8B✖ &#FF6B8B<sc>sold out</sc>"

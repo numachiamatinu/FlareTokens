@@ -1,132 +1,147 @@
 package dev.tmdevelopment.flaretokens.hook;
 
+import dev.tmdevelopment.flaretokens.util.Num;
+import java.util.Locale;
+import net.milkbowl.vault.economy.Economy;
 import org.bukkit.Bukkit;
 import org.bukkit.entity.Player;
 import org.bukkit.plugin.RegisteredServiceProvider;
 
-/**
- * Money through Vault, for [buy(money)] and [money_give]. Safe to call without Vault: everything just says "no".
- */
 public final class VaultHook {
+   private static Object economy;
 
-    private static Object economy; // net.milkbowl.vault.economy.Economy, kept as Object so this class loads without Vault
+   private VaultHook() {
+   }
 
-    private VaultHook() {
-    }
+   public static void setup() {
+      economy = null;
+      if (Bukkit.getPluginManager().getPlugin("Vault") != null) {
+         try {
+            economy = VaultHook.Inner.find();
+         } catch (Throwable var1) {
+         }
+      }
+   }
 
-    public static void setup() {
-        economy = null;
-        if (Bukkit.getPluginManager().getPlugin("Vault") == null) return;
-        try {
-            economy = Inner.find();
-        } catch (Throwable ignored) {
-        }
-    }
+   public static boolean available() {
+      if (economy == null) {
+         setup();
+      }
 
-    public static boolean available() {
-        if (economy == null) setup();
-        return economy != null;
-    }
+      return economy != null;
+   }
 
-    public static boolean has(Player p, double amount) {
-        if (!available()) return false;
-        try {
-            return Inner.has(economy, p, amount);
-        } catch (Throwable t) {
+   public static boolean has(Player p, double amount) {
+      if (!available()) {
+         return false;
+      } else {
+         try {
+            return VaultHook.Inner.has(economy, p, amount);
+         } catch (Throwable var4) {
             return false;
-        }
-    }
+         }
+      }
+   }
 
-    public static void withdraw(Player p, double amount) {
-        if (!available()) return;
-        try {
-            Inner.withdraw(economy, p, amount);
-        } catch (Throwable ignored) {
-        }
-    }
+   public static void withdraw(Player p, double amount) {
+      if (available()) {
+         try {
+            VaultHook.Inner.withdraw(economy, p, amount);
+         } catch (Throwable var4) {
+         }
+      }
+   }
 
-    /** Takes money and says if it really happened. */
-    public static boolean take(Player p, double amount) {
-        if (!available()) return false;
-        try {
-            return Inner.take(economy, p, amount);
-        } catch (Throwable t) {
+   public static boolean take(Player p, double amount) {
+      if (!available()) {
+         return false;
+      } else {
+         try {
+            return VaultHook.Inner.take(economy, p, amount);
+         } catch (Throwable var4) {
             return false;
-        }
-    }
+         }
+      }
+   }
 
-    public static double balance(Player p) {
-        if (!available()) return 0;
-        try {
-            return Inner.balance(economy, p);
-        } catch (Throwable t) {
-            return 0;
-        }
-    }
+   public static double balance(Player p) {
+      if (!available()) {
+         return 0.0;
+      } else {
+         try {
+            return VaultHook.Inner.balance(economy, p);
+         } catch (Throwable var2) {
+            return 0.0;
+         }
+      }
+   }
 
-    /** Money as the economy plugin writes it ("$1,000.00"). */
-    public static String format(double amount) {
-        if (available()) {
-            try {
-                return Inner.format(economy, amount);
-            } catch (Throwable ignored) {
+   public static String format(double amount) {
+      if (available()) {
+         try {
+            return VaultHook.Inner.format(economy, amount);
+         } catch (Throwable var3) {
+         }
+      }
+
+      return amount == Math.floor(amount) ? Num.commas((long)amount) : String.format(Locale.ROOT, "%,.2f", amount);
+   }
+
+   public static boolean deposit(Player p, double amount) {
+      if (!available()) {
+         return false;
+      } else {
+         try {
+            return VaultHook.Inner.deposit(economy, p, amount);
+         } catch (Throwable var4) {
+            return false;
+         }
+      }
+   }
+
+   public static void set(Player p, double amount) {
+      if (available()) {
+         try {
+            double now = VaultHook.Inner.balance(economy, p);
+            if (now > amount) {
+               VaultHook.Inner.withdraw(economy, p, now - amount);
+            } else if (now < amount) {
+               VaultHook.Inner.deposit(economy, p, amount - now);
             }
-        }
-        return amount == Math.floor(amount) ? dev.tmdevelopment.flaretokens.util.Num.commas((long) amount) : String.format(java.util.Locale.ROOT, "%,.2f", amount);
-    }
+         } catch (Throwable var5) {
+         }
+      }
+   }
 
-    /** Gives money and says if it really happened. */
-    public static boolean deposit(Player p, double amount) {
-        if (!available()) return false;
-        try {
-            return Inner.deposit(economy, p, amount);
-        } catch (Throwable t) {
-            return false;
-        }
-    }
+   private static final class Inner {
+      static Object find() {
+         RegisteredServiceProvider<Economy> rsp = Bukkit.getServicesManager().getRegistration(Economy.class);
+         return rsp == null ? null : rsp.getProvider();
+      }
 
-    public static void set(Player p, double amount) {
-        if (!available()) return;
-        try {
-            double now = Inner.balance(economy, p);
-            if (now > amount) Inner.withdraw(economy, p, now - amount);
-            else if (now < amount) Inner.deposit(economy, p, amount - now);
-        } catch (Throwable ignored) {
-        }
-    }
+      static boolean has(Object eco, Player p, double amount) {
+         return ((Economy)eco).has(p, amount);
+      }
 
-    /** Only loaded when Vault is installed. */
-    private static final class Inner {
-        static Object find() {
-            RegisteredServiceProvider<net.milkbowl.vault.economy.Economy> rsp =
-                    Bukkit.getServicesManager().getRegistration(net.milkbowl.vault.economy.Economy.class);
-            return rsp == null ? null : rsp.getProvider();
-        }
+      static void withdraw(Object eco, Player p, double amount) {
+         ((Economy)eco).withdrawPlayer(p, amount);
+      }
 
-        static boolean has(Object eco, Player p, double amount) {
-            return ((net.milkbowl.vault.economy.Economy) eco).has(p, amount);
-        }
+      static boolean take(Object eco, Player p, double amount) {
+         Economy e = (Economy)eco;
+         return !e.has(p, amount) ? false : e.withdrawPlayer(p, amount).transactionSuccess();
+      }
 
-        static void withdraw(Object eco, Player p, double amount) {
-            ((net.milkbowl.vault.economy.Economy) eco).withdrawPlayer(p, amount);
-        }
+      static String format(Object eco, double amount) {
+         return ((Economy)eco).format(amount);
+      }
 
-        static boolean take(Object eco, Player p, double amount) {
-            net.milkbowl.vault.economy.Economy e = (net.milkbowl.vault.economy.Economy) eco;
-            if (!e.has(p, amount)) return false;
-            return e.withdrawPlayer(p, amount).transactionSuccess();
-        }
+      static boolean deposit(Object eco, Player p, double amount) {
+         return ((Economy)eco).depositPlayer(p, amount).transactionSuccess();
+      }
 
-        static String format(Object eco, double amount) {
-            return ((net.milkbowl.vault.economy.Economy) eco).format(amount);
-        }
-
-        static boolean deposit(Object eco, Player p, double amount) {
-            return ((net.milkbowl.vault.economy.Economy) eco).depositPlayer(p, amount).transactionSuccess();
-        }
-
-        static double balance(Object eco, Player p) {
-            return ((net.milkbowl.vault.economy.Economy) eco).getBalance(p);
-        }
-    }
+      static double balance(Object eco, Player p) {
+         return ((Economy)eco).getBalance(p);
+      }
+   }
 }

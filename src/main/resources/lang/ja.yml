@@ -1,0 +1,790 @@
+#  Flare Tokens · lang/ja.yml · chat messages (menu texts are in menus/ and shops/)
+#  One line or a list of lines   ·   "" or [] = off   ·   {prefix} = the prefix below
+#
+#  ── Format ──────────────────────────────────────────────
+#  Colors    &a &c &e &f &7 ...   &l bold  &o italic  &n underline
+#  Hex       "&#b57bffText"   Gradient "<gradient:#8e2de2:#c471f5>Text</gradient>"
+#  Click     "<click:run_command:'/tokens'>Text</click>"   Hover "<hover:show_text:'Text'>Text</hover>"
+#  Every message also understands PlaceholderAPI placeholders.
+
+prefix: "<gradient:#8e2de2:#c471f5><bold>TOKENS</bold></gradient> &7» &7"
+
+general:
+  player-offline: "{prefix}&f{target} &7はオンラインではありません。"
+  no-permission: "{prefix}&cその操作を行う権限がありません。"
+  players-only: "{prefix}&cプレイヤーのみ使用できます。"
+  player-not-found: "{prefix}&f{target} &7はサーバーに参加したことがありません。"
+  invalid-amount: "{prefix}&f{input} &7は有効な数量ではありません。"
+  unknown-command: "{prefix}&7不明なコマンドです。<click:run_command:'/{label} help'><hover:show_text:'&7クリックしてコマンドを見る'>&#b57bff/{label} help</hover></click>"
+  reloaded: "{prefix}&7ファイルを再読み込みしました &8(&7ショップ {shops} 件&8)&7。"
+  config-broken: "{prefix}&cconfig.yml に誤りがあります &7(コンソールを確認してください)：何も再読み込みされませんでした。ファイルを修正して /tokens reload を実行してください。"
+  menus-reset-warn: "{prefix}&7標準のメニュー (&ftokens, top, history, confirm&7) とショップ (&fmain, ranks, items&7) を新しいデザインに置き換えます。現在のファイルは先に保存されます。続けるには &f/tokens menus reset confirm &7と入力してください。"
+  menus-reset-done: "{prefix}&7メニューをリセットしました。以前のファイルは &f{folder} &7に保存されています。"
+  menus-reset-failed: "{prefix}&cメニューをリセットできませんでした：&7{error}"
+  everyone: "全員"
+  cancelled: "{prefix}&7別のプラグインがこの変更をブロックしました。"
+  wait: "{prefix}&7少し待ってから、もう一度お試しください。"
+
+# Shown when a player writes /tokens
+balance:
+  self: "{prefix}&7トークンを &#b57bff{tokens_commas} &7個持っています。"
+  other: "{prefix}&f{target} &7は &#b57bff{amount_commas} &7個のトークンを持っています。"
+  hint: "{prefix}<click:run_command:'/{label} help'><hover:show_text:'&7クリックしてコマンドを見る'>&7コマンド：&#b57bff/{label} help</hover></click>"
+
+first-join: "{prefix}&7ようこそ！&#b57bff{amount_commas} &7個のトークンを受け取りました。"
+
+help:
+  # Only the commands the player can use are shown. Lines are clickable.
+  header:
+    - ""
+    - " <gradient:#8e2de2:#c471f5>FLARE TOKENS</gradient> &7v{version}"
+    - ""
+  # only for the staff (who has a staff command): a short note with the link to the wiki
+  admin:
+    - " &7サーバーのトークン経済：報酬、ショップ、ランキングなど。"
+    - " &7設定はすべて &f/{label} settings&7 で。各オプションの説明は <click:open_url:'https://tmstudio.dev/wiki/flaretokens'><hover:show_text:'&7クリックで Wiki を開く'>&#b57bff&nWiki</hover></click>&7."
+    - ""
+  sections:
+    mine: " &#B57BFF▍ &#E9DDFF&lあなたのトークン"
+    earn: " &#B57BFF▍ &#E9DDFF&lトークンを稼ぐ"
+    use: " &#B57BFF▍ &#E9DDFF&lトークンを使う"
+    balances: " &#FFC83D▍ &#FFE7A8&l残高"
+    events: " &#FFC83D▍ &#FFE7A8&lブースター・セール・コード"
+    visuals: " &#FFC83D▍ &#FFE7A8&lランキングと演出"
+    server: " &#FFC83D▍ &#FFE7A8&lサーバー"
+  staff: " &#5F5A70━━━━━━━━ &#FFC83D&lスタッフ &#5F5A70━━━━━━━━"
+  lines:
+    leaderboard: " <click:suggest_command:'/{label} leaderboard '><hover:show_text:'&7クリックして入力'>&#b57bff/{label} leaderboard &7<create|move|ranking|size|columns|style|delete|list> <name></hover></click> &7- 浮かぶランキング"
+    podium: " <click:suggest_command:'/{label} podium '><hover:show_text:'&7クリックして入力'>&#b57bff/{label} podium &7<create|place|unplace|tool|title|delete> <name></hover></click> &7- 像つきの表彰台"
+    toast: " <click:suggest_command:'/{label} toast '><hover:show_text:'&7クリックして入力'>&#b57bff/{label} toast &7<player> [ITEM] <text></hover></click> &7- トーストを試す"
+    pack: " <click:suggest_command:'/{label} pack '><hover:show_text:'&7クリックして入力'>&#b57bff/{label} pack</hover></click> &7- リソースパックのファイルと SHA-1"
+    balance: " <click:suggest_command:'/{label} balance '><hover:show_text:'&7クリックして入力'>&#b57bff/{label} balance &7[player]</hover></click> &7- 残高を見る"
+    pay: " <click:suggest_command:'/{label} pay '><hover:show_text:'&7クリックして入力'>&#b57bff/{label} pay &7<player> <amount></hover></click> &7- トークンを送る"
+    daily: " <click:run_command:'/{label} daily'><hover:show_text:'&7クリックして受け取る'>&#b57bff/{label} daily</hover></click> &7- デイリー報酬"
+    exchange: " <click:run_command:'/{label} exchange'><hover:show_text:'&7クリックして価格を見る'>&#b57bff/{label} exchange &7<buy|sell> <amount></hover></click> &7- お金またはレベル <-> トークン"
+    booster-status: " <click:run_command:'/{label} booster'><hover:show_text:'&7クリックして見る'>&#b57bff/{label} booster</hover></click> &7- 有効なトークンブースター"
+    booster: " <click:suggest_command:'/{label} booster '><hover:show_text:'&7クリックして入力'>&#b57bff/{label} booster &7<multiplier> <time> [player|*] | stop</hover></click> &7- トークンブースター"
+    paytoggle: " <click:run_command:'/{label} paytoggle'><hover:show_text:'&7クリックして切り替え'>&#b57bff/{label} paytoggle</hover></click> &7- 支払いの受け取りを切り替え"
+    withdraw: " <click:suggest_command:'/{label} withdraw '><hover:show_text:'&7クリックして入力'>&#b57bff/{label} withdraw &7<amount></hover></click> &7- トークンを小切手にする"
+    menu: " <click:run_command:'/{label} menu'><hover:show_text:'&7クリックして開く'>&#b57bff/{label} menu</hover></click> &7- トークンメニュー"
+    quests: " <click:run_command:'/{label} quests'><hover:show_text:'&7クリックして開く'>&#b57bff/{label} quests</hover></click> &7- トークンがもらえるミッション"
+    season: " <click:run_command:'/{label} season'><hover:show_text:'&7クリックして確認'>&#b57bff/{label} season</hover></click> &7- 現在のシーズンと入賞者"
+    shop: " <click:run_command:'/{label} shop'><hover:show_text:'&7クリックして開く'>&#b57bff/{label} shop &7[shop]</hover></click> &7- ショップを開く"
+    top: " <click:run_command:'/{label} top'><hover:show_text:'&7クリックして開く'>&#b57bff/{label} top &7[ranking]</hover></click> &7- トークン所持数ランキング"
+    vote: " <click:run_command:'/{label} vote'><hover:show_text:'&7クリックして見る'>&#b57bff/{label} vote</hover></click> &7- 投票リンク"
+    redeem: " <click:suggest_command:'/{label} redeem '><hover:show_text:'&7クリックして入力'>&#b57bff/{label} redeem &7<code></hover></click> &7- コードからトークンを受け取る"
+    request: " <click:suggest_command:'/{label} request '><hover:show_text:'&7クリックして入力'>&#b57bff/{label} request &7<player> <amount></hover></click> &7- プレイヤーにトークンをお願いする"
+    bounty: " <click:suggest_command:'/{label} bounty '><hover:show_text:'&7クリックして入力'>&#b57bff/{label} bounty &7[player] [amount]</hover></click> &7- プレイヤーの懸賞金"
+    lottery: " <click:run_command:'/{label} lottery'><hover:show_text:'&7クリックして開く'>&#b57bff/{label} lottery &7[buy <tickets>]</hover></click> &7- 宝くじ"
+    code: " <click:suggest_command:'/{label} code '><hover:show_text:'&7クリックして入力'>&#b57bff/{label} code &7<create|delete|list></hover></click> &7- 引き換えコード"
+    history: " <click:run_command:'/{label} history'><hover:show_text:'&7クリックして開く'>&#b57bff/{label} history &7[player]</hover></click> &7- 獲得・使用したトークン"
+    give: " <click:suggest_command:'/{label} give '><hover:show_text:'&7クリックして入力'>&#b57bff/{label} give &7<player|*> <amount> [-s]</hover></click> &7- トークンを付与"
+    remove: " <click:suggest_command:'/{label} remove '><hover:show_text:'&7クリックして入力'>&#b57bff/{label} remove &7<player|*> <amount> [-s]</hover></click> &7- トークンを削除"
+    set: " <click:suggest_command:'/{label} set '><hover:show_text:'&7クリックして入力'>&#b57bff/{label} set &7<player> <amount> [-s]</hover></click> &7- 残高を設定"
+    sale: " <click:suggest_command:'/{label} sale '><hover:show_text:'&7クリックして入力'>&#b57bff/{label} sale &7<percent> <time> [shop] | stop</hover></click> &7- 期間限定セール"
+    settings: " <click:run_command:'/{label} settings'><hover:show_text:'&7クリックして開く'>&#b57bff/{label} settings</hover></click> &7- すべての設定を1つのメニューに"
+    editor: " <click:run_command:'/{label} editor'><hover:show_text:'&7クリックして開く'>&#b57bff/{label} editor &7[menu]</hover></click> &7- ゲーム内でメニューとショップを編集 &8(/{label} layout も可)"
+    web: " <click:run_command:'/{label} web'><hover:show_text:'&7クリックでWebエディターを開く'>&#b57bff/{label} web</hover></click> &7- メニューとショップをサイトで編集"
+    reload: " <click:run_command:'/{label} reload'><hover:show_text:'&7クリックして再読み込み'>&#b57bff/{label} reload</hover></click> &7- ファイルを再読み込み"
+    import: " <click:suggest_command:'/{label} import '><hover:show_text:'&7クリックして入力'>&#b57bff/{label} import &7<plugin|file></hover></click> &7- 他のプラグインから残高を取り込む"
+    migrate: " <click:suggest_command:'/{label} migrate '><hover:show_text:'&7クリックして入力'>&#b57bff/{label} migrate &7<yaml|sqlite|mysql></hover></click> &7- すべての残高をコピー"
+    version: " <click:run_command:'/{label} about'><hover:show_text:'&7クリックして開く'>&#b57bff/{label} about</hover></click> &7- プラグイン情報とアップデート"
+  footer:
+    - " &7-s = サイレント（プレイヤーにメッセージを送らない）"
+    - ""
+
+usage:
+  import: "{prefix}&7使い方：&#b57bff/{label} import <tokenmanager|playerpoints|coinsengine|beasttokens|tokenenchant|gemseconomy|file <file>>"
+  balance: "{prefix}&7使い方：&#b57bff/{label} balance [player]"
+  pay: "{prefix}&7使い方：&#b57bff/{label} pay <player> <amount>"
+  withdraw: "{prefix}&7使い方：&#b57bff/{label} withdraw <amount>"
+  give: "{prefix}&7使い方：&#b57bff/{label} give <player|*> <amount> [-s]"
+  remove: "{prefix}&7使い方：&#b57bff/{label} remove <player|*> <amount> [-s]"
+  set: "{prefix}&7使い方：&#b57bff/{label} set <player> <amount> [-s]"
+  migrate: "{prefix}&7使い方：&#b57bff/{label} migrate <yaml|sqlite|mysql>"
+  history: "{prefix}&7使い方：&#b57bff/{label} history <player> [page]"
+
+admin:
+  give: "{prefix}&7&f{target} &7に &#b57bff{amount_commas} &7個のトークンを付与しました。&8({tokens_after})"
+  give-all: "{prefix}&7オンラインの &f{count} &7人に &#b57bff{amount_commas} &7個のトークンを付与しました。"
+  remove: "{prefix}&7&f{target} &7から &#b57bff{amount_commas} &7個のトークンを削除しました。&8({tokens_after})"
+  remove-all: "{prefix}&7オンラインの &f{count} &7人から &#b57bff{amount_commas} &7個のトークンを削除しました。"
+  set: "{prefix}&7&f{target} &7の残高を &#b57bff{amount_commas} &7個に設定しました。"
+  migrate-start: "{prefix}&7すべての残高を &f{target} &7にコピーしています..."
+  migrate-done: "{prefix}&7&#b57bff{count} &7件のアカウントを &f{target} &7にコピーしました。使用するには storage.type を &f{target} &7に設定して再起動してください。"
+  migrate-same: "{prefix}&7ストレージはすでに &f{target} &7です。"
+  migrate-error: "{prefix}&c残高をコピーできませんでした：&7{error}"
+
+# Messages to the player whose balance changed
+received:
+  give: "{prefix}&7&#b57bff{amount_commas} &7個のトークンを受け取りました。"
+  remove: "{prefix}&#b57bff{amount_commas} &7個のトークンが残高から差し引かれました。"
+  set: "{prefix}&7残高は &#b57bff{amount_commas} &7個になりました。"
+  # At the join: payments and votes that arrived while the player was offline
+  offline: "{prefix}&7不在中に &#b57bff{amount_commas} &7個のトークンを受け取りました &8(&7{count}回&8)&7。"
+
+pay:
+  disabled: "{prefix}&7支払いは無効です。"
+  sent: "{prefix}&7&f{target} &7に &#b57bff{amount_commas} &7個のトークンを送りました。"
+  received: "{prefix}&f{player} &7から &#b57bff{amount_commas} &7個のトークンが届きました。"
+  self: "{prefix}&7自分自身には支払えません。"
+  not-enough: "{prefix}&7&#b57bff{amount_commas} &7個のトークンがありません &8(&7所持：{tokens_commas}&8)&7。"
+  min: "{prefix}&7最低 &#b57bff{min} &7個から送れます。"
+  offline: "{prefix}&f{target} &7はオンラインではありません。"
+  cooldown: "{prefix}&7次の支払いまで &f{seconds}秒 &7お待ちください。"
+  # Shown to the sender when pay.tax-percent is above 0
+  tax: "{prefix}&7税：&#b57bff{tax_commas} &7個 &8({percent}%)&7、&f{target} &7は &#b57bff{received_commas} &7個受け取りました。"
+  blocked: "{prefix}&f{target} &7は現在支払いを受け付けていません。"
+
+# /tokens daily
+daily:
+  claimed: "{prefix}&7デイリー報酬：&#b57bff+{amount_commas} 個 &8(&f{streak}&7日目&8)&7。明日：&#b57bff{next}&7。"
+  boosted: "{prefix}&7&f{multiplier}x &7ブースター適用 &8(&7ブースターなしでは {base}&8)&7。"
+  already: "{prefix}&7今日はすでに受け取っています。次の報酬まで &f{time}&7。"
+  reminder: "{prefix}&7デイリー報酬を受け取れます &8(&f{day}&7日目&8)&7：<click:run_command:'/{label} daily'><hover:show_text:'&7クリックして受け取る'>&#b57bff/{label} daily</hover></click>"
+  disabled: "{prefix}&7このサーバーではデイリー報酬は無効です。"
+  # config.yml daily.milestones.<day>.broadcast
+  milestone-broadcast: "{prefix}&f{player} &7がデイリー報酬を &#b57bff{day}日連続 &7で受け取りました！"
+  error: "{prefix}&7現在報酬を読み込めません。少ししてからもう一度お試しください。"
+  # %flaretokens_daily_ready%
+  placeholder-ready: "受け取り可"
+  placeholder-claimed: "受け取り済み"
+
+# Tokens for time played ({prefix} is left out in the action bar)
+playtime:
+  reward: "{prefix}&#b57bff+{amount_commas} 個 &7（プレイ時間 {minutes} 分）"
+
+# /tokens exchange
+exchange:
+  info-buy: "{prefix}&7トークン購入：1個 &f{price}&7。<click:suggest_command:'/{label} exchange buy '><hover:show_text:'&7クリックして入力'>&#b57bff/{label} exchange buy <amount></hover></click>"
+  info-sell: "{prefix}&7トークン売却：1個 &f{price}&7。<click:suggest_command:'/{label} exchange sell '><hover:show_text:'&7クリックして入力'>&#b57bff/{label} exchange sell <amount|all></hover></click>"
+  bought: "{prefix}&7&f{money} &7で &#b57bff{amount_commas} 個のトークン &7を購入しました。"
+  sold: "{prefix}&7&#b57bff{amount_commas} 個のトークン &7を売却し、&f{money} &7を受け取りました。"
+  not-enough-money: "{prefix}&7&#b57bff{amount_commas} 個のトークン &7には &f{money} &7が必要です。"
+  min: "{prefix}&7最低 &#b57bff{min} &7個から交換できます。"
+  buy-off: "{prefix}&7トークンの購入は無効です。"
+  sell-off: "{prefix}&7トークンの売却は無効です。"
+  usage: "{prefix}&7使い方：&#b57bff/{label} exchange <buy|sell> <amount> &7または &#b57bff/{label} exchange <xp|levels> <levels>"
+  disabled: "{prefix}&7このサーバーでは交換は無効です。"
+  no-economy: "{prefix}&7交換には Vault と経済プラグインが必要です。"
+  failed: "{prefix}&7経済プラグインが支払いを受け付けなかったため、トークンは返却されました。"
+  info-xp: "{prefix}&7レベル売却：1レベル &#b57bff{tokens} 個&7。<click:suggest_command:'/{label} exchange xp '><hover:show_text:'&7クリックして入力'>&#b57bff/{label} exchange xp <levels|all></hover></click>"
+  info-levels: "{prefix}&7レベル購入：1レベル &#b57bff{tokens} 個&7。<click:suggest_command:'/{label} exchange levels '><hover:show_text:'&7クリックして入力'>&#b57bff/{label} exchange levels <levels></hover></click>"
+  sold-xp: "{prefix}&7&f{levels} レベル &7を売却し、&#b57bff{amount_commas} 個のトークン &7を受け取りました。"
+  bought-xp: "{prefix}&7&#b57bff{amount_commas} 個のトークン &7で &f{levels} レベル &7を購入しました。"
+  not-enough-xp: "{prefix}&7&f{levels} レベル &7ありません。"
+  xp-off: "{prefix}&7レベルの売却は無効です。"
+  levels-off: "{prefix}&7レベルの購入は無効です。"
+
+# Token boosters
+booster:
+  started: "{prefix}&a&lブースター！&f{multiplier}x トークン &7を全員に &f{time} &7間！"
+  ended: "{prefix}&7トークンブースターが終了しました。"
+  personal: "{prefix}&7&f{multiplier}x &7トークンブースターを &f{time} &7間獲得しました！"
+  personal-ended: "{prefix}&7あなたのトークンブースターが終了しました。"
+  status-global: "{prefix}&7全員向けブースター：&f{multiplier}x&7、残り &f{time}&7。"
+  status-personal: "{prefix}&7あなたのブースター：&f{multiplier}x&7、残り &f{time}&7。"
+  none: "{prefix}&7現在有効なブースターはありません。"
+  given: "{prefix}&7&f{target} &7に &f{multiplier}x &7ブースターを &f{time} &7間付与しました。"
+  cleared: "{prefix}&7&f{target} &7のブースターを削除しました。"
+  usage: "{prefix}&7使い方：&#b57bff/{label} booster <multiplier> <time> [player|*] &7(最大 {max}x、時間：30m, 1h, 1d) または &#b57bff/{label} booster stop [player|*]"
+  disabled: "{prefix}&7このサーバーではブースターは無効です。"
+  # Boss bar while a booster is active (config.yml booster.bossbar)
+  bossbar-global: "&#b57bff&l{multiplier}x トークン &7全員 &8· &f{time}"
+  bossbar-personal: "&#b57bff&l{multiplier}x トークン &8· &f{time}"
+  ask: "{prefix}&7全員向けブースターの &f倍率 &7と &f時間 &7を入力してください (例：&f2 1h&7)。"
+  stronger-active: "{prefix}&7より強いブースターがすでに有効です (&f{multiplier}x&7、残り &f{time}&7)。先に停止してください：&#b57bff/{label} booster stop"
+
+# Tokens for votes (config.yml votes)
+votes:
+  thanks: "{prefix}&7投票ありがとうございます！&#b57bff+{amount_commas} 個&7。"
+  bonus: "{prefix}&7今日 {votes} 票：ボーナス &#b57bff+{amount_commas} 個&7！"
+  broadcast: "{prefix}&f{player} &7が投票して &#b57bff{amount_commas} &7個のトークンを獲得！&8(/tokens vote)"
+  links-header: "{prefix}&7サーバーに投票してトークンを獲得："
+  no-links: "{prefix}&7投票リンクはまだありません。"
+
+# Shop signs (config.yml signs). {shop} = shop name
+signs:
+  line-1: "&#8E2DE2&l[Tokens]"
+  line-2: "{shop}"
+  line-3: "&7右クリック"
+  line-4: "&7で開く"
+  created: "{prefix}&7&f{shop} &7のショップ看板を作成しました。"
+  unknown-shop: "{prefix}&7&f{shop} &7という名前のショップはありません。"
+
+# /tokens import <plugin>|file <file>
+import:
+  reading: "{prefix}&7残高を読み込んでいます..."
+  found: "{prefix}&7&f{source} &7に &f{count} &7件の残高 (&#b57bff{total} 個のトークン&7) が見つかりました。これらはそのプレイヤーの FlareTokens の残高を置き換えます。取り込むには：<click:suggest_command:'{command}'><hover:show_text:'&7クリックして入力'>&#b57bff{command}</hover></click>"
+  start: "{prefix}&7&f{count} &7件の残高を取り込んでいます..."
+  done: "{prefix}&a&f{source} &aから &f{count} &a件の残高 (&#b57bff{total} 個のトークン&a) を取り込みました。"
+  empty: "{prefix}&7&f{source} &7に残高は見つかりませんでした。"
+  unknown-names: "{prefix}&7{count} 人のプレイヤーは名前しか分からず、このサーバーに参加したことがないためスキップしました：&f{names}"
+  error: "{prefix}&c取り込めませんでした：&f{error}"
+  usage: "{prefix}&7使い方：&#b57bff/{label} import <tokenmanager|playerpoints|coinsengine|beasttokens|tokenenchant|gemseconomy> &7または &#b57bff/{label} import file <OtherPlugin/file.yml>"
+
+# Discord messages (config.yml discord). **bold** works, colors are removed.
+discord:
+  sale: "トークンショップの全商品が **{percent}% オフ**、**{time}** 間！"
+  sale-shop: "**{shop}** ショップが **{percent}% オフ**、**{time}** 間！"
+  booster: "全員に **{multiplier}x トークン**、**{time}** 間！"
+  purchase: "**{player}** が **{product}** を **{price} 個のトークン** で購入しました。"
+
+# /tokens paytoggle (only when pay.allow-toggle is true in config.yml)
+paytoggle:
+  refused: "{prefix}&7支払いの受け取りを停止しました。&8(/{label} paytoggle で再開)"
+  accepted: "{prefix}&7支払いの受け取りを再開しました。"
+  disabled: "{prefix}&7このサーバーではこのオプションは無効です。"
+  error: "{prefix}&7現在変更できません。少ししてからもう一度お試しください。"
+
+withdraw:
+  disabled: "{prefix}&7小切手は無効です。"
+  done: "{prefix}&7&#b57bff{amount_commas} &7個のトークンを小切手にしました。"
+  not-enough: "{prefix}&7&#b57bff{amount_commas} &7個のトークンがありません。"
+  min: "{prefix}&7最低 &#b57bff{min} &7個から引き出せます。"
+  inventory-full: "{prefix}&7インベントリに空きが必要です。"
+  redeemed: "{prefix}&7&#b57bff{amount_commas} &7個のトークンを換金しました。"
+  creative: "{prefix}&7クリエイティブモードでは小切手を使えません。"
+  used: "{prefix}&7この小切手はすでに換金されています。"
+  invalid: "{prefix}&7この小切手は無効です。"
+  error: "{prefix}&7現在小切手を確認できません。少ししてからもう一度お試しください。"
+
+# /tokens top in chat. PlaceholderAPI placeholders in "line" are of the player of that line,
+# e.g. a rank before the name: " &#b57bff#{position} %luckperms_prefix%&f{name} &7- {amount_commas}"
+# Titles in the middle of the screen (config.yml "titles"). Leave title and subtitle empty ("") to hide one of them.
+titles:
+  quest:
+    title: "&#b57bff+{tokens} トークン"
+    subtitle: "&7ミッション達成: &f{quest}"
+  daily:
+    title: "&#b57bff+{amount_commas} トークン"
+    subtitle: "&7デイリー報酬 &8· &7日数 &f{streak}"
+  vote:
+    title: "&#b57bff+{amount_commas} トークン"
+    subtitle: "&7投票ありがとうございます!"
+  season:
+    title: "&#b57bff+{reward} トークン"
+    subtitle: "&f{season} &7で &f#{place} &7位"
+  playtime:
+    title: "&#b57bff+{amount_commas} トークン"
+    subtitle: "&7サーバーでの滞在ありがとうございます"
+quests:
+  not-enabled: "{prefix}&7ミッションはオフです。管理者は &f/{label} settings&7 > 報酬 > ミッション でオンにできます。"
+  none: "{prefix}&7今日のミッションはありません。また後で来てください!"
+  header:
+    - ""
+    - " <gradient:#8e2de2:#c471f5><bold>ミッション</bold></gradient>"
+  line: " &7▪ &f{quest} &8- &7{progress}/{amount} &8(&#b57bff+{tokens}&8) &8· &7{time}"
+  line-ready: " <click:run_command:'/{label} quests claim {id}'><hover:show_text:'&7クリックして受け取る'>&a✔ &f{quest} &8- &aクリックで受け取り &8(&#b57bff+{tokens}&8)</hover></click>"
+  line-claimed: " &8✔ &7{quest} &8- 完了"
+  ready: "{prefix}&7ミッション &f{quest} &7を達成しました! &f/tokens quests &7で受け取れます。"
+  done: "{prefix}&7ミッション &f{quest} &7を達成: &#b57bff+{tokens} &7トークン!"
+  cannot-claim: "{prefix}&7そのミッションは今は受け取れません。"
+seasons:
+  not-enabled: "{prefix}&7シーズンは無効です。管理者が &f/{label} settings &7で有効にできます。"
+  info:
+    - ""
+    - " <gradient:#8e2de2:#c471f5><bold>{season}</bold></gradient> &7終了まで &f{time}"
+    - " &7あなたの順位: &f{place}位 &7(獲得 &f{amount} &7トークン)"
+    - " <click:run_command:'/{label} season top'><hover:show_text:'&7クリックして開く'>&#b57bff/{label} season top</hover></click> &7- ランキング"
+    - " <click:run_command:'/{label} season history'><hover:show_text:'&7クリックして確認'>&#b57bff/{label} season history</hover></click> &7- 過去の入賞者"
+    - ""
+  ended:
+    - ""
+    - " <gradient:#8e2de2:#c471f5><bold>{season}</bold></gradient> &7が終了しました! &f{next} &7が始まります。"
+  winner: " &#b57bff#{place} &f{player} &7- {amount} トークン"
+  reward: "{prefix}&7獲得順位 &f#{place} &7(&f{season}&7): &f{reward} トークン&7。"
+  history-header: "{prefix}&f{season} &7の入賞者"
+  history-line: " &#b57bff#{place} &f{player} &7- {amount}"
+  history-none: "{prefix}&7アーカイブにシーズンはまだありません。"
+  ending: "{prefix}&7シーズンを終了しています..."
+
+top:
+  period-alltime: " &7&fこれまで&7の獲得"
+  period-last-year: " &7&f去年&7の獲得"
+  period-yearly: " &7&f今年&7の獲得"
+  period-last-month: " &7&f先月&7の獲得"
+  period-last-week: " &7&f先週&7の獲得"
+  period-yesterday: " &7&f昨日&7の獲得"
+  header:
+    - ""
+    - " <gradient:#8e2de2:#c471f5><bold>トークンランキング</bold></gradient>"
+    - ""
+  line: " &#b57bff#{position} &f{name} &7- {amount_commas}"
+  empty: " &7まだ誰もトークンを持っていません。"
+  footer: ""
+  # /tokens top daily | weekly | monthly (tokens earned in that time), shown above the list
+  period-season: " &f{season} &7の獲得数"
+  period-daily: " &f今日&7の獲得"
+  period-weekly: " &f今週&7の獲得"
+  period-monthly: " &f今月&7の獲得"
+
+shop:
+  disabled: "{prefix}&7ショップは無効です。"
+  not-found: "{prefix}&7&f{shop} &7という名前のショップはありません。"
+  requirements: "{prefix}&7現在このショップは開けません。"
+  not-enough: "{prefix}&7&#b57bff{price} &7個のトークンが必要です &8(&7あと {missing}&8)&7。"
+  not-enough-money: "{prefix}&7これには &#b57bff{price} &7が必要です。"
+  opened-for: "{prefix}&7&f{target} &7に &f{shop} &7を開きました。"
+  bought: "{prefix}&7{product} &7を &#b57bff{price} &7個のトークンで購入しました。"
+  no-permission-item: "{prefix}&7{product} &7は購入できません。"
+  limit-reached: "{prefix}&7{product} &7は今のところ再購入できません。"
+  sold-out: "{prefix}{product} &7は売り切れです。"
+  price-changed: "{prefix}&7{product} &7の価格が変わりました：もう一度ご確認ください。"
+  error: "{prefix}&c問題が発生しました。少ししてからもう一度お試しください。"
+
+# /tokens about (also /tokens version): plugin info for admins
+about:
+  header:
+    - ""
+    - " <gradient:#8e2de2:#c471f5>FLARE TOKENS</gradient>"
+  checking: " &7アップデートを確認しています..."
+  # first line, depends on the update check
+  latest: " &7プラグインのバージョン：&a{version} &8- &a最新バージョンです！"
+  outdated: " &7プラグインのバージョン：&c{version} &8- &c&l古いバージョンです！ &#b57bff{latest} &7に更新してください <click:open_url:'{url}'><hover:show_text:'&7クリックしてダウンロードページを開く'>&#b57bff&n[ダウンロード]</hover></click>"
+  failed: " &7プラグインのバージョン：&f{version} &8- &7現在アップデートを確認できません"
+  check-off: " &7プラグインのバージョン：&f{version} &8- &7アップデートの確認はオフです"
+  info:
+    - " &7サーバーバージョン：&f{minecraft} &8({server})"
+    - " &7Java：&f{java} &8| &7ストレージ：&f{storage}"
+    - " &7アップデート通知：{notifier}"
+    - " &7連携プラグイン：{hooks}"
+    - " &7権限：<click:run_command:'/{label} about permissions'><hover:show_text:'&7クリックしてすべての権限を見る'>&#b57bff&n[一覧を表示]</hover></click>"
+  notifier-on: "&atrue"
+  notifier-off: "&cfalse"
+  # {hook} = name of the plugin; hooked = installed and in use, missing = not installed
+  hooked: "&a{hook}"
+  missing: "&8{hook}"
+  separator: "&7, "
+  permissions:
+    header:
+      - ""
+      - " <gradient:#8e2de2:#c471f5>FLARE TOKENS</gradient> &7の権限"
+    line: " <click:copy_to_clipboard:'{permission}'><hover:show_text:'&7クリックしてコピー'>&#b57bff{permission}</hover></click> &8- &7{description} &8({default})"
+    # who has it without a permissions plugin
+    everyone: "everyone"
+    op: "op"
+    not-op: "not op"
+    nobody: "nobody"
+
+# Sent to admins (flaretokens.admin) when they join and a new version is out
+update:
+  available: "{prefix}&7FlareTokens &#b57bff{latest} &7が公開されました &8(&7現在 {version}&8)&7。<click:open_url:'{url}'><hover:show_text:'&7クリックしてダウンロードページを開く'>&#b57bff&n[ダウンロード]</hover></click>"
+
+drops:
+  # Default message of drops.yml (when a mob has no "actions")
+  received: "&#b57bff+{amount} 個のトークン"
+
+history:
+  header:
+    - ""
+    - " <gradient:#8e2de2:#c471f5><bold>履歴</bold></gradient> &7：&f{target} &8(&7{page} ページ&8)"
+  line: " &8{date} &#b57bff{sign}{amount} &7→ &f{balance} &8· &7{cause} &8({server})"
+  empty: " &7ここには何もありません。"
+
+# Timed sales (/tokens sale). {percent} {time} {shop}
+sale:
+  started: "{prefix}&a&lセール！{shop} &7が &f-{percent}% &7で &f{time} &7間！"
+  ended: "{prefix}&7セールが終了しました。"
+  every-shop: "すべてのショップ"
+  status: "{prefix}&7セール：{shop}&7 &f-{percent}%&7、残り &f{time}&7。"
+  none: "{prefix}&7現在セールはありません。"
+  usage: "{prefix}&7使い方：&#b57bff/{label} sale <percent> <time> [shop] &7(時間：30m, 2h, 1d) または &#b57bff/{label} sale stop"
+  ask: "{prefix}&7&f<percent> <time> [shop] &7をチャットに入力してください。例：&f20 2h&7。"
+
+# "Write it in chat" of the admin menus
+input:
+  hint: "{prefix}<click:suggest_command:'{current}'><hover:show_text:'&7クリックして入力'>&8[&7現在：&f{current}&8]</hover></click> &7戻るには <click:run_command:'/flaretokens input cancel'><hover:show_text:'&7クリックでキャンセル'>&f&ncancel</hover></click> &7と入力してください。"
+  hint-empty: "{prefix}&7戻るには <click:run_command:'/flaretokens input cancel'><hover:show_text:'&7クリックでキャンセル'>&f&ncancel</hover></click> &7と入力してください。"
+  cancelled: "{prefix}&7キャンセルしました。"
+
+editor:
+  editing: "{prefix}&7&f{menu} &7を編集中：アイテムを移動できます。スロットを &fShift + 右クリック &7でパレット、アイテムを &fShift + 左クリック &7で商品設定が開きます。メニューを閉じると保存されます。"
+  saved: "{prefix}&7&f{menu} &7を保存しました。"
+  admin-only-on: "{prefix}&7管理者のみに表示されます。"
+  admin-only-off: "{prefix}&7全員に表示されます。"
+  ask-price: "{prefix}&7&fトークンの価格 &7を入力してください。"
+  ask-dynamic-range: "{prefix}&7通常価格に対する&f最低価格と最高価格&7を%で入力してください(例: &f50 200&7)。"
+  ask-dynamic-demand: "{prefix}&7入力: &f購入ごとの+%&7 と &f10分ごとの-%&7 (例: &f3 2&7)。"
+  ask-dynamic-swing: "{prefix}&7価格が上下に動く幅を%で入力してください(例: &f20&7)。"
+  ask-limit: "{prefix}&7&f1人のプレイヤー &7が購入できる回数を入力してください (0 = 無制限)。"
+  ask-stock: "{prefix}&7&fサーバー全体 &7の在庫数を入力してください (0 = 在庫なし)。"
+  ask-permission: "{prefix}&7購入に必要な &f権限 &7を入力してください (none = 全員)。"
+  ask-name: "{prefix}&7アイテムの &f名前 &7を入力してください (色とグラデーションが使えます)。"
+  ask-command: "{prefix}&7購入時に実行する &fコンソールコマンド &7を入力してください ({player} {uuid})。"
+  ask-new-menu: "{prefix}&7新しいメニューの &f名前 &7を入力してください (英字、数字、- と _)。"
+  new-menu: "{prefix}&7&fshops/{menu}.yml &7を作成しました。&#b57bff/tokens shop {menu}&7 で開くか、他のメニューからリンクしてください。"
+  new-menu-taken: "{prefix}&f{menu} &7は無効な名前か、すでに使われています。"
+  product-created: "{prefix}&7&#b57bff{price} &7個のトークンの商品を作成しました：購入者はまったく同じアイテムを受け取ります。"
+  empty-hand: "{prefix}&7先にアイテムを手に持ってください。"
+  delete-shift: "{prefix}&7削除するには Shift + クリックしてください。"
+  deleted: "{prefix}&7&f{item} &7を削除しました。"
+  broken: "{prefix}&cmenus/{menu}.yml に誤りがあります &7(コンソールを確認してください)：ファイルを修正して /tokens reload を実行してから編集してください。"
+  editing-tools: "{prefix}&f{menu} &7を編集中。アイテムは安全で、エディターを閉じると戻ります。&f左クリック &7でアイテムを移動、&f右クリック &7でアイテムか空きスロットを選択：できることがインベントリに出ます。"
+  toolbar-failed: "{prefix}&cインベントリを安全に保管できなかったため、ツールなしでエディターを開きます &7（コンソールを確認）。"
+  inventory-back: "{prefix}&7メニューエディターを開く前に持っていたアイテムがインベントリに戻りました。"
+  tools-help: "{prefix}&f左クリック &7でメニューのアイテムを取って移動。&fアイテムを右クリック&7：インベントリの道具で変更、コピー、削除。&f空きスロットを右クリック&7：ボタン、テキスト、ガラス、自分のアイテムを追加。&f元に戻す &7で1つ戻し、&f保存して閉じる &7で終了。"
+  ask-lore: "{prefix}&7&f説明&7を入力：行は &f| &7で区切る、なしなら &f- &7。"
+  ask-material: "{prefix}&7&f素材&7を入力（例：&fDIAMOND&7 や &fhead:Notch&7）。"
+  bad-material: "{prefix}&f{input} &7はこのサーバーの素材ではありません。"
+  ask-action: "{prefix}&7追加する&fアクション&7を入力（例：&f[console] say hi&7）、すべて外すなら &f- &7。"
+  bad-action: "{prefix}&7アクションは角かっこ内の種類で始まります。例：&f[player] spawn&7。"
+  ask-button-command: "{prefix}&7プレイヤーが実行する&fコマンド&7を入力（例：&fspawn&7）。"
+  ask-button-message: "{prefix}&7ボタンが送る&fメッセージ&7を入力。"
+
+settings:
+  ask-player: "{prefix}&7プレイヤーの&f名前&7を書いてください。"
+  ask-player-give: "{prefix}&f{player} &7に&f渡す&7トークンの数を書いてください。"
+  ask-player-remove: "{prefix}&f{player} &7から&f取る&7トークンの数を書いてください。"
+  ask-player-set: "{prefix}&f{player} &7の新しい&f残高&7を書いてください。"
+  ask-booster: "{prefix}&f{player} &7のブースターの&f倍率&7と&f時間&7を書いてください（例: 2 1h）。"
+  ask-quest: "{prefix}&7新しいミッションの短い&fID&7を書いてください（英数字、- と _）。"
+  ask-mob: "{prefix}&fモブ&7を書いてください（例: ZOMBIE、BLAZE、WARDEN）。"
+  ask-block: "{prefix}&fブロック&7を書いてください（例: COAL_ORE、DIAMOND_ORE）。"
+  ask-crop: "{prefix}&f作物&7を書いてください（例: WHEAT、CARROTS、MELON）。"
+  ask-season-place: "{prefix}&7専用の報酬をもらう&f順位&7を書いてください（4、5…）。"
+  ask-map: "{prefix}&f{option}&7 を書いてください: {hint}。なしは &f-&7。"
+  pack-setup-step: " &8› &7{step}"
+  pack-setup-start: "{prefix}&7描いたメニューのパックを準備しています..."
+  ask-day: "{prefix}&7連続日数を入力してください (7, 14, 30...)。"
+  ask-option: "{prefix}&7&f{option}&7 の新しい値を入力してください ({hint})。"
+  option-invalid: "{prefix}&c「{input}」はここでは使えません：&7{hint}。"
+  ask-style-name: "{prefix}&7新しいスタイルの名前を入力してください (英数字、- と _)。"
+  ask-board-name: "{prefix}&7新しいランキングの名前を入力してください (英数字、- と _)。今いる場所に作られます。"
+  ask-podium-name: "{prefix}&7新しい表彰台の名前を入力してください (英数字、- と _)。1位は今いる場所になります。"
+  ask-place: "{prefix}&7順位の番号を入力してください (1, 2, 3...)。今いる場所に置かれます。"
+  ask-code: "{prefix}&7コードを入力してください：&fCODE amount [uses] [days]&7 (例：SUMMER 500 100 7)。"
+  name-bad: "{prefix}&c「{input}」は使えない名前です：英数字、- と _ のみ。"
+  dialog-off: "{prefix}&7このサーバーではダイアログウィンドウを開けないか、オフになっています。"
+  skins-help:
+    head: "{prefix}&fメニュースキン &7- 必要なもの:"
+    core-missing: "&8 • &fFlareCore.jar &7を &fplugins &7フォルダに入れて再起動してください。無料で、すべてのFlareプラグインで共通です。"
+    core-disabled: "&8 • &fFlareCore &7は導入済みですが無効です。理由はコンソールを確認してください。"
+    core-old: "&8 • &fFlareCore.jar &7を更新してください。このFlareTokensにはより新しい版が必要です。"
+    core-error: "&8 • &fFlareCore &7が応答しません。サーバー起動時のコンソールを確認してください。"
+    switch-off: "&8 • &fメニュースキン &7をオンにしてください(このボタンをクリック)。"
+    pack-problem: "&8 • &fplugins/FlareCore/config.yml&7: {problem}"
+    all-set: "&8 • &a準備完了。&7クライアントがパックを読み込むと、絵付きメニューが表示されます。"
+    player: "&8 • &7各プレイヤーは &f/flare skin on&7、&foff&7、&fauto &7で選べます。&8(\"on\" はプレイヤー本人の申告です。サーバーは自分が送っていないパックを確認できません。)"
+  # settings > Resource pack > Guide and editor
+  pack-guide: "{prefix}&7ガイド: <click:open_url:'https://tmstudio.dev/wiki/flaretokens/menu-skins'><hover:show_text:'&7クリックで開く'>&#b57bff&ntmstudio.dev/wiki/flaretokens/menu-skins</hover></click> &8| &7エディター: <click:run_command:'/tokens web'><hover:show_text:'&7クリックでリンクを受け取る'>&#b57bff/tokens web</hover></click>"
+  changed: "{prefix}&f{option} &7を {value} &7に変更しました。"
+  ask-first-join: "{prefix}&7&f初参加 &7のときに付与するトークン数を入力してください。"
+  ask-sound: "{prefix}&7&fサウンド名&7を入力してください(例: &fENTITY_PLAYER_LEVELUP&7)。音を鳴らさない場合は &f-&7 を入力します。"
+  ask-aliases: "{prefix}&7&f追加のコマンド名&7をスペース区切りで入力してください(例: &fcoins gems&7)。"
+  ask-currency: "{prefix}&7&f通貨の名前&7を入力してください(例: &fCoins&7)。"
+  ask-currency-one: "{prefix}&7&f1個の呼び方&7を入力してください(例: &fCoin&7)。"
+  ask-prefix: "{prefix}&7チャットメッセージの新しい&fプレフィックス&7を入力してください。カラーコードも使えます。"
+  ask-title: "{prefix}&7ヘルプに表示する新しい&fタイトル&7を入力してください。"
+  ask-import: "{prefix}&7インポートする対象を入力してください: &ftokenmanager&7、&fplayerpoints &7または&fファイル名&7。"
+  ask-migrate: "{prefix}&7移行先のストレージを入力してください: &fyaml&7、&fsqlite &7または &fmysql&7。"
+  ask-reset: "{prefix}&7デフォルトのメニューとショップを置き換えます(先にファイルは保存されます)。続行するには &fconfirm &7と入力してください。"
+  aliases-bad: "{prefix}&cコマンド名に使えるのは文字、数字、- と _ のみです。"
+  ask-pay-min: "{prefix}&7/tokens pay の &f最低 &7金額を入力してください。"
+  ask-max-balance: "{prefix}&f最大残高&7を入力してください (0 = 上限なし)。"
+  ask-earn-limit: "{prefix}&71日に&f稼げる&7トークンの数を入力してください (0 = 上限なし)。"
+  ask-pay-limit: "{prefix}&71日に&f送れる&7トークンの数を入力してください (0 = 上限なし)。"
+  ask-interest: "{prefix}&71日の&f利息&7をパーセントで入力してください (例：1 や 0.5)。"
+  ask-wealth-percent: "{prefix}&71日の&f富裕税&7をパーセントで入力してください (例：1)。"
+  ask-wealth-above: "{prefix}&7富裕税がかかる残高の&fライン&7を入力してください。"
+  ask-ticket-price: "{prefix}&7宝くじ1枚の&f値段&7を入力してください。"
+  ask-pay-cooldown: "{prefix}&7支払いの間隔の &f秒数 &7を入力してください。"
+  ask-confirm-above: "{prefix}&7この金額 &f以上 &7の商品は確認が必要になります (0 = confirm: true の商品のみ)。"
+  ask-history-days: "{prefix}&7履歴を保存する &f日数 &7を入力してください (0 = 無期限)。"
+  ask-main-shop: "{prefix}&7/tokens shop で開く &fショップ &7を入力してください。"
+  ask-playtime-minutes: "{prefix}&7オンラインのプレイヤーがプレイ時間報酬を受け取る間隔の &f分数 &7を入力してください。"
+  ask-exchange-buy: "{prefix}&7トークン1個の購入に支払う &fお金 &7を入力してください (0 = 購入オフ)。"
+  ask-discord-min: "{prefix}&7この数以上の &fトークン &7のショップ購入が Discord に送信されます (0 = オフ)。"
+  core-install:
+    # settings > Menu skins, shift click: FlareCore downloaded from tmstudio.dev and started
+    confirm: "{prefix}&ftmstudio.dev &7から &fFlareCore &7をpluginsフォルダにダウンロードして起動します。続けるには15秒以内に&fもう一度シフト+クリック&7してください。"
+    confirm-update: "{prefix}&ftmstudio.dev &7から新しい &fFlareCore &7をダウンロードします。次の再起動から使われます。続けるには15秒以内に&fもう一度シフト+クリック&7してください。"
+    starting: "{prefix}&7FlareCoreをダウンロード中..."
+    started: "{prefix}&aFlareCore {version} を導入して起動しました。&7再起動は不要です。"
+    restart: "{prefix}&aFlareCore {version} をダウンロードしました。&7使うにはサーバーを再起動してください。"
+    not-available: "{prefix}&7現在サイトにダウンロードできるFlareCoreがありません。&ftmstudio.dev &7から入手してpluginsフォルダに入れてください。"
+    failed: "{prefix}&cFlareCoreをダウンロードできませんでした。&7何も変更していません。理由はコンソールにあります。"
+    busy: "{prefix}&7FlareCoreはすでにダウンロード中です。"
+
+skin:
+  # /tokens skin: sends the player to /flare skin (FlareCore), where he turns drawn menus on or off for himself
+  no-core: "{prefix}&7このサーバーでは絵付きメニューは使えません。"
+
+web:
+  skins-turned-on: "{prefix}&7描いたメニューはオフでした。今はオンです。"
+  pictures-no-core: "{prefix}&7メニューは保存されましたが、画像をプレイヤーに届けるには &fFlareCore 1.2 &7以降が必要です。"
+  pictures-sent: "{prefix}&7画像がパックに入りました。オンラインのプレイヤーに今送られます。"
+  change-pictures: "&8 + &f{file} &7描いたメニューの画像"
+  change-pictures-too-big: "&8 ! &c{file} &7枚の画像を除外: 大きすぎます（1枚2 MBまで、合計16 MBまで）"
+  # /tokens web: the menus and shops in Menucraft, the menu editor on editor.tmstudio.dev
+  disabled: "{prefix}&7Webエディターはオフです &8(config.yml の web-editor.enabled)&7。"
+  usage: "{prefix}&7使い方: &#b57bff/{label} web &8| &#b57bff/{label} web apply <コード> &8| &#b57bff/{label} web close"
+  usage-apply: "{prefix}&7&fSave to server &7のコードで &#b57bff/{label} web apply <コード> &7を使ってください。リンク作成後にサーバーで変更されたファイルも置き換えるには &#b57bff force &7を付けます。"
+  opening: "{prefix}&7Webエディターを開いています..."
+  link: "{prefix}&7エディターの準備ができました(有効時間 &f{time}&7): <click:open_url:'{link}'><hover:show_text:'&7クリックで開く'>&#b57bff&n{link}</hover></click>"
+  link-console: "{prefix}&7エディターの準備ができました(有効時間 &f{time}&7): &f{link}"
+  no-session: "{prefix}&7開いているエディターはありません。先に &#b57bff/{label} web &7を使ってください。"
+  fetching: "{prefix}&7変更を取得しています..."
+  bad-code: "{prefix}&7このコードは無効か、別のエディターのものです。もう一度 &fSave to server &7を使ってください。"
+  changes-header: "{prefix}&7エディターからの変更 &8(&f{count}&8)&7:"
+  change-new: "  &a+ &f{file} &8新規"
+  change-changed: "  &e~ &f{file} &8変更"
+  change-bad: "  &c✖ &f{file} &8未使用: &7{reason}"
+  change-conflict: "  &6! &f{file} &8リンク作成後にサーバーで変更されました: &7未使用"
+  change-glyph: "  &e~ &f{file} &8その画像は別のメニューが使用中でした: &7空きの画像を割り当てました。パックを再ダウンロードしてください。"
+  conflicts: "{prefix}&6リンク作成後に &f{count} &6ファイルがサーバーで変更されました &8(ゲーム内、手作業、または別の管理者)&7。そのまま残してあるので何も失われません。&#b57bff/{label} web &7で新しいリンクを作るか、それでも置き換える場合は: &#b57bff/{label} web apply {code} force"
+  changes-same: "{prefix}&7サーバーのファイルと違いはありません。"
+  nothing-good: "{prefix}&7適用するものはありません。"
+  confirm: "{prefix}&f{count} &7ファイルを適用しますか? <click:run_command:'/{label} web confirm'><hover:show_text:'&7先にバックアップを作ります'>&a[適用]</hover></click> <click:run_command:'/{label} web cancel'><hover:show_text:'&7何も変わりません'>&c[キャンセル]</hover></click>"
+  nothing-pending: "{prefix}&7適用待ちのものはありません。"
+  try-hint: "{prefix}&7先に見てみる？ <click:run_command:'/{label} web try'><hover:show_text:'&7あなただけに見えます。何も保存されません'>&e[試す]</hover></click>"
+  try-player: "{prefix}&7試せるのはゲーム内のプレイヤーだけです。"
+  try-sending: "{prefix}&7あなた専用に新しい画像のパックを作っています..."
+  try-no-pack: "{prefix}&7新しい画像を表示できません（{reason}）：メニューは古い画像で開きます。"
+  trying: "{prefix}&7今はあなただけに見えています。 <click:run_command:'/{label} web confirm'><hover:show_text:'&7先にバックアップを作ります'>&a[適用]</hover></click> <click:run_command:'/{label} web cancel'><hover:show_text:'&7何も変わりません'>&c[キャンセル]</hover></click>"
+  try-failed: "{prefix}&cこのメニューは試しに開けません。適用すると見られます。"
+  cancelled: "{prefix}&7キャンセルしました。何も変わっていません。"
+  applied: "{prefix}&a適用しました &8(&f{count} &7ファイル、バックアップ &f{backup}&8)&7。元に戻すには &#b57bff/tokens web undo&7。"
+  failed: "{prefix}&cうまくいきませんでした: &7{error}"
+  undone: "{prefix}&7最後の適用を元に戻しました。"
+  nothing-undo: "{prefix}&7元に戻すものはありません。"
+  error-network: "{prefix}&cサイトが応答しませんでした。少ししてからもう一度試してください。"
+  error-busy: "{prefix}&c開いているエディターが多すぎます。後でもう一度試してください。"
+  error-large: "{prefix}&cメニューがエディターには大きすぎます。"
+  error-refused: "{prefix}&cサイトがファイルを受け付けませんでした。"
+  closed: "{prefix}&7エディターのリンクを閉じました。"
+  nothing-close: "{prefix}&7開いているエディターのリンクはありません。"
+  cooldown: "{prefix}&7もう一度開くまで &f{time} 秒 &7待ってください。"
+
+# Maximum balance, daily limits, interest and wealth tax (config.yml economy)
+economy:
+  alert: "{prefix}&c⚠ &f{player} &7が今日 &f{amount} トークン &7を稼ぎました ({line} 以上)。履歴を確認してください。"
+  max-reached: "{prefix}&7最大残高 &f{max} トークン &7に達しました。"
+  earn-limit: "{prefix}&7今日稼げるトークンの上限 (&f{limit}&7) に達しました。また明日！"
+  pay-limit: "{prefix}&71日に送れるのは最大 &f{limit} トークン &7です。今日の残り：&f{left}&7。"
+  receiver-full: "{prefix}&f{target} &7はそんなに受け取れません：最大残高は &f{max} トークン &7です。"
+  cheque-full: "{prefix}&7この小切手は使えません：最大残高は &f{max} トークン &7です。"
+  interest: "{prefix}&a今日の利息：&f+{amount} トークン &a({percent}%)。"
+  wealth-tax: "{prefix}&7今日の富裕税：&f-{amount} トークン &7({above} を超えた分の {percent}%)。"
+
+# Undo a history line (admins, history menu)
+undo:
+  hint: "&#7D7893[<sc>shift + 右クリック – 取り消し</sc>]"
+  confirm: "{prefix}&7&f{line}&7 を取り消しますか？10秒以内にもう一度 Shift + 右クリックしてください。"
+  done: "{prefix}&a&f{target}&a の分を取り消しました：&f{line}"
+  already: "{prefix}&7この行はすでに取り消されています。"
+  error: "{prefix}&c取り消せませんでした。もう一度お試しください。"
+  other: "{prefix}&7&f{target}&7 の分も：&f{amount}"
+  other-missing: "{prefix}&7相手のプレイヤー (&f{target}&7) が見つかりません：こちら側だけ取り消しました。"
+
+codes:
+  exists: "{prefix}&cコード &f{code} &cはすでにあります：&7先に削除する (&f/{label} code delete {code}&7) か、別の名前にしてください。"
+  redeem-usage: "{prefix}&7使い方：&#b57bff/{label} redeem <code>"
+  slow: "{prefix}&7少し待ってから、別のコードを試してください。"
+  unknown: "{prefix}&7このコードは存在しません。"
+  expired: "{prefix}&7このコードは期限切れです。"
+  already: "{prefix}&7このコードはすでに使いました。"
+  used-up: "{prefix}&7このコードは使われすぎて、もう使えません。"
+  redeemed: "{prefix}&aコード &f{code} &aを使いました：&f+{amount} トークン&a！"
+  usage: "{prefix}&7使い方：&#b57bff/{label} code create <CODE> <amount> [uses] [days]&7、&#b57bff/{label} code delete <CODE> &7または &#b57bff/{label} code list"
+  created: "{prefix}&aコード &f{code} &aを作りました：&f{amount} トークン&a、使用回数 &f{uses}&a、日数 &f{days}&a。"
+  deleted: "{prefix}&7コード &f{code} &7を削除しました。"
+  none: "{prefix}&7コードはありません。"
+  list-header: " &#b57bff&lコード"
+  list-line: " &f{code} &8· &#b57bff{amount} トークン &8· &7使用回数 {uses} &8· &7残り日数 {days}"
+
+
+requests:
+  disabled: "{prefix}&7支払いリクエストはオフです。"
+  usage: "{prefix}&7使い方：&#b57bff/{label} request <player> <amount>"
+  self: "{prefix}&7自分にはお願いできません。"
+  pending: "{prefix}&7すでに &f{target} &7にお願いしています：返事を待ってください。"
+  busy: "{prefix}&f{target} &7には今、リクエストが多すぎます。"
+  sent: "{prefix}&7&f{target} &7に &f{amount} トークン &7をお願いしました。"
+  received: "{prefix}&f{player} &7があなたに &f{amount} トークン &7をお願いしています。<click:run_command:'/{label} request accept {player}'><hover:show_text:'&a{amount} トークンを払う'>&a&l[支払う]</hover></click> <click:run_command:'/{label} request deny {player}'><hover:show_text:'&c断る'>&c&l[断る]</hover></click> &8({seconds}秒)"
+  none: "{prefix}&7&f{player}&7 からのリクエストはありません (または期限切れです)。"
+  denied: "{prefix}&7&f{player}&7 のリクエストを断りました。"
+  denied-you: "{prefix}&f{target} &7が &f{amount} トークン &7のリクエストを断りました。"
+
+
+bounty:
+  disabled: "{prefix}&7懸賞金はオフです。"
+  on-player: "{prefix}&7&f{target}&7 の懸賞金：&#b57bff{amount} トークン"
+  min: "{prefix}&7懸賞金の最低額は &f{min} トークン &7です。"
+  self: "{prefix}&7自分に懸賞金はかけられません。"
+  placed: "{prefix}&f{player} &7が &f{target} &7に &#b57bff{amount} トークン &7の懸賞金をかけました！合計：&#b57bff{total} トークン"
+  claimed: "{prefix}&f{player} &7が &f{target} &7を倒して、懸賞金 &#b57bff{amount} トークン &7を手に入れました！"
+  none: "{prefix}&7懸賞金はありません。"
+  list-header: " &#b57bff&l懸賞金"
+  list-line: " &7#{place} &f{target} &8· &#b57bff{amount} トークン"
+  max: "{prefix}&7懸賞金の最高額は &f{max} トークン &7です。"
+  max-total: "{prefix}&f{target} &7にはこれ以上かけられません。追加できるのは最大 &f{max} トークン &7です。"
+  max-active: "{prefix}&7同時にかけられる懸賞金の上限です（&f{max}&7）。"
+  cooldown: "{prefix}&7次の懸賞金まで &f{time} &7待ってください。"
+  busy: "{prefix}&7少し待ってください。前の懸賞金をまだ処理中です。"
+  offline: "{prefix}&f{target} &7はオフラインです。懸賞金はオンラインのプレイヤーだけにかけられます。"
+  exempt: "{prefix}&f{target} &7には懸賞金をかけられません。"
+  placed-you: "{prefix}&f{target} &7に &#b57bff{amount} トークン &7をかけました。合計：&#b57bff{total} トークン"
+  expired: "{prefix}&f{target} &7への懸賞金が期限切れになり、&#b57bff{amount} トークン &7が戻りました。"
+
+
+lottery:
+  disabled: "{prefix}&7宝くじはオフです。"
+  info: "{prefix}&7宝くじ：賞金 &#b57bff{pot} トークン&7、1枚 &f{price} トークン&7、持っている枚数 &f{have}&7、抽選まで &f{time}&7。<click:suggest_command:'/{label} lottery buy 1'><hover:show_text:'&7クリックして入力'>&a&l[買う]</hover></click>"
+  max: "{prefix}&71回の抽選で買えるのは最大 &f{max} &7枚です (今 &f{have}&7 枚)。"
+  bought: "{prefix}&a&f{tickets} &a枚を &f{cost} トークン &aで買いました。持っている枚数 &f{have}&a、賞金 &#b57bff{pot} トークン&a、抽選まで &f{time}&a。"
+  postponed: "{prefix}&7宝くじの参加者が足りません (最低 {min} 人)：チケットは次の抽選に持ち越されます。"
+  winner: "{prefix}&f{player} &aが宝くじに当選しました：&#b57bff{amount} トークン&a！ &8({total} 枚中 {tickets} 枚)"
+
+
+# visuals.yml: leaderboards, podiums, toasts, resource pack files
+visuals:
+  bad-item: "{prefix}&c「{input}」はアイテムではありません：&7DIAMOND や GOLD_INGOT のような名前を書いてください。"
+  bad-columns: "{prefix}&c「{input}」はグループの数ではありません：&7auto か 1〜4 を書いてください。"
+  bad-ranking: "{prefix}&c「{input}」はランキングではありません。&7次から選んでください：&f{list}"
+  bad-style: "{prefix}&c「{input}」はスタイルではありません。&7スタイル：&f{list}"
+  bad-size: "{prefix}&c「{input}」は順位の数ではありません：&71〜100 で入力してください。"
+  podium-title-auto: "{prefix}&a&f{id} &aのタイトルが1位の上に戻りました。"
+  no-place: "{prefix}&7&f{id} &7に &f{place} &7位はありません。"
+  place-taken: "{prefix}&c&f{place} &c位はすでにこのブロックにあります：&7別のブロックに立ってください。"
+  tool-name: "&#FFC83D表彰台ツール &7({id})"
+  tool-given: "{prefix}&a&f{id}&a の表彰台ツール：ブロックを右クリックすると次の順位を置けます (像はあなたの方を向きます)。スニーク + 空中で右クリックでしまえます。"
+  tool-done: "{prefix}&7&f{id} &7の表彰台ツールをしまいました。"
+  pay-none: "{prefix}&7送れるトークンがありません (最低 &f{min}&7 必要です)。"
+  pay-no-player: "{prefix}&7ウィンドウにプレイヤー名を入力してください。"
+  pay-no-amount: "{prefix}&7送るトークンの数を選んでください。"
+  tooltips-off: "{prefix}&7ツールチップスタイルはオフです：設定 → 見た目 → ツールチップスタイル でオンにしてください。"
+  tool-lore:
+    - "&7ブロックを右クリック：次の順位。"
+    - "&7スニーク + 空中で右クリック：しまう。"
+  toast-off: "{prefix}&7トーストはオフです：設定 → 見た目 → トースト でオンにしてください。"
+  turned-on: "{prefix}&7{kind} はオフでした：今はオンです (オフにするには 設定 → 見た目)。"
+  ranking:
+    yesterday: "昨日の稼ぎランキング"
+    last-week: "先週の稼ぎランキング"
+    last-month: "先月の稼ぎランキング"
+    yearly: "今年の稼ぎランキング"
+    last-year: "昨年の稼ぎランキング"
+    alltime: "歴代の稼ぎランキング"
+    balance: "お金持ちランキング"
+    daily: "今日の稼ぎランキング"
+    weekly: "今週の稼ぎランキング"
+    monthly: "今月の稼ぎランキング"
+    season: "シーズンのトップ"
+  minutes: "{n}分"
+  seconds: "{n}秒"
+  board-list: "{prefix}&7{kind}：&f{list}"
+  board-old: "{prefix}&7このサーバーは &f{version} &7より古いです：ボードは枠なしの浮かぶ文字で表示されます。"
+  podium-old: "{prefix}&7このサーバーは &f{version} &7より古いです：像はプレイヤーの頭をつけたアーマースタンドです。"
+  board-usage: "{prefix}&7使い方：&#b57bff/{label} leaderboard create|move|delete|ranking|size|columns|style <name>&7 または &#b57bff/{label} leaderboard list"
+  podium-usage: "{prefix}&7使い方：&#b57bff/{label} podium create <name> [ranking]&7、&#b57bff/{label} podium place <name> <place>&7、&#b57bff/{label} podium unplace <name> <place>&7、&#b57bff/{label} podium tool <name>&7、&#b57bff/{label} podium title <name>&7 または &#b57bff/{label} podium delete <name>"
+  board-exists: "{prefix}&7&f{id} &7という名前のものがすでにあります。"
+  board-missing: "{prefix}&7&f{id} &7という名前のものはありません。"
+  board-created: "{prefix}&aランキングボード &f{id} &aをここに作りました (&f{ranking}&a)。あなたが見ている方を向きます。"
+  board-moved: "{prefix}&aランキングボード &f{id} &aをここに移動しました。"
+  board-deleted: "{prefix}&7&f{id} &7を削除しました。"
+  board-changed: "{prefix}&a&f{id} &aを変更しました。"
+  podium-created: "{prefix}&a表彰台 &f{id} &aを作りました：1位はここです。次は2位の場所に立って &f/{label} podium place {id} 2&a と入力してください。"
+  podium-placed: "{prefix}&a&f{id} &aの &f{place} &a位はここです。"
+  podium-title: "{prefix}&a&f{id} &aのタイトルがここに浮かんでいます。"
+  toast-usage: "{prefix}&7使い方：&#b57bff/{label} toast <player> [ITEM] <text>"
+  toast-sent: "{prefix}&7&f{player} &7にトーストを表示しました。"
+  pack-written: "{prefix}&7リソースパックのファイルを書き出しました：&f{folder} &7と &f{zip}&7。server.properties 用の SHA-1：&f<click:copy_to_clipboard:'{sha1}'><hover:show_text:'&7クリックしてコピー'>{sha1}</hover></click>"
+
+drawn:
+  failed: "{prefix}&cできませんでした: &7{error}"
+  copied: "{prefix}&7&f{from} &7の絵が &f{menu} &7に入りました。ボタンに合わせるためエディターが開きます。"
+  restored: "{prefix}&7メニュー &f{menu} &7を元に戻しました（前のバージョンも残っています）。"
+
+# Reasons shown with an error (an import, a change from the web editor...)
+reasons:
+  import-unknown: "不明なソース"
+  import-inside: "ファイルは plugins フォルダーの中に置いてください"
+  import-not-found: "ファイルが見つかりません: {0}"
+  import-yml: ".yml ファイルのみ"
+  import-write-file: "ファイルを書いてください (例: OtherPlugin/data.yml)"
+  import-tm-table: "TokenManager の設定のテーブル名がおかしいです"
+  import-pp-table: "PlayerPoints のデータベースにポイントのテーブルがありません"
+  import-pp-none: "PlayerPoints のデータが見つかりません。MySQL の場合は先に /points export を実行してから再度インポートしてください"
+  import-missing: "{0} はこのサーバーにありません (プラグインも plugins/{1} フォルダーもありません)"
+  import-no-data: "{0} に問い合わせできず、plugins/{1} にデータがありません"
+  import-no-balances: "plugins/{0} に残高が見つかりません (MySQL を使っている場合はプラグインを有効にして API を使ってください)"
+  web-not-text: "テキストではありません"
+  web-too-large: "大きすぎます"
+  web-bad-yaml: "YAML が正しくありません"
+  web-button-missing: "ボタン '{0}' がありません"
+  web-slot-out: "スロットがメニューの外です"
+  web-negative: "負の数です"
+  web-rows: "行数は1〜6にしてください"
+  web-name: "その名前は使えません"
+  core-too-old: "FlareCore が古すぎます"
+  core-needed: "FlareCore 1.2 以降が必要です"
+  no-skin: "{0} に絵がありません"
+# Texts of visuals.yml that players see: a text still equal to the English one of visuals.yml is shown with these.
+visual-texts:
+  exact:
+    milestone: "&#FFC83D{milestone} トークン達成"
+    milestone-big: "&#FFC83D&l{milestone} トークン!"
+    daily: "&#FFC83D{day} 日連続!"
+    pay-title: "&#FFC83D&lトークンを支払う"
+    pay-body1: "&#D9B8FF他のプレイヤーにトークンを送る"
+    pay-body2: "&7残高: &#FFC83D{balance} トークン"
+    pay-player: "&#D9B8FFプレイヤー"
+    pay-amount: "&#FFC83D数"
+    pay-send: "&a送る"
+    pay-send-tip: "&7トークンを送る"
+    cancel: "&cキャンセル"
+    buy-title: "&#FFC83D&l購入の確認"
+    buy-price: "&7価格: &#FFC83D{price} トークン"
+    buy-body: "&f{product} &fを &#FFC83D{price} トークン&fで購入しますか?"
+    confirm-yes: "&aはい"
+    confirm-no: "&cいいえ"
+  parts:
+    top: "トークン TOP"
+    updated: "{refresh} ごとに更新"
+
+# Settings > Players > Manage a player
+players:
+  no-bounty: "{prefix}&f{target} &7に懸賞金はかかっていません。"
+  bounty-removed: "{prefix}&f{target} &7の懸賞金を外しました: &#b57bff{amount} トークン&7がかけた人に戻りました。"
+  daily-reset: "{prefix}&f{target} &7のデイリー連続が1日目に戻りました。"
+  limits-reset: "{prefix}&f{target} &7の購入上限をリセットしました（&f{count}&7）。"
+  quests-reset: "{prefix}&f{target} &7のミッションが0からになりました。"
+
+# Showcase mode (TMDevelopment showcase server only)
+showcase:
+  inactive: "{prefix}&7ショーケースモードはオフです。"
+  not-unlocked: "{prefix}&c解除されていません。"
+  wait: "{prefix}&7試行回数が多すぎます。{minutes} 分待ってください。"
+  checking: "{prefix}&7確認中..."
+  unlocked: "{prefix}&aこのサーバーのショーケースモードはオンです。"
+  locked: "{prefix}&7ショーケースモードをオフにし、キーを削除しました。"
+  no-connection: "{prefix}&ctmstudio.dev に接続できません。後でもう一度試してください。"
+  state-on: "&aオン"
+  state-off: "&cオフ"
+  status:
+    - "{prefix}&7ショーケースモード: {state}"
+    - "&7サーバーID: &f{server}"
+    - "&7解除日時: &f{when}"
+    - "&7現在のセッション: &f{sessions}"
+  usage: "{prefix}&7使い方: /{label} showcase <unlock|lock|status|start <プレイヤー>|end <プレイヤー>>"
+  ask-password: "{prefix}&7チャットにパスワードを入力してください（他の人には見えません）。やめるには &fcancel&7 と入力。"
+  no-password-in-command: "{prefix}&cコマンドにパスワードを書かないでください: サーバーはコマンドをログに残します。&f/{label} showcase unlock&c を使い、チャットに入力してください。"
+  console-only: "{prefix}&7セッションを開始・終了できるのはコンソールだけです。"
+  op-only: "{prefix}&7これができるのはコンソールかオペレーターだけです。"
+  not-online: "{prefix}&7{player} はオンラインではありません。"
+  started: "{prefix}&7{player} はショーケースセッション中です。"
+  ended: "{prefix}&7{player} のショーケースセッションが終了しました。"
+  already: "{prefix}&7{player} はすでにセッション中です。"
+  not-in: "{prefix}&7{player} はセッション中ではありません。"
+  bye: "{prefix}&7ショーケース終了: デモトークンは消え、何も保存されていません。"
+  disabled: "{prefix}&cショーケースでは無効です。"
+  actions-skipped: "{prefix}&8ショーケースでは報酬やメニューのサーバーコマンドは実行されません。"
+  daily-day: "{prefix}&8ショーケース: 受け取るたびに新しい日として数えるので、連続日数とマイルストーンを確認できます。"
+  welcome:
+    - "&8&m                                        "
+    - "&d&lFlareTokens &7ショーケース"
+    - "&7管理者としてプラグインを見られます。この訪問だけのデモトークン &f{balance} &7を持っています。"
+    - "&7&f/{label} shop&7、&f/{label} daily&7、&f/{label} settings &7を試してみてください。"
+    - "&7ここでの操作は保存されず、他のプレイヤーにも見えません。"
+    - "&8&m                                        "

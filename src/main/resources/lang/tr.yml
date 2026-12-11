@@ -1,0 +1,790 @@
+#  Flare Tokens · lang/tr.yml · chat messages (menu texts are in menus/ and shops/)
+#  One line or a list of lines   ·   "" or [] = off   ·   {prefix} = the prefix below
+#
+#  ── Format ──────────────────────────────────────────────
+#  Colors    &a &c &e &f &7 ...   &l bold  &o italic  &n underline
+#  Hex       "&#b57bffText"   Gradient "<gradient:#8e2de2:#c471f5>Text</gradient>"
+#  Click     "<click:run_command:'/tokens'>Text</click>"   Hover "<hover:show_text:'Text'>Text</hover>"
+#  Every message also understands PlaceholderAPI placeholders.
+
+prefix: "<gradient:#8e2de2:#c471f5><bold>TOKENS</bold></gradient> &7» &7"
+
+general:
+  player-offline: "{prefix}&f{target} &7çevrimiçi değil."
+  no-permission: "{prefix}&cBunu yapmak için iznin yok."
+  players-only: "{prefix}&cBunu yalnızca oyuncular kullanabilir."
+  player-not-found: "{prefix}&f{target} &7sunucuya hiç girmedi."
+  invalid-amount: "{prefix}&f{input} &7geçerli bir miktar değil."
+  unknown-command: "{prefix}&7Bilinmeyen komut. <click:run_command:'/{label} help'><hover:show_text:'&7Komutları görmek için tıkla'>&#b57bff/{label} help</hover></click>"
+  reloaded: "{prefix}&7Dosyalar yeniden yüklendi &8(&7{shops} mağaza&8)&7."
+  config-broken: "{prefix}&cconfig.yml dosyasında bir hata var &7(konsola bak): hiçbir şey yeniden yüklenmedi. Dosyayı düzelt ve /tokens reload yaz."
+  menus-reset-warn: "{prefix}&7Bu işlem varsayılan menüleri (&ftokens, top, history, confirm&7) ve mağazaları (&fmain, ranks, items&7) yeni görünümle değiştirir. Mevcut dosyaların önce yedeklenir. Devam etmek için &f/tokens menus reset confirm &7yaz."
+  menus-reset-done: "{prefix}&7Menüler sıfırlandı. Eski dosyaların &f{folder} &7klasörüne kaydedildi."
+  menus-reset-failed: "{prefix}&cMenüler sıfırlanamadı: &7{error}"
+  everyone: "herkes"
+  cancelled: "{prefix}&7Başka bir eklenti bu değişikliği engelledi."
+  wait: "{prefix}&7Bunu tekrar yapmadan önce biraz bekle."
+
+# Shown when a player writes /tokens
+balance:
+  self: "{prefix}&7&#b57bff{tokens_commas} &7tokenin var."
+  other: "{prefix}&f{target} &7oyuncusunun &#b57bff{amount_commas} &7tokeni var."
+  hint: "{prefix}<click:run_command:'/{label} help'><hover:show_text:'&7Komutları görmek için tıkla'>&7Komutlar: &#b57bff/{label} help</hover></click>"
+
+first-join: "{prefix}&7Hoş geldin! &#b57bff{amount_commas} &7token kazandın."
+
+help:
+  # Only the commands the player can use are shown. Lines are clickable.
+  header:
+    - ""
+    - " <gradient:#8e2de2:#c471f5>FLARE TOKENS</gradient> &7v{version}"
+    - ""
+  # only for the staff (who has a staff command): a short note with the link to the wiki
+  admin:
+    - " &7Sunucunun token ekonomisi: ödüller, mağaza, sıralamalar ve daha fazlası."
+    - " &7Her şey &f/{label} settings&7 içinden ayarlanır, her seçenek şurada anlatılır: <click:open_url:'https://tmstudio.dev/wiki/flaretokens'><hover:show_text:'&7Wiki’yi açmak için tıkla'>&#b57bff&nwiki</hover></click>&7."
+    - ""
+  sections:
+    mine: " &#B57BFF▍ &#E9DDFF&lTokenlerin"
+    earn: " &#B57BFF▍ &#E9DDFF&lToken kazan"
+    use: " &#B57BFF▍ &#E9DDFF&lTokenlerini kullan"
+    balances: " &#FFC83D▍ &#FFE7A8&lBakiyeler"
+    events: " &#FFC83D▍ &#FFE7A8&lBooster, indirim ve kodlar"
+    visuals: " &#FFC83D▍ &#FFE7A8&lSıralamalar ve görseller"
+    server: " &#FFC83D▍ &#FFE7A8&lSunucu"
+  staff: " &#5F5A70━━━━━━━━ &#FFC83D&lYetkili &#5F5A70━━━━━━━━"
+  lines:
+    leaderboard: " <click:suggest_command:'/{label} leaderboard '><hover:show_text:'&7Yazmak için tıkla'>&#b57bff/{label} leaderboard &7<create|move|ranking|size|columns|style|delete|list> <name></hover></click> &7- havada duran sıralamalar"
+    podium: " <click:suggest_command:'/{label} podium '><hover:show_text:'&7Yazmak için tıkla'>&#b57bff/{label} podium &7<create|place|unplace|tool|title|delete> <name></hover></click> &7- heykelli podyumlar"
+    toast: " <click:suggest_command:'/{label} toast '><hover:show_text:'&7Yazmak için tıkla'>&#b57bff/{label} toast &7<player> [ITEM] <text></hover></click> &7- bir toast dene"
+    pack: " <click:suggest_command:'/{label} pack '><hover:show_text:'&7Yazmak için tıkla'>&#b57bff/{label} pack</hover></click> &7- kaynak paketi dosyaları ve SHA-1"
+    balance: " <click:suggest_command:'/{label} balance '><hover:show_text:'&7Yazmak için tıkla'>&#b57bff/{label} balance &7[player]</hover></click> &7- bakiyeyi gör"
+    pay: " <click:suggest_command:'/{label} pay '><hover:show_text:'&7Yazmak için tıkla'>&#b57bff/{label} pay &7<player> <amount></hover></click> &7- token gönder"
+    daily: " <click:run_command:'/{label} daily'><hover:show_text:'&7Almak için tıkla'>&#b57bff/{label} daily</hover></click> &7- günlük ödül"
+    exchange: " <click:run_command:'/{label} exchange'><hover:show_text:'&7Fiyatları görmek için tıkla'>&#b57bff/{label} exchange &7<buy|sell> <amount></hover></click> &7- para veya seviye <-> token"
+    booster-status: " <click:run_command:'/{label} booster'><hover:show_text:'&7Görmek için tıkla'>&#b57bff/{label} booster</hover></click> &7- aktif token boosterları"
+    booster: " <click:suggest_command:'/{label} booster '><hover:show_text:'&7Yazmak için tıkla'>&#b57bff/{label} booster &7<multiplier> <time> [player|*] | stop</hover></click> &7- token boosterları"
+    paytoggle: " <click:run_command:'/{label} paytoggle'><hover:show_text:'&7Değiştirmek için tıkla'>&#b57bff/{label} paytoggle</hover></click> &7- ödemeleri kabul et veya reddet"
+    withdraw: " <click:suggest_command:'/{label} withdraw '><hover:show_text:'&7Yazmak için tıkla'>&#b57bff/{label} withdraw &7<amount></hover></click> &7- tokenleri çeke dönüştür"
+    menu: " <click:run_command:'/{label} menu'><hover:show_text:'&7Açmak için tıkla'>&#b57bff/{label} menu</hover></click> &7- token menün"
+    quests: " <click:run_command:'/{label} quests'><hover:show_text:'&7Açmak için tıkla'>&#b57bff/{label} quests</hover></click> &7- token kazandıran görevler"
+    season: " <click:run_command:'/{label} season'><hover:show_text:'&7Görmek için tıkla'>&#b57bff/{label} season</hover></click> &7- mevcut sezon ve kazananlar"
+    shop: " <click:run_command:'/{label} shop'><hover:show_text:'&7Açmak için tıkla'>&#b57bff/{label} shop &7[shop]</hover></click> &7- mağazayı aç"
+    top: " <click:run_command:'/{label} top'><hover:show_text:'&7Açmak için tıkla'>&#b57bff/{label} top &7[ranking]</hover></click> &7- en zengin oyuncular"
+    vote: " <click:run_command:'/{label} vote'><hover:show_text:'&7Görmek için tıkla'>&#b57bff/{label} vote</hover></click> &7- oy bağlantıları"
+    redeem: " <click:suggest_command:'/{label} redeem '><hover:show_text:'&7Yazmak için tıkla'>&#b57bff/{label} redeem &7<code></hover></click> &7- koddan token al"
+    request: " <click:suggest_command:'/{label} request '><hover:show_text:'&7Yazmak için tıkla'>&#b57bff/{label} request &7<player> <amount></hover></click> &7- bir oyuncudan token iste"
+    bounty: " <click:suggest_command:'/{label} bounty '><hover:show_text:'&7Yazmak için tıkla'>&#b57bff/{label} bounty &7[player] [amount]</hover></click> &7- oyuncular için ödüller"
+    lottery: " <click:run_command:'/{label} lottery'><hover:show_text:'&7Açmak için tıkla'>&#b57bff/{label} lottery &7[buy <tickets>]</hover></click> &7- piyango"
+    code: " <click:suggest_command:'/{label} code '><hover:show_text:'&7Yazmak için tıkla'>&#b57bff/{label} code &7<create|delete|list></hover></click> &7- kullanım kodları"
+    history: " <click:run_command:'/{label} history'><hover:show_text:'&7Açmak için tıkla'>&#b57bff/{label} history &7[player]</hover></click> &7- kazanılan ve harcanan tokenler"
+    give: " <click:suggest_command:'/{label} give '><hover:show_text:'&7Yazmak için tıkla'>&#b57bff/{label} give &7<player|*> <amount> [-s]</hover></click> &7- token ver"
+    remove: " <click:suggest_command:'/{label} remove '><hover:show_text:'&7Yazmak için tıkla'>&#b57bff/{label} remove &7<player|*> <amount> [-s]</hover></click> &7- token al"
+    set: " <click:suggest_command:'/{label} set '><hover:show_text:'&7Yazmak için tıkla'>&#b57bff/{label} set &7<player> <amount> [-s]</hover></click> &7- bakiye belirle"
+    sale: " <click:suggest_command:'/{label} sale '><hover:show_text:'&7Yazmak için tıkla'>&#b57bff/{label} sale &7<percent> <time> [shop] | stop</hover></click> &7- süreli indirim"
+    settings: " <click:run_command:'/{label} settings'><hover:show_text:'&7Açmak için tıkla'>&#b57bff/{label} settings</hover></click> &7- tüm ayarlar tek menüde"
+    editor: " <click:run_command:'/{label} editor'><hover:show_text:'&7Açmak için tıkla'>&#b57bff/{label} editor &7[menu]</hover></click> &7- menüleri ve mağazaları oyunda düzenle &8(ayrıca /{label} layout)"
+    web: " <click:run_command:'/{label} web'><hover:show_text:'&7Web editörünü açmak için tıkla'>&#b57bff/{label} web</hover></click> &7- menüleri ve mağazaları sitede düzenle"
+    reload: " <click:run_command:'/{label} reload'><hover:show_text:'&7Yeniden yüklemek için tıkla'>&#b57bff/{label} reload</hover></click> &7- dosyaları yeniden yükle"
+    import: " <click:suggest_command:'/{label} import '><hover:show_text:'&7Yazmak için tıkla'>&#b57bff/{label} import &7<plugin|file></hover></click> &7- başka bir eklentiden bakiyeler"
+    migrate: " <click:suggest_command:'/{label} migrate '><hover:show_text:'&7Yazmak için tıkla'>&#b57bff/{label} migrate &7<yaml|sqlite|mysql></hover></click> &7- tüm bakiyeleri kopyala"
+    version: " <click:run_command:'/{label} about'><hover:show_text:'&7Açmak için tıkla'>&#b57bff/{label} about</hover></click> &7- eklenti bilgisi ve güncellemeler"
+  footer:
+    - " &7-s = sessiz (oyuncuya mesaj gitmez)"
+    - ""
+
+usage:
+  import: "{prefix}&7Şunu kullan: &#b57bff/{label} import <tokenmanager|playerpoints|coinsengine|beasttokens|tokenenchant|gemseconomy|file <file>>"
+  balance: "{prefix}&7Kullanım: &#b57bff/{label} balance [player]"
+  pay: "{prefix}&7Kullanım: &#b57bff/{label} pay <player> <amount>"
+  withdraw: "{prefix}&7Kullanım: &#b57bff/{label} withdraw <amount>"
+  give: "{prefix}&7Kullanım: &#b57bff/{label} give <player|*> <amount> [-s]"
+  remove: "{prefix}&7Kullanım: &#b57bff/{label} remove <player|*> <amount> [-s]"
+  set: "{prefix}&7Kullanım: &#b57bff/{label} set <player> <amount> [-s]"
+  migrate: "{prefix}&7Kullanım: &#b57bff/{label} migrate <yaml|sqlite|mysql>"
+  history: "{prefix}&7Kullanım: &#b57bff/{label} history <player> [page]"
+
+admin:
+  give: "{prefix}&7&f{target} &7oyuncusuna &#b57bff{amount_commas} &7token verildi. &8({tokens_after})"
+  give-all: "{prefix}&7Çevrimiçi &f{count} &7oyuncuya &#b57bff{amount_commas} &7token verildi."
+  remove: "{prefix}&7&f{target} &7oyuncusundan &#b57bff{amount_commas} &7token alındı. &8({tokens_after})"
+  remove-all: "{prefix}&7Çevrimiçi &f{count} &7oyuncudan &#b57bff{amount_commas} &7token alındı."
+  set: "{prefix}&7&f{target} &7oyuncusunun bakiyesi &#b57bff{amount_commas} &7olarak ayarlandı."
+  migrate-start: "{prefix}&7Tüm bakiyeler &f{target} &7hedefine kopyalanıyor..."
+  migrate-done: "{prefix}&7&#b57bff{count} &7hesap &f{target} &7hedefine kopyalandı. Kullanmak için storage.type değerini &f{target} &7yap ve sunucuyu yeniden başlat."
+  migrate-same: "{prefix}&7Depolama zaten &f{target}&7."
+  migrate-error: "{prefix}&cBakiyeler kopyalanamadı: &7{error}"
+
+# Messages to the player whose balance changed
+received:
+  give: "{prefix}&7&#b57bff{amount_commas} &7token aldın."
+  remove: "{prefix}&#b57bff{amount_commas} &7token bakiyenden alındı."
+  set: "{prefix}&7Bakiyen artık &#b57bff{amount_commas} &7token."
+  # At the join: payments and votes that arrived while the player was offline
+  offline: "{prefix}&7Yokken &#b57bff{amount_commas} &7token aldın &8(&7{count} kez&8)&7."
+
+pay:
+  disabled: "{prefix}&7Ödemeler kapalı."
+  sent: "{prefix}&7&f{target} &7oyuncusuna &#b57bff{amount_commas} &7token gönderdin."
+  received: "{prefix}&f{player} &7sana &#b57bff{amount_commas} &7token gönderdi."
+  self: "{prefix}&7Kendine ödeme yapamazsın."
+  not-enough: "{prefix}&7&#b57bff{amount_commas} &7tokenin yok &8(&7{tokens_commas} tokenin var&8)&7."
+  min: "{prefix}&7En az &#b57bff{min} &7token gönderebilirsin."
+  offline: "{prefix}&f{target} &7çevrimiçi değil."
+  cooldown: "{prefix}&7Tekrar ödeme yapmadan önce &f{seconds}sn &7bekle."
+  # Shown to the sender when pay.tax-percent is above 0
+  tax: "{prefix}&7&7Vergi: &#b57bff{tax_commas} &7token &8({percent}%)&7, &f{target} &#b57bff{received_commas} &7token aldı."
+  blocked: "{prefix}&f{target} &7şu anda ödeme kabul etmiyor."
+
+# /tokens daily
+daily:
+  claimed: "{prefix}&7Günlük ödül: &#b57bff+{amount_commas} token &8(&7gün &f{streak}&8)&7. Yarın: &#b57bff{next}&7."
+  boosted: "{prefix}&7&f{multiplier}x &7booster uygulandı &8(&7boostersiz {base}&8)&7."
+  already: "{prefix}&7Bugün zaten aldın. Sonraki ödül: &f{time} &7sonra."
+  reminder: "{prefix}&7Günlük ödülün hazır &8(&7gün &f{day}&8)&7: <click:run_command:'/{label} daily'><hover:show_text:'&7Almak için tıkla'>&#b57bff/{label} daily</hover></click>"
+  disabled: "{prefix}&7Günlük ödüller bu sunucuda kapalı."
+  # config.yml daily.milestones.<day>.broadcast
+  milestone-broadcast: "{prefix}&f{player} &7günlük ödülü &#b57bff{day} gün üst üste &7aldı!"
+  error: "{prefix}&7Ödülün şu an okunamadı, birazdan tekrar dene."
+  # %flaretokens_daily_ready%
+  placeholder-ready: "Hazır"
+  placeholder-claimed: "Alındı"
+
+# Tokens for time played ({prefix} is left out in the action bar)
+playtime:
+  reward: "{prefix}&#b57bff+{amount_commas} token &7{minutes} dakika oynadığın için"
+
+# /tokens exchange
+exchange:
+  info-buy: "{prefix}&7Token satın al: tanesi &f{price}&7. <click:suggest_command:'/{label} exchange buy '><hover:show_text:'&7Yazmak için tıkla'>&#b57bff/{label} exchange buy <amount></hover></click>"
+  info-sell: "{prefix}&7Token sat: tanesi &f{price}&7. <click:suggest_command:'/{label} exchange sell '><hover:show_text:'&7Yazmak için tıkla'>&#b57bff/{label} exchange sell <amount|all></hover></click>"
+  bought: "{prefix}&7&f{money} &7karşılığında &#b57bff{amount_commas} token &7satın aldın."
+  sold: "{prefix}&7&#b57bff{amount_commas} token &7satıp &f{money} &7kazandın."
+  not-enough-money: "{prefix}&7&#b57bff{amount_commas} token &7için &f{money} &7gerekiyor."
+  min: "{prefix}&7En az &#b57bff{min} &7token takas edebilirsin."
+  buy-off: "{prefix}&7Token satın alma kapalı."
+  sell-off: "{prefix}&7Token satma kapalı."
+  usage: "{prefix}&7Kullanım: &#b57bff/{label} exchange <buy|sell> <amount> &7veya &#b57bff/{label} exchange <xp|levels> <levels>"
+  disabled: "{prefix}&7Takas bu sunucuda kapalı."
+  no-economy: "{prefix}&7Takas için Vault ve bir ekonomi eklentisi gerekir."
+  failed: "{prefix}&7Ekonomi eklentisi ödemeyi kabul etmedi, tokenlerin iade edildi."
+  info-xp: "{prefix}&7Seviye sat: her seviye &#b57bff{tokens} token&7. <click:suggest_command:'/{label} exchange xp '><hover:show_text:'&7Yazmak için tıkla'>&#b57bff/{label} exchange xp <levels|all></hover></click>"
+  info-levels: "{prefix}&7Seviye satın al: her seviye &#b57bff{tokens} token&7. <click:suggest_command:'/{label} exchange levels '><hover:show_text:'&7Yazmak için tıkla'>&#b57bff/{label} exchange levels <levels></hover></click>"
+  sold-xp: "{prefix}&7&f{levels} seviyeyi &7&#b57bff{amount_commas} token &7karşılığında sattın."
+  bought-xp: "{prefix}&7&f{levels} seviyeyi &7&#b57bff{amount_commas} token &7karşılığında satın aldın."
+  not-enough-xp: "{prefix}&7&f{levels} &7seviyen yok."
+  xp-off: "{prefix}&7Seviye satışı kapalı."
+  levels-off: "{prefix}&7Seviye satın alma kapalı."
+
+# Token boosters
+booster:
+  started: "{prefix}&a&lBOOSTER! &f{multiplier}x token &7herkes için &f{time} &7boyunca!"
+  ended: "{prefix}&7Token boosteri bitti."
+  personal: "{prefix}&7&f{time} &7boyunca &f{multiplier}x &7token boosteri kazandın!"
+  personal-ended: "{prefix}&7Token boosterin bitti."
+  status-global: "{prefix}&7Herkes için booster: &f{multiplier}x&7, &f{time} &7sonra bitiyor."
+  status-personal: "{prefix}&7Boosterin: &f{multiplier}x&7, &f{time} &7sonra bitiyor."
+  none: "{prefix}&7Şu anda booster yok."
+  given: "{prefix}&7&f{target} &7oyuncusuna &f{time} &7süreyle &f{multiplier}x &7booster verildi."
+  cleared: "{prefix}&7&f{target} &7oyuncusunun boosterları kaldırıldı."
+  usage: "{prefix}&7Kullanım: &#b57bff/{label} booster <multiplier> <time> [player|*] &7(en fazla {max}x, süre: 30m, 1h, 1d) veya &#b57bff/{label} booster stop [player|*]"
+  disabled: "{prefix}&7Boosterlar bu sunucuda kapalı."
+  # Boss bar while a booster is active (config.yml booster.bossbar)
+  bossbar-global: "&#b57bff&l{multiplier}x TOKEN &7herkes için &8· &f{time}"
+  bossbar-personal: "&#b57bff&l{multiplier}x TOKEN &8· &f{time}"
+  ask: "{prefix}&7Herkes için booster'ın &fçarpanını &7ve &fsüresini &7yaz (örn. &f2 1h&7)."
+  stronger-active: "{prefix}&7Daha güçlü bir booster zaten aktif (&f{multiplier}x&7, &f{time} &7sonra bitiyor). Önce durdur: &#b57bff/{label} booster stop"
+
+# Tokens for votes (config.yml votes)
+votes:
+  thanks: "{prefix}&7Oy verdiğin için teşekkürler! &#b57bff+{amount_commas} token&7."
+  bonus: "{prefix}&7Bugün {votes} oy: ekstra &#b57bff+{amount_commas} token&7!"
+  broadcast: "{prefix}&f{player} &7oy verdi ve &#b57bff{amount_commas} &7token kazandı. &8(/tokens vote)"
+  links-header: "{prefix}&7Sunucuya oy ver ve token kazan:"
+  no-links: "{prefix}&7Henüz oy bağlantısı yok."
+
+# Shop signs (config.yml signs). {shop} = shop name
+signs:
+  line-1: "&#8E2DE2&l[Tokens]"
+  line-2: "{shop}"
+  line-3: "&7Sağ tık"
+  line-4: "&7açmak için"
+  created: "{prefix}&7&f{shop} &7mağazası için tabela oluşturuldu."
+  unknown-shop: "{prefix}&7&f{shop} &7adında bir mağaza yok."
+
+# /tokens import <plugin>|file <file>
+import:
+  reading: "{prefix}&7Bakiyeler okunuyor..."
+  found: "{prefix}&7&f{source} &7içinde &f{count} &7bakiye bulundu (&#b57bff{total} token&7). Bunlar o oyuncuların FlareTokens bakiyesinin yerine geçer. Yazmak için: <click:suggest_command:'{command}'><hover:show_text:'&7Yazmak için tıkla'>&#b57bff{command}</hover></click>"
+  start: "{prefix}&7&f{count} &7bakiye içe aktarılıyor..."
+  done: "{prefix}&a&f{source} &akaynağından &f{count} &abakiye (&#b57bff{total} token&a) içe aktarıldı."
+  empty: "{prefix}&7&f{source} &7içinde bakiye bulunamadı."
+  unknown-names: "{prefix}&7{count} oyuncu yalnızca isimle biliniyor ve bu sunucuya hiç girmedi, bu yüzden atlandı: &f{names}"
+  error: "{prefix}&cİçe aktarılamadı: &f{error}"
+  usage: "{prefix}&7Kullanım: &#b57bff/{label} import <tokenmanager|playerpoints|coinsengine|beasttokens|tokenenchant|gemseconomy> &7veya &#b57bff/{label} import file <OtherPlugin/file.yml>"
+
+# Discord messages (config.yml discord). **bold** works, colors are removed.
+discord:
+  sale: "Token mağazasındaki tüm fiyatlarda **{time}** boyunca **%{percent} indirim**!"
+  sale-shop: "**{shop}** mağazasında **{time}** boyunca **%{percent} indirim**!"
+  booster: "Herkes için **{time}** boyunca **{multiplier}x token**!"
+  purchase: "**{player}**, **{product}** ürününü **{price} token** karşılığında satın aldı."
+
+# /tokens paytoggle (only when pay.allow-toggle is true in config.yml)
+paytoggle:
+  refused: "{prefix}&7Artık ödeme kabul etmiyorsun. &8(Tekrar açmak için /{label} paytoggle)"
+  accepted: "{prefix}&7Yeniden ödeme kabul ediyorsun."
+  disabled: "{prefix}&7Bu seçenek bu sunucuda kapalı."
+  error: "{prefix}&7Şu an değiştirilemedi, birazdan tekrar dene."
+
+withdraw:
+  disabled: "{prefix}&7Çekler kapalı."
+  done: "{prefix}&7&#b57bff{amount_commas} &7tokeni çeke dönüştürdün."
+  not-enough: "{prefix}&7&#b57bff{amount_commas} &7tokenin yok."
+  min: "{prefix}&7En az &#b57bff{min} &7token çekebilirsin."
+  inventory-full: "{prefix}&7Envanterinde boş bir yer olmalı."
+  redeemed: "{prefix}&7&#b57bff{amount_commas} &7token bozdurdun."
+  creative: "{prefix}&7Çekler yaratıcı modda kullanılamaz."
+  used: "{prefix}&7Bu çek zaten bozdurulmuş."
+  invalid: "{prefix}&7Bu çek geçerli değil."
+  error: "{prefix}&7Çek şu an kontrol edilemedi, birazdan tekrar dene."
+
+# /tokens top in chat. PlaceholderAPI placeholders in "line" are of the player of that line,
+# e.g. a rank before the name: " &#b57bff#{position} %luckperms_prefix%&f{name} &7- {amount_commas}"
+# Titles in the middle of the screen (config.yml "titles"). Leave title and subtitle empty ("") to hide one of them.
+titles:
+  quest:
+    title: "&#b57bff+{tokens} token"
+    subtitle: "&7Görev tamamlandı: &f{quest}"
+  daily:
+    title: "&#b57bff+{amount_commas} token"
+    subtitle: "&7Günlük ödül &8· &7gün &f{streak}"
+  vote:
+    title: "&#b57bff+{amount_commas} token"
+    subtitle: "&7Oy verdiğin için teşekkürler!"
+  season:
+    title: "&#b57bff+{reward} token"
+    subtitle: "&f{season} &7sezonunda &f#{place} &7. sıra"
+  playtime:
+    title: "&#b57bff+{amount_commas} token"
+    subtitle: "&7Sunucuda geçirdiğin zaman için"
+quests:
+  not-enabled: "{prefix}&7Görevler kapalı. Bir admin bunları &f/{label} settings&7 > Ödüller > Görevler içinden açabilir."
+  none: "{prefix}&7Bugün görev yok. Daha sonra tekrar gel!"
+  header:
+    - ""
+    - " <gradient:#8e2de2:#c471f5><bold>GÖREVLER</bold></gradient>"
+  line: " &7▪ &f{quest} &8- &7{progress}/{amount} &8(&#b57bff+{tokens}&8) &8· &7{time}"
+  line-ready: " <click:run_command:'/{label} quests claim {id}'><hover:show_text:'&7Almak için tıkla'>&a✔ &f{quest} &8- &aalmak için tıkla &8(&#b57bff+{tokens}&8)</hover></click>"
+  line-claimed: " &8✔ &7{quest} &8- tamam"
+  ready: "{prefix}&f{quest} &7görevi tamamlandı! &f/tokens quests &7ile ödülünü al&7."
+  done: "{prefix}&7&f{quest} &7görevi tamamlandı: &#b57bff+{tokens} &7token!"
+  cannot-claim: "{prefix}&7Bu görevin ödülünü şu an alamazsın."
+seasons:
+  not-enabled: "{prefix}&7Sezonlar kapalı. Bir yönetici bunları &f/{label} settings&7 menüsünden açabilir."
+  info:
+    - ""
+    - " <gradient:#8e2de2:#c471f5><bold>{season}</bold></gradient> &7bitmesine: &f{time}"
+    - " &7Sıran: &f{place} &7- kazanılan: &f{amount} &7token"
+    - " <click:run_command:'/{label} season top'><hover:show_text:'&7Açmak için tıkla'>&#b57bff/{label} season top</hover></click> &7- sıralama"
+    - " <click:run_command:'/{label} season history'><hover:show_text:'&7Görmek için tıkla'>&#b57bff/{label} season history</hover></click> &7- son kazananlar"
+    - ""
+  ended:
+    - ""
+    - " <gradient:#8e2de2:#c471f5><bold>{season}</bold></gradient> &7sona erdi! &f{next} &7şimdi başlıyor."
+  winner: " &#b57bff#{place} &f{player} &7- {amount} token"
+  reward: "{prefix}&7Sıralaman &f#{place} &7(&f{season}&7): &f{reward} token&7."
+  history-header: "{prefix}&f{season} &7kazananları"
+  history-line: " &#b57bff#{place} &f{player} &7- {amount}"
+  history-none: "{prefix}&7Arşivde henüz sezon yok."
+  ending: "{prefix}&7Sezon bitiriliyor..."
+
+top:
+  period-alltime: " &7Kazanılan &ftüm zamanlar"
+  period-last-year: " &7Kazanılan &fgeçen yıl"
+  period-yearly: " &7Kazanılan &fbu yıl"
+  period-last-month: " &7Kazanılan &fgeçen ay"
+  period-last-week: " &7Kazanılan &fgeçen hafta"
+  period-yesterday: " &7Kazanılan &fdün"
+  header:
+    - ""
+    - " <gradient:#8e2de2:#c471f5><bold>EN ÇOK TOKEN</bold></gradient>"
+    - ""
+  line: " &#b57bff#{position} &f{name} &7- {amount_commas}"
+  empty: " &7Henüz kimsenin tokeni yok."
+  footer: ""
+  # /tokens top daily | weekly | monthly (tokens earned in that time), shown above the list
+  period-season: " &f{season} &7sezonunda kazanılan"
+  period-daily: " &fBugün &7kazanılan"
+  period-weekly: " &fBu hafta &7kazanılan"
+  period-monthly: " &fBu ay &7kazanılan"
+
+shop:
+  disabled: "{prefix}&7Mağaza kapalı."
+  not-found: "{prefix}&7&f{shop} &7adında bir mağaza yok."
+  requirements: "{prefix}&7Bu mağazayı şu an açamazsın."
+  not-enough: "{prefix}&7&#b57bff{price} &7token gerekiyor &8(&7{missing} eksik&8)&7."
+  not-enough-money: "{prefix}&7Bunun için &#b57bff{price} &7gerekiyor."
+  opened-for: "{prefix}&7&f{shop} &7mağazası &f{target} &7için açıldı."
+  bought: "{prefix}&7{product} &7ürününü &#b57bff{price} &7tokene satın aldın."
+  no-permission-item: "{prefix}&7{product} &7ürününü alamazsın."
+  limit-reached: "{prefix}&7Şimdilik {product} &7ürününü tekrar alamazsın."
+  sold-out: "{prefix}{product} &7tükendi."
+  price-changed: "{prefix}&7{product} &7fiyatı değişti: tekrar kontrol et."
+  error: "{prefix}&cBir şeyler ters gitti, birazdan tekrar dene."
+
+# /tokens about (also /tokens version): plugin info for admins
+about:
+  header:
+    - ""
+    - " <gradient:#8e2de2:#c471f5>FLARE TOKENS</gradient>"
+  checking: " &7Güncellemeler kontrol ediliyor..."
+  # first line, depends on the update check
+  latest: " &7Eklenti sürümü: &a{version} &8- &aen son sürüm!"
+  outdated: " &7Eklenti sürümü: &c{version} &8- &c&lGÜNCEL DEĞİL! &7Lütfen &#b57bff{latest} sürümüne güncelle <click:open_url:'{url}'><hover:show_text:'&7İndirme sayfasını açmak için tıkla'>&#b57bff&n[İndir]</hover></click>"
+  failed: " &7Eklenti sürümü: &f{version} &8- &7güncellemeler şu an kontrol edilemedi"
+  check-off: " &7Eklenti sürümü: &f{version} &8- &7güncelleme kontrolü kapalı"
+  info:
+    - " &7Sunucu sürümü: &f{minecraft} &8({server})"
+    - " &7Java: &f{java} &8| &7Depolama: &f{storage}"
+    - " &7Güncelleme bildirimi: {notifier}"
+    - " &7Eklenti bağlantıları: {hooks}"
+    - " &7İzinler: <click:run_command:'/{label} about permissions'><hover:show_text:'&7Tüm izinleri görmek için tıkla'>&#b57bff&n[Listeyi göster]</hover></click>"
+  notifier-on: "&aaçık"
+  notifier-off: "&ckapalı"
+  # {hook} = name of the plugin; hooked = installed and in use, missing = not installed
+  hooked: "&a{hook}"
+  missing: "&8{hook}"
+  separator: "&7, "
+  permissions:
+    header:
+      - ""
+      - " <gradient:#8e2de2:#c471f5>FLARE TOKENS</gradient> &7izinleri"
+    line: " <click:copy_to_clipboard:'{permission}'><hover:show_text:'&7Kopyalamak için tıkla'>&#b57bff{permission}</hover></click> &8- &7{description} &8({default})"
+    # who has it without a permissions plugin
+    everyone: "herkes"
+    op: "op"
+    not-op: "op değil"
+    nobody: "hiç kimse"
+
+# Sent to admins (flaretokens.admin) when they join and a new version is out
+update:
+  available: "{prefix}&7FlareTokens &#b57bff{latest} &7yayınlandı &8(&7sende {version} var&8)&7. <click:open_url:'{url}'><hover:show_text:'&7İndirme sayfasını açmak için tıkla'>&#b57bff&n[İndir]</hover></click>"
+
+drops:
+  # Default message of drops.yml (when a mob has no "actions")
+  received: "&#b57bff+{amount} token"
+
+history:
+  header:
+    - ""
+    - " <gradient:#8e2de2:#c471f5><bold>GEÇMİŞ</bold></gradient> &7- &f{target} &8(&7sayfa {page}&8)"
+  line: " &8{date} &#b57bff{sign}{amount} &7→ &f{balance} &8· &7{cause} &8({server})"
+  empty: " &7Burada bir şey yok."
+
+# Timed sales (/tokens sale). {percent} {time} {shop}
+sale:
+  started: "{prefix}&a&lİNDİRİM! &f-{percent}% &7{shop} &7için &f{time} &7boyunca!"
+  ended: "{prefix}&7İndirim bitti."
+  every-shop: "tüm mağazalar"
+  status: "{prefix}&7İndirim: {shop} &7için &f-{percent}%&7, &f{time} &7sonra bitiyor."
+  none: "{prefix}&7Şu anda indirim yok."
+  usage: "{prefix}&7Kullanım: &#b57bff/{label} sale <percent> <time> [shop] &7(süre: 30m, 2h, 1d) veya &#b57bff/{label} sale stop"
+  ask: "{prefix}&7Sohbete &f<percent> <time> [shop] &7yaz, örn. &f20 2h&7."
+
+# "Write it in chat" of the admin menus
+input:
+  hint: "{prefix}<click:suggest_command:'{current}'><hover:show_text:'&7Yazmak için tıkla'>&8[&7şu an: &f{current}&8]</hover></click> &7Geri dönmek için <click:run_command:'/flaretokens input cancel'><hover:show_text:'&7İptal için tıkla'>&f&ncancel</hover></click> &7yaz."
+  hint-empty: "{prefix}&7Geri dönmek için <click:run_command:'/flaretokens input cancel'><hover:show_text:'&7İptal için tıkla'>&f&ncancel</hover></click> &7yaz."
+  cancelled: "{prefix}&7İptal edildi."
+
+editor:
+  editing: "{prefix}&7&f{menu} &7düzenleniyor: eşyaları taşı, palet için bir yuvaya &fshift + sağ tık &7yap, ürün ayarları için bir eşyaya &fshift + sol tık &7yap. Kaydetmek için menüyü kapat."
+  saved: "{prefix}&7&f{menu} &7kaydedildi."
+  admin-only-on: "{prefix}&7Artık yalnızca yöneticiler görüyor."
+  admin-only-off: "{prefix}&7Artık herkes görüyor."
+  ask-price: "{prefix}&7Tokenle &ffiyatı &7yaz."
+  ask-dynamic-range: "{prefix}&7Normal fiyatın yüzdesi olarak &fen düşük ve en yüksek fiyatı &7yaz (örnek: &f50 200&7)."
+  ask-dynamic-demand: "{prefix}&7&fher alımda +%&7 ve &f10 dakikada -%&7 değerini yaz (örnek: &f3 2&7)."
+  ask-dynamic-swing: "{prefix}&7Fiyatın yukarı veya aşağı kaç % oynayabileceğini yaz (örnek: &f20&7)."
+  ask-limit: "{prefix}&7&fher oyuncunun &7kaç kez satın alabileceğini yaz (0 = sınırsız)."
+  ask-stock: "{prefix}&7&ftüm sunucu &7için kaç adet olduğunu yaz (0 = stok yok)."
+  ask-permission: "{prefix}&7Satın almak için gereken &fizni &7yaz (none = herkes)."
+  ask-name: "{prefix}&7Eşyanın &fadını &7yaz (renkler ve gradyanlar çalışır)."
+  ask-command: "{prefix}&7Satın alınınca çalışacak &fkonsol komutunu &7yaz ({player} {uuid})."
+  ask-new-menu: "{prefix}&7Yeni menünün &fadını &7yaz (harf, rakam, - ve _)."
+  new-menu: "{prefix}&7&fshops/{menu}.yml &7oluşturuldu. &#b57bff/tokens shop {menu} &7ile aç veya başka bir menüden bağla."
+  new-menu-taken: "{prefix}&f{menu} &7geçerli bir ad değil veya zaten kullanılıyor."
+  product-created: "{prefix}&7&#b57bff{price} &7token karşılığında ürün oluşturuldu: alıcılar tam olarak bu eşyayı alır."
+  empty-hand: "{prefix}&7Önce eşyayı elinde tut."
+  delete-shift: "{prefix}&7Silmek için shift + tık yap."
+  deleted: "{prefix}&7&f{item} &7silindi."
+  broken: "{prefix}&cmenus/{menu}.yml dosyasında bir hata var &7(konsola bak): dosyayı düzelt ve /tokens reload yaz, sonra düzenle."
+  editing-tools: "{prefix}&f{menu} &7düzenleniyor. İtemlerin güvende ve editörü kapatınca geri gelir. &fSol tık &7bir itemi taşır, &fsağ tık &7bir item ya da boş slot seçer: yapabileceklerin envanterinde çıkar."
+  toolbar-failed: "{prefix}&cEnvanterin güvene alınamadı, bu yüzden editör araçlar olmadan açılıyor &7(konsola bak)."
+  inventory-back: "{prefix}&7Menü editörünü açmadan önce sahip olduğun eşyalar envanterine geri döndü."
+  tools-help: "{prefix}&fSol tık &7menüden bir item alıp taşır. &fBir iteme sağ tık&7: envanterdeki itemlerle değiştir, kopyala ya da sil. &fBoş slota sağ tık&7: buton, metin, cam ya da kendi itemini ekle. &fGeri al &7bir değişikliği geri alır, &fKaydet ve kapat &7bitirir."
+  ask-lore: "{prefix}&7&fAçıklamayı &7yaz: satırları &f| &7ile ayır, ya da hiç olmaması için &f- &7yaz."
+  ask-material: "{prefix}&7&fMateryali &7yaz (örneğin &fDIAMOND&7 ya da &fhead:Notch&7)."
+  bad-material: "{prefix}&f{input} &7bu sunucunun bir materyali değil."
+  ask-action: "{prefix}&7Eklenecek bir &feylem &7yaz (örneğin &f[console] say selam&7), ya da hepsini kaldırmak için &f- &7yaz."
+  bad-action: "{prefix}&7Bir eylem köşeli parantez içinde türüyle başlar, örneğin &f[player] spawn&7."
+  ask-button-command: "{prefix}&7Oyuncunun çalıştıracağı &fkomutu &7yaz (örneğin &fspawn&7)."
+  ask-button-message: "{prefix}&7Butonun göndereceği &fmesajı &7yaz."
+
+settings:
+  ask-player: "{prefix}&7Oyuncunun &fadını &7yaz."
+  ask-player-give: "{prefix}&7&f{player} &7oyuncusuna kaç token &fverileceğini &7yaz."
+  ask-player-remove: "{prefix}&7&f{player} &7oyuncusundan kaç token &falınacağını &7yaz."
+  ask-player-set: "{prefix}&7&f{player} &7oyuncusunun yeni &fbakiyesini &7yaz."
+  ask-booster: "{prefix}&7&f{player} &7için booster &fçarpanını &7ve &fsüresini &7yaz (örn. 2 1h)."
+  ask-quest: "{prefix}&7Yeni görev için kısa bir &fid &7yaz (harf, rakam, - ve _)."
+  ask-mob: "{prefix}&7&fMobu &7yaz (örn. ZOMBIE, BLAZE, WARDEN)."
+  ask-block: "{prefix}&7&fBloğu &7yaz (örn. COAL_ORE, DIAMOND_ORE)."
+  ask-crop: "{prefix}&7&fEkini &7yaz (örn. WHEAT, CARROTS, MELON)."
+  ask-season-place: "{prefix}&7Kendi ödülünü alacak &fsırayı &7yaz (4, 5...)."
+  ask-map: "{prefix}&7&f{option}&7 yaz: {hint}. Hiçbiri için &f-&7."
+  pack-setup-step: " &8› &7{step}"
+  pack-setup-start: "{prefix}&7Çizilmiş menülerin paketi hazırlanıyor..."
+  ask-day: "{prefix}&7Seri gününü yaz (7, 14, 30...)."
+  ask-option: "{prefix}&7&f{option}&7 için yeni değeri yaz ({hint})."
+  option-invalid: "{prefix}&c\"{input}\" burada geçerli değil: &7{hint}."
+  ask-style-name: "{prefix}&7Yeni stilin adını yaz (harf, rakam, - ve _)."
+  ask-board-name: "{prefix}&7Yeni sıralamanın adını yaz (harf, rakam, - ve _). Durduğun yerde oluşturulur."
+  ask-podium-name: "{prefix}&7Yeni podyumun adını yaz (harf, rakam, - ve _). Birincilik durduğun yerde olur."
+  ask-place: "{prefix}&7Sıra numarasını yaz (1, 2, 3...). Durduğun yere konur."
+  ask-code: "{prefix}&7Kodu yaz: &fCODE amount [uses] [days]&7 (örn. SUMMER 500 100 7)."
+  name-bad: "{prefix}&c\"{input}\" geçerli bir ad değil: yalnızca harf, rakam, - ve _."
+  dialog-off: "{prefix}&7Diyalog pencereleri bu sunucuda açılamıyor ya da kapalı."
+  skins-help:
+    head: "{prefix}&fMenü görünümleri &7- gerekenler:"
+    core-missing: "&8 • &fFlareCore.jar&7 dosyasını &fplugins &7klasörüne koy ve yeniden başlat. Ücretsizdir ve tüm Flare eklentileri kullanır."
+    core-disabled: "&8 • &fFlareCore &7kurulu ama kapalı: nedenini konsolda gör."
+    core-old: "&8 • &fFlareCore.jar&7 dosyasını güncelle: FlareTokens'ın bu sürümü daha yenisini istiyor."
+    core-error: "&8 • &fFlareCore &7yanıt vermedi: sunucu açılırken konsola bak."
+    switch-off: "&8 • &fMenü görünümleri&7'ni aç (bu düğmeye tıkla)."
+    pack-problem: "&8 • &fplugins/FlareCore/config.yml&7 içinde: {problem}"
+    all-set: "&8 • &aHer şey hazır. &7Oyuncular, istemcileri paketi yükleyince çizilmiş menüleri görür."
+    player: "&8 • &7Her oyuncu &f/flare skin on&7, &foff &7veya &fauto &7ile seçer. &8(\"on\" oyuncunun sözüdür: sunucu kendi göndermediği bir paketi kontrol edemez.)"
+  # settings > Resource pack > Guide and editor
+  pack-guide: "{prefix}&7Rehber: <click:open_url:'https://tmstudio.dev/wiki/flaretokens/menu-skins'><hover:show_text:'&7Açmak için tıkla'>&#b57bff&ntmstudio.dev/wiki/flaretokens/menu-skins</hover></click> &8| &7Editör: <click:run_command:'/tokens web'><hover:show_text:'&7Linkini almak için tıkla'>&#b57bff/tokens web</hover></click>"
+  changed: "{prefix}&f{option} &7artık {value}&7."
+  ask-first-join: "{prefix}&7&filk girişte &7verilecek token miktarını yaz."
+  ask-sound: "{prefix}&7&fSes adını &7yaz (örnek: &fENTITY_PLAYER_LEVELUP&7) ya da ses olmaması için &f-&7 yaz."
+  ask-aliases: "{prefix}&7&fEk komut adlarını &7boşlukla ayırarak yaz (örnek: &fcoins gems&7)."
+  ask-currency: "{prefix}&7&fPara biriminin adını &7yaz (örnek: &fCoins&7)."
+  ask-currency-one: "{prefix}&7&fTekil &7adı yaz (örnek: &fCoin&7)."
+  ask-prefix: "{prefix}&7Sohbet mesajlarının yeni &fön ekini &7yaz. Renk kodları çalışır."
+  ask-title: "{prefix}&7Yardımda gösterilecek yeni &fbaşlığı &7yaz."
+  ask-import: "{prefix}&7Neyi içe aktaracağını yaz: &ftokenmanager&7, &fplayerpoints &7ya da bir &fdosya adı&7."
+  ask-migrate: "{prefix}&7Taşınacak depolamayı yaz: &fyaml&7, &fsqlite &7ya da &fmysql&7."
+  ask-reset: "{prefix}&7Bu işlem varsayılan menülerin ve mağazaların yerine yenilerini koyar (dosyaların önce yedeklenir). Devam etmek için &fconfirm &7yaz."
+  aliases-bad: "{prefix}&cKomut adında yalnızca harf, rakam, - ve _ kullanılabilir."
+  ask-pay-min: "{prefix}&7/tokens pay için &fen az &7miktarı yaz."
+  ask-max-balance: "{prefix}&7&fen yüksek bakiyeyi &7yaz (0 = sınır yok)."
+  ask-earn-limit: "{prefix}&7Bir oyuncunun &fgünde kazanabileceği &7token sayısını yaz (0 = sınır yok)."
+  ask-pay-limit: "{prefix}&7Bir oyuncunun &fgünde gönderebileceği &7token sayısını yaz (0 = sınır yok)."
+  ask-interest: "{prefix}&7Bir günün &ffaizini &7yüzde olarak yaz (örn. 1 veya 0.5)."
+  ask-wealth-percent: "{prefix}&7Bir günün &fservet vergisini &7yüzde olarak yaz (örn. 1)."
+  ask-wealth-above: "{prefix}&7Servet vergisinin alınacağı bakiye sınırını yaz (&fbu bakiyenin üstü &7vergilenir)."
+  ask-ticket-price: "{prefix}&7Bir piyango biletinin &ffiyatını &7yaz."
+  ask-pay-cooldown: "{prefix}&7İki ödeme arasındaki &fsaniyeyi &7yaz."
+  ask-confirm-above: "{prefix}&7Fiyatı &fen az &7bu kadar olan ürünler onay ister (0 = yalnızca confirm: true olanlar)."
+  ask-history-days: "{prefix}&7Geçmişin tutulacağı &fgün &7sayısını yaz (0 = sonsuza kadar)."
+  ask-main-shop: "{prefix}&7/tokens shop ile açılacak &fmağazayı &7yaz."
+  ask-playtime-minutes: "{prefix}&7Çevrimiçi oyuncuların oynama süresi ödülünü kaç &fdakikada bir &7alacağını yaz."
+  ask-exchange-buy: "{prefix}&71 token için ödenecek &fparayı &7yaz (0 = satın alma kapalı)."
+  ask-discord-min: "{prefix}&7En az bu kadar &ftoken &7tutarındaki mağaza alışverişleri Discord'a gönderilir (0 = kapalı)."
+  core-install:
+    # settings > Menu skins, shift click: FlareCore downloaded from tmstudio.dev and started
+    confirm: "{prefix}&7Bu, &fFlareCore&7'u &ftmstudio.dev &7adresinden plugins klasörüne indirir ve başlatır. Devam etmek için 15 saniye içinde &ftekrar shift + tık&7."
+    confirm-update: "{prefix}&7Bu, yeni &fFlareCore&7'u &ftmstudio.dev &7adresinden indirir. Sonraki yeniden başlatmadan itibaren kullanılır. Devam etmek için 15 saniye içinde &ftekrar shift + tık&7."
+    starting: "{prefix}&7FlareCore indiriliyor..."
+    started: "{prefix}&aFlareCore {version} kuruldu ve çalışıyor. &7Yeniden başlatmaya gerek yok."
+    restart: "{prefix}&aFlareCore {version} indirildi. &7Kullanmak için sunucuyu yeniden başlat."
+    not-available: "{prefix}&7Sitede şu an indirilecek bir FlareCore yok. &ftmstudio.dev &7adresinden al ve plugins klasörüne koy."
+    failed: "{prefix}&cFlareCore indirilemedi. &7Hiçbir şey değişmedi; nedeni konsolda."
+    busy: "{prefix}&7FlareCore zaten indiriliyor."
+
+skin:
+  # /tokens skin: sends the player to /flare skin (FlareCore), where he turns drawn menus on or off for himself
+  no-core: "{prefix}&7Bu sunucuda çizilmiş menüler yok."
+
+web:
+  skins-turned-on: "{prefix}&7Çizilmiş menüler kapalıydı: şimdi açık."
+  pictures-no-core: "{prefix}&7Menüler kaydedildi ama resimlerinin oyunculara ulaşması için &fFlareCore 1.2 &7veya daha yenisi gerekiyor."
+  pictures-sent: "{prefix}&7Resimler pakette: çevrimiçi oyuncular şimdi alıyor."
+  change-pictures: "&8 + &f{file} &7çizilmiş menülerin resimleri"
+  change-pictures-too-big: "&8 ! &c{file} &7resim dışarıda kaldı: çok büyük (tanesi en fazla 2 MB, toplam 16 MB)"
+  # /tokens web: the menus and shops in Menucraft, the menu editor on editor.tmstudio.dev
+  disabled: "{prefix}&7Web editörü kapalı &8(config.yml içinde web-editor.enabled)&7."
+  usage: "{prefix}&7Kullan: &#b57bff/{label} web &8| &#b57bff/{label} web apply <kod> &8| &#b57bff/{label} web close"
+  usage-apply: "{prefix}&7&#b57bff/{label} web apply <kod> &7komutunu &fSave to server &7kodu ile kullan. Bağlantından sonra sunucuda değişen dosyaları değiştirmek için &#b57bff force &7ekle."
+  opening: "{prefix}&7Web editörü açılıyor..."
+  link: "{prefix}&7Editörün &f{time}&7 boyunca hazır: <click:open_url:'{link}'><hover:show_text:'&7Açmak için tıkla'>&#b57bff&n{link}</hover></click>"
+  link-console: "{prefix}&7Editörün &f{time}&7 boyunca hazır: &f{link}"
+  no-session: "{prefix}&7Açık editör yok. Önce &#b57bff/{label} web &7kullan."
+  fetching: "{prefix}&7Değişikliklerin alınıyor..."
+  bad-code: "{prefix}&7Bu kod geçersiz ya da başka bir editörden. &fSave to server &7düğmesini tekrar kullan."
+  changes-header: "{prefix}&7Editörden gelen değişiklikler &8(&f{count}&8)&7:"
+  change-new: "  &a+ &f{file} &8yeni"
+  change-changed: "  &e~ &f{file} &8değişti"
+  change-bad: "  &c✖ &f{file} &8kullanılmadı: &7{reason}"
+  change-conflict: "  &6! &f{file} &8bağlantından sonra sunucuda değişti: &7kullanılmadı"
+  change-glyph: "  &e~ &f{file} &8resmi başka bir menüde kullanılıyordu: &7boş bir tane aldı. Paketi yeniden indir."
+  conflicts: "{prefix}&6{count} dosya, bağlantıyı oluşturduktan sonra sunucuda değişti &8(oyunda, elle veya başka bir admin tarafından)&7. Olduğu gibi bırakıldılar, hiçbir şey kaybolmaz. &#b57bff/{label} web&7 ile yeni bağlantı oluştur veya yine de değiştir: &#b57bff/{label} web apply {code} force"
+  changes-same: "{prefix}&7Sunucudaki dosyalardan farklı bir şey yok."
+  nothing-good: "{prefix}&7Uygulanacak bir şey yok."
+  confirm: "{prefix}&f{count} &7dosya uygulansın mı? <click:run_command:'/{label} web confirm'><hover:show_text:'&7Önce yedek alınır'>&a[Uygula]</hover></click> <click:run_command:'/{label} web cancel'><hover:show_text:'&7Hiçbir şey değişmez'>&c[İptal]</hover></click>"
+  nothing-pending: "{prefix}&7Uygulanmayı bekleyen bir şey yok."
+  try-hint: "{prefix}&7Önce görmek ister misin? <click:run_command:'/{label} web try'><hover:show_text:'&7Sadece sen görüyorsun, hiçbir şey kaydedilmez'>&e[Dene]</hover></click>"
+  try-player: "{prefix}&7Sadece oyundaki bir oyuncu deneyebilir."
+  try-sending: "{prefix}&7Yeni resimlerle sadece senin için bir paket hazırlanıyor..."
+  try-no-pack: "{prefix}&7Yeni resimler sana gösterilemiyor ({reason}): menü eskileriyle açılır."
+  trying: "{prefix}&7Şimdi sadece sen görüyorsun. <click:run_command:'/{label} web confirm'><hover:show_text:'&7Önce yedek alınır'>&a[Uygula]</hover></click> <click:run_command:'/{label} web cancel'><hover:show_text:'&7Hiçbir şey değişmez'>&c[İptal]</hover></click>"
+  try-failed: "{prefix}&cBu menü deneme olarak açılamaz. Görmek için uygula."
+  cancelled: "{prefix}&7İptal edildi. Hiçbir şey değişmedi."
+  applied: "{prefix}&aUygulandı &8(&f{count} &7dosya, yedek &f{backup}&8)&7. Geri almak için &#b57bff/tokens web undo&7."
+  failed: "{prefix}&cOlmadı: &7{error}"
+  undone: "{prefix}&7Son uygulama geri alındı."
+  nothing-undo: "{prefix}&7Geri alınacak bir şey yok."
+  error-network: "{prefix}&cSite yanıt vermedi. Biraz sonra tekrar dene."
+  error-busy: "{prefix}&cÇok fazla editör açık. Sonra tekrar dene."
+  error-large: "{prefix}&cMenüler editör için çok büyük."
+  error-refused: "{prefix}&cSite dosyaları kabul etmedi."
+  closed: "{prefix}&7Editör bağlantısı kapandı."
+  nothing-close: "{prefix}&7Açık bir editör bağlantısı yok."
+  cooldown: "{prefix}&7Tekrar açmadan önce &f{time} sn &7bekle."
+
+# Maximum balance, daily limits, interest and wealth tax (config.yml economy)
+economy:
+  alert: "{prefix}&c⚠ &f{player} &7bugün &f{amount} token &7kazandı ({line} değerinden fazla). Geçmişine bak."
+  max-reached: "{prefix}&7En yüksek bakiyeye ulaştın: &f{max} token&7."
+  earn-limit: "{prefix}&7Bugün kazanabileceğin en fazla token'ı kazandın (&f{limit}&7). Yarın yine var!"
+  pay-limit: "{prefix}&7Günde en fazla &f{limit} token &7gönderebilirsin. Bugün kalan: &f{left}&7."
+  receiver-full: "{prefix}&f{target} &7bu kadarını alamaz: en yüksek bakiye &f{max} token&7."
+  cheque-full: "{prefix}&7Bu çek sığmıyor: en yüksek bakiye &f{max} token&7."
+  interest: "{prefix}&aGünün faizi: &f+{amount} token &a({percent}%)."
+  wealth-tax: "{prefix}&7Günün servet vergisi: &f-{amount} token &7({percent}% — {above} üstündeki kısımdan)."
+
+# Undo a history line (admins, history menu)
+undo:
+  hint: "&#7D7893[<sc>shift + sag tikla – geri al</sc>]"
+  confirm: "{prefix}&f{line} &7geri alınsın mı? 10 saniye içinde shift + sağ tıkla."
+  done: "{prefix}&f{target} &aiçin geri alındı: &f{line}"
+  already: "{prefix}&7Bu satır zaten geri alınmış."
+  error: "{prefix}&cGeri alınamadı: tekrar dene."
+  other: "{prefix}&7Ve &f{target} &7için: &f{amount}"
+  other-missing: "{prefix}&7Diğer oyuncu (&f{target}&7) bulunamadı: yalnızca bu taraf geri alındı."
+
+codes:
+  exists: "{prefix}&c&f{code} &ckodu zaten var: &7önce sil (&f/{label} code delete {code}&7) ya da başka bir ad seç."
+  redeem-usage: "{prefix}&7Şunu kullan: &#b57bff/{label} redeem <code>"
+  slow: "{prefix}&7Başka bir kod denemeden önce biraz bekle."
+  unknown: "{prefix}&7Böyle bir kod yok."
+  expired: "{prefix}&7Bu kodun süresi doldu."
+  already: "{prefix}&7Bu kodu zaten kullandın."
+  used-up: "{prefix}&7Bu kodu çok fazla oyuncu kullandı."
+  redeemed: "{prefix}&a&f{code} &akodu kullanıldı: &f+{amount} token&a!"
+  usage: "{prefix}&7Şunları kullan: &#b57bff/{label} code create <CODE> <amount> [uses] [days]&7, &#b57bff/{label} code delete <CODE> &7veya &#b57bff/{label} code list"
+  created: "{prefix}&a&f{code} &akodu oluşturuldu: &f{amount} token&a, kullanım &f{uses}&a, gün &f{days}&a."
+  deleted: "{prefix}&f{code} &7kodu silindi."
+  none: "{prefix}&7Hiç kod yok."
+  list-header: " &#b57bff&lKODLAR"
+  list-line: " &f{code} &8· &#b57bff{amount} token &8· &7kullanım {uses} &8· &7kalan gün {days}"
+
+
+requests:
+  disabled: "{prefix}&7Ödeme istekleri kapalı."
+  usage: "{prefix}&7Şunu kullan: &#b57bff/{label} request <player> <amount>"
+  self: "{prefix}&7Kendinden isteyemezsin."
+  pending: "{prefix}&f{target} &7oyuncusundan zaten istedin: cevabı bekle."
+  busy: "{prefix}&f{target} &7oyuncusunun şu an çok fazla isteği var."
+  sent: "{prefix}&f{target} &7oyuncusundan &f{amount} token &7istedin."
+  received: "{prefix}&f{player} &7senden &f{amount} token &7istiyor. <click:run_command:'/{label} request accept {player}'><hover:show_text:'&a{amount} token öde'>&a&l[ÖDE]</hover></click> <click:run_command:'/{label} request deny {player}'><hover:show_text:'&cReddet'>&c&l[REDDET]</hover></click> &8({seconds}s)"
+  none: "{prefix}&f{player} &7oyuncusundan istek yok (ya da süresi doldu)."
+  denied: "{prefix}&f{player} &7oyuncusunun isteğini reddettin."
+  denied-you: "{prefix}&f{target} &7senin &f{amount} token &7isteğini reddetti."
+
+
+bounty:
+  disabled: "{prefix}&7Ödüller kapalı."
+  on-player: "{prefix}&f{target} &7için ödül: &#b57bff{amount} token"
+  min: "{prefix}&7En küçük ödül &f{min} token&7."
+  self: "{prefix}&7Kendine ödül koyamazsın."
+  placed: "{prefix}&f{player}&7, &f{target} &7için &#b57bff{amount} token &7koydu! Toplam: &#b57bff{total} token"
+  claimed: "{prefix}&f{player}&7, &f{target} &7oyuncusunu öldürdü ve &#b57bff{amount} token &7ödülünü aldı!"
+  none: "{prefix}&7Hiç ödül yok."
+  list-header: " &#b57bff&lÖDÜLLER"
+  list-line: " &7#{place} &f{target} &8· &#b57bff{amount} token"
+  max: "{prefix}&7En yüksek ödül &f{max} token&7."
+  max-total: "{prefix}&f{target} &7daha fazlasına sahip olamaz: en fazla &f{max} token &7ekleyebilirsin."
+  max-active: "{prefix}&7Zaten en fazla aktif ödüle sahipsin (&f{max}&7)."
+  cooldown: "{prefix}&7Sonraki ödülden önce &f{time} &7bekle."
+  busy: "{prefix}&7Bekle, son ödülün hâlâ konuluyor."
+  offline: "{prefix}&f{target} &7çevrimdışı: ödüller sadece çevrimiçi oyunculara."
+  exempt: "{prefix}&f{target} &7üstüne ödül koyamazsın."
+  placed-you: "{prefix}&f{target} &7üstüne &#b57bff{amount} token &7koydun. Toplam: &#b57bff{total} token"
+  expired: "{prefix}&f{target} &7üstündeki ödülün süresi doldu: &#b57bff{amount} token &7geri geldi."
+
+
+lottery:
+  disabled: "{prefix}&7Piyango kapalı."
+  info: "{prefix}&7Piyango: havuz &#b57bff{pot} token&7, bilet &f{price} token&7, &f{have} &7biletin var, çekiliş &f{time} &7sonra. <click:suggest_command:'/{label} lottery buy 1'><hover:show_text:'&7Yazmak için tıkla'>&a&l[AL]</hover></click>"
+  max: "{prefix}&7Çekiliş başına en fazla &f{max} &7bilet (sende &f{have}&7 var)."
+  bought: "{prefix}&a&f{cost} token &aödeyip &f{tickets} &abilet aldın. Sende &f{have}&a bilet var, havuz &#b57bff{pot} token&a, çekiliş &f{time} &asonra."
+  postponed: "{prefix}&7Piyangoda yeterli oyuncu yok (en az {min}): biletler sonraki çekilişe kalır."
+  winner: "{prefix}&f{player} &apiyangoyu kazandı: &#b57bff{amount} token&a! &8({total} biletten {tickets})"
+
+
+# visuals.yml: leaderboards, podiums, toasts, resource pack files
+visuals:
+  bad-item: "{prefix}&c\"{input}\" bir eşya değil: &7DIAMOND veya GOLD_INGOT gibi bir ad yaz."
+  bad-columns: "{prefix}&c\"{input}\" bir grup sayısı değil: &7auto ya da 1-4 yaz."
+  bad-ranking: "{prefix}&c\"{input}\" bir sıralama değil. &7Birini seç: &f{list}"
+  bad-style: "{prefix}&c\"{input}\" bir stil değil. &7Stiller: &f{list}"
+  bad-size: "{prefix}&c\"{input}\" bir sıra sayısı değil: &71 ile 100 arası yaz."
+  podium-title-auto: "{prefix}&a&f{id} &abaşlığı birincinin üstüne geri döndü."
+  no-place: "{prefix}&f{id} &7için &f{place} &7sırası yok."
+  place-taken: "{prefix}&c&f{place} &csırası zaten bu blokta: &7başka bir bloğa geç."
+  tool-name: "&#FFC83DPodyum aracı &7({id})"
+  tool-given: "{prefix}&a&f{id} &apodyum aracı: sıradaki yeri koymak için bir bloğa sağ tıkla (heykel sana bakar). Havada eğil + sağ tıkla ve kaldır."
+  tool-done: "{prefix}&f{id} &7podyum aracı kaldırıldı."
+  pay-none: "{prefix}&7Gönderecek tokenin yok (en az &f{min}&7)."
+  pay-no-player: "{prefix}&7Pencereye oyuncunun adını yaz."
+  pay-no-amount: "{prefix}&7Kaç token göndereceğini seç."
+  tooltips-off: "{prefix}&7İpucu stilleri kapalı: Settings → Visuals → Tooltip styles içinden aç."
+  tool-lore:
+    - "&7Bir bloğa sağ tıkla: sıradaki yer."
+    - "&7Eğil + havada sağ tıkla: kaldır."
+  toast-off: "{prefix}&7Toastlar kapalı: Settings → Visuals → Toasts içinden aç."
+  turned-on: "{prefix}&7{kind} kapalıydı: şimdi açık (kapatmak için Settings → Visuals)."
+  ranking:
+    yesterday: "Dün en çok kazananlar"
+    last-week: "Geçen hafta en çok kazananlar"
+    last-month: "Geçen ay en çok kazananlar"
+    yearly: "Bu yıl en çok kazananlar"
+    last-year: "Geçen yıl en çok kazananlar"
+    alltime: "Tüm zamanların en çok kazananları"
+    balance: "En zengin oyuncular"
+    daily: "Bugün en çok kazananlar"
+    weekly: "Bu hafta en çok kazananlar"
+    monthly: "Bu ay en çok kazananlar"
+    season: "Sezonun zirvesi"
+  minutes: "{n} dk"
+  seconds: "{n} sn"
+  board-list: "{prefix}&7{kind}: &f{list}"
+  board-old: "{prefix}&7Bu sunucu &f{version} &7sürümünden eski: sıralama kutusuz, havada duran satırlar olarak çizilir."
+  podium-old: "{prefix}&7Bu sunucu &f{version} &7sürümünden eski: heykeller oyuncunun kafalı armor stand'leridir."
+  board-usage: "{prefix}&7Şunu kullan: &#b57bff/{label} leaderboard create|move|delete|ranking|size|columns|style <name>&7 veya &#b57bff/{label} leaderboard list"
+  podium-usage: "{prefix}&7Şunları kullan: &#b57bff/{label} podium create <name> [ranking]&7, &#b57bff/{label} podium place <name> <place>&7, &#b57bff/{label} podium unplace <name> <place>&7, &#b57bff/{label} podium tool <name>&7, &#b57bff/{label} podium title <name>&7 veya &#b57bff/{label} podium delete <name>"
+  board-exists: "{prefix}&f{id} &7adında zaten bir tane var."
+  board-missing: "{prefix}&f{id} &7adında hiç yok."
+  board-created: "{prefix}&a&f{id} &asıralaması burada oluşturuldu (&f{ranking}&a). Baktığın yöne bakar."
+  board-moved: "{prefix}&a&f{id} &asıralaması buraya taşındı."
+  board-deleted: "{prefix}&f{id} &7silindi."
+  board-changed: "{prefix}&f{id} &adeğiştirildi."
+  podium-created: "{prefix}&a&f{id} &apodyumu oluşturuldu: birincilik burası. Şimdi ikincinin yerine geç ve &f/{label} podium place {id} 2 &ayaz."
+  podium-placed: "{prefix}&a&f{id} &apodyumunun &f{place} &asırası burada."
+  podium-title: "{prefix}&a&f{id} &abaşlığı burada havada duruyor."
+  toast-usage: "{prefix}&7Şunu kullan: &#b57bff/{label} toast <player> [ITEM] <text>"
+  toast-sent: "{prefix}&7Toast &f{player} &7oyuncusuna gösterildi."
+  pack-written: "{prefix}&7Kaynak paketi dosyaları yazıldı: &f{folder} &7ve &f{zip}&7. server.properties için SHA-1: &f<click:copy_to_clipboard:'{sha1}'><hover:show_text:'&7Kopyalamak için tıkla'>{sha1}</hover></click>"
+
+drawn:
+  failed: "{prefix}&cOlmadı: &7{error}"
+  copied: "{prefix}&7&f{from} &7çizimi artık &f{menu} &7üzerinde: düğmelerine uydurmak için editör açılıyor."
+  restored: "{prefix}&7&f{menu} &7menüsü eski haline döndü (önceki sürüm de saklanıyor)."
+
+# Reasons shown with an error (an import, a change from the web editor...)
+reasons:
+  import-unknown: "bilinmeyen kaynak"
+  import-inside: "dosya plugins klasörünün içinde olmalı"
+  import-not-found: "dosya bulunamadı: {0}"
+  import-yml: "yalnızca .yml dosyaları"
+  import-write-file: "dosyayı yaz, örn. BaskaEklenti/data.yml"
+  import-tm-table: "TokenManager config'inde garip tablo adı"
+  import-pp-table: "PlayerPoints veritabanında puan tablosu yok"
+  import-pp-none: "PlayerPoints verisi bulunamadı. MySQL ile önce /points export çalıştır, sonra tekrar içe aktar"
+  import-missing: "{0} bu sunucuda yok (ne eklenti ne de plugins/{1} klasörü)"
+  import-no-data: "{0} sorgulanamadı ve plugins/{1} içinde veri yok"
+  import-no-balances: "plugins/{0} içinde bakiye bulunamadı (MySQL kullanıyorsa, API'si sorulsun diye eklentiyi aç)"
+  web-not-text: "metin değil"
+  web-too-large: "çok büyük"
+  web-bad-yaml: "geçersiz YAML"
+  web-button-missing: "'{0}' butonu eksik"
+  web-slot-out: "slot menünün dışında"
+  web-negative: "negatif sayı"
+  web-rows: "satırlar 1-6 olmalı"
+  web-name: "isme izin verilmiyor"
+  core-too-old: "FlareCore çok eski"
+  core-needed: "FlareCore 1.2 veya daha yenisi gerekli"
+  no-skin: "{0} içinde çizim yok"
+# Texts of visuals.yml that players see: a text still equal to the English one of visuals.yml is shown with these.
+visual-texts:
+  exact:
+    milestone: "&#FFC83D{milestone} tokenin var"
+    milestone-big: "&#FFC83D&l{milestone} token!"
+    daily: "&#FFC83D{day} gün üst üste!"
+    pay-title: "&#FFC83D&lToken öde"
+    pay-body1: "&#D9B8FFBaşka bir oyuncuya token gönder"
+    pay-body2: "&7Bakiyen: &#FFC83D{balance} token"
+    pay-player: "&#D9B8FFOyuncu"
+    pay-amount: "&#FFC83DMiktar"
+    pay-send: "&aGönder"
+    pay-send-tip: "&7Tokenleri gönder"
+    cancel: "&cİptal"
+    buy-title: "&#FFC83D&lSatın almayı onayla"
+    buy-price: "&7Fiyat: &#FFC83D{price} token"
+    buy-body: "&f{product} &f&#FFC83D{price} token&f karşılığında alınsın mı?"
+    confirm-yes: "&aEvet"
+    confirm-no: "&cHayır"
+  parts:
+    top: "TOP TOKEN"
+    updated: "Her {refresh} güncellenir"
+
+# Settings > Players > Manage a player
+players:
+  no-bounty: "{prefix}&7&f{target} &7üzerinde ödül yok."
+  bounty-removed: "{prefix}&7&f{target} &7üzerindeki ödül kaldırıldı: &#b57bff{amount} token &7koyan kişiye döndü."
+  daily-reset: "{prefix}&7&f{target} &7oyuncusunun günlük serisi 1. günden başlıyor."
+  limits-reset: "{prefix}&7&f{target} &7oyuncusunun satın alma limitleri sıfırlandı (&f{count}&7)."
+  quests-reset: "{prefix}&7&f{target} &7oyuncusunun görevleri sıfırdan başlıyor."
+
+# Showcase mode (TMDevelopment showcase server only)
+showcase:
+  inactive: "{prefix}&7Vitrin modu kapalı."
+  not-unlocked: "{prefix}&cKilit açılmadı."
+  wait: "{prefix}&7Çok fazla deneme. {minutes} dk bekle."
+  checking: "{prefix}&7Kontrol ediliyor..."
+  unlocked: "{prefix}&aVitrin modu bu sunucuda AÇIK."
+  locked: "{prefix}&7Vitrin modu kapalı ve anahtar silindi."
+  no-connection: "{prefix}&ctmstudio.dev'e ulaşılamadı. Sonra tekrar dene."
+  state-on: "&aAÇIK"
+  state-off: "&cKAPALI"
+  status:
+    - "{prefix}&7Vitrin modu: {state}"
+    - "&7Sunucu kimliği: &f{server}"
+    - "&7Kilit açıldı: &f{when}"
+    - "&7Şu anki oturumlar: &f{sessions}"
+  usage: "{prefix}&7Kullanım: /{label} showcase <unlock|lock|status|start <oyuncu>|end <oyuncu>>"
+  ask-password: "{prefix}&7Şifreyi sohbete yaz (kimse görmez). Durdurmak için &fcancel&7 yaz."
+  no-password-in-command: "{prefix}&cŞifreyi komuta yazma: sunucu komutları kayda alır. &f/{label} showcase unlock&c kullan ve sohbete yaz."
+  console-only: "{prefix}&7Oturumu sadece konsol başlatabilir veya bitirebilir."
+  op-only: "{prefix}&7Bunu sadece konsol veya bir operatör yapabilir."
+  not-online: "{prefix}&7{player} çevrimiçi değil."
+  started: "{prefix}&7{player} artık bir vitrin oturumunda."
+  ended: "{prefix}&7{player} adlı oyuncunun vitrin oturumu bitti."
+  already: "{prefix}&7{player} zaten bir oturumda."
+  not-in: "{prefix}&7{player} bir oturumda değil."
+  bye: "{prefix}&7Vitrin bitti: deneme tokenleri gitti ve hiçbir şey kaydedilmedi."
+  disabled: "{prefix}&cVitrinde devre dışı."
+  actions-skipped: "{prefix}&8Vitrinde ödül ve menülerin sunucu komutları çalışmaz."
+  daily-day: "{prefix}&8Vitrin: her alım yeni bir gün sayılır, böylece seriyi ve hedefleri görürsün."
+  welcome:
+    - "&8&m                                        "
+    - "&d&lFlareTokens &7vitrin"
+    - "&7Eklentiyi bir admin gibi görüyorsun ve sadece bu ziyaret için &f{balance} &7deneme tokenin var."
+    - "&7Dene: &f/{label} shop&7, &f/{label} daily &7ve &f/{label} settings&7."
+    - "&7Burada yaptığın hiçbir şey kaydedilmez ve diğer oyuncular görmez."
+    - "&8&m                                        "

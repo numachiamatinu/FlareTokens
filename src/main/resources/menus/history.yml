@@ -1,5 +1,5 @@
 #  Flare Tokens · menu 'history' (/tokens history)
-#  In-game: /tokens editor history   (drag & drop · close = save)
+#  In-game: /tokens editor history   (the tools sit in your inventory · close = save)
 #
 #  enabled         false = menu off for everyone
 #  rows            size of the menu: 1-6 rows (9-54 slots)
@@ -18,50 +18,113 @@
 #  Tip       always write texts between "quotes"
 
 enabled: true
-title: "<gradient:#8e2de2:#c471f5><bold>HISTORY</bold></gradient>"
+title: "<sc>history</sc> &#8C8C8C({page}/{pages})"
 rows: 6
 open-commands: []
 open-permission: ""
 elements:
   info:
-    slots: "4"
-    admin-only: false
-    material: "head:{target}"
-    name: "&f{target}"
-    lore:
-      - "&7Balance: &#b57bff{target_tokens} tokens"
-      - "&7Page &f{page}"
-  entries:
-    slots: "10-16,19-25,28-34,37-43"
-    admin-only: false
-    # material comes from texts > materials (by action); write one here to use the same for all
-    name: "&f{action} &8· &#b57bff{sign}{amount}"
-    lore:
-      - "&7Balance after: &f{balance}"
-      - "&7Why: &f{cause}"
-      - "&7When: &f{date}"
-      - "&7Server: &f{server}"
-  previous:
-    slots: "48"
-    admin-only: false
-    material: "ARROW"
-    name: "&#b57bff← Previous page"
-    lore: []
-  back:
     slots: "49"
     admin-only: false
-    material: "BARRIER"
-    name: "&cBack"
-    lore: []
-  next:
-    slots: "50"
+    material: "head:{target}"
+    name: "<gradient:#B388FF:#E07BFF><bold>TRANSACTIONS</bold></gradient>"
+    lore:
+      - "&#7D7893<sc>{target}</sc>"
+      - ""
+      - "&#B388FF✦ &#9A95B0<sc>balance</sc>: &#B388FF&l{target_tokens} &r&#F4F1FFtokens"
+      - "&#B388FF› &#9A95B0<sc>page</sc>: &#F4F1FF{page}"
+      - ""
+      - "&#3DDC97■ &#7D7893<sc>received</sc>   &#FF6B8B■ &#7D7893<sc>spent</sc>"
+  entries:
+    slots: "11-15,20-24,29-33"
+    admin-only: false
+    # material comes from texts > materials (by action); write one here to use the same for all
+    name: "{action} [{sign}{amount}]"
+    lore:
+      - "&#7D7893{date}"
+      - ""
+      - "&#B388FF› &#9A95B0<sc>reason</sc>: &#F4F1FF{cause}"
+      - "&#B388FF✦ &#9A95B0<sc>balance after</sc>: &#F4F1FF{balance} tokens"
+      - "&#B388FF⚑ &#9A95B0<sc>server</sc>: &#F4F1FF{server}"
+  previous:
+    slots: "18"
     admin-only: false
     material: "ARROW"
-    name: "&#b57bffNext page →"
-    lore: []
+    name: "&#F4F1FF&lPREVIOUS PAGE"
+    lore:
+      - "&#7D7893[<sc>click</sc> – <sc>go back one page</sc>]"
+  next:
+    slots: "26"
+    admin-only: false
+    material: "ARROW"
+    name: "&#F4F1FF&lNEXT PAGE"
+    lore:
+      - "&#7D7893[<sc>click</sc> – <sc>go forward one page</sc>]"
+  back:
+    slots: "45"
+    admin-only: false
+    material: "DARK_OAK_DOOR"
+    name: "&#F4F1FF&lBACK"
+    lore:
+      - "&#7D7893[<sc>click</sc> – <sc>go back</sc>]"
+  shop:
+    slots: "46"
+    admin-only: false
+    material: "EMERALD"
+    name: "<gradient:#3DDC97:#7EE787><bold>SHOP</bold></gradient>"
+    lore:
+      - "&#7D7893<sc>shop</sc>"
+      - ""
+      - "&#3DDC97✦ &#7D7893│ &#CFCADFRanks and items,"
+      - "      &#CFCADFpaid with tokens."
+      - ""
+      - "&#7D7893[<sc>click</sc> – <sc>open shop</sc>]"
+  top:
+    slots: "47"
+    admin-only: false
+    material: "BEACON"
+    name: "<gradient:#5BC8FF:#8FE3FF><bold>TOP PLAYERS</bold></gradient>"
+    lore:
+      - "&#7D7893<sc>leaderboard</sc>"
+      - ""
+      - "&#5BC8FF★ &#7D7893│ &#CFCADFWho holds the most"
+      - "      &#CFCADFtokens."
+      - ""
+      - "&#7D7893[<sc>click</sc> – <sc>view ranking</sc>]"
+  home:
+    slots: "52"
+    admin-only: false
+    material: "NETHER_STAR"
+    name: "<gradient:#B388FF:#E07BFF><bold>MAIN MENU</bold></gradient>"
+    lore:
+      - "&#7D7893<sc>tokens</sc>"
+      - ""
+      - "&#B388FF✦ &#7D7893│ &#CFCADFYour wallet and"
+      - "      &#CFCADFdaily reward."
+      - ""
+      - "&#7D7893[<sc>click</sc> – <sc>open menu</sc>]"
+    actions:
+      - "[open] tokens"
+  close:
+    slots: "53"
+    admin-only: false
+    material: "BARRIER"
+    name: "<gradient:#FF6B8B:#FF8A65><bold>CLOSE</bold></gradient>"
+    lore:
+      - "&#7D7893[<sc>click</sc> – <sc>close menu</sc>]"
+  history:
+    slots: "51"
+    admin-only: false
+    material: "WRITABLE_BOOK"
+    name: "<gradient:#B388FF:#E07BFF><bold>HISTORY</bold></gradient>"
+    lore:
+      - "&#7D7893<sc>ledger</sc>"
+      - ""
+      - "&#B388FF✔ &#B388FF<sc>you are here</sc>"
+    glow: true
 decorations:
-  - slots: "0-3,5-9,17,18,26,27,35,36,44-47,51-53"
-    material: "PURPLE_STAINED_GLASS_PANE"
+  - slots: "10,16,19,25,28,34"
+    material: "GRAY_STAINED_GLASS_PANE"
     name: " "
     lore: []
     glow: false
@@ -69,19 +132,20 @@ decorations:
     actions: []
 
 # ── Texts of this menu ──
+# the colour of the action name carries to the amount in the item name
 texts:
   date-format: "dd/MM/yyyy HH:mm"
   actions:
-    give: "Received"
-    take: "Spent"
-    set: "Balance set"
-    create: "Account created"
+    give: "&#3DDC97&lReceived"
+    take: "&#FF6B8B&lSpent"
+    set: "&#5BC8FF&lBalance set"
+    create: "&#B388FF&lAccount created"
   materials:
-    give: "LIME_DYE"
-    take: "RED_DYE"
-    set: "PURPLE_DYE"
-    create: "PAPER"
+    give: "EMERALD"
+    take: "REDSTONE"
+    set: "COMPASS"
+    create: "BOOK"
   empty:
     material: "BARRIER"
-    name: "&7Nothing here yet"
+    name: "&#9A95B0Nothing here yet"
     lore: []
